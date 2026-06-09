@@ -1,0 +1,167 @@
+// Tool: NDC
+// File: NDCHP_PROJECT_PRJ_SELF/mapping-gen/feature_qt_base/AMBmapping.rc        
+
+
+//*********************************************************************************************
+//    Transaction mapping: AMB QT BASE - DFADI    - SelectionCode - 736
+//*********************************************************************************************
+
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736"        ""        "" "-dk"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736"        "NAME"        "Balance Inquiry - Screen Data"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736"        "ALIAS"        "Balance Inquiry - Screen Data"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736"        "FSC"        "BI"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736"        "INTERACTIVE"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736"        "NEXT STATE"        "736"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736"        "FUNCTION IDS"        "<any>"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736"        "TYPE"        "PRINT"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736"        "SEARCH KEY"        "*"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736"        "PRINT TYPE"        "JOURNAL"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736"        "SET PROPERTIES"        ""
+
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736\DEFINITION 01"        "TYPE"        "RECTANGLE"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736\DEFINITION 01"        "PROPERTY"        "QT_BALANCE_ACCOUNT_NB\t"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736\DEFINITION 01"        "ROW_TOP_LEFT"        "6"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736\DEFINITION 01"        "COLUMN_TOP_LEFT"        "18"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736\DEFINITION 01"        "ROW_BOTTOM_RIGHT"        "6"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736\DEFINITION 01"        "COLUMN_BOTTOM_RIGHT"        "34"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736\DEFINITION 01"        "TRIM"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736\DEFINITION 01"        "NUMERICS"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736\DEFINITION 01"        "MANDATORY"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736\DEFINITION 01"        "NEWLINE"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736\DEFINITION 01"        "LINES"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736\DEFINITION 01"        "AMOUNT_OPTION"        ""
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736\DEFINITION 01"        "FORMAT_OPTION"        ""
+
+//*********************************************************************************************
+//    Transaction mapping: AMB QT BASE - DFADI    - SelectionCode - 736 - 2
+//*********************************************************************************************
+
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2"        ""        "" "-dk"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2"        "NAME"        "Balance Inquiry - Screen Data"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2"        "ALIAS"        "Balance Inquiry - Screen Data"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2"        "FSC"        "BI"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2"        "INTERACTIVE"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2"        "NEXT STATE"        "736"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2"        "FUNCTION IDS"        "<any>"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2"        "TYPE"        "SCREEN"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2"        "SEARCH KEY"        "*"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2"        "PAGE"        "<any>"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2"        "SET PROPERTIES"        "CCTAFW_PROP_DISPLAY_DIALOG_NAME=balshowdata.htm;"
+
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2\DEFINITION 01"        "TYPE"        "RECTANGLE"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2\DEFINITION 01"        "PROPERTY"        "CCHPFW_PROP_DISPLAY_VARIABLE[1]"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2\DEFINITION 01"        "POSITION_TOP_LEFT"        "FN"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2\DEFINITION 01"        "POSITION_BOTTOM_RIGHT"        "F?"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2\DEFINITION 01"        "TRIM"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2\DEFINITION 01"        "NUMERICS"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2\DEFINITION 01"        "MANDATORY"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2\DEFINITION 01"        "NEWLINE"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2\DEFINITION 01"        "LINES"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2\DEFINITION 01"        "AMOUNT_OPTION"        ""
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2\DEFINITION 01"        "FORMAT_OPTION"        ""
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2\DEFINITION 02"        "TYPE"        "RECTANGLE"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2\DEFINITION 02"        "PROPERTY"        "CCHPFW_PROP_DISPLAY_VARIABLE[0]"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2\DEFINITION 02"        "POSITION_TOP_LEFT"        "GC"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2\DEFINITION 02"        "POSITION_BOTTOM_RIGHT"        "G?"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2\DEFINITION 02"        "TRIM"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2\DEFINITION 02"        "NUMERICS"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2\DEFINITION 02"        "MANDATORY"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2\DEFINITION 02"        "NEWLINE"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2\DEFINITION 02"        "LINES"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2\DEFINITION 02"        "AMOUNT_OPTION"        ""
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DFADI    - SelectionCode - 736 - 2\DEFINITION 02"        "FORMAT_OPTION"        ""
+
+//*********************************************************************************************
+//    Transaction mapping: AMB QT BASE - DDADIB   - SelectionCode - 617 - 3
+//*********************************************************************************************
+
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3"        ""        "" "-dk"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3"        "NAME"        "Balance Inquiry - Screen Data"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3"        "ALIAS"        "Balance Inquiry - Screen Data"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3"        "FSC"        "BI"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3"        "INTERACTIVE"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3"        "NEXT STATE"        "617"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3"        "FUNCTION IDS"        "<any>"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3"        "TYPE"        "SCREEN"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3"        "SEARCH KEY"        "*"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3"        "PAGE"        "<any>"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3"        "SET PROPERTIES"        ""
+
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3\DEFINITION 01"        "TYPE"        "RECTANGLE"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3\DEFINITION 01"        "PROPERTY"        "CCHPFW_PROP_DISPLAY_VARIABLE[0]"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3\DEFINITION 01"        "POSITION_TOP_LEFT"        "GC"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3\DEFINITION 01"        "POSITION_BOTTOM_RIGHT"        "G?"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3\DEFINITION 01"        "TRIM"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3\DEFINITION 01"        "NUMERICS"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3\DEFINITION 01"        "MANDATORY"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3\DEFINITION 01"        "NEWLINE"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3\DEFINITION 01"        "LINES"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3\DEFINITION 01"        "AMOUNT_OPTION"        ""
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3\DEFINITION 01"        "FORMAT_OPTION"        ""
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3\DEFINITION 02"        "TYPE"        "RECTANGLE"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3\DEFINITION 02"        "PROPERTY"        "CCHPFW_PROP_DISPLAY_VARIABLE[1]"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3\DEFINITION 02"        "POSITION_TOP_LEFT"        "FN"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3\DEFINITION 02"        "POSITION_BOTTOM_RIGHT"        "F?"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3\DEFINITION 02"        "TRIM"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3\DEFINITION 02"        "NUMERICS"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3\DEFINITION 02"        "MANDATORY"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3\DEFINITION 02"        "NEWLINE"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3\DEFINITION 02"        "LINES"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3\DEFINITION 02"        "AMOUNT_OPTION"        ""
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - DDADIB   - SelectionCode - 617 - 3\DEFINITION 02"        "FORMAT_OPTION"        ""
+
+//*********************************************************************************************
+//    Transaction mapping: AMB QT BASE - TransactionName - SelectionCode - 093 - 3
+//*********************************************************************************************
+
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 093 - 3"        ""        "" "-dk"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 093 - 3"        "NAME"        "Withdrawal Fees - Screen Data"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 093 - 3"        "ALIAS"        "Withdrawal Fees - Screen Data"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 093 - 3"        "FSC"        "GA"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 093 - 3"        "INTERACTIVE"        "1"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 093 - 3"        "NEXT STATE"        "<any>"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 093 - 3"        "FUNCTION IDS"        "<any>"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 093 - 3"        "TYPE"        "SCREEN"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 093 - 3"        "SEARCH KEY"        "*"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 093 - 3"        "PAGE"        "094"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 093 - 3"        "SET PROPERTIES"        ""
+
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 093 - 3\DEFINITION 01"        "TYPE"        "RECTANGLE"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 093 - 3\DEFINITION 01"        "PROPERTY"        "CCHPFW_PROP_HOSTACTIVATED_DATA[0]"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 093 - 3\DEFINITION 01"        "POSITION_TOP_LEFT"        "FK"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 093 - 3\DEFINITION 01"        "POSITION_BOTTOM_RIGHT"        "F?"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 093 - 3\DEFINITION 01"        "TRIM"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 093 - 3\DEFINITION 01"        "NUMERICS"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 093 - 3\DEFINITION 01"        "MANDATORY"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 093 - 3\DEFINITION 01"        "NEWLINE"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 093 - 3\DEFINITION 01"        "LINES"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 093 - 3\DEFINITION 01"        "AMOUNT_OPTION"        ""
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 093 - 3\DEFINITION 01"        "FORMAT_OPTION"        ""
+
+//*********************************************************************************************
+//    Transaction mapping: AMB QT BASE - TransactionName - SelectionCode - 094
+//*********************************************************************************************
+
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 094"        ""        "" "-dk"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 094"        "NAME"        "Withdrawal Fees - Screen Data"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 094"        "ALIAS"        "Withdrawal Fees - Screen Data"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 094"        "FSC"        "GA"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 094"        "INTERACTIVE"        "1"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 094"        "NEXT STATE"        "094"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 094"        "FUNCTION IDS"        "<any>"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 094"        "TYPE"        "PRINT"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 094"        "SEARCH KEY"        "*"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 094"        "PRINT TYPE"        "JOURNAL"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 094"        "SET PROPERTIES"        ""
+
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 094\DEFINITION 01"        "TYPE"        "POSITION"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 094\DEFINITION 01"        "PROPERTY"        "QT_NEXT_STATE_REASON"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 094\DEFINITION 01"        "ROW"        "8"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 094\DEFINITION 01"        "COLUMN"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 094\DEFINITION 01"        "SEPARATOR"        ""
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 094\DEFINITION 01"        "TRIM"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 094\DEFINITION 01"        "NUMERICS"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 094\DEFINITION 01"        "MANDATORY"        "0"
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 094\DEFINITION 01"        "SELECTION RESULT"        ""
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 094\DEFINITION 01"        "AMOUNT_OPTION"        ""
+"PCEFLEXDCPAR\NDCMAPPING\DEFAULT\AMB QT BASE - TransactionName - SelectionCode - 094\DEFINITION 01"        "FORMAT_OPTION"        ""

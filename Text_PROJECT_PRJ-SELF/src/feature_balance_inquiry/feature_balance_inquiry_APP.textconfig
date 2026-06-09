@@ -1,0 +1,669 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_PceBalanceInquiryInfo_Label_AvailableAmount" textList {
+				TextToken {
+					text "Available Amount" changeDate 2022-03-26T14:13:28.788+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Available Amount" changeDate 2014-08-29T09:45:47.067+0300 language
+					"English"
+				},
+				TextToken {
+					text "Verfügbarer Betrag" changeDate 2014-08-29T09:45:47.067+0300
+					language "German"
+				},
+				TextToken {
+					text "Importe disponible" changeDate 2017-06-27T15:36:43.432+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PceBalanceInquiryInfo_Label_Description" textList {
+				TextToken {
+					text "Purpose" changeDate 2022-03-26T14:13:28.788+0200 language "Arabic"
+				},
+				TextToken {
+					text "Purpose" changeDate 2014-08-29T10:17:58.164+0300 language "English"
+				},
+				TextToken {
+					text "Zweck" changeDate 2014-08-29T10:17:58.164+0300 language "German"
+				},
+				TextToken {
+					text "Propósito" changeDate 2017-06-27T15:36:07.759+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Instruction" textList {
+				TextToken {
+					text "تفاصيل رصيد البطاقة\r\n" changeDate 2022-03-26T14:24:16.167+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Account balance" changeDate 2022-05-25T10:33:47.459+0300 language
+					"English"
+				},
+				TextToken {
+					text "Kontostand." changeDate 2015-06-29T13:04:53.242+0300 language
+					"German"
+				},
+				TextToken {
+					text "Saldo en cuenta." changeDate 2017-06-27T10:32:27.235+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Message_2" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_0_Account_[&CCTAFW_PROP_CARDHOLDER_ACCOUNT;;&]];Your balance for account [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&] amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&].%]"
+					changeDate 2022-03-26T14:13:28.788+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_0_Account_[&CCTAFW_PROP_CARDHOLDER_ACCOUNT;;&]];Your balance for account [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&] amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&].%]"
+					changeDate 2017-03-02T10:12:57.427+0200 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_0_Account_[&CCTAFW_PROP_CARDHOLDER_ACCOUNT;;&]];Ihr Kontostand für das Konto [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&] beträgt [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&].%]"
+					changeDate 2017-03-02T10:12:57.427+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_0_Account_[&CCTAFW_PROP_CARDHOLDER_ACCOUNT;;&]];El saldo de su cuenta [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&] es de [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&].%]"
+					changeDate 2017-06-27T10:57:12.402+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Message" textList {
+				TextToken {
+					text " الرصيد<br>[&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]" changeDate
+					2024-10-14T16:58:36.088+0300 language "Arabic"
+				},
+				TextToken {
+					text "Balance <br> [&CCHPFW_PROP_DISPLAY_VARIABLE[0];;&]" changeDate
+					2024-10-14T16:58:36.088+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_[&CCTAFW_PROP_TRANSACTION_TECHNOLOGY;;0&]];Fehler%]"
+					changeDate 2016-06-03T14:24:32.472+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_[&CCTAFW_PROP_TRANSACTION_TECHNOLOGY;;0&]];Error%]"
+					changeDate 2017-06-27T10:36:48.417+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PceBalanceInquiryInfo_Label_EffectiveDate" textList {
+				TextToken {
+					text "Effective Date" changeDate 2022-03-26T14:13:28.788+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Effective Date" changeDate 2014-08-29T10:17:32.428+0300 language
+					"English"
+				},
+				TextToken {
+					text "Wirksamwerden" changeDate 2014-08-29T10:17:32.428+0300 language
+					"German"
+				},
+				TextToken {
+					text "Fecha efectiva" changeDate 2017-06-27T15:31:51.830+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PceBalanceInquiryInfo_Button_Confirm_ADA" textList {
+				TextToken {
+					text "End" changeDate 2022-03-26T14:13:28.788+0200 language "Arabic"
+				},
+				TextToken {
+					text "End" changeDate 2014-08-29T09:47:49.534+0300 language "English"
+				},
+				TextToken {
+					text "Beenden" changeDate 2014-08-29T09:47:55.295+0300 language "German"
+				},
+				TextToken {
+					text "Fin" changeDate 2017-06-27T15:36:13.095+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PceBalanceInquiryInfo_Instruction" textList {
+				TextToken {
+					text "Overview account balances." changeDate 2022-03-26T14:13:28.788+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Overview account balances." changeDate 2015-06-29T15:38:32.478+0300
+					language "English"
+				},
+				TextToken {
+					text "Überblick Kontostände." changeDate 2015-06-29T15:38:32.478+0300
+					language "German"
+				},
+				TextToken {
+					text "Resumen de saldos de cuenta." changeDate
+					2017-06-27T15:30:07.388+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Message_1" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_1_Account_[&CCTAFW_PROP_EMV_PAN;;&]];Your balance for account [&CCTAFW_PROP_EMV_PAN;#Filter;&] amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&].%]"
+					changeDate 2022-03-26T14:13:28.788+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_1_Account_[&CCTAFW_PROP_EMV_PAN;;&]];Your balance for account [&CCTAFW_PROP_EMV_PAN;#Filter;&] amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&].%]"
+					changeDate 2017-03-02T10:11:02.646+0200 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_1_Account_[&CCTAFW_PROP_EMV_PAN;;&]];Ihr Kontostand für das Konto [&CCTAFW_PROP_EMV_PAN;#Filter;&] beträgt [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&].%]"
+					changeDate 2017-03-02T10:11:02.646+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_1_Account_[&CCTAFW_PROP_EMV_PAN;;&]];El saldo de su cuenta [&CCTAFW_PROP_EMV_PAN;#Filter;&] es de [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&].%]"
+					changeDate 2017-06-27T10:55:40.200+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_BAL_ADA" textList {
+				TextToken {
+					text "إستفسار عن الرصيد\r\n" changeDate 2022-03-26T14:24:16.167+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Balance Inquiry" changeDate 2014-10-10T12:20:39.162+0300 language
+					"English"
+				},
+				TextToken {
+					text "Kontostandsabfrage " changeDate 2014-10-10T12:20:39.162+0300
+					language "German"
+				},
+				TextToken {
+					text "Consulta de saldo" changeDate 2017-06-27T10:30:05.825+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Message_0" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_0_Account_[&CCTAFW_PROP_CARDHOLDER_ACCOUNT;;&]];Your balance for account [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&] amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&].%]"
+					changeDate 2022-03-26T14:13:28.788+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_0_Account_[&CCTAFW_PROP_CARDHOLDER_ACCOUNT;;&]];Your balance for account [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&] amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&].%]"
+					changeDate 2017-03-02T10:11:48.218+0200 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_0_Account_[&CCTAFW_PROP_CARDHOLDER_ACCOUNT;;&]];Ihr Kontostand für das Konto [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&] beträgt [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&].%]"
+					changeDate 2017-03-02T10:11:48.218+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_0_Account_[&CCTAFW_PROP_CARDHOLDER_ACCOUNT;;&]];El saldo de su cuenta [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&] es de [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&].%]"
+					changeDate 2017-06-27T10:53:46.286+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"[%IF_TEXT[P,CCTAFW_PROP_CARD_CLASS_DEFAULT[0],DEFAULT CARD TABLE 0]; رقم الحساب: [&QT_ACCOUNT_DATA_SELECTED[0];;&]%]<br>\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[0],EX:!EMPTY];الرصيد الحالي: %] \r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[0],EX:!EMPTY]; [&QT_BALANCE_INQUIRY_HOST_RESULT[1];;&]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],JOD]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_JOD_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],USD]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_USD_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],GBP]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_GBP_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],EUR]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_EUR_ADA];%]%]\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[0],EX:!EMPTY]; and %]\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[0],EX:!EMPTY]; [&QT_BALANCE_INQUIRY_HOST_RESULT[2];;&]%]\r\n<br>\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[3],EX:!EMPTY];الرصيد الحُر: %] \r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[3],EX:!EMPTY]; [&QT_BALANCE_INQUIRY_HOST_RESULT[4];;&]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],JOD]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_JOD_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],USD]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_USD_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],GBP]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_GBP_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],EUR]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_EUR_ADA];%]%]\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[3],EX:!EMPTY]; and %]\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[3],EX:!EMPTY]; [&QT_BALANCE_INQUIRY_HOST_RESULT[5];;&]%]"
+					changeDate 2024-04-01T00:16:45.373-0900 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%IF_TEXT[P,CCTAFW_PROP_CARD_CLASS_DEFAULT[0],DEFAULT CARD TABLE 0]; Account Number: [&QT_ACCOUNT_DATA_SELECTED[0];;&]%]<br>\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[0],EX:!EMPTY];Available Balance: %] \r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[0],EX:!EMPTY]; [&QT_BALANCE_INQUIRY_HOST_RESULT[1];;&]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],JOD]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_JOD_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],USD]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_USD_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],GBP]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_GBP_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],EUR]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_EUR_ADA];%]%]\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[0],EX:!EMPTY]; and %]\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[0],EX:!EMPTY]; [&QT_BALANCE_INQUIRY_HOST_RESULT[2];;&]%]\r\n<br>\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[3],EX:!EMPTY];Current Balance: %] \r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[3],EX:!EMPTY]; [&QT_BALANCE_INQUIRY_HOST_RESULT[4];;&]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],JOD]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_JOD_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],USD]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_USD_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],GBP]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_GBP_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],EUR]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_EUR_ADA];%]%]\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[3],EX:!EMPTY]; and %]\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[3],EX:!EMPTY]; [&QT_BALANCE_INQUIRY_HOST_RESULT[5];;&]%]"
+					changeDate 2024-04-01T00:17:02.478-0900 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_ADA_PRIVACY_START];WX_ADA_SPEAK_PRIVATE%][%WX_TEXT[GUI_BalanceInquiryInfo_Message_ADA_Account_[&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]];Ihr Kontostand für das Konto <spell>[&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]<spell> beträgt [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&].%][%WX_TEXT[GUI_ADA_PRIVACY_STOP];WX_ADA_SPEAK_ALL%]"
+					changeDate 2019-09-27T10:35:46.778+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_ADA_PRIVACY_START];WX_ADA_SPEAK_PRIVATE%][%WX_TEXT[GUI_BalanceInquiryInfo_Message_ADA_Account_[&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]];El saldo de su cuenta <spell>[&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]<spell> es de [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&].%][%WX_TEXT[GUI_ADA_PRIVACY_STOP];WX_ADA_SPEAK_ALL%]"
+					changeDate 2019-09-27T10:35:46.778+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Button_Confirm_ADA" textList {
+				TextToken {
+					text "انتهت العملية" changeDate 2023-03-12T00:22:34.661+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Finish" changeDate 2013-05-24T18:58:57.035+0300 language "English"
+				},
+				TextToken {
+					text "Beenden" changeDate 2013-05-24T18:58:57.035+0300 language "German"
+				},
+				TextToken {
+					text "Terminar" changeDate 2017-06-27T10:33:50.633+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Button_Confirm_ADA_Clicked" textList {
+				TextToken {
+					text "انتهت العملية" changeDate 2023-03-12T00:22:38.405+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Finish" changeDate 2013-08-07T16:40:55.617+0300 language "English"
+				},
+				TextToken {
+					text "Beenden" changeDate 2013-08-07T16:40:55.617+0300 language "German"
+				},
+				TextToken {
+					text "Terminar" changeDate 2017-06-27T10:33:53.711+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PceBalanceInquiryInfo_DataContent_template_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_ADA_PRIVACY_START];WX_ADA_SPEAK_PRIVATE%]Your account balances: {#datasets#}[%WX_TEXT[GUI_ADA_PRIVACY_STOP];WX_ADA_SPEAK_ALL%]"
+					changeDate 2022-03-26T14:13:28.788+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_ADA_PRIVACY_START];WX_ADA_SPEAK_PRIVATE%]Your account balances: {#datasets#}[%WX_TEXT[GUI_ADA_PRIVACY_STOP];WX_ADA_SPEAK_ALL%]"
+					changeDate 2013-09-26T17:44:17.475+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_ADA_PRIVACY_START];WX_ADA_SPEAK_PRIVATE%]Ihre Kontostände: {#datasets#}[%WX_TEXT[GUI_ADA_PRIVACY_STOP];WX_ADA_SPEAK_ALL%]"
+					changeDate 2019-01-21T09:38:40.302+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_ADA_PRIVACY_START];WX_ADA_SPEAK_PRIVATE%]Sus saldos de cuenta: {#datasets#}[%WX_TEXT[GUI_ADA_PRIVACY_STOP];WX_ADA_SPEAK_ALL%]"
+					changeDate 2017-06-27T15:31:21.476+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Message_2_Account_" textList {
+				TextToken {
+					text
+					"Your account balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&]."
+					changeDate 2022-03-26T14:13:28.788+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your account balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&]."
+					changeDate 2016-06-03T14:00:05.185+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Kontostand beträgt [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&]."
+					changeDate 2016-06-03T14:00:59.628+0300 language "German"
+				},
+				TextToken {
+					text
+					"El saldo de su cuenta es de [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&]."
+					changeDate 2017-06-27T10:57:36.721+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_BAL_ADA_Clicked" textList {
+				TextToken {
+					text "إستفسار عن الرصيد\r\n" changeDate 2022-03-26T14:24:16.167+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Balance Inquiry" changeDate 2014-10-10T12:20:47.739+0300 language
+					"English"
+				},
+				TextToken {
+					text "Kontostandsabfrage " changeDate 2014-10-10T12:20:47.739+0300
+					language "German"
+				},
+				TextToken {
+					text "Consulta de saldo" changeDate 2017-06-27T10:30:07.900+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PceBalanceInquiryInfo_DataContent_Dataset_template_ADA"
+			textList {
+				TextToken {
+					text
+					"Account type: {#accountType#}. Account number: {#accountNumber#}. Balance: {#accountBalanceAmount#} {#accountBalanceCurrency#} {#accountBalanceSign#}. Available amount: {#availableAmountAmount#} {#availableAmountCurrency#} {#availableAmountSign#}."
+					changeDate 2023-05-27T12:59:26.366+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Account type: {#accountType#}. Account number: {#accountNumber#}. Balance: {#accountBalanceAmount#} {#accountBalanceCurrency#} {#accountBalanceSign#}. Available amount: {#availableAmountAmount#} {#availableAmountCurrency#} {#availableAmountSign#}."
+					changeDate 2023-05-27T12:59:26.366+0300 language "English"
+				},
+				TextToken {
+					text
+					"Kontotyp: {#accountType#}. Kontonummer: {#accountNumber#}. Kontostand: {#accountBalanceAmount#} {#accountBalanceCurrency#} {#accountBalanceSign#}. Verfügbarer Betrag: {#availableAmountAmount#} {#availableAmountCurrency#}."
+					changeDate 2013-09-26T17:44:17.475+0300 language "German"
+				},
+				TextToken {
+					text
+					"Tipo de cuenta: {#accountType#}. Número de cuenta: {#accountNumber#}. Saldo: {#accountBalanceAmount#} {#accountBalanceCurrency#} {#accountBalanceSign#}. Importe disponible: {#availableAmountAmount#} {#availableAmountCurrency#}."
+					changeDate 2017-06-27T15:30:54.721+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PceBalanceInquiryInfo_Label_AccountInformation" textList {
+				TextToken {
+					text "Your account balances:" changeDate 2022-03-26T14:13:28.788+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Your account balances:" changeDate 2013-09-26T17:43:44.183+0300
+					language "English"
+				},
+				TextToken {
+					text "Ihre Kontostände:" changeDate 2013-12-09T13:46:46.020+0200 language
+					"German"
+				},
+				TextToken {
+					text "Sus saldos de cuenta:" changeDate 2017-06-27T15:29:30.294+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PceBalanceInquiryInfo_Button_Print_ADA" textList {
+				TextToken {
+					text "Print" changeDate 2022-03-26T14:13:28.788+0200 language "Arabic"
+				},
+				TextToken {
+					text "Print" changeDate 2013-09-26T17:44:17.475+0300 language "English"
+				},
+				TextToken {
+					text "Drucken" changeDate 2013-09-26T17:44:17.475+0300 language "German"
+				},
+				TextToken {
+					text "Imprimir" changeDate 2017-06-27T15:36:32.085+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Message_0_Account_" textList {
+				TextToken {
+					text
+					"Your account balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&]."
+					changeDate 2022-03-26T14:13:28.788+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your account balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&]."
+					changeDate 2016-06-03T14:00:05.185+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Kontostand beträgt [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&]."
+					changeDate 2016-06-03T14:00:59.628+0300 language "German"
+				},
+				TextToken {
+					text
+					"El saldo de su cuenta es de [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&]."
+					changeDate 2017-06-27T10:56:01.998+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PceBalanceInquiryInfo_Label_AccountType" textList {
+				TextToken {
+					text "Type" changeDate 2022-03-26T14:13:28.788+0200 language "Arabic"
+				},
+				TextToken {
+					text "Type" changeDate 2014-08-29T09:42:38.736+0300 language "English"
+				},
+				TextToken {
+					text "Typ" changeDate 2014-08-29T09:42:38.736+0300 language "German"
+				},
+				TextToken {
+					text "Tipo" changeDate 2017-06-27T15:29:06.873+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PceBalanceInquiryInfo_Button_Confirm_ADA_Clicked" textList {
+				TextToken {
+					text "End" changeDate 2022-03-26T14:13:28.788+0200 language "Arabic"
+				},
+				TextToken {
+					text "End" changeDate 2014-08-29T09:48:08.602+0300 language "English"
+				},
+				TextToken {
+					text "Beenden" changeDate 2014-08-29T09:48:08.602+0300 language "German"
+				},
+				TextToken {
+					text "Fin" changeDate 2017-06-27T15:36:13.095+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PceBalanceInquiryInfo_Label_ExpirationDate" textList {
+				TextToken {
+					text "Expiration Date" changeDate 2022-03-26T14:13:28.788+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Expiration Date" changeDate 2014-08-29T10:17:21.067+0300 language
+					"English"
+				},
+				TextToken {
+					text "Fälligkeitsdatum" changeDate 2014-08-29T10:17:21.067+0300 language
+					"German"
+				},
+				TextToken {
+					text "Fecha de caducidad" changeDate 2017-06-27T15:31:45.137+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Button_Confirm" textList {
+				TextToken {
+					text "خروج" changeDate 2023-01-30T13:37:55.555+0200 language "Arabic"
+				},
+				TextToken {
+					text "Finish" changeDate 2013-05-24T18:58:20.405+0300 language "English"
+				},
+				TextToken {
+					text "Beenden" changeDate 2013-05-24T18:58:20.405+0300 language "German"
+				},
+				TextToken {
+					text "Terminar" changeDate 2017-06-27T10:33:42.864+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PceBalanceInquiryInfo_Label_Amount" textList {
+				TextToken {
+					text "Amount" changeDate 2022-03-26T14:13:28.788+0200 language "Arabic"
+				},
+				TextToken {
+					text "Amount" changeDate 2014-08-29T10:19:15.551+0300 language "English"
+				},
+				TextToken {
+					text "Betrag" changeDate 2014-08-29T10:19:15.551+0300 language "German"
+				},
+				TextToken {
+					text "Importe" changeDate 2017-06-27T15:35:59.958+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PceBalanceInquiryInfo_Button_Print_ADA_Clicked" textList {
+				TextToken {
+					text "Print" changeDate 2022-03-26T14:13:28.788+0200 language "Arabic"
+				},
+				TextToken {
+					text "Print" changeDate 2013-09-26T17:44:17.475+0300 language "English"
+				},
+				TextToken {
+					text "Drucken" changeDate 2013-09-26T17:44:17.475+0300 language "German"
+				},
+				TextToken {
+					text "Imprimir" changeDate 2017-06-27T15:36:32.085+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PceBalanceInquiryInfo_Button_Confirm" textList {
+				TextToken {
+					text "End" changeDate 2022-03-26T14:13:28.788+0200 language "Arabic"
+				},
+				TextToken {
+					text "End" changeDate 2014-08-29T09:47:44.261+0300 language "English"
+				},
+				TextToken {
+					text "Beenden" changeDate 2014-08-29T09:47:44.261+0300 language "German"
+				},
+				TextToken {
+					text "Fin" changeDate 2017-06-27T15:36:13.095+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_BAL" textList {
+				TextToken {
+					text "إستفسار عن الرصيد\r\n" changeDate 2022-03-26T14:24:16.167+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Balance Inquiry" changeDate 2014-10-10T12:20:24.882+0300 language
+					"English"
+				},
+				TextToken {
+					text "Kontostandsabfrage" changeDate 2014-10-10T12:20:24.882+0300
+					language "German"
+				},
+				TextToken {
+					text "Consulta de saldo" changeDate 2017-06-27T10:29:34.001+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PceBalanceInquiryInfo_Label_AccountNumber" textList {
+				TextToken {
+					text "Account" changeDate 2022-03-26T14:13:28.788+0200 language "Arabic"
+				},
+				TextToken {
+					text "Account" changeDate 2014-08-29T09:43:51.019+0300 language "English"
+				},
+				TextToken {
+					text "Kontonummer" changeDate 2014-08-29T09:43:51.019+0300 language
+					"German"
+				},
+				TextToken {
+					text "Cuenta" changeDate 2017-06-27T15:31:26.977+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_BAL_ADA" textList {
+				TextToken {
+					text "إستفسار عن الرصيد\r\n" changeDate 2022-03-26T14:24:16.167+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "You are in balance inquiry" changeDate 2022-04-25T21:30:02.863+0300
+					language "English"
+				},
+				TextToken {
+					text "Sie befinden sich in der Kontostandsabfrage " changeDate
+					2014-10-10T12:21:15.684+0300 language "German"
+				},
+				TextToken {
+					text "Usted está en consulta de saldo" changeDate
+					2017-11-15T11:32:07.027+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_BAL" textList {
+				TextToken {
+					text "إستفسار عن الرصيد\r\n" changeDate 2022-03-26T14:24:16.167+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Balance Inquiry" changeDate 2014-10-10T12:20:31.553+0300 language
+					"English"
+				},
+				TextToken {
+					text "Kontostandsabfrage" changeDate 2014-10-10T12:20:31.553+0300
+					language "German"
+				},
+				TextToken {
+					text "Consulta de saldo" changeDate 2017-06-27T10:30:03.391+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Message_1_Account_" textList {
+				TextToken {
+					text
+					"Your account balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&]."
+					changeDate 2022-03-26T14:13:28.788+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your account balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&]."
+					changeDate 2016-06-03T14:00:26.282+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Kontostand beträgt [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&]."
+					changeDate 2016-06-03T14:00:44.347+0300 language "German"
+				},
+				TextToken {
+					text
+					"El saldo de su cuenta es de [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&]."
+					changeDate 2017-06-27T10:56:23.901+0300 language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.24.0"
+	}

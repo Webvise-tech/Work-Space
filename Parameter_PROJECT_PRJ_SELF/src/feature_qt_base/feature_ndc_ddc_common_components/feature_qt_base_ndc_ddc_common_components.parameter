@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="ASCII"?>
+<parameter:Definition xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:parameter="http://www.wincornixdorf.com/parameter" feature="feature_qt_base_ndc_ddc_common_components">
+  <uiareas name="EMV" alias="EMV">
+    <parameters xsi:type="parameter:ParameterOverride" group="HostConnector" value="1">
+      <realparameter xsi:type="parameter:MapParameter" href="feature_ndc_ddc_common_components.parameter#PCEFLEXDCPAR\EMV.TRACK2DATA_FOR_CENTRAL"/>
+    </parameters>
+  </uiareas>
+  <uiareas name="Transaction" alias="Transaction">
+    <parameters xsi:type="parameter:ParameterOverride" group="HostConnector" value="-2">
+      <realparameter xsi:type="parameter:NumericalParameter" href="feature_ndc_ddc_common_components.parameter#PCEFLEXDCPAR\APPLICATION.WITHDRAWAL_HOST_BASE"/>
+    </parameters>
+    <parameters xsi:type="parameter:ParameterOverride" group="HostConnector" value="BNA">
+      <realparameter xsi:type="parameter:MapParameter" href="feature_ndc_ddc_common_components.parameter#PCEFLEXDCPAR\APPLICATION.CASHIN_MESSAGE_MODE"/>
+    </parameters>
+    <parameters xsi:type="parameter:ParameterOverride" group="NDC_DDC_HPFW" value="2">
+      <realparameter xsi:type="parameter:MapParameter" href="feature_ndc_ddc_common_components.parameter#PCEFLEXDCPAR\APPLICATION.BILL_MIXTURE_MODE"/>
+    </parameters>
+  </uiareas>
+  <uiareas name="Message-Control" alias="Message-Control">
+    <parameters xsi:type="parameter:ParameterOverride" group="HostConnector" value="ONCE">
+      <realparameter xsi:type="parameter:MapParameter" href="feature_ndc_ddc_common_components.parameter#PCEFLEXDCPAR\PROTOCOL.SEND_POWER_UP_MSG"/>
+    </parameters>
+    <parameters xsi:type="parameter:ParameterOverride" group="HostConnector" value="ALL">
+      <realparameter xsi:type="parameter:MultiMapParameter" href="feature_ndc_ddc_common_components.parameter#PCEFLEXDCPAR\APPLICATION.STATUS_SYNC_GOOD_MSG_LIST"/>
+    </parameters>
+  </uiareas>
+  <uiareas name="Dynamic custom data" alias="Dynamic customization data">
+    <parameters xsi:type="parameter:ParameterOverride" group="HostConnector" value="true">
+      <realparameter xsi:type="parameter:BooleanParameter" href="feature_ndc_ddc_common_components.parameter#PCEFLEXDCPAR\PROTOCOL.DYNAMIC_AID_LOAD"/>
+    </parameters>
+    <parameters xsi:type="parameter:ParameterOverride" group="HostConnector" value="true">
+      <realparameter xsi:type="parameter:BooleanParameter" href="feature_ndc_ddc_common_components.parameter#PCEFLEXDCPAR\PROTOCOL.DYNAMIC_FIT_LOAD"/>
+    </parameters>
+    <parameters xsi:type="parameter:BooleanParameter" name="DYNAMIC_FIT_CUSTOM_CLEANUP" section="PCEFLEXDCPAR\PROTOCOL" group="HostConnector" value="true">
+      <booleanbaseparameter href="NDC_HostConnector.metadata#DYNAMIC_FIT_CUSTOM_CLEANUP"/>
+    </parameters>
+    <parameters xsi:type="parameter:ParameterOverride" group="HostConnector" value="true">
+      <realparameter xsi:type="parameter:BooleanParameter" href="feature_ndc_ddc_common_components.parameter#PCEFLEXDCPAR\PROTOCOL.DYNAMIC_FIT_PIN_AUTO_CONFIRM"/>
+    </parameters>
+  </uiareas>
+  <groups>
+    <group name="HostConnector" file="PCEFLEXDCPAR.rc"/>
+    <group name="NDC_DDC_HPFW" file="HPFW.rc"/>
+  </groups>
+  <toolingVersion modelVersion="1.0" toolVersion="3.2.2.3"/>
+</parameter:Definition>

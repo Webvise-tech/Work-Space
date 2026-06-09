@@ -1,0 +1,27 @@
+/* ----------------------------------------------------------------------------------------------- \
+|  VCP-Pro Tooling Configuration File
+| Tool: Parameter
+| File: Parameter_PROJECT_PRJ_SELF/src-gen/feature_qt_base/feature_dispense_notes/amounts_COUT.rc
+\- ---------------------------------------------------------------------------------------------- */
+
+/* Real Parameter --------------------------------------------------------------------------------*/
+
+"TRANSACTION\COUT\IQD"    "Dispense_Amount_0"    "25000"
+"TRANSACTION\COUT\IQD"    "Dispense_Amount_1"    "50000"
+"TRANSACTION\COUT\IQD"    "Dispense_Amount_2"    "100000"
+"TRANSACTION\COUT\IQD"    "Dispense_Amount_3"    "250000"
+"TRANSACTION\COUT\IQD"    "Dispense_Amount_4"    "500000"
+"TRANSACTION\COUT\IQD"    "Dispense_Amount_5"    "750000"
+"TRANSACTION\COUTFAST"    "FASTCASH_DEFAULT_AMOUNT"    "2500000"
+
+/* Virtual Parameter -----------------------------------------------------------------------------*/
+
+
+/* Overrides of Real Parameters -----------------------------------------------------------------*/
+
+
+/* Overrides of Virtual Parameters ---------------------------------------------------------------*/
+
+
+/* Dynamic Set -----------------------------------------------------------------------------------*/
+

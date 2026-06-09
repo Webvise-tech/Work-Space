@@ -1,0 +1,75 @@
+Dialog QTHostItemQuestion {
+	Type           : generic
+	FileName       : question
+	DefaultDialog  : false
+	Parameter {
+		Category "CommandConfig" {
+			ServiceClass   : "commandconfig"
+			Element "CANCEL" {
+			}
+			Element "PRINT" {
+			}
+			Element "YES" {
+			}
+			Element "NO" {
+			}
+			Element "OTHER" {
+			}
+		}
+		Category "InputConfig" {
+			ServiceClass   : "config"
+			Element "requestSupport" {
+				DefaultKey     : "DEFAULT"
+			}
+			Element "autoUpdateOnLanguageChange" {
+			}
+			Element "foreignCurrencyConversion" {
+				DefaultKey     : "FALSE"
+			}
+			Element "beep" {
+				DefaultKey     : "Beeping default period 1000ms with beepcode Warning."
+			}
+		}
+		Category "Timeouts" {
+			ServiceClass   : ""
+			Element "timeout" {
+				DefaultKey     : "InputTimeout"
+			}
+		}
+		Category "PopUp" {
+			ServiceClass   : "popup"
+			Element "ontimeout" {
+			}
+			Element "oncancel" {
+			}
+			Element "beepontimeout" {
+			}
+			Element "beepontimeoutperiod" {
+			}
+		}
+		Category "General" {
+			ServiceClass   : ""
+			Element "url" {
+				DefaultKey     : "DEFAULT"
+			}
+			Element "privateInput" {
+			}
+		}
+		Category "ResultMapping" {
+			ServiceClass   : "resultMapping"
+			Element "2" {
+			}
+			Element "3" {
+			}
+		}
+		Category "ReloadTrigger" {
+			ServiceClass   : ""
+			Element "reload" {
+			}
+		}
+	}
+}
+ToolingVersion {
+	modelVersion "1.00"
+	toolVersion "3.2.2.3"
+}

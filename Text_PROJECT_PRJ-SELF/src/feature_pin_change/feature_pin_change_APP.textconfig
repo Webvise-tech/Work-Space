@@ -1,0 +1,494 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_PinChangePinEntry_Instruction" textList {
+				TextToken {
+					text "أدخل الرّقم السّري الجديد" changeDate 2022-04-25T22:06:50.089+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Enter a new PIN code" changeDate 2022-04-25T22:04:03.729+0300
+					language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie eine neue PIN ein." changeDate
+					2014-03-07T10:13:55.743+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca un código PIN nuevo." changeDate
+					2017-11-20T17:21:34.675+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinChangePinConfirmation_Instruction" textList {
+				TextToken {
+					text "إعادة إدخال الرّقم السّري الجديد" changeDate
+					2023-02-14T13:05:30.378+0300 language "Arabic"
+				},
+				TextToken {
+					text "Reenter your new PIN code" changeDate 2022-04-25T22:01:42.072+0300
+					language "English"
+				},
+				TextToken {
+					text "Bitte wiederholen Sie Ihre neue PIN." changeDate
+					2014-03-07T10:16:02.732+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, reintroduzca su código PIN nuevo." changeDate
+					2017-11-20T17:22:30.379+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinChangeCompleteInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"لقد تمّ تغيير الرقم السّري بنجاح. من الآن فصاعدًا، الرجاء استعمال هذا الرقم عند أستخدام بِطَاقَتُكَ"
+					changeDate 2023-03-12T01:35:08.002+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your PIN has been successfully changed.\r\n<br>\r\nUSE your new PIN whenever using your card."
+					changeDate 2023-06-17T12:14:13.409+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihre PIN wurde erfolgreich geändert. Geben Sie ab jetzt immer Ihre neue PIN ein, wenn Sie Ihre Karte benutzen."
+					changeDate 2014-03-07T10:22:47.697+0200 language "German"
+				},
+				TextToken {
+					text
+					"Su PIN se cambió con éxito. A partir de ahora, utilice su PIN nuevo cada vez que use su tarjeta."
+					changeDate 2017-06-28T08:23:28.295+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinChangeFailedInfo_Instruction" textList {
+				TextToken {
+					text "" changeDate 2023-08-30T14:23:01.445+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-08-30T14:23:01.445+0300 language "English"
+				},
+				TextToken {
+					text "Die PIN wurde nicht geändert." changeDate
+					2014-03-07T10:24:12.256+0200 language "German"
+				},
+				TextToken {
+					text "Cambio de PIN no completado." changeDate
+					2017-06-27T11:58:11.200+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinChangeRetryQuestion_Instruction" textList {
+				TextToken {
+					text "PIN not confirmed correctly." changeDate
+					2022-03-26T14:12:53.885+0200 language "Arabic"
+				},
+				TextToken {
+					text "PIN not confirmed correctly." changeDate
+					2015-06-29T15:41:15.992+0300 language "English"
+				},
+				TextToken {
+					text "PIN nicht erfolgreich wiederholt." changeDate
+					2015-06-29T15:41:15.992+0300 language "German"
+				},
+				TextToken {
+					text "PIN no confirmado correctamente." changeDate
+					2017-06-27T12:11:00.380+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_PINCHG" textList {
+				TextToken {
+					text "تغيير الرقم السّري\r\n" changeDate 2022-03-26T14:23:48.907+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "PIN change" changeDate 2014-03-07T13:42:40.388+0200 language
+					"English"
+				},
+				TextToken {
+					text "PIN Änderung" changeDate 2014-03-07T13:42:40.388+0200 language
+					"German"
+				},
+				TextToken {
+					text "Cambio de PIN" changeDate 2017-06-27T11:46:37.356+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_PINCHG_ADA" textList {
+				TextToken {
+					text "تغيير الرقم السّريْ" changeDate 2023-03-12T01:35:21.189+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "You are in PIN change" changeDate 2014-03-07T13:43:23.711+0200
+					language "English"
+				},
+				TextToken {
+					text "Sie sind in der PIN Änderung" changeDate
+					2014-03-07T13:43:23.711+0200 language "German"
+				},
+				TextToken {
+					text "Usted está en Cambio de PIN" changeDate
+					2017-06-27T11:46:46.404+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinChangePinEntry_Message_ADA" textList {
+				TextToken {
+					text ".الرجاء إدخال الرّقم السّري الجديد" changeDate
+					2022-04-25T22:07:42.042+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please enter your new personal identification number. Please press correct to clear your input or press cancel to abort."
+					changeDate 2014-03-07T10:14:53.624+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte geben Sie Ihre neue PIN ein. Bitte drücken Sie Korrektur um Ihre bisherige Eingabe zu löschen oder Abbruch um die Transaktion zu beenden."
+					changeDate 2014-03-07T10:14:53.624+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, introduzca su código PIN nuevo. Pulse Corregir para borrar o pulse Cancelar para anular."
+					changeDate 2017-11-20T17:22:26.050+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinChangeFailedInfo_Message_ADA" textList {
+				TextToken {
+					text
+					".لم يتم تغيير الرقم السّري لا يزال الرقم القديم صالحًا. إذا كنت تريد تغييره، أعد المحاولة على هذ الصراف الآلي أو تواصل مع فرعك"
+					changeDate 2023-02-14T02:04:37.265+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your PIN has not been changed. The old PIN is still valid. If you want to change your PIN, either retry at this machine or contact your branch."
+					changeDate 2023-02-14T02:04:37.265+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihre PIN wurde nicht geändert. Die alte PIN ist weiterhin gültig. Falls Sie Ihre PIN ändern möchten, versuchen Sie es entweder erneut an diesem Gerät oder kontaktieren Sie Ihre Bank."
+					changeDate 2014-03-07T10:32:05.673+0200 language "German"
+				},
+				TextToken {
+					text
+					"Su PIN no se pudo cambiar. El PIN antiguo todavía es válido. Si desea cambiar su PIN, vuelva a intentarlo en esta máquina o contacte con su banco."
+					changeDate 2017-06-27T14:18:34.468+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinChangePinConfirmation_Message_ADA" textList {
+				TextToken {
+					text ".الرجاء إدخال الرّقم  السّريْ الجديد" changeDate
+					2023-03-12T01:36:31.604+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please reenter your new PIN code. " changeDate
+					2023-02-14T02:41:59.666+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte wiederholen Sie Ihre neue PIN. Bitte drücken Sie Korrektur um Ihre bisherige Eingabe zu löschen oder Abbruch um die Transaktion zu beenden."
+					changeDate 2016-11-21T13:21:04.840+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, introduzca su código PIN nuevo. Pulse Corregir para borrar o pulse Cancelar para anular."
+					changeDate 2017-11-20T17:22:40.324+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinChangeRetryQuestion_Message_ADA" textList {
+				TextToken {
+					text
+					"The new PIN was not correctly confirmed. Be sure that the confirmation PIN exactly matches the new PIN. Do you want to retry?"
+					changeDate 2022-03-26T14:12:53.885+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The new PIN was not correctly confirmed. Be sure that the confirmation PIN exactly matches the new PIN. Do you want to retry?"
+					changeDate 2014-04-04T11:49:25.874+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die neue PIN wurde nicht erfolgreich wiederholt. Stellen Sie sicher, dass die wiederholte Eingabe exakt mit der Eingabe der neuen PIN übereinstimmt. Möchten Sie es erneut versuchen?"
+					changeDate 2014-04-04T11:49:46.220+0300 language "German"
+				},
+				TextToken {
+					text
+					"El PIN nuevo no se confirmó correctamente. Asegúrese de que el PIN de confirmación coincida exactamente con el PIN nuevo. ¿Desea volver a intentarlo?"
+					changeDate 2017-06-28T08:26:36.373+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinChangePinEntry_Message" textList {
+				TextToken {
+					text ".الرجاء إدخال الرّقم السّري الجديد" changeDate
+					2022-04-25T22:03:28.401+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please enter a new PIN code." changeDate
+					2014-03-07T10:13:59.111+0200 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie eine neue PIN ein." changeDate
+					2014-03-07T10:13:59.111+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca un código PIN nuevo." changeDate
+					2017-11-20T17:21:42.686+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinChangePinConfirmation_Message" textList {
+				TextToken {
+					text ".الرجاء إعادة إدخال الرّقم السّري الجديد" changeDate
+					2023-02-14T02:41:42.965+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please reenter your new PIN Code." changeDate
+					2022-04-25T22:01:14.261+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte geben Sie Ihre neue PIN erneut ein. Bitte drücken Sie Korrektur um Ihre bisherige Eingabe zu löschen oder Abbruch um die Transaktion zu beenden."
+					changeDate 2014-03-07T10:16:52.926+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, introduzca su código PIN nuevo. Pulse Corregir para borrar o pulse Cancelar para anular."
+					changeDate 2017-11-20T17:22:34.939+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinChangeFailedInfo_Message" textList {
+				TextToken {
+					text
+					".لم يتم تغيير الرقم السّري، لا يزال الرقم القديم صالحًا\r\n<BR>\r\n.إذا كنت تريد تغييره، أعد المحاولة أو تواصل مع فرعك"
+					changeDate 2023-08-30T14:24:20.499+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your PIN has not been changed, the old PIN is still valid.\r\n<BR>\r\nIf you want to change your PIN, either retry again or contact your branch."
+					changeDate 2023-08-30T14:24:20.499+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihre PIN wurde nicht geändert. Die alte PIN ist weiterhin gültig.<BR><BR>Falls Sie Ihre PIN ändern möchten, versuchen Sie es entweder erneut an diesem Gerät oder kontaktieren Sie Ihre Bank."
+					changeDate 2014-03-07T10:28:39.703+0200 language "German"
+				},
+				TextToken {
+					text
+					"Su PIN no se pudo cambiar. El PIN antiguo todavía es válido.<BR><BR>Si desea cambiar su PIN, vuelva a intentarlo en esta máquina o contacte con su banco."
+					changeDate 2017-06-27T14:18:30.999+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_PINCHG_ADA" textList {
+				TextToken {
+					text "تغيير الرقم السّريْ" changeDate 2023-03-12T01:36:50.334+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "PIN change" changeDate 2014-03-07T14:19:55.255+0200 language
+					"English"
+				},
+				TextToken {
+					text "PIN Änderung" changeDate 2014-03-07T14:19:55.255+0200 language
+					"German"
+				},
+				TextToken {
+					text "Cambio de PIN" changeDate 2017-06-27T11:46:52.791+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinChangeRetryQuestion_Instruction_ADA" textList {
+				TextToken {
+					text "PIN not confirmed correctly." changeDate
+					2022-03-26T14:12:53.885+0200 language "Arabic"
+				},
+				TextToken {
+					text "PIN not confirmed correctly." changeDate
+					2015-06-29T15:41:25.657+0300 language "English"
+				},
+				TextToken {
+					text "PIN nicht erfolgreich wiederholt." changeDate
+					2015-06-29T15:41:25.657+0300 language "German"
+				},
+				TextToken {
+					text "PIN no confirmado correctamente." changeDate
+					2017-06-27T12:11:04.058+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinChangeCompleteInfo_Message" textList {
+				TextToken {
+					text
+					".لقد تمّ تغيير الرقم السّري بنجاح\r\n<br>\r\n.الرجاء إستخدام الرقم السري الجديد عند إستعمال بطاقتك"
+					changeDate 2023-02-14T02:46:36.239+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your PIN has been changed successfully.<BR>\r\nUse your new PIN whenever using your card."
+					changeDate 2023-03-21T13:11:35.938+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihre PIN wurde erfolgreich geändert.<BR><BR>Geben Sie ab jetzt immer Ihre neue PIN ein, wenn Sie Ihre Karte benutzen."
+					changeDate 2014-03-07T10:21:56.995+0200 language "German"
+				},
+				TextToken {
+					text
+					"Su PIN se cambió con éxito.<BR><BR>A partir de ahora, utilice su PIN nuevo cada vez que use su tarjeta."
+					changeDate 2017-06-28T08:23:16.392+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_PINCHG" textList {
+				TextToken {
+					text "تغيير الرقم السّري\r\n" changeDate 2022-03-26T14:23:48.907+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "PIN change" changeDate 2014-03-07T14:18:49.301+0200 language
+					"English"
+				},
+				TextToken {
+					text "PIN Änderung" changeDate 2014-03-07T14:18:49.301+0200 language
+					"German"
+				},
+				TextToken {
+					text "Cambio de PIN" changeDate 2017-06-27T11:46:49.695+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_PINCHG_ADA_Clicked" textList {
+				TextToken {
+					text "تغيير الرقم السّريْ" changeDate 2023-03-12T01:36:47.242+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "PIN change" changeDate 2014-03-07T14:19:55.255+0200 language
+					"English"
+				},
+				TextToken {
+					text "PIN Änderung" changeDate 2014-03-07T14:19:55.255+0200 language
+					"German"
+				},
+				TextToken {
+					text "Cambio de PIN" changeDate 2017-06-27T11:46:56.497+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinChangeCompleteInfo_Instruction" textList {
+				TextToken {
+					text "" changeDate 2023-02-14T02:45:59.060+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-02-14T02:45:59.060+0300 language "English"
+				},
+				TextToken {
+					text "PIN Änderung erfolgreich." changeDate 2014-03-07T10:19:49.167+0200
+					language "German"
+				},
+				TextToken {
+					text "PIN cambiado con éxito." changeDate 2017-11-20T17:22:52.767+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinChangeRetryQuestion_Message" textList {
+				TextToken {
+					text
+					"The new PIN was not correctly confirmed. Be sure that the confirmation PIN exactly matches the new PIN.<BR><BR>Do you want to retry?"
+					changeDate 2022-03-26T14:12:53.885+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The new PIN was not correctly confirmed. Be sure that the confirmation PIN exactly matches the new PIN.<BR><BR>Do you want to retry?"
+					changeDate 2014-04-04T11:49:21.490+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die neue PIN wurde nicht erfolgreich wiederholt. Stellen Sie sicher, dass die wiederholte Eingabe exakt mit der Eingabe der neuen PIN übereinstimmt.<BR><BR>Möchten Sie es erneut versuchen?"
+					changeDate 2014-04-04T11:49:41.964+0300 language "German"
+				},
+				TextToken {
+					text
+					"El PIN nuevo no se confirmó correctamente. Asegúrese de que el PIN de confirmación coincida exactamente con el PIN nuevo.<BR><BR>¿Desea volver a intentarlo?"
+					changeDate 2017-06-28T08:26:08.844+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinChangeCompleteInfo_Headline" textList {
+				TextToken {
+					text "" changeDate 2023-02-14T02:38:57.870+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-02-14T02:38:57.870+0300 language "English"
+				},
+				TextToken {
+					text "PIN Änderung erfolgreich." changeDate 2014-03-07T11:19:49.167+0300
+					language "German"
+				},
+				TextToken {
+					text "PIN cambiado con éxito." changeDate 2017-11-20T18:22:52.767+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinChangePinConfirmation_Instruction_ADA" textList {
+				TextToken {
+					text "إعادة إدخال الرّقم السّري الجديد" changeDate
+					2023-02-14T13:05:30.378+0300 language "Arabic"
+				},
+				TextToken {
+					text "Reenter your new PIN code" changeDate 2022-04-25T22:01:42.072+0300
+					language "English"
+				},
+				TextToken {
+					text "Bitte wiederholen Sie Ihre neue PIN." changeDate
+					2014-03-07T11:16:02.732+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, reintroduzca su código PIN nuevo." changeDate
+					2017-11-20T18:22:30.379+0300 language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.4"
+	}

@@ -1,0 +1,22 @@
+/* ----------------------------------------------------------------------------------------------- \
+|  VCP-Pro Tooling Configuration File
+| Tool: Parameter
+| File: Parameter_PROJECT_PRJ_SELF/src-gen/feature_qt_base/feature_dispense_notes/function_COUT.rc
+\- ---------------------------------------------------------------------------------------------- */
+
+/* Real Parameter --------------------------------------------------------------------------------*/
+
+
+/* Virtual Parameter -----------------------------------------------------------------------------*/
+
+
+/* Overrides of Real Parameters -----------------------------------------------------------------*/
+
+"TRANSACTION\COUT"    "MixtureSelection"    "1"
+"TRANSACTION\COUT"    "HOST_DENOMINATION_HANDLING"    "0"
+
+/* Overrides of Virtual Parameters ---------------------------------------------------------------*/
+
+
+/* Dynamic Set -----------------------------------------------------------------------------------*/
+

@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="ASCII"?>
+<DynOpCodeMapping:DynOpCodeMapping xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:DynOpCodeMapping="http://www.wincornixdorf.com/tools/ndc/dynopcode/mapping" targetFeature="feature_ndc/feature_vcp" keyword="" deletePreviousConfiguration="true">
+  <toolingVersion modelVersion="1.00" toolVersion="3.2.2.3"/>
+  <transactionGroups>
+    <messageId name="TDR_CV"/>
+    <functionSelectionCode codeLabel="CV"/>
+    <layout>
+      <keywords name="B0_TRANSACTION_ID_1"/>
+      <keywords name="B1_TRANSACTION_ID_2"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+      <keywords name="B6_RECEIPT"/>
+      <keywords name="B7_LANGUAGE"/>
+    </layout>
+    <defaultBuffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferO="true" bufferP="true"/>
+  </transactionGroups>
+  <transactionGroups>
+    <messageId name="TDR_PC"/>
+    <functionSelectionCode codeLabel="PC"/>
+    <layout>
+      <keywords name="B0_TRANSACTION_ID_1"/>
+      <keywords name="B1_TRANSACTION_ID_2"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+    </layout>
+    <defaultBuffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+  </transactionGroups>
+  <transactionGroups>
+    <messageId name="TDR_AA"/>
+    <functionSelectionCode codeLabel="GA"/>
+    <layout>
+      <keywords name="B0_TRANSACTION_ID_1"/>
+      <keywords name="B1_TRANSACTION_ID_2"/>
+      <keywords name="B2_ACCOUNT_1"/>
+      <keywords name="EMPTY"/>
+      <keywords name="B4_TRAN_SPECIFIC_DCC_FCC"/>
+      <keywords name="B5_SURCHAGE_FEE"/>
+      <keywords name="B6_RECEIPT"/>
+      <keywords name="B7_LANGUAGE"/>
+    </layout>
+    <defaultBuffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+  </transactionGroups>
+  <transactionGroups>
+    <messageId name="TDR_AA"/>
+    <functionSelectionCode codeLabel="GB"/>
+    <layout>
+      <keywords name="B0_TRANSACTION_ID_1"/>
+      <keywords name="B1_TRANSACTION_ID_2"/>
+      <keywords name="B2_ACCOUNT_1"/>
+      <keywords name="EMPTY"/>
+      <keywords name="B4_TRAN_SPECIFIC_DCC_FCC"/>
+      <keywords name="B5_SURCHAGE_FEE"/>
+      <keywords name="B6_RECEIPT"/>
+      <keywords name="B7_LANGUAGE"/>
+    </layout>
+    <defaultBuffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+  </transactionGroups>
+  <transactionGroups>
+    <messageId name="TDR_AA"/>
+    <functionSelectionCode codeLabel="MS"/>
+    <layout>
+      <keywords name="B0_TRANSACTION_ID_1"/>
+      <keywords name="B1_TRANSACTION_ID_2"/>
+      <keywords name="B2_ACCOUNT_1"/>
+      <keywords name="EMPTY"/>
+      <keywords name="B4_TRAN_SPECIFIC_MS"/>
+      <keywords name="B5_SURCHAGE_FEE"/>
+      <keywords name="B6_RECEIPT"/>
+      <keywords name="B7_LANGUAGE"/>
+    </layout>
+    <defaultBuffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+  </transactionGroups>
+  <transactionGroups>
+    <messageId name="TDR_AA"/>
+    <functionSelectionCode codeLabel="TF"/>
+    <layout>
+      <keywords name="B0_TRANSACTION_ID_1"/>
+      <keywords name="B1_TRANSACTION_ID_2"/>
+      <keywords name="B2_ACCOUNT_1_FROM"/>
+      <keywords name="B3_ACCOUNT_2_TO"/>
+      <keywords name="B4_TRAN_SPECIFIC"/>
+      <keywords name="B5_SURCHAGE_FEE"/>
+      <keywords name="B6_RECEIPT"/>
+      <keywords name="B7_LANGUAGE"/>
+    </layout>
+    <defaultBuffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+  </transactionGroups>
+  <transactionGroups>
+    <messageId name="TDR_AA"/>
+    <functionSelectionCode codeLabel="BP"/>
+    <layout>
+      <keywords name="B0_TRANSACTION_ID_1"/>
+      <keywords name="B1_TRANSACTION_ID_2"/>
+      <keywords name="B2_ACCOUNT_1_FROM"/>
+      <keywords name="B3_ACCOUNT_2_TO"/>
+      <keywords name="B4_TRAN_SPECIFIC"/>
+      <keywords name="B5_SURCHAGE_FEE"/>
+      <keywords name="B6_RECEIPT"/>
+      <keywords name="B7_LANGUAGE"/>
+    </layout>
+    <defaultBuffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+  </transactionGroups>
+  <transactionGroups>
+    <messageId name="TDR_AA"/>
+    <functionSelectionCode codeLabel="CH"/>
+    <layout>
+      <keywords name="B0_TRANSACTION_ID_1"/>
+      <keywords name="B1_TRANSACTION_ID_2"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+      <keywords name="B6_RECEIPT"/>
+      <keywords name="B7_LANGUAGE"/>
+    </layout>
+    <defaultBuffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true" bufferU="true" bufferV="true"/>
+  </transactionGroups>
+  <transactionGroups>
+    <messageId name="TDR_AA"/>
+    <functionSelectionCode codeLabel="PR"/>
+    <layout>
+      <keywords name="B0_TRANSACTION_ID_1"/>
+      <keywords name="B1_TRANSACTION_ID_2"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+      <keywords name="B6_RECEIPT"/>
+      <keywords name="B7_LANGUAGE"/>
+    </layout>
+    <defaultBuffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferO="true" bufferP="true"/>
+  </transactionGroups>
+  <transactionGroups>
+    <messageId name="TDR_AA"/>
+    <functionSelectionCode codeLabel="MD"/>
+    <layout>
+      <keywords name="B0_TRANSACTION_ID_1"/>
+      <keywords name="B1_TRANSACTION_ID_2"/>
+      <keywords name="B2_ACCOUNT_1"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+      <keywords name="B5_SURCHAGE_FEE"/>
+      <keywords name="B6_RECEIPT"/>
+      <keywords name="B7_LANGUAGE"/>
+    </layout>
+    <defaultBuffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+  </transactionGroups>
+  <transactionGroups>
+    <messageId name="TDR_FINALIZE_INFO"/>
+    <functionSelectionCode codeLabel="OFFHOST"/>
+    <layout>
+      <keywords name="B0_OFFHOST_MESSAGE_ID"/>
+      <keywords name="B1_OFFHOST_MESSAGE_ID"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+      <keywords name="B4_OFFHOST_MESSAGE_ID"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+    </layout>
+    <defaultBuffers bufferA="true" bufferB="true" bufferC="true" bufferO="true"/>
+  </transactionGroups>
+  <transactionGroups>
+    <messageId name="TDR_AA"/>
+    <functionSelectionCode codeLabel="CV"/>
+    <layout>
+      <keywords name="B0_TRANSACTION_ID_1"/>
+      <keywords name="B1_TRANSACTION_ID_2"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+    </layout>
+    <defaultBuffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+  </transactionGroups>
+  <transactionGroups>
+    <messageId name="TDR_AA"/>
+    <functionSelectionCode codeLabel="PM"/>
+    <layout>
+      <keywords name="B0_TRANSACTION_ID_1"/>
+      <keywords name="B1_TRANSACTION_ID_2"/>
+      <keywords name="B2_ACCOUNT_1"/>
+      <keywords name="EMPTY"/>
+      <keywords name="EMPTY"/>
+      <keywords name="B5_SURCHAGE_FEE"/>
+      <keywords name="B6_RECEIPT"/>
+      <keywords name="B7_LANGUAGE"/>
+    </layout>
+    <defaultBuffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+  </transactionGroups>
+  <layout>
+    <keywords name="B0_TRANSACTION_ID_1"/>
+    <keywords name="B1_TRANSACTION_ID_2"/>
+    <keywords name="B2_ACCOUNT_1"/>
+    <keywords name="EMPTY"/>
+    <keywords name="EMPTY"/>
+    <keywords name="B5_SURCHAGE_FEE"/>
+    <keywords name="B6_RECEIPT"/>
+    <keywords name="B7_LANGUAGE"/>
+  </layout>
+  <sopLayout>
+    <keywords name="B0_SOP_TRANSACTION_ID_1"/>
+    <keywords name="B1_SOP_TRANSACTION_ID_2"/>
+    <keywords name="EMPTY"/>
+    <keywords name="EMPTY"/>
+    <keywords name="B4_SOP_CASSETTE_ID"/>
+    <keywords name="EMPTY"/>
+    <keywords name="B6_SOP_RECEIPT"/>
+    <keywords name="B7_SOP_LANGUAGE"/>
+  </sopLayout>
+  <defaultBuffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+  <sopBuffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferO="true" bufferP="true"/>
+</DynOpCodeMapping:DynOpCodeMapping>

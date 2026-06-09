@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="ASCII"?>
+<parameter:Definition xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:parameter="http://www.wincornixdorf.com/parameter" feature="feature_qt_base_ndc">
+  <uiareas name="xDC Cassettes" alias="Cassettes (xDC)">
+    <parameters xsi:type="parameter:ParameterOverride" group="HostConnector" value="IQD">
+      <realparameter xsi:type="parameter:StringParameter" href="feature_ndc.parameter#PCEFLEXDCPAR\CASH_DISPENSER.CURRENCY_1"/>
+    </parameters>
+    <parameters xsi:type="parameter:ParameterOverride" group="HostConnector" value="500000">
+      <realparameter xsi:type="parameter:StringParameter" href="feature_ndc.parameter#PCEFLEXDCPAR\CASH_DISPENSER.VALUE_1"/>
+    </parameters>
+    <parameters xsi:type="parameter:ParameterOverride" group="HostConnector" value="IQD">
+      <realparameter xsi:type="parameter:StringParameter" href="feature_ndc.parameter#PCEFLEXDCPAR\CASH_DISPENSER.CURRENCY_2"/>
+    </parameters>
+    <parameters xsi:type="parameter:ParameterOverride" group="HostConnector" value="1000000">
+      <realparameter xsi:type="parameter:StringParameter" href="feature_ndc.parameter#PCEFLEXDCPAR\CASH_DISPENSER.VALUE_2"/>
+    </parameters>
+    <parameters xsi:type="parameter:ParameterOverride" group="HostConnector" value="IQD">
+      <realparameter xsi:type="parameter:StringParameter" href="feature_ndc.parameter#PCEFLEXDCPAR\CASH_DISPENSER.CURRENCY_3"/>
+    </parameters>
+    <parameters xsi:type="parameter:ParameterOverride" group="HostConnector" value="2500000">
+      <realparameter xsi:type="parameter:StringParameter" href="feature_ndc.parameter#PCEFLEXDCPAR\CASH_DISPENSER.VALUE_3"/>
+    </parameters>
+    <parameters xsi:type="parameter:ParameterOverride" group="HostConnector" value="IQD">
+      <realparameter xsi:type="parameter:StringParameter" href="feature_ndc.parameter#PCEFLEXDCPAR\CASH_DISPENSER.CURRENCY_4"/>
+    </parameters>
+    <parameters xsi:type="parameter:ParameterOverride" group="HostConnector" value="5000000">
+      <realparameter xsi:type="parameter:StringParameter" href="feature_ndc.parameter#PCEFLEXDCPAR\CASH_DISPENSER.VALUE_4"/>
+    </parameters>
+    <parameters xsi:type="parameter:ParameterOverride" group="HostConnector" value="true">
+      <realparameter xsi:type="parameter:BooleanParameter" href="feature_ndc.parameter#PCEFLEXDCPAR\CASH_DISPENSER.NDC_SEND_CASS_LOW"/>
+    </parameters>
+  </uiareas>
+  <uiareas name="Dynamic custom data" alias="Dynamic customization data - ONLY feature_ndc">
+    <parameters xsi:type="parameter:ParameterOverride" group="HostConnector" value="true">
+      <realparameter xsi:type="parameter:BooleanParameter" href="feature_ndc.parameter#PCEFLEXDCPAR\PROTOCOL.DYNAMIC_EJ_OPTIONS_TIMERS"/>
+    </parameters>
+  </uiareas>
+  <uiareas name="Electronic journal" alias="Electronic journal (EJ) - ONLY feature_ndc">
+    <parameters xsi:type="parameter:ParameterOverride" group="HostConnector" value="255">
+      <realparameter xsi:type="parameter:NumericalParameter" href="feature_ndc.parameter#PCEFLEXDCPAR\PROTOCOL.EJ_ACKNOWLEDGEMENT_TIMER60"/>
+    </parameters>
+  </uiareas>
+  <uiareas name="Transaction" alias="Transaction">
+    <parameters xsi:type="parameter:ParameterOverride" group="HostConnector" value="ALL">
+      <realparameter xsi:type="parameter:StringParameter" href="feature_ndc.parameter#PCEFLEXDCPAR\APPLICATION.FINAL_DEVICE_SEVERITY_LIST"/>
+    </parameters>
+  </uiareas>
+  <uiareas name="Message-Control" alias="Message-Control">
+    <parameters xsi:type="parameter:ParameterOverride" group="HostConnector" value="0">
+      <realparameter xsi:type="parameter:MultiMapParameter" href="feature_ndc.parameter#PCEFLEXDCPAR\PROTOCOL.READY_STATUS_AMT_BUF_LEN_OPTION01"/>
+    </parameters>
+  </uiareas>
+  <groups>
+    <group name="HostConnector" file="PCEFLEXDCPAR.rc"/>
+  </groups>
+  <toolingVersion modelVersion="1.0" toolVersion="3.2.2.3"/>
+</parameter:Definition>

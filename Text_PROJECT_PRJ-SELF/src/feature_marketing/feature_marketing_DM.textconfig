@@ -1,0 +1,279 @@
+Feature {
+	context "DM" textDescriptions {
+		LanguageText {
+			textID "GUI_DMMenuSelectionButton_Instruction_ADA" textList {
+				TextToken {
+					text "You are in marketing " changeDate 2022-03-26T14:12:54.901+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "You are in marketing " changeDate 2014-10-06T14:36:47.486+0300
+					language "English"
+				},
+				TextToken {
+					text "Sie befinden sich im Marketing " changeDate
+					2014-10-06T14:36:47.486+0300 language "German"
+				},
+				TextToken {
+					text "Está usted en marketing." changeDate 2017-11-15T10:15:43.098+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DMPhoneNumberInput_InputField_NUMBER_INPUT_ADA" textList {
+				TextToken {
+					text "phone number " changeDate 2022-03-26T14:12:54.901+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "phone number " changeDate 2014-10-21T14:37:34.848+0300 language
+					"English"
+				},
+				TextToken {
+					text "Telefonnummer " changeDate 2014-10-21T14:37:34.848+0300 language
+					"German"
+				},
+				TextToken {
+					text "número de teléfono" changeDate 2017-11-15T10:17:45.060+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DMPhoneNumberInputConfirmed_Instruction" textList {
+				TextToken {
+					text "Thank you for your input." changeDate 2022-03-26T14:12:54.901+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Thank you for your input." changeDate 2015-06-29T15:02:20.286+0300
+					language "English"
+				},
+				TextToken {
+					text "Danke für Ihre Eingabe." changeDate 2015-06-29T15:02:20.286+0300
+					language "German"
+				},
+				TextToken {
+					text "Gracias por su aportación." changeDate 2017-11-15T10:56:58.900+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DMMenuSelectionButtonConfirmed_Instruction_ADA" textList {
+				TextToken {
+					text "This is marketing " changeDate 2022-03-26T14:12:54.901+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "This is marketing " changeDate 2014-10-06T14:36:38.944+0300
+					language "English"
+				},
+				TextToken {
+					text "Sie befinden sich im Marketing " changeDate
+					2014-10-06T14:36:38.944+0300 language "German"
+				},
+				TextToken {
+					text "Esto es marketing" changeDate 2017-11-15T10:55:07.570+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DMPhoneNumberInput_Input_Numeric" textList {
+				TextToken {
+					text "Please enter your phone number:" changeDate
+					2022-03-26T14:12:54.901+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please enter your phone number:" changeDate
+					2014-10-21T14:35:06.464+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie Ihre Telefonnummer ein:" changeDate
+					2014-10-21T14:35:06.464+0300 language "German"
+				},
+				TextToken {
+					text "Por favor introduzca su número de teléfono:" changeDate
+					2017-11-15T10:57:59.765+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_ADA_DM_TEXT_SWITCH_INSTANCE" textList {
+				TextToken {
+					text
+					"There is also marketing instance active! Press EPP key left of 0 to switch ADA to this instance. Press CANCEL to end marketing instance."
+					changeDate 2022-03-26T14:12:54.901+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"There is also marketing instance active! Press EPP key left of 0 to switch ADA to this instance. Press CANCEL to end marketing instance."
+					changeDate 2014-01-17T14:56:08.515+0200 language "English"
+				},
+				TextToken {
+					text
+					"Die Marketinginstanz ist auch aktiv! Bitte drücken Sie die EPP Taste links von 0, um den ADA Support zu dieser Instanz zu wechseln. Drücken Sie die Abbruch Taste, um die Marketinginstanz zu beenden."
+					changeDate 2014-01-17T14:56:08.515+0200 language "German"
+				},
+				TextToken {
+					text
+					"La instancia de marketing también está activa! Pulse la tecla EPP a la izquierda de 0 para mover ADA a esta instancia. Pulse CANCEL para terminar la instancia de marketing."
+					changeDate 2020-01-08T15:07:32.213+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DMPhoneNumberInputConfirmed_Instruction_ADA" textList {
+				TextToken {
+					text "Thank you for your input " changeDate 2022-03-26T14:12:54.901+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Thank you for your input " changeDate 2014-10-06T14:39:14.501+0300
+					language "English"
+				},
+				TextToken {
+					text "Danke für Ihre Eingabe " changeDate 2014-10-06T14:39:14.501+0300
+					language "German"
+				},
+				TextToken {
+					text "Gracias por su aportación" changeDate 2017-11-15T10:54:58.150+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_dmHeadline" textList {
+				TextToken {
+					text "Advertisement" changeDate 2022-03-26T14:12:54.901+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Advertisement" changeDate 2013-10-08T15:27:48.180+0300 language
+					"English"
+				},
+				TextToken {
+					text "Werbung" changeDate 2013-10-08T15:27:48.180+0300 language "German"
+				},
+				TextToken {
+					text "Anuncio" changeDate 2017-11-15T10:57:15.732+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DMMenuSelectionButtonConfirmed_Instruction" textList {
+				TextToken {
+					text "This is marketing." changeDate 2022-03-26T14:12:54.901+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "This is marketing." changeDate 2015-06-29T15:03:11.290+0300
+					language "English"
+				},
+				TextToken {
+					text "Sie befinden sich im Marketing." changeDate
+					2015-06-29T15:03:11.290+0300 language "German"
+				},
+				TextToken {
+					text "Esto es marketing." changeDate 2017-11-15T10:57:08.992+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DMMultiPage_Instruction" textList {
+				TextToken {
+					text "Please select or insert your card." changeDate
+					2022-03-26T14:12:54.901+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please select or insert your card." changeDate
+					2014-10-06T14:36:26.021+0300 language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie oder geben Sie Ihre Karte ein." changeDate
+					2014-10-06T14:36:26.021+0300 language "German"
+				},
+				TextToken {
+					text "Por favor seleccione o introduzca su tarjeta." changeDate
+					2017-11-15T10:57:41.182+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_ADA_APP_TEXT_SWITCH_INSTANCE" textList {
+				TextToken {
+					text
+					"There is also application instance active! Press EPP key left of 0 to switch ADA to this instance."
+					changeDate 2022-03-26T14:12:54.901+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"There is also application instance active! Press EPP key left of 0 to switch ADA to this instance."
+					changeDate 2013-10-08T15:16:19.141+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die Applikationsinstanz ist auch aktiv! Bitte drücken Sie die EPP Taste links von 0, um den ADA Support zu dieser Instanz zu wechseln."
+					changeDate 2013-10-08T15:16:19.141+0300 language "German"
+				},
+				TextToken {
+					text
+					"Hay tambien instancia de marketing activa! Pulse la tecla EPP a la izquierda de 0 para mover ADA a esta instancia."
+					changeDate 2017-11-15T10:15:28.243+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DMPhoneNumberInput_Instruction_ADA" textList {
+				TextToken {
+					text
+					"You are in marketing. Please enter your phone number. You can proceed with Confirm. You can end the marketing session with Cancel."
+					changeDate 2022-03-26T14:12:54.901+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You are in marketing. Please enter your phone number. You can proceed with Confirm. You can end the marketing session with Cancel."
+					changeDate 2015-11-03T16:25:45.353+0200 language "English"
+				},
+				TextToken {
+					text
+					"Sie befinden sich im Marketing. Bitte geben Sie Ihre Telefonnummer ein. Sie können mit der Bestätigung Taste fortfahren. Sie können das Marketing mit der Abbruch Taste beenden. "
+					changeDate 2015-11-03T16:25:45.353+0200 language "German"
+				},
+				TextToken {
+					text
+					"Está usted en marketing. Por favor introduzca su número de teléfono. Puede continuar pulsando Confirmar. Puede finalizar su sesion de marketing pulsando Cancelar."
+					changeDate 2017-11-15T10:16:39.622+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OfflineSPA_DM_Message" textList {
+				TextToken {
+					text "Marketing is not active" changeDate 2022-03-26T14:12:54.901+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Marketing is not active" changeDate 2014-12-22T12:55:08.184+0200
+					language "English"
+				},
+				TextToken {
+					text "Marketing ist nicht aktiv" changeDate 2014-12-22T12:55:08.184+0200
+					language "German"
+				},
+				TextToken {
+					text "Marketing no está activo." changeDate 2017-11-15T10:58:13.607+0200
+					language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.4"
+	}

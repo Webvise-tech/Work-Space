@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="ASCII"?>
+<NextState:NextStateConfiguration xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:NextState="http://www.wincornixdorf.com/tools/ndc/nextstate">
+  <transactionGroupConfigurations deletePreviousConfiguration="true">
+    <transactionGroup symbol="GA"/>
+    <nextStates code="092">
+      <response/>
+    </nextStates>
+    <nextStates code="093">
+      <response/>
+    </nextStates>
+    <nextStates code="094">
+      <response returnCode="1"/>
+    </nextStates>
+    <nextStates interactive="true">
+      <response returnCode="7"/>
+    </nextStates>
+    <messageId name="TDR_AA"/>
+  </transactionGroupConfigurations>
+  <transactionGroupConfigurations deletePreviousConfiguration="true">
+    <transactionGroup symbol="BI"/>
+    <nextStates code="617">
+      <response/>
+    </nextStates>
+    <nextStates code="183">
+      <response/>
+    </nextStates>
+    <nextStates code="736">
+      <response/>
+    </nextStates>
+    <nextStates code="094">
+      <response returnCode="1"/>
+    </nextStates>
+    <messageId name="TDR_AA"/>
+  </transactionGroupConfigurations>
+  <transactionGroupConfigurations deletePreviousConfiguration="true">
+    <transactionGroup symbol="GB"/>
+    <nextStates code="092">
+      <response/>
+    </nextStates>
+    <nextStates code="093">
+      <response/>
+    </nextStates>
+    <nextStates code="094">
+      <response returnCode="1"/>
+    </nextStates>
+    <nextStates interactive="true">
+      <response returnCode="7"/>
+    </nextStates>
+    <messageId name="TDR_AA"/>
+  </transactionGroupConfigurations>
+  <transactionGroupConfigurations deletePreviousConfiguration="true">
+    <transactionGroup symbol="PV"/>
+    <nextStates code="730">
+      <response/>
+    </nextStates>
+    <nextStates code="723">
+      <response returnCode="2"/>
+    </nextStates>
+    <messageId name="TDR_AA"/>
+  </transactionGroupConfigurations>
+  <transactionGroupConfigurations deletePreviousConfiguration="true">
+    <transactionGroup symbol="KA"/>
+    <nextStates code="739">
+      <response/>
+    </nextStates>
+    <messageId name="TDR_AA"/>
+  </transactionGroupConfigurations>
+  <toolingVersion modelVersion="2.00" toolVersion="3.2.2.3"/>
+  <modelVersion useInteractiveAttribute="true"/>
+</NextState:NextStateConfiguration>

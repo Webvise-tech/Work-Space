@@ -1,0 +1,804 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_ClearPreferencesMultipleChoiceSelection_Instruction_ADA"
+			textList {
+				TextToken {
+					text "" changeDate 2023-04-02T13:14:01.305+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-04-02T13:14:01.305+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte wählen Sie mindestens eine Option aus, die Sie zurückgesetzt haben wollen und drücken Sie Bestätigung."
+					changeDate 2016-05-11T20:23:54.692+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, seleccione una opción que desee resetear y presione Confirmar."
+					changeDate 2017-11-16T09:31:10.838+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesConfirmation_Message_ADA" textList {
+				TextToken {
+					text
+					"لقد اخترت حذف التفضيلات التالية. هل هذا صحيح؟ [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[1];;&]_ADA];%], [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[2];;&]_ADA];%], [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[3];;&]_ADA];%], [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[4];;&]_ADA];%], [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[5];;&]_ADA];%].\r\n"
+					changeDate 2022-03-26T14:24:10.868+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have chosen to clear the following preference(s) Is this correct? [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[1];;&]_ADA];%], [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[2];;&]_ADA];%], [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[3];;&]_ADA];%], [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[4];;&]_ADA];%], [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[5];;&]_ADA];%]."
+					changeDate 2014-05-14T11:29:30.834+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben die folgende(n) Einstellung(en) zum Löschen gewählt. Ist das korrekt? [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[1];;&]_ADA];%], [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[2];;&]_ADA];%], [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[3];;&]_ADA];%], [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[4];;&]_ADA];%], [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[5];;&]_ADA];%]."
+					changeDate 2014-05-14T11:29:30.834+0300 language "German"
+				},
+				TextToken {
+					text
+					"Usted ha seleccionado borrar la(s) siguiente(s) preferencia(s) ¿Es correcto? [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[1];;&]_ADA];%], [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[2];;&]_ADA];%], [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[3];;&]_ADA];%], [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[4];;&]_ADA];%], [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[5];;&]_ADA];%]."
+					changeDate 2018-11-26T18:16:39.991+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_ClearPreferencesMultipleChoiceSelection_Label_FASTCASH_ADA_Clicked"
+			textList {
+				TextToken {
+					text "تفضيلات السحب السريع\r\n" changeDate 2023-02-14T13:41:36.837+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Fast cash preferences" changeDate 2016-05-11T20:23:36.987+0300
+					language "English"
+				},
+				TextToken {
+					text "Schnellauszahlung-Einstellungen" changeDate
+					2016-05-11T20:23:54.692+0300 language "German"
+				},
+				TextToken {
+					text "Preferencias de efectivo rápido" changeDate
+					2017-11-16T09:33:26.993+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_CLEARPREFCHG" textList {
+				TextToken {
+					text "حذف التفضيلات \r\n" changeDate 2022-03-26T14:24:10.868+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Clear preferences" changeDate 2014-05-08T12:34:36.125+0300 language
+					"English"
+				},
+				TextToken {
+					text "Einstellungen löschen" changeDate 2014-05-08T12:34:36.125+0300
+					language "German"
+				},
+				TextToken {
+					text "Borrar preferencias" changeDate 2017-11-20T12:51:20.614+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_ClearPreferencesMultipleChoiceSelection_Label_RECEIPT_ADA_Clicked"
+			textList {
+				TextToken {
+					text "تفضيلات الإيصال\r\n" changeDate 2022-04-25T22:22:18.187+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Receipt preferences" changeDate 2016-05-11T20:23:36.987+0300
+					language "English"
+				},
+				TextToken {
+					text "Belegeinstellungen" changeDate 2016-05-11T20:23:54.692+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de recibo" changeDate 2017-11-16T09:37:22.993+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesMultipleChoiceSelection_Label_MENU" textList {
+				TextToken {
+					text "قائمة التفضيلات\r\n" changeDate 2022-03-26T14:24:10.868+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Menu preferences" changeDate 2016-05-11T20:23:36.987+0300 language
+					"English"
+				},
+				TextToken {
+					text "Menü Einstellungen" changeDate 2016-05-11T20:23:54.692+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de menú" changeDate 2017-11-16T09:33:44.228+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesMultipleChoiceSelection_Label_LANGUAGE_ADA"
+			textList {
+				TextToken {
+					text "تفضيل اللغة\r\n" changeDate 2022-03-26T14:24:10.868+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Language preference" changeDate 2016-05-11T20:23:36.987+0300
+					language "English"
+				},
+				TextToken {
+					text "Spracheinstellung" changeDate 2016-05-11T20:23:54.692+0300 language
+					"German"
+				},
+				TextToken {
+					text "Preferencias de idioma" changeDate 2017-11-16T09:33:35.893+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesMultipleChoiceSelection_Label_RECEIPT" textList
+			{
+				TextToken {
+					text "تفضيلات الإيصال\r\n" changeDate 2022-04-25T22:22:05.296+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Receipt preferences" changeDate 2016-05-11T20:23:36.987+0300
+					language "English"
+				},
+				TextToken {
+					text "Belegeinstellungen" changeDate 2016-05-11T20:23:54.692+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de recibo" changeDate 2017-11-16T09:37:18.348+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesMultipleChoiceSelection_Label_ACCOUNT" textList
+			{
+				TextToken {
+					text "تفضيلات الحساب\r\n" changeDate 2022-03-26T14:24:10.868+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Account preferences" changeDate 2016-05-11T20:23:36.987+0300
+					language "English"
+				},
+				TextToken {
+					text "Kontoeinstellungen" changeDate 2016-05-11T20:23:54.692+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de cuenta" changeDate 2017-11-16T09:31:18.323+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesCompleteInfo_Instruction_ADA" textList {
+				TextToken {
+					text "" changeDate 2023-02-14T03:00:38.350+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-02-14T03:00:38.350+0300 language "English"
+				},
+				TextToken {
+					text "Einstellungen gelöscht." changeDate 2014-05-08T15:30:40.275+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias borradas." changeDate 2017-11-20T12:57:11.548+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesConfirmation_Instruction" textList {
+				TextToken {
+					text "تأكيد حذف التفضيلات\r\n" changeDate 2022-03-26T14:24:10.868+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Clear preferences confirmation." changeDate
+					2015-06-29T15:47:22.393+0300 language "English"
+				},
+				TextToken {
+					text "Bestätigung zum Löschen der Einstellungen." changeDate
+					2015-06-29T15:47:22.393+0300 language "German"
+				},
+				TextToken {
+					text "Confirmación de borrado de preferencias." changeDate
+					2017-11-20T12:56:25.326+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_CLEARPREFCHG_ADA_Clicked" textList {
+				TextToken {
+					text "حذف التفضيلات \r\n" changeDate 2022-03-26T14:24:10.868+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Clear preferences" changeDate 2014-05-08T12:35:36.795+0300 language
+					"English"
+				},
+				TextToken {
+					text "Einstellungen löschen" changeDate 2014-05-08T12:35:36.795+0300
+					language "German"
+				},
+				TextToken {
+					text "Borrar preferencias" changeDate 2017-11-20T12:51:29.497+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesMultipleChoiceSelection_Instruction" textList {
+				TextToken {
+					text "" changeDate 2023-03-30T02:10:42.364+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-03-30T02:10:42.364+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte wählen Sie mindestens eine Option aus, die Sie zurückgesetzt haben wollen und drücken Sie Bestätigung."
+					changeDate 2016-05-11T20:23:50.761+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, seleccione al menos una opción que desee resetear y pulse Confirmar."
+					changeDate 2017-11-16T09:30:46.060+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesMultipleChoiceSelection_Label_ACCOUNT_ADA"
+			textList {
+				TextToken {
+					text "تفضيلات الحساب\r\n" changeDate 2022-03-26T14:24:10.868+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Account preferences" changeDate 2016-05-11T20:23:36.987+0300
+					language "English"
+				},
+				TextToken {
+					text "Kontoeinstellungen" changeDate 2016-05-11T20:23:54.692+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de cuenta" changeDate 2017-11-16T09:31:26.580+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesMultipleChoiceSelection_Label_FASTCASH_ADA"
+			textList {
+				TextToken {
+					text "تفضيلات السحب السريع\r\n" changeDate 2023-02-14T13:41:28.539+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Fast cash preferences" changeDate 2016-05-11T20:23:36.987+0300
+					language "English"
+				},
+				TextToken {
+					text "Schnellauszahlung-Einstellungen" changeDate
+					2016-05-11T20:23:54.692+0300 language "German"
+				},
+				TextToken {
+					text "Preferencias de efectivo rápido" changeDate
+					2017-11-16T09:32:09.678+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesFailedInfo_Message" textList {
+				TextToken {
+					text "عذراً لم تنجح محاولة حذف التفضيلات " changeDate
+					2023-03-30T02:23:11.884+0300 language "Arabic"
+				},
+				TextToken {
+					text "The previous preferences have not been changed" changeDate
+					2023-04-10T10:21:47.017+0300 language "English"
+				},
+				TextToken {
+					text
+					"Das Löschen der gewählten Einstellungen ist fehlgeschlagen, die bisherigen Einstellungen wurden nicht geändert."
+					changeDate 2014-05-08T15:17:25.365+0300 language "German"
+				},
+				TextToken {
+					text
+					"El borrado de preferencias seleccionadas falló, las preferencias anteriores no han sido modificadas."
+					changeDate 2017-11-20T12:56:14.483+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesMultipleChoiceSelection_Label_LANGUAGE"
+			textList {
+				TextToken {
+					text "تفضيل اللغة\r\n" changeDate 2022-03-26T14:24:10.868+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Language preference" changeDate 2016-05-11T20:23:36.987+0300
+					language "English"
+				},
+				TextToken {
+					text "Spracheinstellung" changeDate 2016-05-11T20:23:54.692+0300 language
+					"German"
+				},
+				TextToken {
+					text "Preferencias de idioma" changeDate 2017-11-16T09:33:33.823+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesMultipleChoiceSelection_Label_MENU_ADA"
+			textList {
+				TextToken {
+					text "قائمة التفضيلات\r\n" changeDate 2022-03-26T14:24:10.868+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Menu preferences" changeDate 2016-05-11T20:23:36.987+0300 language
+					"English"
+				},
+				TextToken {
+					text "Menü Einstellungen" changeDate 2016-05-11T20:23:54.692+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de menú" changeDate 2017-11-16T09:37:01.933+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesFailedInfo_Instruction" textList {
+				TextToken {
+					text "" changeDate 2023-03-30T02:22:04.678+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-03-30T02:22:04.678+0300 language "English"
+				},
+				TextToken {
+					text "Löschen der Einstellungen fehlgeschlagen." changeDate
+					2015-06-29T15:46:59.159+0300 language "German"
+				},
+				TextToken {
+					text "El borrado de preferencias falló" changeDate
+					2017-11-20T12:56:03.676+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_ClearPreferencesMultipleChoiceSelection_Label_LANGUAGE_ADA_Clicked"
+			textList {
+				TextToken {
+					text "تفضيل اللغة\r\n" changeDate 2022-03-26T14:24:10.868+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Language preference" changeDate 2016-05-11T20:23:36.987+0300
+					language "English"
+				},
+				TextToken {
+					text "Spracheinstellung" changeDate 2016-05-11T20:23:54.692+0300 language
+					"German"
+				},
+				TextToken {
+					text "Preferencias de idioma" changeDate 2017-11-16T09:33:38.048+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesMultipleChoiceSelection_Label_FASTCASH"
+			textList {
+				TextToken {
+					text "تفضيلات السحب السريع\r\n" changeDate 2023-02-14T13:41:20.776+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Fast cash preferences" changeDate 2016-05-11T20:23:36.987+0300
+					language "English"
+				},
+				TextToken {
+					text "Schnellauszahlung-Einstellungen" changeDate
+					2016-05-11T20:23:54.692+0300 language "German"
+				},
+				TextToken {
+					text "Preferencias de efectivo rápido" changeDate
+					2017-11-16T09:31:58.635+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_CLEARPREFCHG" textList {
+				TextToken {
+					text "حذف التفضيلات \r\n" changeDate 2022-03-26T14:24:10.868+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Clear preferences" changeDate 2014-05-08T12:34:43.738+0300 language
+					"English"
+				},
+				TextToken {
+					text "Einstellungen löschen" changeDate 2014-05-08T12:34:43.738+0300
+					language "German"
+				},
+				TextToken {
+					text "Borrar preferencias" changeDate 2017-11-20T12:50:52.119+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesFailedInfo_Message_ADA" textList {
+				TextToken {
+					text
+					" عذراّ لم تنجح محاولة تحديث  التفضيلات.  لذا التفضيلات السابقة مازالت فعّالة\r\n"
+					changeDate 2022-03-26T14:24:10.868+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Clearing selected preferences failed, the previous preferences have not been changed."
+					changeDate 2016-08-04T19:01:03.230+0300 language "English"
+				},
+				TextToken {
+					text
+					"Das Löschen der gewählten Einstellungen ist fehlgeschlagen, die bisherigen Einstellungen wurden nicht geändert."
+					changeDate 2016-08-04T19:01:03.230+0300 language "German"
+				},
+				TextToken {
+					text
+					"El borrado de preferencias seleccionadas falló, las preferencias anteriores no han sido modificadas."
+					changeDate 2016-08-04T19:01:03.230+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesConfirmation_Message" textList {
+				TextToken {
+					text
+					"<div class=\"rtlClass\">\r\nلقد اخترت حذف التفضيلات التالية. هل هذا صحيح؟ <BR>[%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[1];;&]];%] [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[2];;&]];%] [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[3];;&]];%] [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[4];;&]];%] [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[5];;&]];%]\r\n</div>"
+					changeDate 2023-04-04T13:31:09.737+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have chosen to clear the following preference(s). Is this correct?<BR>[%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[1];;&]];%] [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[2];;&]];%] [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[3];;&]];%] [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[4];;&]];%] [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[5];;&]];%]"
+					changeDate 2023-04-04T13:31:09.737+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben die folgende(n) Einstellung(en) zum Löschen gewählt. Ist das korrekt?<BR><p class=\'font03\'><br><ul>[%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[1];;&]];%] [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[2];;&]];%] [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[3];;&]];%] [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[4];;&]];%] [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[5];;&]];%]</ul>"
+					changeDate 2014-05-14T11:29:30.834+0300 language "German"
+				},
+				TextToken {
+					text
+					"Usted ha seleccionado borrar la(s) siguiente(s) preferencia(s) ¿Es correcto?<BR><ul>[%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[1];;&]];%] [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[2];;&]];%] [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[3];;&]];%] [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[4];;&]];%] [%WX_TEXT[GUI_ClearPreferencesConfirmation_Message_[&CCTAFW_PROP_GENERIC_STRING_LIST[5];;&]];%]</ul>"
+					changeDate 2017-11-20T12:51:40.941+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_ClearPreferencesMultipleChoiceSelection_Label_ACCOUNT_ADA_Clicked"
+			textList {
+				TextToken {
+					text "تفضيلات الحساب\r\n" changeDate 2022-03-26T14:24:10.868+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Account preferences" changeDate 2016-05-11T20:23:36.987+0300
+					language "English"
+				},
+				TextToken {
+					text "Kontoeinstellungen" changeDate 2016-05-11T20:23:54.692+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de cuenta" changeDate 2017-11-16T09:31:31.910+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesMultipleChoiceSelection_Label_MENU_ADA_Clicked"
+			textList {
+				TextToken {
+					text "قائمة التفضيلات\r\n" changeDate 2022-03-26T14:24:10.868+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Menu preferences" changeDate 2016-05-11T20:23:36.987+0300 language
+					"English"
+				},
+				TextToken {
+					text "Menü Einstellungen" changeDate 2016-05-11T20:23:54.692+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de menú" changeDate 2017-11-16T09:37:11.888+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesConfirmation_Instruction_ADA" textList {
+				TextToken {
+					text "تأكيد حذف التفضيلات\r\n" changeDate 2022-03-26T14:24:10.868+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Clear preferences confirmation." changeDate
+					2015-06-29T15:47:35.625+0300 language "English"
+				},
+				TextToken {
+					text "Bestätigung zum Löschen der Einstellungen." changeDate
+					2015-06-29T15:47:51.602+0300 language "German"
+				},
+				TextToken {
+					text "Confirmacion de borrado de preferencias." changeDate
+					2017-11-20T12:56:30.966+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesMultipleChoiceSelection_Label_RECEIPT_ADA"
+			textList {
+				TextToken {
+					text "تفضيلات الإيصال\r\n" changeDate 2022-04-25T22:22:11.874+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Receipt preferences" changeDate 2016-05-11T20:23:36.987+0300
+					language "English"
+				},
+				TextToken {
+					text "Belegeinstellungen" changeDate 2016-05-11T20:23:54.692+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de recibo" changeDate 2017-11-16T09:37:20.663+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesCompleteInfo_Message" textList {
+				TextToken {
+					text ".لقد تمّ حذف التفضيلات المختارة بنجاح" changeDate
+					2023-06-17T12:02:22.122+0300 language "Arabic"
+				},
+				TextToken {
+					text "The selected preferences have been successfully cleared."
+					changeDate 2023-06-17T12:11:00.503+0300 language "English"
+				},
+				TextToken {
+					text "Die gewählten Einstellungen wurden erfolgreich gelöscht."
+					changeDate 2014-05-08T15:31:07.386+0300 language "German"
+				},
+				TextToken {
+					text
+					"Las preferencias seleccionadas han sido borradas satisfactoriamente."
+					changeDate 2017-11-20T12:57:17.097+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_CLEARPREFCHG_ADA" textList {
+				TextToken {
+					text "حذف التفضيلات \r\n" changeDate 2022-03-26T14:24:10.868+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Clear preferences" changeDate 2014-05-08T12:35:36.795+0300 language
+					"English"
+				},
+				TextToken {
+					text "Einstellungen löschen" changeDate 2014-05-08T12:35:36.795+0300
+					language "German"
+				},
+				TextToken {
+					text "Borrar preferencias" changeDate 2017-11-20T12:51:25.151+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_CLEARPREFCHG_ADA" textList {
+				TextToken {
+					text "انت في قائمة حذف التفضيلات \r\n" changeDate
+					2022-03-26T14:24:10.868+0200 language "Arabic"
+				},
+				TextToken {
+					text "You are in clear preferences" changeDate
+					2014-05-08T12:34:41.866+0300 language "English"
+				},
+				TextToken {
+					text "Sie befinden sich in Einstellungen löschen" changeDate
+					2014-05-08T12:34:41.866+0300 language "German"
+				},
+				TextToken {
+					text "Usted está en borrar preferencias" changeDate
+					2017-11-20T12:50:58.496+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesCompleteInfo_Instruction" textList {
+				TextToken {
+					text "" changeDate 2023-02-14T03:00:30.569+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-02-14T03:00:30.569+0300 language "English"
+				},
+				TextToken {
+					text "Einstellungen gelöscht." changeDate 2014-05-08T15:30:37.155+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias borradas." changeDate 2017-11-20T12:57:06.794+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesFailedInfo_Instruction_ADA" textList {
+				TextToken {
+					text " لم تنجح محاولة  حذف التفضيلات \r\n" changeDate
+					2022-03-26T14:24:10.868+0200 language "Arabic"
+				},
+				TextToken {
+					text "Clear preferences failed." changeDate 2015-06-29T15:47:03.583+0300
+					language "English"
+				},
+				TextToken {
+					text "Löschen der Einstellungen fehlgeschlagen." changeDate
+					2015-06-29T15:47:03.583+0300 language "German"
+				},
+				TextToken {
+					text "El borrado de preferencias falló." changeDate
+					2017-11-20T12:56:08.341+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesCompleteInfo_Message_ADA" textList {
+				TextToken {
+					text ".لقد تمّ حذف التفضيلات المختارة بنجاح" changeDate
+					2023-06-17T12:02:18.946+0300 language "Arabic"
+				},
+				TextToken {
+					text "The selected preferences have been successfully cleared."
+					changeDate 2023-06-17T12:11:07.681+0300 language "English"
+				},
+				TextToken {
+					text "Die gewählten Einstellungen wurden erfolgreich gelöscht."
+					changeDate 2014-05-08T15:31:09.576+0300 language "German"
+				},
+				TextToken {
+					text
+					"Las preferencias seleccionadas han sido borradas satisfactoriamente."
+					changeDate 2017-11-20T12:57:22.187+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesCompleteInfo_Headline" textList {
+				TextToken {
+					text "" changeDate 2023-01-30T14:34:30.517+0200 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-01-30T14:34:30.517+0200 language "English"
+				},
+				TextToken {
+					text "Einstellungen gelöscht." changeDate 2014-05-08T15:30:37.155+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias borradas." changeDate 2017-11-20T12:57:06.794+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ClearPreferencesCompleteInfo_Headline_ADA" textList {
+				TextToken {
+					text "" changeDate 2023-01-30T14:34:30.517+0200 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-01-30T14:34:30.517+0200 language "English"
+				},
+				TextToken {
+					text "Einstellungen gelöscht." changeDate 2014-05-08T15:30:37.155+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias borradas." changeDate 2017-11-20T12:57:06.794+0200
+					language "Spanish"
+				}
+			}
+		},
+		GeneralText {
+			textID "GUI_ClearPreferencesConfirmation_Message_ACCOUNT" text
+			"<br>[%WX_TEXT[GUI_ClearPreferencesMultipleChoiceSelection_Label_ACCOUNT];%]"
+			changeDate 2023-04-09T10:48:06.323+0300
+		},
+		GeneralText {
+			textID "GUI_ClearPreferencesConfirmation_Message_ACCOUNT_ADA" text
+			"<br>[%WX_TEXT[GUI_ClearPreferencesMultipleChoiceSelection_Label_ACCOUNT_ADA];%]"
+			changeDate 2023-04-09T10:48:11.205+0300
+		},
+		GeneralText {
+			textID "GUI_ClearPreferencesConfirmation_Message_FASTCASH" text
+			"<br>[%WX_TEXT[GUI_ClearPreferencesMultipleChoiceSelection_Label_FASTCASH];%]"
+			changeDate 2023-04-09T10:48:53.591+0300
+		},
+		GeneralText {
+			textID "GUI_ClearPreferencesConfirmation_Message_FASTCASH_ADA" text
+			"[%WX_TEXT[GUI_ClearPreferencesMultipleChoiceSelection_Label_FASTCASH_ADA];%]"
+			changeDate 2023-04-04T13:32:18.276+0300
+		},
+		GeneralText {
+			textID "GUI_ClearPreferencesConfirmation_Message_LANGUAGE" text
+			"<br>[%WX_TEXT[GUI_ClearPreferencesMultipleChoiceSelection_Label_LANGUAGE];%]"
+			changeDate 2023-04-09T10:48:59.360+0300
+		},
+		GeneralText {
+			textID "GUI_ClearPreferencesConfirmation_Message_LANGUAGE_ADA" text
+			"[%WX_TEXT[GUI_ClearPreferencesMultipleChoiceSelection_Label_LANGUAGE_ADA];%]"
+			changeDate 2023-04-04T13:34:23.853+0300
+		},
+		GeneralText {
+			textID "GUI_ClearPreferencesConfirmation_Message_MENU" text
+			"<br>[%WX_TEXT[GUI_ClearPreferencesMultipleChoiceSelection_Label_MENU];%]"
+			changeDate 2023-04-09T10:49:04.391+0300
+		},
+		GeneralText {
+			textID "GUI_ClearPreferencesConfirmation_Message_MENU_ADA" text
+			"[%WX_TEXT[GUI_ClearPreferencesMultipleChoiceSelection_Label_MENU_ADA];%]"
+			changeDate 2023-04-04T13:35:10.688+0300
+		},
+		GeneralText {
+			textID "GUI_ClearPreferencesConfirmation_Message_RECEIPT" text
+			"<br>[%WX_TEXT[GUI_ClearPreferencesMultipleChoiceSelection_Label_RECEIPT];%]"
+			changeDate 2023-04-09T10:49:09.054+0300
+		},
+		GeneralText {
+			textID "GUI_ClearPreferencesConfirmation_Message_RECEIPT_ADA" text
+			"[%WX_TEXT[GUI_ClearPreferencesMultipleChoiceSelection_Label_RECEIPT_ADA];%]"
+			changeDate 2023-04-04T13:35:42.880+0300
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.6"
+	}

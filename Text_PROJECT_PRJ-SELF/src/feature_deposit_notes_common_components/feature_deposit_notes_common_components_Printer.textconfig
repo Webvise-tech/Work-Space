@@ -1,0 +1,989 @@
+Feature {
+	context "Printer" textDescriptions {
+		LanguageText {
+			textID "PRINT_CIN901_AMOUNT_TXT_AMOUNT" textList {
+				TextToken {
+					text "AMOUNT: " changeDate 2022-03-26T14:12:59.214+0200 language "Arabic"
+				},
+				TextToken {
+					text "AMOUNT: " changeDate 2015-01-30T13:16:57.149+0200 language
+					"English"
+				},
+				TextToken {
+					text "BETRAG:" changeDate 2015-01-30T13:16:57.149+0200 language "German"
+				},
+				TextToken {
+					text "IMPORTE:" changeDate 2018-11-27T11:35:58.963+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_PARTIAL_DEPOSIT_PAID_CHANGE_TXT_DEPOSITED" textList {
+				TextToken {
+					text "DEPOSITED:" changeDate 2022-03-26T14:12:59.214+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "DEPOSITED:" changeDate 2015-01-30T15:31:51.892+0200 language
+					"English"
+				},
+				TextToken {
+					text "EINGEZAHLT:" changeDate 2015-01-30T15:31:51.892+0200 language
+					"German"
+				},
+				TextToken {
+					text "INGRESADO:" changeDate 2017-11-21T11:41:28.829+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN_TRANS_AMOUNT_HEAD_TXT_DEPOSIT" textList {
+				TextToken {
+					text "DEPOSIT SUMMARY:" changeDate 2022-03-26T14:12:59.214+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "DEPOSIT SUMMARY:" changeDate 2015-01-30T12:59:52.258+0200 language
+					"English"
+				},
+				TextToken {
+					text "EINGEZAHLT:" changeDate 2015-01-30T12:59:52.258+0200 language
+					"German"
+				},
+				TextToken {
+					text "RESUMEN DE INGRESO:" changeDate 2017-11-21T11:12:37.151+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN902_BODY_TXT_ABORT_8" textList {
+				TextToken {
+					text "BRANCH OFFICE." changeDate 2022-03-26T14:12:59.214+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "BRANCH OFFICE." changeDate 2015-01-30T15:06:51.904+0200 language
+					"English"
+				},
+				TextToken {
+					text "AN IHRE BANK." changeDate 2015-01-30T15:06:51.904+0200 language
+					"German"
+				},
+				TextToken {
+					text "SU SUCURSAL." changeDate 2017-11-21T11:18:53.388+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN902_BODY_TXT_ABORT_7" textList {
+				TextToken {
+					text "PLEASE CONTACT YOUR" changeDate 2022-03-26T14:12:59.214+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "PLEASE CONTACT YOUR" changeDate 2015-01-30T15:06:11.608+0200
+					language "English"
+				},
+				TextToken {
+					text "BITTE WENDEN SIE SICH" changeDate 2015-01-30T15:06:11.608+0200
+					language "German"
+				},
+				TextToken {
+					text "POR FAVOR, CONTACTE CON" changeDate 2017-11-21T11:18:47.791+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN902_BODY_TXT_ABORT_5" textList {
+				TextToken {
+					text "BE KEPT IN THIS MACHINE." changeDate 2022-03-26T14:12:59.214+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "BE KEPT IN THIS MACHINE." changeDate 2015-01-30T15:05:04.136+0200
+					language "English"
+				},
+				TextToken {
+					text "IM AUTOMATEN AUFBEWAHRT." changeDate 2015-01-30T15:05:04.136+0200
+					language "German"
+				},
+				TextToken {
+					text "ALMACENADO EN ESTA MÁQUINA." changeDate
+					2017-11-21T11:18:41.234+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN902_BODY_TXT_ABORT_4" textList {
+				TextToken {
+					text "THE MONEY WILL THEREFORE" changeDate 2022-03-26T14:12:59.214+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "THE MONEY WILL THEREFORE" changeDate 2015-01-30T15:04:16.976+0200
+					language "English"
+				},
+				TextToken {
+					text "DAS GELD WIRD DAHER" changeDate 2015-01-30T15:04:16.976+0200
+					language "German"
+				},
+				TextToken {
+					text "EL DINERO SERÁ, POR TANTO," changeDate 2017-11-21T11:18:28.965+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_PARTIAL_DEPOSIT_CHANGE_FAILURE_TXT_DEPOSITED" textList {
+				TextToken {
+					text "DEPOSITED:" changeDate 2022-03-26T14:12:59.214+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "DEPOSITED:" changeDate 2015-01-30T15:17:19.263+0200 language
+					"English"
+				},
+				TextToken {
+					text "EINGEZAHLT:" changeDate 2015-01-30T15:17:19.263+0200 language
+					"German"
+				},
+				TextToken {
+					text "INGRESADO:" changeDate 2017-11-21T11:25:25.907+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN902_BODY_TXT_ABORT_3" textList {
+				TextToken {
+					text "RETURNED." changeDate 2022-03-26T14:12:59.214+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "RETURNED." changeDate 2015-01-30T15:03:32.857+0200 language
+					"English"
+				},
+				TextToken {
+					text "ZURÜCKGEZAHLT WERDEN." changeDate 2015-01-30T15:03:32.857+0200
+					language "German"
+				},
+				TextToken {
+					text "DEVUELTO." changeDate 2017-11-21T11:17:52.581+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN902_BODY_TXT_ABORT_2" textList {
+				TextToken {
+					text "YOUR MONEY COULD NOT BE" changeDate 2022-03-26T14:12:59.214+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "YOUR MONEY COULD NOT BE" changeDate 2015-01-30T15:02:43.076+0200
+					language "English"
+				},
+				TextToken {
+					text "IHR GELD KANN NICHT" changeDate 2015-01-30T15:02:43.076+0200
+					language "German"
+				},
+				TextToken {
+					text "SU DINERO NO PUDO SER" changeDate 2017-11-21T11:17:41.742+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN902_BODY_TXT_ABORT_1" textList {
+				TextToken {
+					text "AN ERROR HAS OCCURRED!" changeDate 2022-03-26T14:12:59.214+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "AN ERROR HAS OCCURRED!" changeDate 2015-01-30T15:02:00.268+0200
+					language "English"
+				},
+				TextToken {
+					text "EIN FEHLER IST AUFGETRETEN" changeDate 2015-01-30T15:02:00.268+0200
+					language "German"
+				},
+				TextToken {
+					text "¡HA OCURRIDO UN ERROR!" changeDate 2017-11-21T11:17:35.889+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_PARTIAL_DEPOSIT_PAID_CHANGE_TXT_PAID_CHANGE" textList {
+				TextToken {
+					text "PAID:" changeDate 2022-03-26T14:12:59.214+0200 language "Arabic"
+				},
+				TextToken {
+					text "PAID:" changeDate 2015-01-30T15:34:05.432+0200 language "English"
+				},
+				TextToken {
+					text "GEZAHLT:" changeDate 2015-01-30T15:34:05.432+0200 language "German"
+				},
+				TextToken {
+					text "PAGADO:" changeDate 2017-11-21T11:41:50.688+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN_L3_NOCREDIT_HEAD_TXT_SUSPECTED_1" textList {
+				TextToken {
+					text "SUSPECTED COUNTERFEITS:" changeDate 2022-03-26T14:12:59.214+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "SUSPECTED COUNTERFEITS:" changeDate 2015-01-30T12:54:48.173+0200
+					language "English"
+				},
+				TextToken {
+					text "FÄLSCHUNGSVERDÄCHTIG:" changeDate 2015-01-30T12:54:48.173+0200
+					language "German"
+				},
+				TextToken {
+					text "PRESUNTAS FALSIFICACIONES:" changeDate 2017-11-21T11:12:21.146+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN_CRASH_TXT_ABORT_1" textList {
+				TextToken {
+					text "غﻟﺑﻣﺑ ﺔﻓﯾزﻣ ﺔﯾدﻗﻧ ﻖاروأ ةردﺎﺻﻣ مﺗ" changeDate
+					2024-04-28T05:30:46.137+0300 language "Arabic"
+				},
+				TextToken {
+					text "FORGED BANKNOTES WITH AN AMOUNT OF" changeDate
+					2024-04-23T18:44:35.358+0300 language "English"
+				},
+				TextToken {
+					text
+					"EIN FEHLER IST AUFGETRETEN. IHR GELD KANN EVTL. NICHT KOMPLETT ZURÜCKGEGEBEN WERDEN UND WIRD DESHALB IN DER MASCHINE VERWAHRT. BITTE WENDEN SIE SICH AN IHRE BANK."
+					changeDate 2015-01-30T12:40:55.403+0200 language "German"
+				},
+				TextToken {
+					text
+					"OCURRIÓ UN ERROR. PARTE DE SU DINERO NO PUDO SER DEVUELTO Y SERÁ ALMACENADO EN ESTA MÁQUINA. POR FAVOR, CONTACTE CON SU SUCURSAL."
+					changeDate 2017-11-21T11:09:42.609+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN_L3_CREDIT_FOOT_TXT_SUSPECTED_2" textList {
+				TextToken {
+					text "WERE CREDITED UNDER" changeDate 2022-03-26T14:12:59.214+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "WERE CREDITED UNDER" changeDate 2015-01-30T12:48:02.545+0200
+					language "English"
+				},
+				TextToken {
+					text "WURDE UNTER VORBEHALT" changeDate 2015-01-30T12:48:02.545+0200
+					language "German"
+				},
+				TextToken {
+					text "FUERON ACREDITADOS BAJO" changeDate 2017-11-21T11:11:39.377+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN_L3_CREDIT_FOOT_TXT_SUSPECTED_3" textList {
+				TextToken {
+					text "RESERVE!" changeDate 2022-03-26T14:12:59.214+0200 language "Arabic"
+				},
+				TextToken {
+					text "RESERVE!" changeDate 2015-01-30T12:49:02.341+0200 language
+					"English"
+				},
+				TextToken {
+					text "GUTGESCHRIEBEN." changeDate 2015-01-30T12:49:02.341+0200 language
+					"German"
+				},
+				TextToken {
+					text "RESERVA!" changeDate 2017-11-21T11:11:53.245+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_PARTIAL_DEPOSIT_PAID_CHANGE_TXT_PARTIAL" textList {
+				TextToken {
+					text "PART. DEP.:" changeDate 2022-03-26T14:12:59.214+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "PART. DEP.:" changeDate 2015-01-30T15:32:49.848+0200 language
+					"English"
+				},
+				TextToken {
+					text "TEILBETRAG:" changeDate 2015-01-30T15:32:49.848+0200 language
+					"German"
+				},
+				TextToken {
+					text "ING. PARC.:" changeDate 2017-11-21T11:41:37.500+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN_L3_NOCREDIT_FOOT_TXT_SUSPECTED_4" textList {
+				TextToken {
+					text "WERE RETAINED AND NOT" changeDate 2022-03-26T14:12:59.214+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "WERE RETAINED AND NOT" changeDate 2015-01-30T12:51:57.613+0200
+					language "English"
+				},
+				TextToken {
+					text "WURDE EINBEHALTEN UND" changeDate 2015-01-30T12:51:57.613+0200
+					language "German"
+				},
+				TextToken {
+					text "FUERON RETENIDAS Y NO" changeDate 2017-11-21T11:12:09.859+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN900_BODY_TXT_ABORT_8" textList {
+				TextToken {
+					text "BRANCH OFFICE." changeDate 2022-03-26T14:12:59.214+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "BRANCH OFFICE." changeDate 2017-11-21T14:17:17.806+0200 language
+					"English"
+				},
+				TextToken {
+					text "AN IHRE BANK." changeDate 2017-11-21T14:17:17.806+0200 language
+					"German"
+				},
+				TextToken {
+					text "SU SUCURSAL." changeDate 2017-11-21T14:17:17.806+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN_L3_NOCREDIT_FOOT_TXT_SUSPECTED_5" textList {
+				TextToken {
+					text "CREDITED!" changeDate 2022-03-26T14:12:59.214+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "CREDITED!" changeDate 2015-01-30T12:52:50.655+0200 language
+					"English"
+				},
+				TextToken {
+					text "NICHT GUTGESCHRIEBEN." changeDate 2015-01-30T12:52:50.655+0200
+					language "German"
+				},
+				TextToken {
+					text "ACREDITADAS!" changeDate 2017-11-21T11:12:14.581+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN900_BODY_TXT_ABORT_7" textList {
+				TextToken {
+					text "PLEASE CONTACT YOUR" changeDate 2022-03-26T14:12:59.214+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "PLEASE CONTACT YOUR" changeDate 2015-01-30T13:14:50.972+0200
+					language "English"
+				},
+				TextToken {
+					text "BITTE WENDEN SIE SICH" changeDate 2015-01-30T13:14:50.972+0200
+					language "German"
+				},
+				TextToken {
+					text "POR FAVOR, CONTACTE CON" changeDate 2017-11-21T11:14:14.955+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN_AMOUNT_TXT_AMOUNT" textList {
+				TextToken {
+					text "AMOUNT: " changeDate 2022-03-26T14:12:59.214+0200 language "Arabic"
+				},
+				TextToken {
+					text "AMOUNT: " changeDate 2015-01-30T12:14:09.924+0200 language
+					"English"
+				},
+				TextToken {
+					text "BETRAG: " changeDate 2015-01-30T12:14:09.924+0200 language "German"
+				},
+				TextToken {
+					text "IMPORTE:" changeDate 2018-11-27T11:36:05.436+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN_L4_CREDIT_HEAD_TXT_AMOUNT" textList {
+				TextToken {
+					text "AMOUNT:" changeDate 2022-03-26T14:12:59.214+0200 language "Arabic"
+				},
+				TextToken {
+					text "AMOUNT:" changeDate 2015-01-30T12:58:26.986+0200 language "English"
+				},
+				TextToken {
+					text "BETRAG:" changeDate 2015-01-30T12:58:26.986+0200 language "German"
+				},
+				TextToken {
+					text "IMPORTE:" changeDate 2018-11-27T11:36:09.228+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN900_BODY_TXT_ABORT_2" textList {
+				TextToken {
+					text "YOUR MONEY COULD NEITHER" changeDate 2022-03-26T14:12:59.214+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "YOUR MONEY COULD NEITHER" changeDate 2015-01-30T13:11:09.991+0200
+					language "English"
+				},
+				TextToken {
+					text "IHR GELD WIRD NICHT EIN-" changeDate 2015-01-30T13:11:09.991+0200
+					language "German"
+				},
+				TextToken {
+					text "SU DINERO NO PUDO SER" changeDate 2017-11-21T11:12:56.281+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN900_BODY_TXT_ABORT_1" textList {
+				TextToken {
+					text "AN ERROR HAS OCCURRED!" changeDate 2022-03-26T14:12:59.214+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "AN ERROR HAS OCCURRED!" changeDate 2015-01-30T13:10:17.542+0200
+					language "English"
+				},
+				TextToken {
+					text "EIN FEHLER IST AUFGETRETEN" changeDate 2015-01-30T13:10:17.542+0200
+					language "German"
+				},
+				TextToken {
+					text "¡HA OCURRIDO UN ERROR!" changeDate 2017-11-21T11:12:49.333+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_PARTIAL_DEPOSIT_CHANGE_FAILURE_TXT_PARTIAL_DEPOSIT" textList
+			{
+				TextToken {
+					text "PARTIAL DEPOSIT:" changeDate 2022-03-26T14:12:59.214+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "PARTIAL DEPOSIT:" changeDate 2015-01-30T15:15:58.280+0200 language
+					"English"
+				},
+				TextToken {
+					text "TEILBETRAGSEINZAHLUNG:" changeDate 2015-01-30T15:15:58.280+0200
+					language "German"
+				},
+				TextToken {
+					text "INGRESO PARCIAL:" changeDate 2017-11-21T11:22:51.303+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN_L3_CREDIT_HEAD_TXT_SUSPECTED_1" textList {
+				TextToken {
+					text "SUSPECTED COUNTERFEITS:" changeDate 2022-03-26T14:12:59.214+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "SUSPECTED COUNTERFEITS:" changeDate 2015-01-30T12:50:26.802+0200
+					language "English"
+				},
+				TextToken {
+					text "FÄLSCHUNGSVERDÄCHTIG:" changeDate 2015-01-30T12:50:26.802+0200
+					language "German"
+				},
+				TextToken {
+					text "PRESUNTAS FALSIFICACIONES:" changeDate 2017-11-21T11:12:03.633+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN900_BODY_TXT_ABORT_5" textList {
+				TextToken {
+					text "BE KEPT IN THIS MACHINE." changeDate 2022-03-26T14:12:59.214+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "BE KEPT IN THIS MACHINE." changeDate 2015-01-30T13:13:50.957+0200
+					language "English"
+				},
+				TextToken {
+					text "IM AUTOMATEN AUFBEWAHRT." changeDate 2015-01-30T13:13:50.957+0200
+					language "German"
+				},
+				TextToken {
+					text "ALMACENADO EN ESTA MÁQUINA." changeDate
+					2017-11-21T11:14:09.514+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN900_BODY_TXT_ABORT_4" textList {
+				TextToken {
+					text "THE MONEY WILL THEREFORE" changeDate 2022-03-26T14:12:59.214+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "THE MONEY WILL THEREFORE" changeDate 2015-01-30T13:12:55.778+0200
+					language "English"
+				},
+				TextToken {
+					text "DAS GELD WIRD DAHER" changeDate 2015-01-30T13:12:55.778+0200
+					language "German"
+				},
+				TextToken {
+					text "EL DINERO SERÁ, POR TANTO, " changeDate
+					2017-11-21T11:14:01.766+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_PARTIAL_DEPOSIT_CHANGE_FAILURE_TXT_PARTIAL" textList {
+				TextToken {
+					text "PART. DEP.:" changeDate 2022-03-26T14:12:59.214+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "PART. DEP.:" changeDate 2015-01-30T15:18:35.050+0200 language
+					"English"
+				},
+				TextToken {
+					text "TEILBETRAG:" changeDate 2015-01-30T15:18:35.050+0200 language
+					"German"
+				},
+				TextToken {
+					text "ING. PARC.:" changeDate 2017-11-21T11:25:53.616+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN900_BODY_TXT_ABORT_3" textList {
+				TextToken {
+					text "BE DEPOSITED NOR RETURNED." changeDate 2022-03-26T14:12:59.214+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "BE DEPOSITED NOR RETURNED." changeDate 2015-01-30T13:12:07.463+0200
+					language "English"
+				},
+				TextToken {
+					text "GEZAHLT ODER ZURÜCKGEGEBEN" changeDate 2015-01-30T13:12:07.463+0200
+					language "German"
+				},
+				TextToken {
+					text "DEPOSITADO NI DEVUELTO." changeDate 2017-11-21T11:13:54.107+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN901_BODY_TXT_ABORT_8" textList {
+				TextToken {
+					text "BRANCH OFFICE." changeDate 2022-03-26T14:12:59.214+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "BRANCH OFFICE." changeDate 2015-01-30T14:42:03.991+0200 language
+					"English"
+				},
+				TextToken {
+					text "AN IHRE BANK." changeDate 2015-01-30T14:42:03.991+0200 language
+					"German"
+				},
+				TextToken {
+					text "SU SUCURSAL." changeDate 2017-11-21T11:17:27.541+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN901_BODY_TXT_ABORT_5" textList {
+				TextToken {
+					text "BE KEPT IN THIS MACHINE." changeDate 2022-03-26T14:12:59.214+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "BE KEPT IN THIS MACHINE." changeDate 2015-01-30T14:40:22.354+0200
+					language "English"
+				},
+				TextToken {
+					text "IM AUTOMATEN AUFBEWAHRT." changeDate 2015-01-30T14:40:22.354+0200
+					language "German"
+				},
+				TextToken {
+					text "ALMACENADO EN ESTA MÁQUINA." changeDate
+					2017-11-21T11:17:15.825+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN_L2_NOCREDIT_HEAD_TXT_COUNTERFEITS_1" textList {
+				TextToken {
+					text "COUNTERFEITS:" changeDate 2022-03-26T14:12:59.214+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "COUNTERFEITS:" changeDate 2015-01-30T12:46:41.796+0200 language
+					"English"
+				},
+				TextToken {
+					text "FALSCHGELD: " changeDate 2015-01-30T12:46:41.796+0200 language
+					"German"
+				},
+				TextToken {
+					text "FALSIFICACIONES:" changeDate 2017-11-21T11:11:31.801+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN_L2_NOCREDIT_FOOT_TXT_COUNTERFEITS_2" textList {
+				TextToken {
+					text "WERE RETAINED AND NOT" changeDate 2022-03-26T14:12:59.214+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "WERE RETAINED AND NOT" changeDate 2015-01-30T12:44:11.579+0200
+					language "English"
+				},
+				TextToken {
+					text "WURDE EINBEHALTEN UND" changeDate 2015-01-30T12:44:11.579+0200
+					language "German"
+				},
+				TextToken {
+					text "FUERON RETENIDOS Y NO" changeDate 2017-11-21T11:11:02.513+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN901_BODY_TXT_ABORT_4" textList {
+				TextToken {
+					text "THE MONEY WILL THEREFORE" changeDate 2022-03-26T14:12:59.214+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "THE MONEY WILL THEREFORE" changeDate 2015-01-30T14:39:35.037+0200
+					language "English"
+				},
+				TextToken {
+					text "DAS GELD WIRD DAHER" changeDate 2015-01-30T14:39:35.037+0200
+					language "German"
+				},
+				TextToken {
+					text "EL DINERO, POR TANTO, SERÁ" changeDate 2017-11-21T11:14:55.932+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_PARTIAL_DEPOSIT_CHANGE_FAILURE_TXT_DISPENSED" textList {
+				TextToken {
+					text "DISPENSED:" changeDate 2022-03-26T14:12:59.214+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "DISPENSED:" changeDate 2015-01-30T15:19:38.591+0200 language
+					"English"
+				},
+				TextToken {
+					text "AUSGABE:" changeDate 2015-01-30T15:19:38.591+0200 language "German"
+				},
+				TextToken {
+					text "DISPENSADO:" changeDate 2017-11-21T11:40:46.181+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN901_BODY_TXT_ABORT_7" textList {
+				TextToken {
+					text "PLEASE CONTACT YOUR" changeDate 2022-03-26T14:12:59.214+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "PLEASE CONTACT YOUR" changeDate 2015-01-30T14:41:24.522+0200
+					language "English"
+				},
+				TextToken {
+					text "BITTE WENDEN SIE SICH" changeDate 2015-01-30T14:41:24.522+0200
+					language "German"
+				},
+				TextToken {
+					text "POR FAVOR, CONTACTE CON " changeDate 2017-11-21T11:17:22.768+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_PARTIAL_DEPOSIT_CHANGE_FAILURE_TXT_REQUESTED" textList {
+				TextToken {
+					text "REQUESTED:" changeDate 2022-03-26T14:12:59.214+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "REQUESTED:" changeDate 2015-01-30T15:28:26.434+0200 language
+					"English"
+				},
+				TextToken {
+					text "ANFRAGE:" changeDate 2015-01-30T15:28:26.434+0200 language "German"
+				},
+				TextToken {
+					text "REQUERIDO:" changeDate 2017-11-21T11:41:10.048+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN901_BODY_TXT_ABORT_1" textList {
+				TextToken {
+					text "AN ERROR HAS OCCURRED!" changeDate 2022-03-26T14:12:59.214+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "AN ERROR HAS OCCURRED!" changeDate 2015-01-30T14:37:15.007+0200
+					language "English"
+				},
+				TextToken {
+					text "EIN FEHLER IST AUFGETRETEN" changeDate 2015-01-30T14:37:15.007+0200
+					language "German"
+				},
+				TextToken {
+					text "¡HA OCURRIDO UN ERROR!" changeDate 2017-11-21T11:14:39.865+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN_L2_NOCREDIT_FOOT_TXT_COUNTERFEITS_3" textList {
+				TextToken {
+					text "CREDITED!" changeDate 2022-03-26T14:12:59.214+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "CREDITED!" changeDate 2015-01-30T12:44:58.552+0200 language
+					"English"
+				},
+				TextToken {
+					text "NICHT GUTGESCHRIEBEN." changeDate 2015-01-30T12:44:58.552+0200
+					language "German"
+				},
+				TextToken {
+					text "ACREDITADOS!" changeDate 2017-11-21T11:11:26.237+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN_DESCRIPTION_DESCRIPTION" textList {
+				TextToken {
+					text "ﺔﻓﯾزﻣ ﺔﯾدﻗﻧ ﻖاروأ ﻉادﯾإ" changeDate 2024-04-28T05:31:14.395+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "CASH DEPOSIT TRANSACTION" changeDate 2025-08-10T12:19:22.794+0300
+					language "English"
+				},
+				TextToken {
+					text "EINZAHLUNG" changeDate 2015-01-30T12:42:37.742+0200 language
+					"German"
+				},
+				TextToken {
+					text "RECIBO DE INGRESO DE EFECTIVO" changeDate
+					2017-11-21T11:10:54.209+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN901_BODY_TXT_ABORT_3" textList {
+				TextToken {
+					text "RETURNED." changeDate 2022-03-26T14:12:59.214+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "RETURNED." changeDate 2015-01-30T14:38:50.607+0200 language
+					"English"
+				},
+				TextToken {
+					text "ZURÜCKGEZAHLT WERDEN." changeDate 2015-01-30T14:38:50.607+0200
+					language "German"
+				},
+				TextToken {
+					text "SER DEVUELTO." changeDate 2017-11-21T11:14:49.800+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN901_BODY_TXT_ABORT_2" textList {
+				TextToken {
+					text "YOUR MONEY COULD NOT BE" changeDate 2022-03-26T14:12:59.214+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "YOUR MONEY COULD NOT BE" changeDate 2015-01-30T14:38:10.732+0200
+					language "English"
+				},
+				TextToken {
+					text "IHR GELD KANN NICHT" changeDate 2015-01-30T14:38:10.732+0200
+					language "German"
+				},
+				TextToken {
+					text "SU DINERO NO PUDO " changeDate 2017-11-21T11:14:45.666+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_PARTIAL_DEPOSIT_PAID_CHANGE_TXT_PARTIAL_DEPOSIT" textList {
+				TextToken {
+					text "PARTIAL DEPOSIT:" changeDate 2022-03-26T14:12:59.214+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "PARTIAL DEPOSIT:" changeDate 2015-01-30T15:30:27.852+0200 language
+					"English"
+				},
+				TextToken {
+					text "TEILBETRAGSEINZAHLUNG:" changeDate 2015-01-30T15:30:27.852+0200
+					language "German"
+				},
+				TextToken {
+					text "INGRESO PARCIAL:" changeDate 2017-11-21T11:41:15.890+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN_CRASH_TXT_ABORT_2" textList {
+				TextToken {
+					text
+					".ﻲﻧدرأ رﺎﻧﯾد [&CCCAINTAFW_PROP_TRANSACTION_LEVEL2_DATA_SUM_MINOR[0];#C;&]"
+					changeDate 2024-04-28T05:31:00.066+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[&CCCAINTAFW_PROP_TRANSACTION_LEVEL2_DATA_CURRENCY[0];;&] [&CCCAINTAFW_PROP_TRANSACTION_LEVEL2_DATA_SUM_MINOR[0];#C;&] HAVE BEEN CONFISCATED."
+					changeDate 2024-04-23T18:44:52.962+0300 language "English"
+				},
+				TextToken {
+					text
+					"EIN FEHLER IST AUFGETRETEN. IHR GELD KANN EVTL. NICHT KOMPLETT ZURÜCKGEGEBEN WERDEN UND WIRD DESHALB IN DER MASCHINE VERWAHRT. BITTE WENDEN SIE SICH AN IHRE BANK."
+					changeDate 2015-01-30T12:40:55.403+0200 language "German"
+				},
+				TextToken {
+					text
+					"OCURRIÓ UN ERROR. PARTE DE SU DINERO NO PUDO SER DEVUELTO Y SERÁ ALMACENADO EN ESTA MÁQUINA. POR FAVOR, CONTACTE CON SU SUCURSAL."
+					changeDate 2017-11-21T11:09:42.609+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN_CRASH_L4_TXT_ABORT_1" textList {
+				TextToken {
+					text "غﻟﺑﻣﺑ ﺔﯾدﻗﻧ ﻖاروأ ﺡﺍﺟﻧﺑ ﻉادﯾإ ﻡﺗ" changeDate
+					2024-04-28T05:30:11.811+0300 language "Arabic"
+				},
+				TextToken {
+					text "BANKNOTES WITH AN AMOUNT OF" changeDate
+					2024-04-28T05:34:20.047+0300 language "English"
+				},
+				TextToken {
+					text
+					"EIN FEHLER IST AUFGETRETEN. IHR GELD KANN EVTL. NICHT KOMPLETT ZURÜCKGEGEBEN WERDEN UND WIRD DESHALB IN DER MASCHINE VERWAHRT. BITTE WENDEN SIE SICH AN IHRE BANK."
+					changeDate 2015-01-30T12:40:55.403+0200 language "German"
+				},
+				TextToken {
+					text
+					"OCURRIÓ UN ERROR. PARTE DE SU DINERO NO PUDO SER DEVUELTO Y SERÁ ALMACENADO EN ESTA MÁQUINA. POR FAVOR, CONTACTE CON SU SUCURSAL."
+					changeDate 2017-11-21T11:09:42.609+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN_CRASH_L4_TXT_ABORT_2" textList {
+				TextToken {
+					text
+					".ﻲﻧدرأ رﺎﻧﯾد [&CCCAINTAFW_PROP_TRANSACTION_LEVEL4_DATA_SUM_MINOR[0];#C;&]"
+					changeDate 2024-04-28T05:30:30.341+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[&CCCAINTAFW_PROP_TRANSACTION_LEVEL4_DATA_CURRENCY[0];;&] [&CCCAINTAFW_PROP_TRANSACTION_LEVEL4_DATA_SUM_MINOR[0];#C;&] HAVE BEEN SUCCESSFULLY"
+					changeDate 2024-04-28T05:34:29.176+0300 language "English"
+				},
+				TextToken {
+					text
+					"EIN FEHLER IST AUFGETRETEN. IHR GELD KANN EVTL. NICHT KOMPLETT ZURÜCKGEGEBEN WERDEN UND WIRD DESHALB IN DER MASCHINE VERWAHRT. BITTE WENDEN SIE SICH AN IHRE BANK."
+					changeDate 2015-01-30T12:40:55.403+0200 language "German"
+				},
+				TextToken {
+					text
+					"OCURRIÓ UN ERROR. PARTE DE SU DINERO NO PUDO SER DEVUELTO Y SERÁ ALMACENADO EN ESTA MÁQUINA. POR FAVOR, CONTACTE CON SU SUCURSAL."
+					changeDate 2017-11-21T11:09:42.609+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CIN_CRASH_L4_TXT_ABORT_3" textList {
+				TextToken {
+					text "" changeDate 2024-04-23T20:40:45.260+0300 language "Arabic"
+				},
+				TextToken {
+					text "DEPOSITED." changeDate 2024-04-28T05:34:40.812+0300 language
+					"English"
+				},
+				TextToken {
+					text
+					"EIN FEHLER IST AUFGETRETEN. IHR GELD KANN EVTL. NICHT KOMPLETT ZURÜCKGEGEBEN WERDEN UND WIRD DESHALB IN DER MASCHINE VERWAHRT. BITTE WENDEN SIE SICH AN IHRE BANK."
+					changeDate 2015-01-30T12:40:55.403+0200 language "German"
+				},
+				TextToken {
+					text
+					"OCURRIÓ UN ERROR. PARTE DE SU DINERO NO PUDO SER DEVUELTO Y SERÁ ALMACENADO EN ESTA MÁQUINA. POR FAVOR, CONTACTE CON SU SUCURSAL."
+					changeDate 2017-11-21T11:09:42.609+0200 language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.24.0"
+	}

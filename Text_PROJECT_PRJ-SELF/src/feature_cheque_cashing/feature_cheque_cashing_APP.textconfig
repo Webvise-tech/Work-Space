@@ -1,0 +1,358 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_*_Button_CHQCASH_ADA_Clicked" textList {
+				TextToken {
+					text "Cheque Cashing" changeDate 2022-03-26T14:13:10.072+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cheque Cashing" changeDate 2015-06-24T12:48:52.830+0300 language
+					"English"
+				},
+				TextToken {
+					text "Scheckeinlösung" changeDate 2015-06-24T12:48:52.830+0300 language
+					"German"
+				},
+				TextToken {
+					text "Cobro de Cheques" changeDate 2017-11-16T09:12:22.179+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ChequeCashingSummaryResult_Button_No_ADA_Clicked" textList {
+				TextToken {
+					text "Viewing of details" changeDate 2022-03-26T14:13:10.072+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Viewing of details" language "English"
+				},
+				TextToken {
+					text "Anzeigen von Details" language "German"
+				},
+				TextToken {
+					text "Mostrando detalles" changeDate 2017-11-16T09:19:57.273+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_CHQCASH_ADA" textList {
+				TextToken {
+					text "Cheque Cashing" changeDate 2022-03-26T14:13:10.072+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cheque Cashing" changeDate 2015-06-24T12:47:48.224+0300 language
+					"English"
+				},
+				TextToken {
+					text "Scheckeinlösung" changeDate 2015-06-24T12:49:01.939+0300 language
+					"German"
+				},
+				TextToken {
+					text "Cobro de Cheques" changeDate 2017-11-16T09:12:15.988+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ChequeCashingSummaryResult_Button_Yes" textList {
+				TextToken {
+					text "Confirm Cheque Cashing" changeDate 2022-03-26T14:13:10.072+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Confirm Cheque Cashing" language "English"
+				},
+				TextToken {
+					text "Scheckeinlösung Bestätigen" language "German"
+				},
+				TextToken {
+					text "Confirmar Cobro de Cheque" changeDate 2017-11-16T09:18:18.431+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_CHQCASH_ADA" textList {
+				TextToken {
+					text "You are in cheque cashing." changeDate 2022-03-26T14:13:10.072+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "You are in cheque cashing." changeDate 2015-06-24T12:43:53.993+0300
+					language "English"
+				},
+				TextToken {
+					text "Sie befinden sich in der Scheckeinlösung." changeDate
+					2015-06-24T12:43:53.993+0300 language "German"
+				},
+				TextToken {
+					text "Usted está en cobro de cheques." changeDate
+					2017-11-16T09:12:06.173+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ChequeCashingSummaryResult_Button_No_ADA" textList {
+				TextToken {
+					text "Detail view" changeDate 2022-03-26T14:13:10.072+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Detail view" language "English"
+				},
+				TextToken {
+					text "Detailanzeige" language "German"
+				},
+				TextToken {
+					text "Vista de detalle" changeDate 2017-11-16T09:19:13.881+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ChequeCashingNotDispensable_Message_ADA" textList {
+				TextToken {
+					text
+					"The total cheque amount of [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] is not dispensable.Insert more cheques or cancel the transaction."
+					changeDate 2022-03-26T14:13:10.072+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The total cheque amount of [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] is not dispensable.Insert more cheques or cancel the transaction."
+					changeDate 2018-11-26T18:14:52.148+0200 language "English"
+				},
+				TextToken {
+					text
+					"Der gesamte Scheckbetrag von [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] ist nicht auszahlbar.Legen Sie mehr Schecks ein oder brechen Sie die Transaktion ab."
+					changeDate 2018-11-26T18:14:52.148+0200 language "German"
+				},
+				TextToken {
+					text
+					"La cantidad total del cheque es [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] no es dispensable.Introduzca otros cheques o cancele la transacción."
+					changeDate 2018-11-26T18:14:52.148+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_CHQCASH" textList {
+				TextToken {
+					text "Cheque Cashing" changeDate 2022-03-26T14:13:10.072+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cheque Cashing" changeDate 2015-06-24T12:31:57.267+0300 language
+					"English"
+				},
+				TextToken {
+					text "Scheckeinlösung" changeDate 2015-06-24T12:31:57.267+0300 language
+					"German"
+				},
+				TextToken {
+					text "Cobro de Cheques" changeDate 2017-11-16T09:12:11.133+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ChequeCashingSummaryResult_Button_Yes_ADA_Clicked" textList {
+				TextToken {
+					text "Confirmation of cheque cashing" changeDate
+					2022-03-26T14:13:10.072+0200 language "Arabic"
+				},
+				TextToken {
+					text "Confirmation of cheque cashing" language "English"
+				},
+				TextToken {
+					text "Bestätigung der Scheckeinlösung" language "German"
+				},
+				TextToken {
+					text "Confirmación de cobro de cheque" changeDate
+					2017-11-16T09:18:39.016+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ChequeCashingSummaryResult_Message" textList {
+				TextToken {
+					text
+					"Total cheque amount: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCHCCDMTAFW_SUM;#C;&]<br>Total cashout amount: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]<br><br>Total number of cheques: [&CCCHCCDMTAFW_MEDIAONSTACKER;;&]<br>Number of accepted cheques: [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]<br>Number of cheques to be returned: [&CCCHCCDMTAFW_MEDIAONSTACKER_DECLINED;;&]<br><p class=\'font03\'>(Returned cheques may have an invalid MICR or an invalid amount.)</p>"
+					changeDate 2022-03-26T14:13:10.072+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Total cheque amount: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCHCCDMTAFW_SUM;#C;&]<br>Total cashout amount: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]<br><br>Total number of cheques: [&CCCHCCDMTAFW_MEDIAONSTACKER;;&]<br>Number of accepted cheques: [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]<br>Number of cheques to be returned: [&CCCHCCDMTAFW_MEDIAONSTACKER_DECLINED;;&]<br><p class=\'font03\'>(Returned cheques may have an invalid MICR or an invalid amount.)</p>"
+					changeDate 2015-07-14T10:49:02.286+0300 language "English"
+				},
+				TextToken {
+					text
+					"Gesamtbetrag Schecks: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCHCCDMTAFW_SUM;#C;&]<br>Gesamtbetrag Auszahlung: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]<br><br>Gesamtanzahl der Schecks: [&CCCHCCDMTAFW_MEDIAONSTACKER;;&]<br>Anzahl akzeptierter Schecks: [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]<br>Anzahl zurückzugebener Schecks: [&CCCHCCDMTAFW_MEDIAONSTACKER_DECLINED;;&]<br><p class=\'font03\'>(Zurückzugebene Schecks haben eventuell einen ungültigen MICR oder einen ungültigen Betrag.)</p>"
+					changeDate 2015-07-14T10:49:02.286+0300 language "German"
+				},
+				TextToken {
+					text
+					"Cantidad total del cheque: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCHCCDMTAFW_SUM;#C;&]<br>Cantidad total a retirar: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]<br><br>Número total de cheques: [&CCCHCCDMTAFW_MEDIAONSTACKER;;&]<br>Número de cheques aceptados: [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]<br>Número total de cheques devueltos: [&CCCHCCDMTAFW_MEDIAONSTACKER_DECLINED;;&]<br><p class=\'font03\'>(Los cheques devueltos pueden tener un MICR inválido o una cantidad inválida.)</p>"
+					changeDate 2017-11-16T09:16:47.181+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ChequeCashingNotDispensable_Message" textList {
+				TextToken {
+					text
+					"The total cheque amount of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] is not dispensable.<br><br>Insert more cheques or cancel the transaction."
+					changeDate 2022-03-26T14:13:10.072+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The total cheque amount of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] is not dispensable.<br><br>Insert more cheques or cancel the transaction."
+					changeDate 2016-12-20T19:17:39.626+0200 language "English"
+				},
+				TextToken {
+					text
+					"Der gesamte Scheckbetrag von [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] ist nicht auszahlbar.<br><br>Legen Sie mehr Schecks ein oder brechen Sie die Transaktion ab."
+					changeDate 2016-12-20T19:17:39.626+0200 language "German"
+				},
+				TextToken {
+					text
+					"La cantidad total del cheque es [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] no es dispensable.<br><br>Introduzca otros cheques o cancele la transacción."
+					changeDate 2017-11-16T09:13:46.550+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ChequeCashingAlternativeAmountDispensable_Message_ADA" textList
+			{
+				TextToken {
+					text
+					"The total cheque amount of [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] is not dispensable. Please confirm the alternative amount of [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]. The adjustment of the cheque and cashout difference will be credited to your card account."
+					changeDate 2022-03-26T14:13:10.072+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The total cheque amount of [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] is not dispensable. Please confirm the alternative amount of [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]. The adjustment of the cheque and cashout difference will be credited to your card account."
+					changeDate 2018-11-26T18:14:33.258+0200 language "English"
+				},
+				TextToken {
+					text
+					"Der gesamte Scheckbetrag von [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] ist nicht auszahlbar.Bitte bestätigen Sie den alternativen Auszahlbetrag von [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&].Die Differenz zwischen Scheck und Auszahlbetrag wird Ihrem Kartenkonto gutgeschrieben."
+					changeDate 2018-11-26T18:14:33.258+0200 language "German"
+				},
+				TextToken {
+					text
+					"La cantidad total del cheque de [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] no se puede dispensar.Por favor, confime la cantidad alternativa de [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&].El ajuste de la diferencia entre el cheque y el cobro le será acreditado en la cuenta de su tarjeta."
+					changeDate 2018-11-26T18:14:33.258+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_CHQCASH" textList {
+				TextToken {
+					text "Cheque Cashing" changeDate 2022-03-26T14:13:10.072+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cheque Cashing" changeDate 2015-06-24T12:30:18.712+0300 language
+					"English"
+				},
+				TextToken {
+					text "Scheckeinlösung" changeDate 2015-06-24T12:30:18.712+0300 language
+					"German"
+				},
+				TextToken {
+					text "Cobro de cheques" changeDate 2017-11-16T09:11:53.901+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ChequeCashingSummaryResult_Button_Yes_ADA" textList {
+				TextToken {
+					text "Confirm cheque cashing" changeDate 2022-03-26T14:13:10.072+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Confirm cheque cashing" language "English"
+				},
+				TextToken {
+					text "Scheckeinlösung bestätigen" language "German"
+				},
+				TextToken {
+					text "Confirmar cobro de cheque" changeDate 2017-11-16T09:18:31.261+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ChequeCashingSummaryResult_Button_No" textList {
+				TextToken {
+					text "Detail View" changeDate 2022-03-26T14:13:10.072+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Detail View" language "English"
+				},
+				TextToken {
+					text "Detailanzeige" language "German"
+				},
+				TextToken {
+					text "Vista de detalle" changeDate 2017-11-16T09:18:58.701+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ChequeCashingSummaryResult_Instruction" textList {
+				TextToken {
+					text "Please confirm your cheque cashing." changeDate
+					2022-03-26T14:13:10.072+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please confirm your cheque cashing." changeDate
+					2015-06-26T12:37:26.048+0300 language "English"
+				},
+				TextToken {
+					text "Bitte bestätigen Sie Ihre Scheckeinlösung." changeDate
+					2015-06-26T12:37:26.048+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, confime su cobro de cheque." changeDate
+					2017-11-16T09:18:03.106+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ChequeCashingAlternativeAmountDispensable_Message" textList {
+				TextToken {
+					text
+					"The total cheque amount of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] is not dispensable.<br><br>Please confirm the alternative amount of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&].<br><br>The adjustment of the cheque and cashout difference will be credited to your card account."
+					changeDate 2022-03-26T14:13:10.072+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The total cheque amount of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] is not dispensable.<br><br>Please confirm the alternative amount of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&].<br><br>The adjustment of the cheque and cashout difference will be credited to your card account."
+					changeDate 2016-07-06T16:28:47.102+0300 language "English"
+				},
+				TextToken {
+					text
+					"Der gesamte Scheckbetrag von [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] ist nicht auszahlbar.<br><br>Bitte bestätigen Sie den alternativen Auszahlbetrag von [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&].<br><br>Die Differenz zwischen Scheck und Auszahlbetrag wird Ihrem Kartenkonto gutgeschrieben."
+					changeDate 2016-07-06T16:28:47.102+0300 language "German"
+				},
+				TextToken {
+					text
+					"La cantidad total del cheque de [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] no se puede dispensar.<br><br>Por favor, confime la cantidad alternativa de [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&].<br><br>El ajuste de la diferencia entre el cheque y el cobro le será acreditado en la cuenta de su tarjeta."
+					changeDate 2016-07-06T16:28:47.102+0300 language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.4"
+	}

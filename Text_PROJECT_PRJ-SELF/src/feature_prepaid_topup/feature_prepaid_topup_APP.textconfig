@@ -1,0 +1,1351 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_PrepaidAmountSelection_Instruction_ADA" textList {
+				TextToken {
+					text
+					"Please select an amount. Your provider is [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&]"
+					changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please select an amount. Your provider is [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&]"
+					changeDate 2014-01-08T09:24:41.814+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte wählen Sie einen Betrag. Ihr Provider ist [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&]"
+					changeDate 2014-01-08T09:25:00.222+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, seleccione un importe. Su proveedor es [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&]"
+					changeDate 2017-11-20T17:01:08.981+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidChargingNumberReceiptQuestion_Instruction" textList {
+				TextToken {
+					text "Charging Number." changeDate 2022-03-26T14:12:53.510+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Charging Number." changeDate 2015-06-29T15:44:58.431+0300 language
+					"English"
+				},
+				TextToken {
+					text "Aufladungsnummer." changeDate 2015-06-29T15:44:58.431+0300 language
+					"German"
+				},
+				TextToken {
+					text "Número de recarga." changeDate 2017-06-27T13:03:36.913+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_PREPAID_ADA" textList {
+				TextToken {
+					text "Prepaid Topup" changeDate 2022-03-26T14:12:53.510+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Prepaid Topup" changeDate 2013-07-09T11:24:55.281+0300 language
+					"English"
+				},
+				TextToken {
+					text "Mobiltelefon Laden" changeDate 2013-07-09T11:24:55.281+0300
+					language "German"
+				},
+				TextToken {
+					text "Recarga móvil" changeDate 2017-06-27T11:53:50.407+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidPhoneNumberConfirmationInput_Input_Numeric" textList {
+				TextToken {
+					text "Phone number" changeDate 2022-03-26T14:12:53.510+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Phone number" changeDate 2013-06-27T10:42:44.299+0300 language
+					"English"
+				},
+				TextToken {
+					text "Telefonnummer" changeDate 2013-06-27T10:42:44.299+0300 language
+					"German"
+				},
+				TextToken {
+					text "Número de teléfono" changeDate 2017-06-27T12:07:39.411+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidPhoneNumberInvalidInfo_Message" textList {
+				TextToken {
+					text "The entered phone numbers do not match. Please try again."
+					changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text "The entered phone numbers do not match. Please try again."
+					changeDate 2014-09-22T16:39:12.384+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die eingegebenen Telefonnummern stimmen nicht überein. Bitte versuchen Sie es erneut."
+					changeDate 2014-09-22T16:39:12.384+0300 language "German"
+				},
+				TextToken {
+					text
+					"Los números de teléfono introducidos no coinciden. Por favor, vuelva a intentarlo."
+					changeDate 2017-11-20T16:59:49.059+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidAmountConfirmation_Message" textList {
+				TextToken {
+					text
+					"You have chosen [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] to be credited at your provider account at [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&].<br><br>Your phone number is [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[43];;&].<br><br>Is this correct?"
+					changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have chosen [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] to be credited at your provider account at [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&].<br><br>Your phone number is [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[43];;&].<br><br>Is this correct?"
+					changeDate 2014-09-22T16:38:48.793+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] vom Anbieter [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&] gewählt.<br><br>Ihre Telefonnummer lautet [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[43];;&].<br><br>Sind diese Angaben richtig?"
+					changeDate 2014-09-22T16:38:48.793+0300 language "German"
+				},
+				TextToken {
+					text
+					"Ha seleccionado [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] para acreditar a su cuenta de proveedor de [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&].<br><br>Su número de teléfono es [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[43];;&].<br><br>¿Es correcto?"
+					changeDate 2017-11-20T17:00:37.643+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidOutOfLimitsInfo_Message_ADA" textList {
+				TextToken {
+					text "The limit has been exceeded by the amount." changeDate
+					2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text "The limit has been exceeded by the amount." changeDate
+					2014-09-22T16:39:20.840+0300 language "English"
+				},
+				TextToken {
+					text "Der Betrag ist außerhalb der Limits." changeDate
+					2014-09-22T16:39:20.840+0300 language "German"
+				},
+				TextToken {
+					text "La cantidad excede el límite." changeDate
+					2017-06-27T12:03:53.397+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidMinuteSelection_Button_Other_ADA" textList {
+				TextToken {
+					text "Other minutes" changeDate 2022-03-26T14:12:53.510+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Other minutes" changeDate 2013-05-21T12:21:05.572+0300 language
+					"English"
+				},
+				TextToken {
+					text "Andere Minuten" changeDate 2013-05-21T12:21:05.572+0300 language
+					"German"
+				},
+				TextToken {
+					text "Otros minutos" changeDate 2017-06-27T12:20:59.239+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidAmountConfirmation_Button_Yes" textList {
+				TextToken {
+					text "Yes" changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text "Yes" changeDate 2013-10-31T18:08:11.294+0200 language "English"
+				},
+				TextToken {
+					text "Ja" changeDate 2013-10-31T18:08:11.294+0200 language "German"
+				},
+				TextToken {
+					text "Sí" changeDate 2017-06-27T12:28:06.378+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidMinuteSelection_Button_Other" textList {
+				TextToken {
+					text "Other minutes" changeDate 2022-03-26T14:12:53.510+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Other minutes" changeDate 2013-05-21T12:21:05.572+0300 language
+					"English"
+				},
+				TextToken {
+					text "Andere Minuten" changeDate 2013-05-21T12:21:05.572+0300 language
+					"German"
+				},
+				TextToken {
+					text "Otros minutos" changeDate 2017-06-27T12:20:57.242+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidMinuteConfirmation_Message_ADA" textList {
+				TextToken {
+					text
+					"You have chosen [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[64];;&] minutes to be credited at your provider account at [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&]. Your phone number is <spell>[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[43];;&]</spell>. Is this correct?"
+					changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have chosen [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[64];;&] minutes to be credited at your provider account at [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&]. Your phone number is <spell>[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[43];;&]</spell>. Is this correct?"
+					changeDate 2014-09-22T16:38:23.002+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[64];;&] Minuten vom Anbieter [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&] gewählt. Ihre Telefonnummer lautet <spell>[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[43];;&]</spell>. Sind diese Angaben richtig?"
+					changeDate 2018-11-26T18:18:33.683+0200 language "German"
+				},
+				TextToken {
+					text
+					"Ha seleccionado [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[64];;&] minutos para acreditar a su cuenta de proveedor de [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&]. Su número de teléfono es <spell>[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[43];;&]</spell>. ¿Es correcto?"
+					changeDate 2017-11-20T17:02:33.037+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidCompleteInfo_Message_ADA" textList {
+				TextToken {
+					text "Thank you. Your Prepaid Topup was successful." changeDate
+					2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text "Thank you. Your Prepaid Topup was successful." changeDate
+					2013-05-07T14:13:49.586+0300 language "English"
+				},
+				TextToken {
+					text "Danke. Ihr Laden des Mobiltelefons war erfolgreich." changeDate
+					2013-05-07T14:13:49.586+0300 language "German"
+				},
+				TextToken {
+					text "Gracias. Su recarga móvil se realizó con éxito." changeDate
+					2017-06-27T10:39:37.841+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidPhoneNumberInvalidInfo_Instruction" textList {
+				TextToken {
+					text "Phone numbers invalid." changeDate 2022-03-26T14:12:53.510+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Phone numbers invalid." changeDate 2013-08-26T19:44:55.808+0300
+					language "English"
+				},
+				TextToken {
+					text "Telefonnummern ungültig." changeDate 2013-08-26T19:44:55.808+0300
+					language "German"
+				},
+				TextToken {
+					text "Numeros de teléfono no válidos." changeDate
+					2017-11-20T16:58:31.134+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidPhoneNumberConfirmationInput_Instruction" textList {
+				TextToken {
+					text "Phone number confirmation." changeDate 2022-03-26T14:12:53.510+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Phone number confirmation." changeDate 2015-06-29T15:43:41.586+0300
+					language "English"
+				},
+				TextToken {
+					text "Telefonnummernbestätigung." changeDate 2015-06-29T15:43:41.586+0300
+					language "German"
+				},
+				TextToken {
+					text "Confirmación del número de teléfono." changeDate
+					2017-11-20T16:57:40.085+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidAmountConfirmation_Instruction" textList {
+				TextToken {
+					text "Please confirm your input." changeDate 2022-03-26T14:12:53.510+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Please confirm your input." changeDate 2013-08-26T19:49:35.007+0300
+					language "English"
+				},
+				TextToken {
+					text "Bitte bestätigen Sie Ihre Angaben." changeDate
+					2013-08-26T19:49:35.007+0300 language "German"
+				},
+				TextToken {
+					text "Por favor confirme los datos introducidos." changeDate
+					2017-06-27T12:16:24.786+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidChargingNumberReceiptQuestion_Button_No" textList {
+				TextToken {
+					text "End" changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text "End" changeDate 2014-09-22T16:38:27.402+0300 language "English"
+				},
+				TextToken {
+					text "Beenden" changeDate 2014-09-22T16:38:27.402+0300 language "German"
+				},
+				TextToken {
+					text "Finalizar" changeDate 2017-06-27T12:27:53.680+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidMinuteConfirmation_Message" textList {
+				TextToken {
+					text
+					"You have chosen [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[64];;&] minutes to be credited at your provider account at [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&].<br><br>Your phone number is [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[43];;&].<br><br>Is this correct?"
+					changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have chosen [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[64];;&] minutes to be credited at your provider account at [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&].<br><br>Your phone number is [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[43];;&].<br><br>Is this correct?"
+					changeDate 2014-09-22T16:38:21.301+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[64];;&] Minuten vom Anbieter [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&] gewählt.<br><br>Ihre Telefonnummer lautet [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[43];;&].<br><br>Sind diese Angaben richtig?"
+					changeDate 2014-09-22T16:38:21.301+0300 language "German"
+				},
+				TextToken {
+					text
+					"Ha seleccionado [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[64];;&] minutos para acreditar a su cuenta de proveedor de [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&].<br><br>Su número de teléfono es [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[43];;&].<br><br>¿Es correcto?"
+					changeDate 2017-11-20T17:02:24.061+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidMinuteSelection_Instruction" textList {
+				TextToken {
+					text "Minutes selection." changeDate 2022-03-26T14:12:53.510+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Minutes selection." changeDate 2015-06-29T15:44:47.606+0300
+					language "English"
+				},
+				TextToken {
+					text "Minutenauswahl." changeDate 2015-06-29T15:44:47.606+0300 language
+					"German"
+				},
+				TextToken {
+					text "Selección de minutos." changeDate 2017-06-29T10:44:30.897+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidPhoneNumberConfirmationInput_InputHint_Length_Message"
+			textList {
+				TextToken {
+					text
+					"Please re-enter your phone number with at least {#*.config.minLen#}, but not more than {#*.config.maxLen#} digits."
+					changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please re-enter your phone number with at least {#*.config.minLen#}, but not more than {#*.config.maxLen#} digits."
+					changeDate 2016-11-02T13:23:24.067+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte geben Sie erneut Ihre Telefonnummer mit mindestens {#*.config.minLen#} und maximal {#*.config.maxLen#} Stellen ein."
+					changeDate 2016-11-02T13:23:24.067+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor introduzca un número de teléfono con al menos {#*.config.minLen#}, pero no mas de {#*.config.maxLen#} dígitos."
+					changeDate 2017-06-27T13:30:57.376+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_PREPAID" textList {
+				TextToken {
+					text "Prepaid Topup" changeDate 2022-03-26T14:12:53.510+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Prepaid Topup" changeDate 2013-05-21T12:21:05.915+0300 language
+					"English"
+				},
+				TextToken {
+					text "Mobiltelefon Laden" changeDate 2013-07-11T18:36:20.687+0300
+					language "German"
+				},
+				TextToken {
+					text "Recarga móvil" changeDate 2017-06-27T11:53:12.768+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidChargingNumberReceiptQuestion_Button_No_ADA" textList {
+				TextToken {
+					text "End" changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text "End" changeDate 2014-09-22T16:38:28.993+0300 language "English"
+				},
+				TextToken {
+					text "Beenden" changeDate 2014-09-22T16:38:28.993+0300 language "German"
+				},
+				TextToken {
+					text "Finalizar" changeDate 2017-06-27T12:27:56.753+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidAlternativeAmountInput_InputField_AMOUNT_INPUT_ADA"
+			textList {
+				TextToken {
+					text "amount" changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text "amount" changeDate 2013-07-10T15:45:40.957+0300 language "English"
+				},
+				TextToken {
+					text "Betrag" changeDate 2013-07-10T15:45:46.496+0300 language "German"
+				},
+				TextToken {
+					text "importe" changeDate 2017-06-27T12:27:26.241+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidCompleteInfo_Instruction" textList {
+				TextToken {
+					text "Prepaid Topup successful." changeDate 2022-03-26T14:12:53.510+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Prepaid Topup successful." changeDate 2015-06-29T13:02:10.639+0300
+					language "English"
+				},
+				TextToken {
+					text "Mobiltelefon Laden erfolgreich." changeDate
+					2015-06-29T13:02:10.639+0300 language "German"
+				},
+				TextToken {
+					text "Recarga móvil realizada con éxito" changeDate
+					2017-06-27T10:39:10.434+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_PREPAID_ADA" textList {
+				TextToken {
+					text "You are in Prepaid Topup." changeDate 2022-03-26T14:12:53.510+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "You are in Prepaid Topup." changeDate 2013-07-29T17:00:50.303+0300
+					language "English"
+				},
+				TextToken {
+					text "Sie befinden sich in Mobiltelefon Laden." changeDate
+					2013-07-29T17:00:50.303+0300 language "German"
+				},
+				TextToken {
+					text "Usted está en Recarga móvil" changeDate
+					2017-06-27T11:53:43.612+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidPhoneNumberInput_Input_Numeric" textList {
+				TextToken {
+					text "Phone number" changeDate 2022-03-26T14:12:53.510+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Phone number" changeDate 2013-06-27T10:42:44.299+0300 language
+					"English"
+				},
+				TextToken {
+					text "Telefonnummer" changeDate 2013-06-27T10:42:44.299+0300 language
+					"German"
+				},
+				TextToken {
+					text "Número de teléfono" changeDate 2017-06-27T12:07:39.411+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidProviderSelection_Instruction_ADA" textList {
+				TextToken {
+					text "Please select a provider." changeDate 2022-03-26T14:12:53.510+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Please select a provider." changeDate 2013-05-24T15:54:40.557+0300
+					language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie einen Anbieter aus." changeDate
+					2015-06-29T15:45:38.546+0300 language "German"
+				},
+				TextToken {
+					text "Por favor seleccione un proveedor." changeDate
+					2017-06-27T12:17:54.732+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidChargingNumberReceiptQuestion_Message" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_PrepaidChargingNumberReceiptQuestion_Message_ReceiptOption[&CCTAFW_PROP_RECEIPT_OPTION;;0&]_PrinterViewstate[&VAR_PRINTER_VIEWSTATE_S;;3&]];Your charging number is [&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&].<br><br>Please note your charging number, no receipt will be printed.%]"
+					changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_PrepaidChargingNumberReceiptQuestion_Message_ReceiptOption[&CCTAFW_PROP_RECEIPT_OPTION;;0&]_PrinterViewstate[&VAR_PRINTER_VIEWSTATE_S;;3&]];Your charging number is [&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&].<br><br>Please note your charging number, no receipt will be printed.%]"
+					changeDate 2013-10-28T11:51:10.986+0200 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_PrepaidChargingNumberReceiptQuestion_Message_ReceiptOption[&CCTAFW_PROP_RECEIPT_OPTION;;0&]_PrinterViewstate[&VAR_PRINTER_VIEWSTATE_S;;3&]];Ihre Aufladungsnummer lautet [&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&].<br><br>Bitte notieren Sie Ihre Ladenummer. Es wird keine Quittung gedruckt.%]"
+					changeDate 2013-10-28T11:51:10.986+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_PrepaidChargingNumberReceiptQuestion_Message_ReceiptOption[&CCTAFW_PROP_RECEIPT_OPTION;;0&]_PrinterViewstate[&VAR_PRINTER_VIEWSTATE_S;;3&]];Su número de recarga es [&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&].<br><br>Por favor anote su número de recarga, el recibo no se imprimirá.%]"
+					changeDate 2017-06-29T10:50:49.037+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidAmountConfirmation_Button_Yes_ADA" textList {
+				TextToken {
+					text "Yes, accept data" changeDate 2022-03-26T14:12:53.510+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Yes, accept data" changeDate 2013-10-31T18:08:33.524+0200 language
+					"English"
+				},
+				TextToken {
+					text "Ja, Eingabe akzeptieren" changeDate 2013-10-31T18:08:50.825+0200
+					language "German"
+				},
+				TextToken {
+					text "Sí, aceptar datos" changeDate 2017-06-27T12:29:48.247+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidAlternativeAmountInput_Instruction" textList {
+				TextToken {
+					text
+					"Please enter your charging amount between [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] {#*.config.minAmount;#C;#} and [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] {#*.config.maxAmount;#C;#}, then press CONFIRM."
+					changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please enter your charging amount between [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] {#*.config.minAmount;#C;#} and [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] {#*.config.maxAmount;#C;#}, then press CONFIRM."
+					changeDate 2016-11-02T15:39:28.284+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte geben Sie Ihren Aufladungsbetrag zwischen {#*.config.minAmount;#C;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] und {#*.config.maxAmount;#C;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] ein und drücken BESTÄTIGUNG."
+					changeDate 2016-11-02T15:39:28.284+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, introduzca su importe de recarga entre {#*.config.minAmount;#C;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] y {#*.config.maxAmount;#C;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&], luego pulse CONFIRMAR."
+					changeDate 2017-11-20T17:05:37.038+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidAmountSelection_Message_ADA" textList {
+				TextToken {
+					text
+					"Please select an amount. Your provider is [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&]"
+					changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please select an amount. Your provider is [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&]"
+					changeDate 2014-01-08T09:26:00.922+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte wählen Sie einen Betrag. Ihr Provider ist [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&]"
+					changeDate 2014-01-08T09:26:07.786+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, seleccione un importe. Su proveedor es [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&]"
+					changeDate 2017-11-20T17:07:23.483+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidMinuteSelection_NumberConfiguration_ADA_Clicked"
+			textList {
+				TextToken {
+					text "{\"text\":\"(#rawdata#) minutes\"}" changeDate
+					2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text "{\"text\":\"(#rawdata#) minutes\"}" changeDate
+					2016-11-30T13:26:45.293+0200 language "English"
+				},
+				TextToken {
+					text "{\"text\":\"(#rawdata#) Minuten\"}" changeDate
+					2016-11-30T13:26:45.293+0200 language "German"
+				},
+				TextToken {
+					text "{\"text\":\"(#rawdata#) minutos\"}" changeDate
+					2017-06-27T12:31:44.992+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidCompleteInfo_Instruction_ADA" textList {
+				TextToken {
+					text "Prepaid Topup successful." changeDate 2022-03-26T14:12:53.510+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Prepaid Topup successful." changeDate 2015-06-29T13:02:10.639+0300
+					language "English"
+				},
+				TextToken {
+					text "Mobiltelefon Laden erfolgreich." changeDate
+					2015-06-29T13:02:10.639+0300 language "German"
+				},
+				TextToken {
+					text "Recarga móvil realizada con éxito" changeDate
+					2017-06-27T10:39:10.434+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidPhoneNumberInput_InputHint_Length_Message" textList {
+				TextToken {
+					text
+					"Please enter a phone number with at least {#*.config.minLen#}, but not more than {#*.config.maxLen#} digits."
+					changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please enter a phone number with at least {#*.config.minLen#}, but not more than {#*.config.maxLen#} digits."
+					changeDate 2016-11-02T13:23:24.067+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte geben Sie eine Telefonnummer mit mindestens {#*.config.minLen#} und maximal {#*.config.maxLen#} Stellen ein."
+					changeDate 2016-11-02T13:23:24.067+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor introduzca un número de teléfono con al menos {#*.config.minLen#}, pero no mas de {#*.config.maxLen#} dígitos."
+					changeDate 2017-06-27T13:30:57.376+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_PrepaidChargingNumberReceiptQuestion_Message_ReceiptOption2_PrinterViewstate0"
+			textList {
+				TextToken {
+					text
+					"Your charging number is [&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&].<br><br>You may print your charging number."
+					changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your charging number is [&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&].<br><br>You may print your charging number."
+					changeDate 2013-10-28T11:51:10.986+0200 language "English"
+				},
+				TextToken {
+					text
+					"Ihre Aufladungsnummer lautet [&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&].<br><br>Sie können Ihre Ladenummer drucken."
+					changeDate 2013-10-28T11:51:10.986+0200 language "German"
+				},
+				TextToken {
+					text
+					"Su número de recarga es [&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&].<br><br>Puede imprimir su número de recarga."
+					changeDate 2017-06-27T13:00:46.550+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidPhoneNumberConfirmationInput_ADA_MacroActiveInputField"
+			textList {
+				TextToken {
+					text "For (#adaText#) you have entered <spell>(#value#)</spell>. "
+					changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text "For (#adaText#) you have entered <spell>(#value#)</spell>. "
+					changeDate 2013-05-21T12:21:06.492+0300 language "English"
+				},
+				TextToken {
+					text "Sie haben <spell>(#value#)</spell> als (#adaText#) eingegeben. "
+					changeDate 2013-05-21T12:21:06.492+0300 language "German"
+				},
+				TextToken {
+					text "Para (#adaText#) usted ha introducido <spell>(#value#)</spell>. "
+					changeDate 2017-06-27T12:15:16.963+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidAmountConfirmation_Button_No_ADA" textList {
+				TextToken {
+					text "No, reenter data" changeDate 2022-03-26T14:12:53.510+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "No, reenter data" changeDate 2013-10-31T18:06:54.181+0200 language
+					"English"
+				},
+				TextToken {
+					text "Nein, Daten neu eingeben" changeDate 2013-10-31T18:06:54.181+0200
+					language "German"
+				},
+				TextToken {
+					text "No, volver a introducir los datos" changeDate
+					2017-11-20T17:07:03.353+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidOutOfLimitsInfo_Instruction" textList {
+				TextToken {
+					text "The limit has been exceeded by the amount." changeDate
+					2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text "The limit has been exceeded by the amount." changeDate
+					2013-08-26T19:44:55.808+0300 language "English"
+				},
+				TextToken {
+					text "Der Betrag ist außerhalb der Limits." changeDate
+					2013-08-26T19:44:55.808+0300 language "German"
+				},
+				TextToken {
+					text "La cantidad excede el límite." changeDate
+					2017-06-27T12:03:46.142+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_PrepaidPhoneNumberConfirmationInput_InputField_NUMBER_INPUT_ADA"
+			textList {
+				TextToken {
+					text "phone number" changeDate 2022-03-26T14:12:53.510+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "phone number" changeDate 2013-07-10T15:45:40.957+0300 language
+					"English"
+				},
+				TextToken {
+					text "Telefonnummer" changeDate 2013-07-10T15:45:46.496+0300 language
+					"German"
+				},
+				TextToken {
+					text "número de teléfono" changeDate 2017-11-20T16:57:50.584+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_PREPAID_ADA_Clicked" textList {
+				TextToken {
+					text "Prepaid Topup" changeDate 2022-03-26T14:12:53.510+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Prepaid Topup" changeDate 2013-07-11T19:31:32.569+0300 language
+					"English"
+				},
+				TextToken {
+					text "Mobiltelefon Laden" changeDate 2013-07-11T19:31:41.414+0300
+					language "German"
+				},
+				TextToken {
+					text "Recarga móvil" changeDate 2017-06-27T11:53:52.577+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidChargingNumberReceiptQuestion_Message_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_PrepaidChargingNumberReceiptQuestion_Message_ADA_ReceiptOption[&CCTAFW_PROP_RECEIPT_OPTION;;0&]_PrinterViewstate[&VAR_PRINTER_VIEWSTATE_S;;3&]];Your charging number is <spell>[&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&]</spell> Please note your charging number, no receipt will be printed.%]"
+					changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_PrepaidChargingNumberReceiptQuestion_Message_ADA_ReceiptOption[&CCTAFW_PROP_RECEIPT_OPTION;;0&]_PrinterViewstate[&VAR_PRINTER_VIEWSTATE_S;;3&]];Your charging number is <spell>[&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&]</spell> Please note your charging number, no receipt will be printed.%]"
+					changeDate 2018-11-26T17:17:59.814+0200 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_PrepaidChargingNumberReceiptQuestion_Message_ADA_ReceiptOption[&CCTAFW_PROP_RECEIPT_OPTION;;0&]_PrinterViewstate[&VAR_PRINTER_VIEWSTATE_S;;3&]];Ihre Aufladungsnummer lautet <spell>[&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&]</spell> Bitte notieren Sie Ihre Ladenummer. Es wird keine Quittung gedruckt.%]"
+					changeDate 2018-11-26T17:17:59.814+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_PrepaidChargingNumberReceiptQuestion_Message_ADA_ReceiptOption[&CCTAFW_PROP_RECEIPT_OPTION;;0&]_PrinterViewstate[&VAR_PRINTER_VIEWSTATE_S;;3&]];Su número de recarga es <spell>[&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&]</spell> Por favor anote su número de recarga, el recibo no se imprimirá.%]"
+					changeDate 2018-11-26T17:17:59.814+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_PrepaidChargingNumberReceiptQuestion_Message_ADA_ReceiptOption2_PrinterViewstate0"
+			textList {
+				TextToken {
+					text
+					"Your charging number is <spell>[&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&]</spell> You may print your charging number."
+					changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your charging number is <spell>[&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&]</spell> You may print your charging number."
+					changeDate 2019-09-27T10:42:17.996+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihre Aufladungsnummer lautet <spell>[&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&]</spell> Sie können Ihre Ladenummer drucken."
+					changeDate 2019-09-27T10:42:17.996+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su número de recarga es <spell>[&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&]</spell> Puede imprimir su número de recarga."
+					changeDate 2019-09-27T10:42:17.996+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_PrepaidChargingNumberReceiptQuestion_Message_ReceiptOption1_PrinterViewstate3"
+			textList {
+				TextToken {
+					text
+					"Your charging number is [&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&].<br><br>A receipt containing your charging number cannot be printed due to printer problem. Please note your charging number."
+					changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your charging number is [&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&].<br><br>A receipt containing your charging number cannot be printed due to printer problem. Please note your charging number."
+					changeDate 2017-06-27T13:03:11.151+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihre Aufladungsnummer lautet [&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&].<br><br>Eine Quittung mit Ihrer Ladenummer kann aufgrund von Druckerproblemen nicht gedruckt werden. Bitte notieren Sie Ihre Ladenummer."
+					changeDate 2017-06-27T13:03:11.151+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su número de recarga es [&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&].<br><br>No se puede imprimir el recibo con su número de recarga debido a un problema con la impresora. Por favor, anote su número de recarga."
+					changeDate 2017-06-27T13:03:11.151+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_PrepaidChargingNumberReceiptQuestion_Message_ReceiptOption1_PrinterViewstate0"
+			textList {
+				TextToken {
+					text
+					"Your charging number is [&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&].<br><br>A receipt containing your charging number will be printed."
+					changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your charging number is [&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&].<br><br>A receipt containing your charging number will be printed."
+					changeDate 2013-10-28T11:51:10.986+0200 language "English"
+				},
+				TextToken {
+					text
+					"Ihre Aufladungsnummer lautet [&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&].<br><br>Eine Quittung mit Ihrer Ladenummer wird gedruckt."
+					changeDate 2013-10-28T11:51:10.986+0200 language "German"
+				},
+				TextToken {
+					text
+					"Su número de recarga es [&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&].<br><br>Se imprimirá un recibo con su número de recarga."
+					changeDate 2017-06-27T12:57:54.397+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidMinuteSelection_NumberConfiguration_ADA" textList {
+				TextToken {
+					text "{\"text\":\"(#rawdata#) minutes\"}" changeDate
+					2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text "{\"text\":\"(#rawdata#) minutes\"}" changeDate
+					2016-11-30T13:26:35.740+0200 language "English"
+				},
+				TextToken {
+					text "{\"text\":\"(#rawdata#) Minuten\"}" changeDate
+					2016-11-30T13:26:35.740+0200 language "German"
+				},
+				TextToken {
+					text "{\"text\":\"(#rawdata#) minutos\"}" changeDate
+					2017-06-27T12:31:38.487+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_PrepaidChargingNumberReceiptQuestion_Message_ADA_ReceiptOption1_PrinterViewstate3"
+			textList {
+				TextToken {
+					text
+					"Your charging number is <spell>[&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&]</spell> A receipt containing your charging number cannot be printed due to printer problem. Please note your charging number."
+					changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your charging number is <spell>[&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&]</spell> A receipt containing your charging number cannot be printed due to printer problem. Please note your charging number."
+					changeDate 2019-09-27T10:40:23.900+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihre Aufladungsnummer lautet <spell>[&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&]</spell> Eine Quittung mit Ihrer Ladenummer kann aufgrund von Druckerproblemen nicht gedruckt werden. Bitte notieren Sie Ihre Ladenummer."
+					changeDate 2019-09-27T10:40:23.900+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su número de recarga es <spell>[&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&]</spell> No se puede imprimir el recibo con su número de recarga debido a un problema con la impresora. Por favor anote su número de recarga."
+					changeDate 2019-09-27T10:40:23.900+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidPhoneNumberInvalidInfo_Message_ADA" textList {
+				TextToken {
+					text "The entered phone numbers do not match. Please try again."
+					changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text "The entered phone numbers do not match. Please try again."
+					changeDate 2014-09-22T16:39:20.840+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die eingegebenen Telefonnummern stimmen nicht überein. Bitte versuchen Sie es erneut."
+					changeDate 2014-09-22T16:39:20.840+0300 language "German"
+				},
+				TextToken {
+					text
+					"Los números de teléfono introducidos no coinciden. Por favor, vuelva a intentarlo."
+					changeDate 2017-11-20T17:00:07.029+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_PrepaidChargingNumberReceiptQuestion_Message_ADA_ReceiptOption1_PrinterViewstate0"
+			textList {
+				TextToken {
+					text
+					"Your charging number is <spell>[&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&]</spell> A receipt containing your charging number will be printed."
+					changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your charging number is <spell>[&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&]</spell> A receipt containing your charging number will be printed."
+					changeDate 2019-09-27T10:40:45.670+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihre Aufladungsnummer lautet <spell>[&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&]</spell> Eine Quittung mit Ihrer Ladenummer wird gedruckt."
+					changeDate 2019-09-27T10:40:45.670+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su número de recarga es <spell>[&CCHPFW_PROP_HOSTACTIVATED_DATA[69];;&]</spell> Se imprimirá un recibo con su número de recarga."
+					changeDate 2019-09-27T10:41:27.225+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidChargingNumberReceiptQuestion_Button_No_ADA_Clicked"
+			textList {
+				TextToken {
+					text "End" changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text "End" changeDate 2014-10-10T13:01:15.139+0300 language "English"
+				},
+				TextToken {
+					text "Beenden" changeDate 2014-10-10T13:01:15.139+0300 language "German"
+				},
+				TextToken {
+					text "Finalizar" changeDate 2017-06-27T12:28:27.067+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidAmountConfirmation_Message_ADA" textList {
+				TextToken {
+					text
+					"You have chosen [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT[0];;&] to be credited at your provider account at [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&]. Your phone number is <spell>[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[43];;&]</spell>. Is this correct?"
+					changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have chosen [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT[0];;&] to be credited at your provider account at [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&]. Your phone number is <spell>[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[43];;&]</spell>. Is this correct?"
+					changeDate 2014-09-22T16:39:00.838+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben [&CCTAFW_PROP_CURRENCY_ADA_TEXT[0];;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] vom Anbieter [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&] gewählt. Ihre Telefonnummer lautet <spell>[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[43];;&]</spell>. Sind diese Angaben richtig?"
+					changeDate 2014-09-22T16:39:00.838+0300 language "German"
+				},
+				TextToken {
+					text
+					"Ha seleccionado [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT[0];;&]  para acreditar a su cuenta de proveedor de [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&]. Su número de teléfono es <spell>[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[43];;&]</spell>. ¿Es correcto?"
+					changeDate 2017-11-20T17:00:47.899+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidOutOfLimitsInfo_Message" textList {
+				TextToken {
+					text "The limit has been exceeded by the amount." changeDate
+					2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text "The limit has been exceeded by the amount." changeDate
+					2014-09-22T16:39:12.384+0300 language "English"
+				},
+				TextToken {
+					text "Der Betrag ist außerhalb der Limits." changeDate
+					2014-09-22T16:39:12.384+0300 language "German"
+				},
+				TextToken {
+					text "La cantidad excede el límite." changeDate
+					2017-06-27T12:03:50.581+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidProviderSelection_Instruction" textList {
+				TextToken {
+					text "Please select a provider." changeDate 2022-03-26T14:12:53.510+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Please select a provider." changeDate 2013-05-24T15:52:32.458+0300
+					language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie einen Anbieter aus." changeDate
+					2013-08-26T19:50:00.217+0300 language "German"
+				},
+				TextToken {
+					text "Por favor seleccione un proveedor." changeDate
+					2017-06-27T12:17:45.363+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidMinuteSelection_Button_Other_ADA_Clicked" textList {
+				TextToken {
+					text "Other minutes" changeDate 2022-03-26T14:12:53.510+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Other minutes" changeDate 2013-06-12T12:17:17.364+0300 language
+					"English"
+				},
+				TextToken {
+					text "Andere Minuten" changeDate 2013-06-12T12:17:17.364+0300 language
+					"German"
+				},
+				TextToken {
+					text "Otros minutos" changeDate 2017-06-27T12:21:02.343+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidMinuteConfirmation_Instruction" textList {
+				TextToken {
+					text "Confirmation." changeDate 2022-03-26T14:12:53.510+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Confirmation." changeDate 2015-06-29T15:44:53.551+0300 language
+					"English"
+				},
+				TextToken {
+					text "Bestätigung." changeDate 2015-06-29T15:44:53.551+0300 language
+					"German"
+				},
+				TextToken {
+					text "Confirmación." changeDate 2017-06-27T12:25:55.643+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidPhoneNumberInput_InputField_NUMBER_INPUT_ADA" textList {
+				TextToken {
+					text "phone number" changeDate 2022-03-26T14:12:53.510+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "phone number" changeDate 2013-07-10T15:45:40.957+0300 language
+					"English"
+				},
+				TextToken {
+					text "Telefonnummer" changeDate 2013-07-10T15:45:46.496+0300 language
+					"German"
+				},
+				TextToken {
+					text "número de teléfono" changeDate 2017-06-27T12:12:45.677+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidMinuteSelection_Message_ADA" textList {
+				TextToken {
+					text "Please select your minutes number." changeDate
+					2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please select your minutes number." changeDate
+					2014-09-22T16:38:14.389+0300 language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie die Minutenzahl." changeDate
+					2014-09-22T16:38:14.389+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, seleccione el número de minutos." changeDate
+					2017-11-21T10:43:28.786+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidAmountConfirmation_Button_No" textList {
+				TextToken {
+					text "No, reenter" changeDate 2022-03-26T14:12:53.510+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "No, reenter" changeDate 2013-10-31T18:06:28.315+0200 language
+					"English"
+				},
+				TextToken {
+					text "Nein, neu eingeben" changeDate 2013-10-31T18:06:28.315+0200
+					language "German"
+				},
+				TextToken {
+					text "No, volver a introducir" changeDate 2017-11-20T17:07:10.272+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidMinuteSelection_NumberConfiguration" textList {
+				TextToken {
+					text "{\"text\":\"(#rawdata#) minutes\"}" changeDate
+					2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text "{\"text\":\"(#rawdata#) minutes\"}" changeDate
+					2017-11-20T17:02:03.596+0200 language "English"
+				},
+				TextToken {
+					text "{\"text\":\"(#rawdata#) Minuten\"}" changeDate
+					2017-11-20T17:02:03.596+0200 language "German"
+				},
+				TextToken {
+					text "{\"text\":\"(#rawdata#) minutos\"}" changeDate
+					2017-11-20T17:02:03.596+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidAlternativeAmountInput_Message_ADA" textList {
+				TextToken {
+					text
+					"Please use the number keys to input an amount. Please press Correct to clear your input, Confirm to accept your input, or press Cancel to abort."
+					changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please use the number keys to input an amount. Please press Correct to clear your input, Confirm to accept your input, or press Cancel to abort."
+					changeDate 2013-07-10T15:44:19.804+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte nutzen Sie die Nummerntasten für die Betragseingabe. Drücken Sie Korrektur, um Ihre Eingabe zu löschen, Bestätigung zum Akzeptieren des eingegebenen Betrags oder Abbruch."
+					changeDate 2013-07-10T15:44:56.465+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, utilice las teclas numéricas para introducir un importe. Pulse Corregir para borrar la entrada, Confirmar para aceptar su entrada, o presione Cancelar para anular."
+					changeDate 2017-11-21T10:42:20.778+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidAmountSelection_Instruction" textList {
+				TextToken {
+					text
+					"Please select an amount. Your provider is [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&]."
+					changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please select an amount. Your provider is [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&]."
+					changeDate 2015-06-29T15:44:09.331+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte wählen Sie einen Betrag. Ihr Provider ist [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&]."
+					changeDate 2015-06-29T15:44:09.331+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, seleccione un importe. Su proveedor es [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[42];;&]."
+					changeDate 2017-11-20T17:01:02.328+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidPhoneNumberInput_Instruction" textList {
+				TextToken {
+					text "Phone number input." changeDate 2022-03-26T14:12:53.510+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Phone number input." changeDate 2015-06-29T15:43:41.586+0300
+					language "English"
+				},
+				TextToken {
+					text "Telefonnummerneingabe." changeDate 2015-06-29T15:43:41.586+0300
+					language "German"
+				},
+				TextToken {
+					text "Introduzca el número de teléfono" changeDate
+					2017-11-20T16:56:47.817+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_PREPAID" textList {
+				TextToken {
+					text "Prepaid Topup" changeDate 2022-03-26T14:12:53.510+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Prepaid Topup" changeDate 2013-07-09T11:24:43.827+0300 language
+					"English"
+				},
+				TextToken {
+					text "Mobiltelefon Laden" changeDate 2013-07-09T11:25:01.975+0300
+					language "German"
+				},
+				TextToken {
+					text "Recarga móvil" changeDate 2017-06-27T11:53:48.597+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidCompleteInfo_Message" textList {
+				TextToken {
+					text "Thank you. Your Prepaid Topup was successful." changeDate
+					2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text "Thank you. Your Prepaid Topup was successful." changeDate
+					2013-05-07T14:13:49.586+0300 language "English"
+				},
+				TextToken {
+					text "Danke. Ihr Laden des Mobiltelefons war erfolgreich." changeDate
+					2013-05-07T14:13:49.586+0300 language "German"
+				},
+				TextToken {
+					text "Gracias. Su recarga móvil se realizó con éxito." changeDate
+					2017-06-27T10:39:37.841+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrepaidPhoneNumberInput_ADA_MacroActiveInputField" textList {
+				TextToken {
+					text "For (#adaText#) you have entered <spell>(#value#)</spell>. "
+					changeDate 2022-03-26T14:12:53.510+0200 language "Arabic"
+				},
+				TextToken {
+					text "For (#adaText#) you have entered <spell>(#value#)</spell>. "
+					changeDate 2013-05-21T12:21:06.492+0300 language "English"
+				},
+				TextToken {
+					text "Sie haben <spell>(#value#)</spell> als (#adaText#) eingegeben. "
+					changeDate 2013-05-21T12:21:06.492+0300 language "German"
+				},
+				TextToken {
+					text "Para (#adaText#) usted ha introducido <spell>(#value#)</spell>. "
+					changeDate 2017-06-27T12:15:16.963+0300 language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.4"
+	}

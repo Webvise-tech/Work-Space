@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="ASCII"?>
+<genericForm:DynamicForm xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:genericForm="http://www.wincornixdorf.com/tools/forms/generic/GenericForm" name="PRINT_ERROR" date="2018-10-31T22:49:29.041+0530">
+  <docImageHash hash="20d0b6212c7747900fc0ba4b05cf037c"/>
+  <toolingVersion modelVersion="1.00" toolVersion="2.0.10.1"/>
+  <dynamicSubForms name="ERROR_FOOT" posIndex="1">
+    <loop/>
+    <conditions/>
+  </dynamicSubForms>
+</genericForm:DynamicForm>

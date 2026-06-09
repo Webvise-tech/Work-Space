@@ -1,0 +1,2870 @@
+Feature {
+	context "APP" textDescriptions {
+	LanguageText {
+			textID "GUI_DepositChequesRetractWait_Instruction" textList {
+				TextToken {
+					text
+					".[%WX_TEXT[GUI_DepositChequesRetractWait_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];يُرجى الانتظار, لم يتم أخذ الشيكات الخاصة بك. سوف يتم الاحتفاظ بها%]"
+					changeDate 2023-06-22T22:23:47.012+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesRetractWait_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Please wait a moment. Your cheques were not taken and are now being retained.%]"
+					changeDate 2015-06-29T13:21:07.210+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesRetractWait_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Bitte haben Sie einen Moment Geduld. Ihre Schecks wurden nicht entnommen und werden in Kürze eingezogen.%]"
+					changeDate 2015-06-29T13:21:07.210+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesRetractWait_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Por favor, espere un momento. Sus cheques no fueron obtenidos y ahora están siendo retenidos.%]"
+					changeDate 2017-11-20T13:04:54.257+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Button_Accept" textList {
+				TextToken {
+					text "الموافقة على الشيك\r\n" changeDate 2022-03-26T14:24:10.228+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Accept" changeDate 2014-08-18T16:13:37.320+0300 language "English"
+				},
+				TextToken {
+					text "Zu-<BR>stimmen" changeDate 2015-02-19T10:05:26.866+0200 language
+					"German"
+				},
+				TextToken {
+					text "Aceptar" changeDate 2017-11-16T14:51:34.121+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesPresentMediaInfo_Instruction_MediaInvalid"
+			textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesPresentMediaInfo_Instruction_MediaInvalid_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];الرجاء استلام الشيكات المرفوضة \r\n%]"
+					changeDate 2022-06-01T14:33:15.545+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesPresentMediaInfo_Instruction_MediaInvalid_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Please remove invalid or declined cheques from the input tray.%]"
+					changeDate 2020-12-01T16:24:35.114+0200 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesPresentMediaInfo_Instruction_MediaInvalid_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Bitte entnehmen Sie alle ungültigen oder abgelehnten Schecks.%]"
+					changeDate 2020-12-01T16:24:35.114+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesPresentMediaInfo_Instruction_MediaInvalid_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Por favor, retire todo de la bandeja de entrada.%]"
+					changeDate 2020-12-01T16:24:35.114+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_DepositChequesPresentMediaInfo_Event_10013_MEDIATAKEN_Instruction"
+			textList {
+				TextToken {
+					text "يرجى الإنتظار" changeDate 2022-04-25T22:49:48.228+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Please wait a moment" changeDate 2022-04-25T22:49:48.228+0300
+					language "English"
+				},
+				TextToken {
+					text "Bitte haben Sie einen Moment Geduld." changeDate
+					2017-01-18T19:01:35.341+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, espere un momento" changeDate
+					2017-11-16T11:58:01.486+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Button_ChangeAmount" textList {
+				TextToken {
+					text "ادخال المبلغ" changeDate 2022-06-01T14:30:25.756+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Change amount" changeDate 2014-08-18T16:13:01.410+0300 language
+					"English"
+				},
+				TextToken {
+					text "Betrag ändern" changeDate 2014-08-18T16:13:01.410+0300 language
+					"German"
+				},
+				TextToken {
+					text "Cambiar cantidad" changeDate 2017-11-16T14:51:30.511+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Button_Decline" textList {
+				TextToken {
+					text "إعادة الشيك\r\n" changeDate 2023-02-14T02:33:28.256+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Decline" changeDate 2014-08-18T16:14:12.620+0300 language "English"
+				},
+				TextToken {
+					text "Ablehnen" changeDate 2014-08-18T16:14:12.620+0300 language "German"
+				},
+				TextToken {
+					text "Rechazar" changeDate 2017-11-20T13:15:43.617+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Button_Confirm" textList {
+				TextToken {
+					text "تأكيد" changeDate 2022-09-11T13:26:54.545+0300 language "Arabic"
+				},
+				TextToken {
+					text "Confirm" changeDate 2022-09-11T13:26:54.545+0300 language "English"
+				},
+				TextToken {
+					text "Einzahlung bestätigen" changeDate 2018-02-01T14:52:23.731+0200
+					language "German"
+				},
+				TextToken {
+					text "Confirmar depósito" changeDate 2018-02-01T14:52:23.731+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesHardwareErrorInfo_Instruction" textList {
+				TextToken {
+					text "حدث خطأ\r\n" changeDate 2022-03-26T14:24:10.228+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "An error has occurred." changeDate 2013-07-03T17:57:16.911+0300
+					language "English"
+				},
+				TextToken {
+					text "Ein Fehler ist aufgetreten." changeDate
+					2013-09-17T13:09:05.691+0300 language "German"
+				},
+				TextToken {
+					text "Ha ocurrido un error." changeDate 2017-11-16T11:49:35.421+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesMediaInInfo_Instruction_CIN_CCDM" textList {
+				TextToken {
+					text
+					"Please insert your PayingIn Slip. Front side up and codeline aligned to the right."
+					changeDate 2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please insert your PayingIn Slip. Front side up and codeline aligned to the right."
+					changeDate 2020-11-25T16:47:06.164+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte legen Sie Ihren Scheckbeleg ein. Vorderseite nach oben und Codezeile rechts."
+					changeDate 2020-11-25T16:47:06.164+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, introduzca sus cheque documento. La parte delantera hacia arriba y la línea de código alineada a la derecha."
+					changeDate 2020-11-25T16:47:06.164+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesFlushOnErrorWait_Message_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesFlushOnErrorWait_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];يتم إرجاع الشيك، لقد حدث خظأ أثناء إيداعه%]"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesFlushOnErrorWait_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];An Error occurred while processing. Please wait a moment. Returning your cheques.%]"
+					changeDate 2013-07-02T14:15:18.546+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesFlushOnErrorWait_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Während der Verarbeitung trat ein Fehler auf. Bitte haben Sie einen Moment Geduld. Ihre Schecks werden zurückgegeben.%]"
+					changeDate 2013-09-17T13:08:13.592+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesFlushOnErrorWait_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Ocurrió un error al procesar. Por favor, espere un momento. Devolviendo sus cheques.%]"
+					changeDate 2017-11-16T11:43:34.964+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesFlushingWait_Instruction_CIN" textList {
+				TextToken {
+					text "Please wait a moment. Transporting your PayingIn Slip." changeDate
+					2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please wait a moment. Transporting your PayingIn Slip." changeDate
+					2020-11-25T16:51:27.804+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte haben Sie einen Moment Geduld. Ihr Scheckbeleg werden verarbeitet."
+					changeDate 2020-11-25T16:51:27.804+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, espere un momento. Procesando sus cheque documento."
+					changeDate 2020-11-25T16:51:27.804+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesPresentMediaInfo_Instruction_Default" textList {
+				TextToken {
+					text ".الرجاء استلام جميع الشيكات" changeDate
+					2022-07-02T18:23:18.999+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please remove all cheques from the input tray." changeDate
+					2022-07-02T18:21:42.860+0300 language "English"
+				},
+				TextToken {
+					text "Bitte entnehmen Sie alle Schecks." language "German"
+				},
+				TextToken {
+					text "Por favor, retire todo de la bandeja de entrada." language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesAmountTooHighInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooHighInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];The total cheque amount is too high. The total cheque amount must be between [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;0&] and [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&].%]"
+					changeDate 2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooHighInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];The total cheque amount is too high. The total cheque amount must be between [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;0&] and [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&].%]"
+					changeDate 2015-10-28T19:21:19.612+0200 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooHighInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Der komplette Scheckbetrag ist zu hoch. Der komplette Scheckbetrag muss zwischen [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;0&] und [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&] sein.%]"
+					changeDate 2015-11-03T16:19:43.899+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooHighInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];La cantidad total del cheque es demasiado alta. La cantidad total del cheque debe estar entre [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;0&] y [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&].%]"
+					changeDate 2017-11-16T11:52:38.372+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Label_Accepted" textList {
+				TextToken {
+					text "موافقة \r\n" changeDate 2022-03-26T14:24:10.228+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Accepted" changeDate 2014-08-18T16:39:07.709+0300 language
+					"English"
+				},
+				TextToken {
+					text "Akzeptiert" changeDate 2014-08-18T16:39:07.709+0300 language
+					"German"
+				},
+				TextToken {
+					text "Aceptado" changeDate 2017-11-16T14:52:38.784+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesMediaInInfo_AnimationText_ScanCheques_0" textList
+			{
+				TextToken {
+					text
+					"التحقق من رقم الشيك <span class=\'color11\'>{#flexMain.chequeNo;;#}</span>"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_AnimationText_ScanCheques_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Scanning cheque no. <span class=\'color03\'>{#flexMain.chequeNo;;#}</span>%]"
+					changeDate 2021-06-02T13:44:39.355+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_AnimationText_ScanCheques_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Prüfe Scheck-Nr. <span class=\'color03\'>{#flexMain.chequeNo;;#}</span>%]"
+					changeDate 2021-06-02T13:44:39.355+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_AnimationText_ScanCheques_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Escaneando cheque num. <span class=\'color03\'>{#flexMain.chequeNo;;#}</span>%]"
+					changeDate 2021-06-02T13:44:39.355+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Label_ChequeNo_ADA" textList {
+				TextToken {
+					text "رقم الشيك\r\n" changeDate 2022-03-26T14:24:10.228+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cheque Number" changeDate 2014-11-03T09:48:33.680+0200 language
+					"English"
+				},
+				TextToken {
+					text "Scheck Nummer" changeDate 2014-11-03T09:48:33.680+0200 language
+					"German"
+				},
+				TextToken {
+					text "Número Cheque" changeDate 2017-11-16T14:52:35.244+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesMediaInInfo_AnimationText_ScanCheques_1" textList
+			{
+				TextToken {
+					text
+					"التحقق من رقم الشيك <span class=\'color11\'>{#flexMain.chequeNo;;#}</span>"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_AnimationText_ScanCheques_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Scanning cheque no. <span class=\'color03\'>{#flexMain.chequeNo;;#}</span> value: <span class=\'color03\'>{#flexMain.chequeAmount;#M;#}</span>%]"
+					changeDate 2021-06-02T13:45:05.845+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_AnimationText_ScanCheques_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Prüfe Scheck-Nr. <span class=\'color03\'>{#flexMain.chequeNo;;#}</span> Wert: <span class=\'color03\'>{#flexMain.chequeAmount;#M;#}</span>%]"
+					changeDate 2021-06-02T13:45:33.380+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_AnimationText_ScanCheques_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Escaneando cheque num. <span class=\'color03\'>{#flexMain.chequeNo;;#}</span> valor: <span class=\'color03\'>{#flexMain.chequeAmount;#M;#}</span>%]"
+					changeDate 2021-06-02T13:45:33.380+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesSummaryResult_Button_No_ADA_Clicked" textList {
+				TextToken {
+					text "مراجعة الشيكات" changeDate 2023-02-14T02:34:13.048+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Viewing of details" language "English"
+				},
+				TextToken {
+					text "Anzeigen von Details" language "German"
+				},
+				TextToken {
+					text "Viendo detalles" changeDate 2017-11-16T16:20:24.399+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesPresentMediaInfo_Instruction_MediaRefused"
+			textList {
+				TextToken {
+					text ".تم رفض بعض الشيكات. الرجاء إستلامها" changeDate
+					2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesPresentMediaInfo_Instruction_MediaRefused_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Some cheques have been refused. Please remove unknown media from the input tray.%]"
+					changeDate 2020-12-01T16:24:08.446+0200 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesPresentMediaInfo_Instruction_MediaRefused_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Einige Schecks konnten nicht erkannt werden. Bitte entnehmen Sie alle ungültigen Schecks.%]"
+					changeDate 2020-12-01T16:24:08.446+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesPresentMediaInfo_Instruction_MediaRefused_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Por favor, retire todo de la bandeja de entrada.%]"
+					changeDate 2020-12-01T16:24:08.446+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesEjectWait_Event_10013_CHEQUES_TAKEN_Message_ADA"
+			textList {
+				TextToken {
+					text "يرجى الإنتظار" changeDate 2022-04-25T22:47:32.556+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Please wait a moment" changeDate 2015-01-22T17:28:19.934+0200
+					language "English"
+				},
+				TextToken {
+					text "Bitte haben Sie einen Moment Geduld" changeDate
+					2015-01-22T17:28:19.934+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, espere un momento" changeDate
+					2017-11-16T16:19:10.582+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesMediaInInfo_Message_ADA_CCDM2" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_CCDM2];Please insert your items.%][%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_CCDM2];Please insert your items.%][%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2019-06-25T16:39:04.972+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_CCDM2];Bitte legen Sie Ihre Schecks ein.%][%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2019-06-25T16:39:04.972+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_CCDM2];Por favor, introduzca sus cheques.%][%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2019-06-25T16:39:04.972+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesOutputNotEmptyInfo_Instruction" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesOutputNotEmptyInfo_Instruction_[&CCCHCCDMTAFW_METAL_DETECTED_STR;;&][&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];سيتم إرجاع بعض أو جميع الشيكات%]"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesOutputNotEmptyInfo_Instruction_[&CCCHCCDMTAFW_METAL_DETECTED_STR;;&][&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Some or all of your cheques will be given back shortly.%]"
+					changeDate 2014-11-03T09:57:27.713+0200 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesOutputNotEmptyInfo_Instruction_[&CCCHCCDMTAFW_METAL_DETECTED_STR;;&][&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Einige oder alle Ihre Schecks werden in Kürze zurückgegeben.%]"
+					changeDate 2016-01-22T10:44:36.515+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesOutputNotEmptyInfo_Instruction_[&CCCHCCDMTAFW_METAL_DETECTED_STR;;&][&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Algunos o todos sus cheques se devolverán en breves momentos.%]"
+					changeDate 2017-11-20T13:17:09.491+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesOutputNotEmptyInfo_Instruction_Metal_CHCCDM"
+			textList {
+				TextToken {
+					text "توجد أشياء معدنية في مكان الايداع، سيتم إعادتها" changeDate
+					2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"There are probably metal objects in the input tray which are already or will be given back."
+					changeDate 2014-11-03T09:57:27.713+0200 language "English"
+				},
+				TextToken {
+					text
+					"Es gibt vermutlich Metallgegenstände in dem Eingabefach, die ausgegeben werden oder bereits ausgegeben wurden."
+					changeDate 2016-01-22T10:44:36.515+0200 language "German"
+				},
+				TextToken {
+					text
+					"Probablemente hay objetos metálicos en la bandeja de entrada que ya han sido, o serán, devueltos."
+					changeDate 2017-11-16T15:17:38.151+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesSummaryResult_Message" textList {
+				TextToken {
+					text
+					"عدد الشيكات المودعة: [&CCCHCCDMTAFW_MEDIAONSTACKER;;&] <br>\r\nعدد الشيكات المقبولة: [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] <br>\r\nعدد الشيكات المرتجعة: [&CCCHCCDMTAFW_MEDIAONSTACKER_DECLINED;;&] "
+					changeDate 2023-01-22T01:20:37.817+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Total number of cheques: [&CCCHCCDMTAFW_MEDIAONSTACKER;;&]\r\n<br>Number of accepted cheques: [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]\r\n<br>Number of cheques to be returned: [&CCCHCCDMTAFW_MEDIAONSTACKER_DECLINED;;&]<br> "
+					changeDate 2022-06-22T23:30:20.905+0300 language "English"
+				},
+				TextToken {
+					text
+					"Gesamtbetrag: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCHCCDMTAFW_SUM;#C;&]<br><br>Gesamtanzahl der Schecks: [&CCCHCCDMTAFW_MEDIAONSTACKER;;&]<br>Anzahl akzeptierter Schecks: [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]<br>Anzahl zurückzugebener Schecks: [&CCCHCCDMTAFW_MEDIAONSTACKER_DECLINED;;&]<br><p class=\'font03\'>(Zurückzugebene Schecks haben eventuell einen ungültigen MICR oder einen ungültigen Betrag.)</p>"
+					changeDate 2015-07-22T17:17:34.321+0300 language "German"
+				},
+				TextToken {
+					text
+					"Cantidad total: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCHCCDMTAFW_SUM;#C;&]<br><br>Número total de cheques: [&CCCHCCDMTAFW_MEDIAONSTACKER;;&]<br>Número de cheques aceptados: [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]<br>Número de cheques a ser devueltos: [&CCCHCCDMTAFW_MEDIAONSTACKER_DECLINED;;&]<br><p class=\'font03\'>(Los cheques devueltos pueden tener un MICR inválido o una cantidad inválida.)</p>"
+					changeDate 2017-11-16T16:44:54.061+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesMediaInInfo_Event_10013_MEDIATAKEN_Instruction"
+			textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Instruction_[&CCCHCCDMTAFW_SCANNER_TYPE;;CCDM&]];الرجاء التأكد من أن الجهة الأمامية موجهة للأعلى ورقم الشيك محاذي للجهة اليمنى%]"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Instruction_[&CCCHCCDMTAFW_SCANNER_TYPE;;CCDM&]];Please insert your cheques. Front side up and codeline aligned to the right.%]"
+					changeDate 2017-01-06T14:45:37.622+0200 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Instruction_[&CCCHCCDMTAFW_SCANNER_TYPE;;CCDM&]];Bitte legen Sie Ihre Schecks ein. Vorderseite nach oben und Codezeile rechts.%]"
+					changeDate 2017-01-06T14:46:51.378+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Instruction_[&CCCHCCDMTAFW_SCANNER_TYPE;;CCDM&]];Por favor, inserte sus cheques. La parte delantera hacia arriba y la linea de código alineado a la derecha.%]"
+					changeDate 2017-11-20T13:07:53.422+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Button_ConfirmDeposit_ADA_Clicked"
+			textList {
+				TextToken {
+					text "متابعة" changeDate 2023-01-30T13:45:20.778+0200 language "Arabic"
+				},
+				TextToken {
+					text "Confirmation of deposit" changeDate 2023-03-12T01:47:14.521+0300
+					language "English"
+				},
+				TextToken {
+					text "Bestätigung der Einzahlung" changeDate 2014-08-20T13:41:09.386+0300
+					language "German"
+				},
+				TextToken {
+					text "Confirmación de depósito" changeDate 2017-11-16T15:11:05.696+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesMediaInInfo_Event_10007_STARTED_Message" textList
+			{
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Event_10007_STARTED_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];الرجاء إيداع الشيك%]"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Event_10007_STARTED_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Please insert your cheques!%]"
+					changeDate 2014-11-03T09:56:16.885+0200 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Event_10007_STARTED_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Bitte legen Sie Ihre Schecks ein!%]"
+					changeDate 2014-11-03T09:56:16.885+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Event_10007_STARTED_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];¡Por favor, introduzca sus cheques!%]"
+					changeDate 2017-11-16T14:41:10.990+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Label_ChequeOf" textList {
+				TextToken {
+					text "من\r\n" changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text "of" changeDate 2014-08-19T11:18:13.069+0300 language "English"
+				},
+				TextToken {
+					text "von" changeDate 2014-08-19T11:18:13.069+0300 language "German"
+				},
+				TextToken {
+					text "de" changeDate 2017-11-16T14:59:35.407+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_DepositChequesFlushingWait_Event_10013_CHEQUES_TAKEN_Message_ADA"
+			textList {
+				TextToken {
+					text "يرجى الإنتظار" changeDate 2022-04-25T22:49:00.508+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Please wait a moment" changeDate 2015-01-22T17:28:19.934+0200
+					language "English"
+				},
+				TextToken {
+					text "Bitte haben Sie einen Moment Geduld" changeDate
+					2015-01-22T17:28:19.934+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, espere un momento" changeDate
+					2017-11-16T15:32:43.388+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesMediaInInfo_Instruction" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Instruction_[&CCCHCCDMTAFW_SCANNER_TYPE;;CCDM&]];.يرجى إدخال الشيكات الخاصة بك. إيداع حتى [&CCCHCCDMTAFW_MEDIAONSTACKER_REMAINING;;&] شيكات.  %]\r\n"
+					changeDate 2023-02-14T02:36:20.828+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Instruction_[&CCCHCCDMTAFW_SCANNER_TYPE;;CCDM&]];Please insert your cheques. Front side up and codeline aligned to the right. Inserted cheques up to: [&CCCHCCDMTAFW_MEDIAONSTACKER_REMAINING;;&]%]"
+					changeDate 2022-06-07T11:13:23.530+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Instruction_[&CCCHCCDMTAFW_SCANNER_TYPE;;CCDM&]];Bitte legen Sie Ihre Schecks ein. Vorderseite nach oben und Codezeile rechts.%]"
+					changeDate 2015-02-26T19:30:35.727+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Instruction_[&CCCHCCDMTAFW_SCANNER_TYPE;;CCDM&]];Por favor, introduzca sus cheques. La parte delantera hacia arriba y la linea de código alineada a la derecha.%]"
+					changeDate 2017-11-20T13:07:22.893+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesMediaInInfo_Message_ADA_CCDM" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_CCDM];Please insert your cheques. Front side up and codeline aligned to the right.%][%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_CCDM];Please insert your cheques. Front side up and codeline aligned to the right.%][%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2019-06-25T16:38:46.730+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_CCDM];Bitte legen Sie Ihre Schecks ein. Vorderseite nach oben und Codezeile rechts.%][%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2019-06-25T16:38:46.730+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_CCDM];Por favor, inserte sus cheques. La parte delantera hacia arriba y linea de códigos alineada a la derecha.%][%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2019-06-25T16:38:46.730+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Instruction" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesResult_Instruction_[&GUIAPP_ACTIVE_VIEWSET;;&]];موافقة أو إعادة الشيكات المودعة%]\r\n"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesResult_Instruction_[&GUIAPP_ACTIVE_VIEWSET;;&]];Please validate the cheques. Your current total amount:&nbsp;<span class=\'color03\'>{#flexMain.totalAmount;;#}</span>%]"
+					changeDate 2017-07-13T17:08:18.252+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesResult_Instruction_[&GUIAPP_ACTIVE_VIEWSET;;&]];Bitte validieren Sie Ihre Schecks. Ihr derzeitiger Gesamtbetrag:&nbsp;<span class=\'color03\'>{#flexMain.totalAmount;;#}</span>%]"
+					changeDate 2017-07-13T17:08:18.252+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesResult_Instruction_[&GUIAPP_ACTIVE_VIEWSET;;&]];Por favor, compruebe sus cheques. Su cantidad total actual:&nbsp;<span class=\'color03\'>{#flexMain.totalAmount;;#}</span>%]"
+					changeDate 2017-11-16T14:46:55.320+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesInputNotEmptyInfo_Instruction" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesInputNotEmptyInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];سيتم إرجاع بعض أو جميع الشيكات%]"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesInputNotEmptyInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Some or all of the cheques will be returned.%]"
+					changeDate 2014-08-20T12:51:42.307+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesInputNotEmptyInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Alle oder einige Schecks werden zurückgegeben.%]"
+					changeDate 2014-08-20T12:52:28.649+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesInputNotEmptyInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Algunos o todos los cheques serán devueltos.%]"
+					changeDate 2017-11-16T12:48:38.608+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_DepositChequesFlushOnError_Event_10013_CHEQUES_PRESENTED_Message_ADA"
+			textList {
+				TextToken {
+					text
+					".الرجاء استلام جميع الشيكات [%WX_TEXT[GUI_ATM_COMPONENTS_CHQOUT];%]\r\n"
+					changeDate 2022-07-02T18:23:33.409+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please remove all cheques from the input tray.[%WX_TEXT[GUI_ATM_COMPONENTS_CHQOUT];%]"
+					changeDate 2022-07-02T18:22:01.731+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte entnehmen Sie alles aus dem Ausgabefach.[%WX_TEXT[GUI_ATM_COMPONENTS_CHQOUT];%]"
+					changeDate 2019-06-25T16:36:56.002+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, retire todo de la bandeja de salida.[%WX_TEXT[GUI_ATM_COMPONENTS_CHQOUT];%]"
+					changeDate 2019-06-25T16:36:56.002+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesEjectWait_Message_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesEjectWait_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]]; الرجاء الانتظار قليلاً. يتمّ إرجاع الشيك%]"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesEjectWait_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Please wait a moment. Returning your cheques.%]"
+					changeDate 2013-07-03T14:51:32.178+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesEjectWait_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Bitte haben Sie einen Moment Geduld. Ihre Schecks werden zurückgegeben.%]"
+					changeDate 2013-09-17T13:02:15.748+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesEjectWait_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Por favor, espere un momento. Devolviendo sus cheques.%]"
+					changeDate 2017-11-16T11:00:52.831+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesAnotherBundleQuestion_Message_ADA" textList {
+				TextToken {
+					text "هل ترغب بإيداع شيكات أخرى؟" changeDate 2023-02-14T13:59:18.978+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Would you like to insert another bundle?" changeDate
+					2013-07-02T16:12:31.381+0300 language "English"
+				},
+				TextToken {
+					text "Möchten Sie ein weiteres Bündel einlegen?" changeDate
+					2015-07-06T13:00:38.440+0300 language "German"
+				},
+				TextToken {
+					text "¿Desea introducir otro fajo?" changeDate
+					2017-11-20T13:05:21.247+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Instruction_touch" textList {
+				TextToken {
+					text "يرجى التحقق من صحة جميع الشيكات المودعة من خلال شاشة اللمس"
+					changeDate 2022-07-02T18:17:53.087+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please validate your cheques. \r\n<br>Navigate through the various cheques by swiping on the touch screen."
+					changeDate 2022-06-22T23:32:29.979+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte validieren Sie Ihre Schecks. Derzeitiger Gesamtbetrag:&nbsp;<span class=\'color03\'>{#flexMain.totalAmount;;#}</span><br>Zum Wechseln der Schecks wischen Sie auf dem Touchscreen."
+					changeDate 2017-07-13T17:06:59.254+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, compruebe sus cheques. Cantidad total actual:&nbsp;<span class=\'color03\'>{#flexMain.totalAmount;;#}</span><br>Para pasar a otro cheque use la pantalla táctil."
+					changeDate 2017-11-20T13:14:30.085+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_DepositChequesEjectWait_Event_10013_CHEQUES_PRESENTED_Instruction"
+			textList {
+				TextToken {
+					text ".الرجاء استلام جميع الشيكات" changeDate
+					2022-07-02T18:23:10.032+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please remove all cheques from the input tray." changeDate
+					2022-07-02T16:45:15.142+0300 language "English"
+				},
+				TextToken {
+					text "Bitte entnehmen Sie alles aus dem Ausgabefach." changeDate
+					2015-07-06T16:05:24.545+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, retire todo de la bandeja de salida." changeDate
+					2017-11-16T16:18:54.329+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesMediaInInfo_Event_10007_STARTED_Message_CIN"
+			textList {
+				TextToken {
+					text "Please insert your PayingIn Slip!" changeDate
+					2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please insert your PayingIn Slip!" changeDate
+					2020-11-25T16:48:51.801+0200 language "English"
+				},
+				TextToken {
+					text "Bitte legen Sie Ihren Scheckbeleg ein!" changeDate
+					2020-11-25T16:48:51.801+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca sus cheque documento!" changeDate
+					2020-11-25T16:48:51.801+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesMediaInInfo_Message_ADA_SEAC" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_SEAC];Please insert your cheques left-aligned. Front side up and codeline aligned to the left.%][%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_SEAC];Please insert your cheques left-aligned. Front side up and codeline aligned to the left.%][%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2019-06-25T16:39:48.622+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_SEAC];Bitte legen Sie Ihre Schecks linksbündig ein. Vorderseite nach oben und Codezeile links.%][%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2019-06-25T16:39:48.622+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_SEAC];Por favor, introduzca sus cheques alineados a la izquierda. La parte delantera hacia arriba y la linea de código alineada a la izquierda.%][%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2019-06-25T16:39:48.622+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesAmountTooLowMoreEntryInfo_Instruction" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowMoreEntryInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];The total cheque amount is too low, please insert more cheques.%]"
+					changeDate 2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowMoreEntryInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];The total cheque amount is too low, please insert more cheques.%]"
+					changeDate 2015-08-11T14:53:48.420+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowMoreEntryInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Der komplette Scheckbetrag ist zu niedrig, bitte geben Sie weitere Schecks ein.%]"
+					changeDate 2015-08-11T14:53:48.420+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowMoreEntryInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];La cantidad total del cheque es demasiado baja, por favor introduzca mas cheques.%]"
+					changeDate 2017-11-16T10:59:04.267+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_DepositChequesFlushingWait_Event_10013_CHEQUES_PRESENTED_Message_ADA"
+			textList {
+				TextToken {
+					text
+					".الرجاء استلام جميع الشيكات  [%WX_TEXT[GUI_ATM_COMPONENTS_CHQOUT];%]\r\n"
+					changeDate 2022-07-02T18:22:48.313+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please remove all cheques from the input tray.[%WX_TEXT[GUI_ATM_COMPONENTS_CHQOUT];%]"
+					changeDate 2022-07-02T18:21:24.187+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte entnehmen Sie alles aus dem Ausgabefach.[%WX_TEXT[GUI_ATM_COMPONENTS_CHQOUT];%]"
+					changeDate 2019-06-25T16:36:35.371+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, retire todo de la bandeja de salida.[%WX_TEXT[GUI_ATM_COMPONENTS_CHQOUT];%]"
+					changeDate 2019-06-25T16:36:35.371+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_CHCCDM_ADA_Clicked" textList {
+				TextToken {
+					text "إيداع الشيكات" changeDate 2022-03-26T14:24:10.228+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cheque Deposit" changeDate 2013-07-11T19:31:03.412+0300 language
+					"English"
+				},
+				TextToken {
+					text "Scheckeinzahlung" changeDate 2013-07-11T19:31:03.412+0300 language
+					"German"
+				},
+				TextToken {
+					text "Depósito de Cheques" changeDate 2017-11-16T12:47:58.369+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesReadingChequesWait_Instruction" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesReadingChequesWait_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]]; الرجاء الانتظار الشيك قيد الايداع%]\r\n"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesReadingChequesWait_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Please wait a moment. Reading your cheques.%]"
+					changeDate 2015-06-29T13:20:07.662+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesReadingChequesWait_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Bitte haben Sie einen Moment Geduld. Ihre Schecks werden gelesen.%]"
+					changeDate 2015-06-29T16:20:07.133+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesReadingChequesWait_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Por favor, espere un momento. Leyendo sus cheques.%]"
+					changeDate 2017-11-16T11:58:45.194+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesRetractedInfo_Instruction" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesRetractedInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];سحب الشيك%]\r\n"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesRetractedInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Cheques retracted. Please press Confirm.%]"
+					changeDate 2013-06-21T11:59:04.322+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesRetractedInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Ihre Schecks wurden eingezogen. Bitte drücken Sie Bestätigung.%]"
+					changeDate 2013-09-17T14:40:37.884+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesRetractedInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Cheques retenidos. Por favor, pulse Confirmar.%]"
+					changeDate 2017-11-16T11:39:38.599+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesAmountTooLowInfo_Instruction" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];The total cheque amount is too low.%]"
+					changeDate 2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];The total cheque amount is too low.%]"
+					changeDate 2015-08-11T14:42:24.901+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Der komplette Scheckbetrag ist zu niedrig.%]"
+					changeDate 2015-08-11T14:42:24.901+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];La cantidad total del cheque es demasiado baja.%]"
+					changeDate 2017-11-16T10:50:23.686+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesReadingChequesWait_Message_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesReadingChequesWait_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];الرجاء الانتظار الشيك قيد الايداع%]\r\n"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesReadingChequesWait_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Please wait a moment. Reading your cheques.%]"
+					changeDate 2014-08-21T14:36:18.428+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesReadingChequesWait_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Bitte haben Sie einen Moment Geduld. Ihre Schecks werden gelesen.%]"
+					changeDate 2014-08-21T14:36:18.428+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesReadingChequesWait_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Por favor, espere un momento. Leyendo sus cheques.%]"
+					changeDate 2017-11-16T11:58:23.326+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_DetailsInfo_ADA" textList {
+				TextToken {
+					text
+					"رقم الشيك  {# chequeNo #}. مبلغ الشيك  {# chequeAmount #}.  مرحلة التحصيل  {# chequeState #}.\r\n"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The current cheque number is {#chequeNo#}. The cheque amount is {#chequeAmount#}. The current cheque state is {#chequeState#}."
+					changeDate 2015-03-26T16:46:14.274+0200 language "English"
+				},
+				TextToken {
+					text
+					"Die aktuelle Schecknummer ist {#chequeNo#}. Der Scheckbetrag ist {#chequeAmount#}. Der Scheckstatus ist {#chequeState#}."
+					changeDate 2015-03-26T16:46:14.274+0200 language "German"
+				},
+				TextToken {
+					text
+					"El número de cheque actual es {#chequeNo#}. La cantidad del cheque es {#chequeAmount#}. El estado actual del cheque es {#chequeState#}."
+					changeDate 2017-11-16T14:58:53.758+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesChangeNotDispensableInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"Sorry, you have overpaid the requested payment amount, but the change of [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] is not dispensable. Your cheques will be returned."
+					changeDate 2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Sorry, you have overpaid the requested payment amount, but the change of [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] is not dispensable. Your cheques will be returned."
+					changeDate 2013-06-20T16:32:45.145+0300 language "English"
+				},
+				TextToken {
+					text
+					"Entschuldigung, Sie haben den geforderten Betrag überzahlt, aber das Wechselgeld von [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] kann nicht ausgezahlt werden. Ihre eingezahlten Schecks werden zurückgegeben."
+					changeDate 2013-09-13T11:30:47.379+0300 language "German"
+				},
+				TextToken {
+					text
+					"Lo sentimos, usted ha pagado de más de la cantidad requerida de pago, pero el cambio de [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] no se puede dispensar. Sus cheques serán devueltos."
+					changeDate 2017-11-16T12:41:31.863+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesRetractWait_Message_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesRetractWait_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];يُرجى الانتظار سيتم إيداع الشيكات%]"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesRetractWait_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Please wait a moment. Your cheques were not taken and are now being retained.%]"
+					changeDate 2013-07-03T14:55:44.448+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesRetractWait_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Bitte haben Sie einen Moment Geduld. Ihre Schecks wurden nicht entnommen und werden nun eingezogen.%]"
+					changeDate 2013-09-17T14:47:23.348+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesRetractWait_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Por favor, espere un momento. Sus cheques no fueron obtenidos y ahora están siendo retenidos.%]"
+					changeDate 2017-11-16T11:41:37.280+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Button_Decline_ADA" textList {
+				TextToken {
+					text "اعادة الشيك\r\n" changeDate 2022-03-26T14:24:10.228+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Decline" changeDate 2014-08-18T16:14:12.620+0300 language "English"
+				},
+				TextToken {
+					text "Ablehnen" changeDate 2014-08-18T16:14:12.620+0300 language "German"
+				},
+				TextToken {
+					text "Rechazar" changeDate 2017-11-20T13:15:39.378+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_DepositChequesMediaInInfo_Event_10013_ScanCheques_Instruction_CIN"
+			textList {
+				TextToken {
+					text "Please wait, while your PayingIn Slip is being processed."
+					changeDate 2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please wait, while your PayingIn Slip is being processed."
+					changeDate 2020-12-03T14:57:03.539+0200 language "English"
+				},
+				TextToken {
+					text "Bitte warten Sie, Ihr Beleg wird verarbeitet." changeDate
+					2020-11-26T15:13:39.158+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, espere mientras sus documento estan siendo procesados."
+					changeDate 2020-11-26T15:13:39.158+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesSummaryResult_Instruction" textList {
+				TextToken {
+					text "الشيكات جاهزة للإيداع\r\n" changeDate 2022-03-26T14:24:10.228+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Please confirm your cheques." changeDate
+					2015-06-30T18:33:36.963+0300 language "English"
+				},
+				TextToken {
+					text "Bitte bestätigen Sie Ihre Scheckeinzahlung." changeDate
+					2015-06-30T18:33:36.963+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, confirme sus cheques." changeDate
+					2017-11-16T16:20:57.324+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesSummaryResult_Button_No" textList {
+				TextToken {
+					text "مراجعة الشيكات" changeDate 2022-06-01T14:29:37.142+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Detail view" language "English"
+				},
+				TextToken {
+					text "Detailanzeige" language "German"
+				},
+				TextToken {
+					text "Vista detallada" changeDate 2017-11-20T13:17:39.795+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_CHCCDM" textList {
+				TextToken {
+					text "إيداع الشيكات" changeDate 2022-03-26T14:24:10.228+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cheque Deposit" changeDate 2013-07-09T12:01:25.390+0300 language
+					"English"
+				},
+				TextToken {
+					text "Scheckeinzahlung" changeDate 2013-07-11T18:26:39.233+0300 language
+					"German"
+				},
+				TextToken {
+					text "Depósito de cheques" changeDate 2017-11-16T12:47:45.688+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesPleaseWait_AnimationText_WaitSpinner" textList {
+				TextToken {
+					text
+					"<span class=\'color11\'>{#flexMain.chequeNo;;#}</span> يتم إيداع الشيكات  "
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Process cheque no. <span class=\'color03\'>{#flexMain.chequeNo;;#}</span> of <span class=\'color03\'>{#flexMain.maxChequeNumber;;#}</span>"
+					changeDate 2016-12-21T13:08:00.032+0200 language "English"
+				},
+				TextToken {
+					text
+					"Übertrage Scheck-Nr. <span class=\'color03\'>{#flexMain.chequeNo;;#}</span> von <span class=\'color03\'>{#flexMain.maxChequeNumber;;#}</span>"
+					changeDate 2016-12-21T13:08:00.032+0200 language "German"
+				},
+				TextToken {
+					text
+					"Procesando cheque num. <span class=\'color03\'>{#flexMain.chequeNo;;#}</span> de <span class=\'color03\'>{#flexMain.maxChequeNumber;;#}</span>"
+					changeDate 2017-11-20T13:18:15.132+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesSummaryResult_Button_No_ADA" textList {
+				TextToken {
+					text "مراجعة الشيكات" changeDate 2023-02-14T02:34:08.993+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Detail view" language "English"
+				},
+				TextToken {
+					text "Detailanzeige" language "German"
+				},
+				TextToken {
+					text "Vista detallada" changeDate 2017-11-20T13:17:44.643+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_DepositChequesFlushingWait_Event_10013_CHEQUES_PRESENTED_Instruction"
+			textList {
+				TextToken {
+					text "الرجاء استلام الشيكات المرفوضة \r\n" changeDate
+					2022-06-01T14:33:05.495+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please remove invalid or declined items from the output tray."
+					changeDate 2021-06-02T16:23:30.898+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte entnehmen Sie alle ungültigen oder abgelehnten Belege aus dem Ausgabefach."
+					changeDate 2021-06-02T16:23:30.898+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, retire todo de la bandeja de salida." changeDate
+					2021-06-02T16:24:09.781+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesHardwareErrorInfo_Message" textList {
+				TextToken {
+					text "حدث خطأ في جهاز الصراف الآلي" changeDate
+					2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text "A device error has occurred." changeDate
+					2013-07-03T17:55:16.283+0300 language "English"
+				},
+				TextToken {
+					text "Ein Gerätefehler ist aufgetreten." changeDate
+					2013-09-17T13:09:23.269+0300 language "German"
+				},
+				TextToken {
+					text "Ha ocurrido un error de dispositivo." changeDate
+					2017-11-16T11:49:20.613+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Label_ChequeDetailsHint" textList {
+				TextToken {
+					text "تم رفض الشيك وسيتم إعادته" changeDate 2022-03-26T14:24:10.228+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "This cheque was declined and will be returned." changeDate
+					2014-11-03T09:54:58.312+0200 language "English"
+				},
+				TextToken {
+					text "Dieser Scheck wurde abgelehnt und wird ausgegeben." changeDate
+					2014-11-03T09:54:58.312+0200 language "German"
+				},
+				TextToken {
+					text "Este cheque ha sido rechazado y será devuelto." changeDate
+					2017-11-16T15:12:10.111+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Label_ChequeAmount" textList {
+				TextToken {
+					text "مبلغ الشيك\r\n" changeDate 2022-03-26T14:24:10.228+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cheque amount" changeDate 2014-11-03T09:48:46.708+0200 language
+					"English"
+				},
+				TextToken {
+					text "Scheckbetrag" changeDate 2014-11-03T09:48:46.708+0200 language
+					"German"
+				},
+				TextToken {
+					text "Cantidad del cheque" changeDate 2017-11-16T14:59:00.367+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesMediaInInfo_Event_10007_STARTED_Message_ADA"
+			textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Event_10007_STARTED_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];الرجاء إيداع الشيكات%][%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Event_10007_STARTED_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Please insert your cheques!%][%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2019-06-25T16:40:30.365+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Event_10007_STARTED_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Bitte legen Sie Ihre Schecks ein!%][%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2019-06-25T16:40:30.365+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Event_10007_STARTED_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];¡Por favor, introduzca sus cheques!%][%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2019-06-25T16:40:30.365+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesFlushOnErrorWait_Instruction" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesFlushOnErrorWait_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];يتم إرجاع الشيك، لقد حدث خظأ أثناء إيداعه%]"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesFlushOnErrorWait_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];An error occurred while processing. Please wait a moment. Returning your cheques.%]"
+					changeDate 2015-06-29T13:20:51.737+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesFlushOnErrorWait_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Ein Fehler ist aufgetreten. Bitte haben Sie einen Moment Geduld. Ihre Schecks werden zurückgegeben.%]"
+					changeDate 2015-06-29T13:20:51.737+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesFlushOnErrorWait_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Ocurrió un error al procesar. Por favor, espere un momento. Devolviendo sus cheques.%]"
+					changeDate 2017-11-16T11:42:47.160+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_DepositChequesResult_AMOUNT_ENTRY_POPUP_InputField_AMOUNT_INPUT_ADA"
+			textList {
+				TextToken {
+					text "changed amount" changeDate 2022-03-26T14:13:08.604+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "changed amount" changeDate 2013-07-10T15:45:40.957+0300 language
+					"English"
+				},
+				TextToken {
+					text "geänderter Betrag" changeDate 2013-07-10T15:45:46.496+0300 language
+					"German"
+				},
+				TextToken {
+					text "cantidad cambiada" changeDate 2017-11-16T14:51:11.740+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesAmountTooLowMoreEntryInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowMoreEntryInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];The total cheque amount is too low. The total cheque amount must be between [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;&] and [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&].%]"
+					changeDate 2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowMoreEntryInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];The total cheque amount is too low. The total cheque amount must be between [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;&] and [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&].%]"
+					changeDate 2015-08-11T14:52:17.079+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowMoreEntryInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Der komplette Scheckbetrag ist zu niedrig. Der komplette Scheckbetrag muss zwischen [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;&] und [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&] sein."
+					changeDate 2015-08-11T14:52:17.079+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowMoreEntryInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];La cantidad total del cheque es demasiado baja. La cantidad total del cheque debe estar entre [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;&] y [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&].%]"
+					changeDate 2017-11-16T10:55:55.802+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_CHCCDM_ADA" textList {
+				TextToken {
+					text "إيداع الشيكات" changeDate 2022-03-26T14:24:10.228+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "You are in cheque deposit." changeDate 2013-07-29T16:59:28.198+0300
+					language "English"
+				},
+				TextToken {
+					text "Sie befinden sich in der Scheckeinzahlung." changeDate
+					2013-07-29T16:59:28.198+0300 language "German"
+				},
+				TextToken {
+					text "Usted está en depósito de cheques." changeDate
+					2017-11-16T12:47:36.548+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesPleaseWait_Instruction" textList {
+				TextToken {
+					text "يرجى الإنتظار" changeDate 2022-04-25T22:49:25.133+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Please wait" changeDate 2022-04-25T22:49:31.539+0300 language
+					"English"
+				},
+				TextToken {
+					text "Bitte warten." changeDate 2013-05-21T12:21:05.915+0300 language
+					"German"
+				},
+				TextToken {
+					text "Por favor, espere." changeDate 2017-11-16T16:44:59.666+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Button_ChangeAmount_ADA_Clicked" textList
+			{
+				TextToken {
+					text "Change amount" changeDate 2022-03-26T14:13:08.604+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Change amount" changeDate 2014-08-18T16:13:01.410+0300 language
+					"English"
+				},
+				TextToken {
+					text "Betrag ändern" changeDate 2014-08-18T16:13:01.410+0300 language
+					"German"
+				},
+				TextToken {
+					text "Cambiar cantidad" changeDate 2017-11-16T14:52:26.164+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesRetractedInfo_Message" textList {
+				TextToken {
+					text
+					".[%WX_TEXT[GUI_DepositChequesRetractedInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];لقد تم سحب الشيكات بسبب تجاوز الوقت المسموح لسحبهم. يتم اتخاذ هذا الإجراء من أجل الأمان وسلامة أموالك %]\r\n"
+					changeDate 2022-09-11T10:48:43.361+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesRetractedInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Your cheques have been retracted because of a timeout or a hardware error.<br>Please contact our bank staff.%]"
+					changeDate 2022-09-11T10:48:43.361+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesRetractedInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Ihre Schecks wurden aufgrund eines Timeouts oder eines Hardware Fehlers eingezogen.<br><br>Bitte wenden Sie sich an unsere Mitarbeiter.%]"
+					changeDate 2014-07-21T17:49:29.155+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesRetractedInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Sus cheques han sido retenido por superar el tiempo de espera o un error de dispositivo.<br><br>Por favor contacte con su banco.%]"
+					changeDate 2017-11-20T13:04:15.398+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Button_Decline_ADA_Clicked" textList {
+				TextToken {
+					text "اعادة الشيك\r\n" changeDate 2022-03-26T14:24:10.228+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Decline" changeDate 2014-08-18T16:14:12.620+0300 language "English"
+				},
+				TextToken {
+					text "Ablehnen" changeDate 2014-08-18T16:14:12.620+0300 language "German"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Button_ConfirmDeposit_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesResult_Button_ConfirmDeposit_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];متابعة%]\r\n"
+					changeDate 2023-01-30T13:46:05.479+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesResult_Button_ConfirmDeposit_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Confirm deposit%]"
+					changeDate 2023-03-12T01:46:49.202+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesResult_Button_ConfirmDeposit_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Einzahlbestätigung%]"
+					changeDate 2015-07-31T18:43:53.622+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesResult_Button_ConfirmDeposit_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Confirme depósito%]"
+					changeDate 2017-11-16T15:10:39.450+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesInputNotEmptyInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesInputNotEmptyInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];  سيتم إرجاع بعض أو جميع الشيكات.لأحد الاسباب التالية: ألغيت المعاملة\r\n شيكات غير مقبولة\r\nأدخلت العديد من الشيكات \r\nهناك أجسام معدنية  \r\nلم توضع الشيكات بطريق صحيحة\r\n الرجاء إستلام الشيكات%]"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesInputNotEmptyInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Some or all of the cheques will be returned. Possible reasons: You have cancelled the transaction. The cheques have not been accepted. You have inserted too many of them. There may be metal objects in the input tray. Cheques have not been inserted short side first. The cheques will be presented to you now.%]"
+					changeDate 2014-11-03T10:00:43.582+0200 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesInputNotEmptyInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Alle oder einige Schecks werden zurückgegeben. Mögliche Gründe: Sie haben die Transaktion abgebrochen. Die Schecks wurden nicht akzeptiert. Sie haben zu viele Schecks eingelegt. Es wurden metallische Gegenstände im Eingabefach erkannt. Schecks sind nicht mit kurzer Seite nach vorn eingelegt. Diese Schecks werden jetzt zurückgegeben.%]"
+					changeDate 2014-11-03T10:00:43.582+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesInputNotEmptyInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Algunos o todos los cheques serán devueltos. Posibles razones: Usted ha cancelado la transacción. Los cheques no han sido aceptados. Usted ha introducido demasiados. Puede haber objetos metálicos en la bandeja de entrada. Los cheques no se han introducido con el lado corto en primer lugar. Los cheques se le presentarán a continuación.%]"
+					changeDate 2017-11-16T12:56:55.571+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_DepositChequesEjectWait_Event_10013_CHEQUES_PRESENTED_Message_ADA"
+			textList {
+				TextToken {
+					text
+					".الرجاء استلام جميع الشيكات [%WX_TEXT[GUI_ATM_COMPONENTS_CHQOUT];%]"
+					changeDate 2022-07-02T18:21:10.627+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please remove all cheques from the input tray.[%WX_TEXT[GUI_ATM_COMPONENTS_CHQOUT];%]"
+					changeDate 2022-07-02T18:21:10.627+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte entnehmen Sie alles aus dem Ausgabefach.[%WX_TEXT[GUI_ATM_COMPONENTS_CHQOUT];%]"
+					changeDate 2019-06-25T16:37:17.989+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, retire todo de la bandeja de salida.[%WX_TEXT[GUI_ATM_COMPONENTS_CHQOUT];%]"
+					changeDate 2019-06-25T16:37:17.989+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Button_Accept_ADA" textList {
+				TextToken {
+					text "الموافقة على الشيك\r\n" changeDate 2022-03-26T14:24:10.228+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Accept" changeDate 2014-08-18T16:13:37.320+0300 language "English"
+				},
+				TextToken {
+					text "Zustimmen" changeDate 2014-10-10T15:59:28.179+0300 language
+					"German"
+				},
+				TextToken {
+					text "Aceptar" changeDate 2017-11-16T14:51:41.522+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesAnotherBundleQuestion_Instruction" textList {
+				TextToken {
+					text "" changeDate 2023-01-22T00:06:01.248+0200 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-01-22T00:06:01.248+0200 language "English"
+				},
+				TextToken {
+					text "Weiteres Bündel?" changeDate 2015-07-06T13:01:03.183+0300 language
+					"German"
+				},
+				TextToken {
+					text "¿Otro fajo?" changeDate 2017-11-20T13:05:26.287+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesRetractedInfo_Message_ADA" textList {
+				TextToken {
+					text
+					".[%WX_TEXT[GUI_DepositChequesRetractedInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];لقد تم سحب الشيكات بسبب تجاوز الوقت المسموح لسحبهم. يتم اتخاذ هذا الإجراء من أجل الأمان وسلامة أموالك  %]\r\n"
+					changeDate 2022-09-11T10:48:00.881+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesRetractedInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Your cheques have been retracted because of a timeout or a hardware error. Please contact our bank staff.%]"
+					changeDate 2014-07-21T17:50:10.571+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesRetractedInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Ihre Schecks wurden aufgrund eines Timeouts oder eines Hardware Fehlers eingezogen. Bitte wenden Sie sich an unsere Mitarbeiter.%]"
+					changeDate 2014-07-21T17:50:27.169+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesRetractedInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Sus cheques han sido retenido por superar el tiempo de espera o un error de dispositivo. Por favor contacte con su banco.%]"
+					changeDate 2017-11-20T13:04:25.060+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesSummaryResult_Button_Yes" textList {
+				TextToken {
+					text "متابعة" changeDate 2023-01-30T13:45:25.830+0200 language "Arabic"
+				},
+				TextToken {
+					text "Confirm" changeDate 2023-02-14T02:31:47.711+0300 language "English"
+				},
+				TextToken {
+					text "Einzahlung Bestätigen" language "German"
+				},
+				TextToken {
+					text "Confirmar Depósito" changeDate 2017-11-16T16:20:33.986+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesSummaryResult_Button_Yes_ADA" textList {
+				TextToken {
+					text "متابعة" changeDate 2023-01-30T13:45:30.399+0200 language "Arabic"
+				},
+				TextToken {
+					text "Confirm" changeDate 2023-02-14T02:31:55.446+0300 language "English"
+				},
+				TextToken {
+					text "Einzahlung Bestätigen" language "German"
+				},
+				TextToken {
+					text "Confirmar Depósito" changeDate 2017-11-16T16:20:42.403+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesPresentMediaInfo_Instruction_MediaInvalid_CIN"
+			textList {
+				TextToken {
+					text "الرجاء استلام الشيكات المرفوضة \r\n" changeDate
+					2022-06-01T14:33:19.105+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please remove invalid or declined items from the input tray."
+					changeDate 2020-11-26T15:11:04.058+0200 language "English"
+				},
+				TextToken {
+					text "Bitte entnehmen Sie alle ungültigen oder abgelehnten Belege."
+					changeDate 2020-11-26T15:11:04.058+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, retire todo de la bandeja de entrada." language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_DepositChequesFlushingWait_Event_10013_CHEQUES_TAKEN_Instruction"
+			textList {
+				TextToken {
+					text "يرجى الإنتظار" changeDate 2022-04-25T22:48:53.930+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Please wait a moment." changeDate 2015-01-22T17:27:40.463+0200
+					language "English"
+				},
+				TextToken {
+					text "Bitte haben Sie einen Moment Geduld." changeDate
+					2015-01-22T17:27:40.463+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, espere un momento." changeDate
+					2017-11-16T15:30:29.625+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesMediaInInfo_Event_10007_HALFTIMEOUT_Message_ADA"
+			textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Event_10007_HALFTIMEOUT_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];الرجاء إيداع الشيك، وإلا سيتم إلغاء المعاملة%][%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Event_10007_HALFTIMEOUT_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Please insert your cheques, otherwise the transaction will be cancelled!%][%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2019-06-25T16:41:04.960+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Event_10007_HALFTIMEOUT_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Bitte legen Sie Ihre Schecks ein, sonst wird die Transaktion abgebrochen!%][%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2019-06-25T16:41:04.960+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Event_10007_HALFTIMEOUT_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];¡Por favor, introduzca sus cheques, o la transacción será cancelada!%][%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2019-06-25T16:41:04.960+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesChangeNotDispensableInfo_Instruction" textList {
+				TextToken {
+					text "Change not dispensable." changeDate 2022-03-26T14:13:08.604+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Change not dispensable." changeDate 2015-06-29T16:11:52.093+0300
+					language "English"
+				},
+				TextToken {
+					text "Der Wechselgeldbetrag ist nicht vereinzelbar." changeDate
+					2015-06-29T16:11:52.093+0300 language "German"
+				},
+				TextToken {
+					text "El cambio no puede ser dispensado." changeDate
+					2017-11-16T12:40:38.480+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_CHCCDM" textList {
+				TextToken {
+					text "إيداع الشيكات" changeDate 2022-03-26T14:24:10.228+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cheque Deposit" changeDate 2013-07-09T12:08:42.076+0300 language
+					"English"
+				},
+				TextToken {
+					text "Scheckeinzahlung" changeDate 2013-07-11T18:26:48.250+0300 language
+					"German"
+				},
+				TextToken {
+					text "Depósito de Cheques" changeDate 2017-11-16T12:47:21.861+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesAmountTooLowInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];The total cheque amount is too low. The total cheque amount must be between [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;&] and [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&].%]"
+					changeDate 2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];The total cheque amount is too low. The total cheque amount must be between [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;&] and [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&].%]"
+					changeDate 2015-08-11T14:40:57.945+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Der komplette Scheckbetrag ist zu niedrig. Der komplette Scheckbetrag muss zwischen [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;&] und [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&] sein.%]"
+					changeDate 2015-08-11T14:40:57.945+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];La cantidad total del cheque es demasiado baja. La cantidad total de cheques debe estar entre [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;&] y [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&].%]"
+					changeDate 2017-11-16T12:45:55.540+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesChangeNotDispensableInfo_Message" textList {
+				TextToken {
+					text
+					"Sorry,<br><br>you have overpaid the requested payment amount,<br>but the change of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] is not dispensable.<br><br>Your cheques will be returned."
+					changeDate 2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Sorry,<br><br>you have overpaid the requested payment amount,<br>but the change of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] is not dispensable.<br><br>Your cheques will be returned."
+					changeDate 2013-06-20T16:33:50.770+0300 language "English"
+				},
+				TextToken {
+					text
+					"Entschuldigung, Sie haben den geforderten Betrag überzahlt,<br>aber das Wechselgeld von [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] kann nicht ausgezahlt werden.<br><br>Ihre eingezahlten Schecks werden zurückgegeben."
+					changeDate 2013-09-13T11:29:07.045+0300 language "German"
+				},
+				TextToken {
+					text
+					"Lo sentimos,<br><br>usted ha pagado de más de la cantidad requerida de pago,<br>pero el cambio de [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] no se puede dispensar.<br><br>Sus cheques serán devueltos."
+					changeDate 2017-11-16T12:40:00.737+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_AMOUNT_ENTRY_POPUP_Message_ADA" textList {
+				TextToken {
+					text
+					"Please use the number keys to input an amount. Please press Correct to clear your input, Confirm to accept your input, or press Cancel to abort."
+					changeDate 2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please use the number keys to input an amount. Please press Correct to clear your input, Confirm to accept your input, or press Cancel to abort."
+					changeDate 2013-07-10T15:44:19.804+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte nutzen Sie die Nummerntasten für die Betragseingabe. Drücken Sie Korrektur, um Ihre Eingabe zu löschen, Bestätigung zum Akzeptieren des eingegebenen Betrags oder Abbruch."
+					changeDate 2013-07-10T15:44:56.465+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, use las teclas numéricas para introducir una cantidad. Por favor, pulse Corregir para limpiar el campo, Confirmar para aceptar su entrada, o pulse Cancelar para abortar."
+					changeDate 2017-11-20T13:15:01.799+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_DepositChequesFlushOnError_Event_10013_CHEQUES_TAKEN_Message_ADA"
+			textList {
+				TextToken {
+					text "يرجى الإنتظار" changeDate 2022-04-25T22:49:15.509+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Please wait a moment" changeDate 2015-01-22T17:28:19.934+0200
+					language "English"
+				},
+				TextToken {
+					text "Bitte haben Sie einen Moment Geduld" changeDate
+					2015-01-22T17:28:19.934+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, espere un momento" changeDate
+					2017-11-16T16:18:03.637+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesEjectWait_Event_10013_CHEQUES_TAKEN_Instruction"
+			textList {
+				TextToken {
+					text "يرجى الإنتظار" changeDate 2022-04-25T22:47:18.430+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Please wait a moment" changeDate 2022-04-25T22:47:25.070+0300
+					language "English"
+				},
+				TextToken {
+					text "Bitte haben Sie einen Moment Geduld." changeDate
+					2015-01-22T17:27:40.463+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, espere un momento." changeDate
+					2017-11-16T16:19:05.196+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Button_Accept_ADA_Clicked" textList {
+				TextToken {
+					text "الموافقة على الشيك\r\n" changeDate 2022-03-26T14:24:10.228+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Accept" changeDate 2014-08-18T16:13:37.320+0300 language "English"
+				},
+				TextToken {
+					text "Zustimmen" changeDate 2014-10-10T15:59:37.178+0300 language
+					"German"
+				},
+				TextToken {
+					text "Aceptar" changeDate 2017-11-16T14:51:46.049+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesPresentMediaInfo_Instruction_MediaRefused_CIN"
+			textList {
+				TextToken {
+					text
+					"Some items have been refused. Please remove unknown media from the input tray."
+					changeDate 2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Some items have been refused. Please remove unknown media from the input tray."
+					changeDate 2020-11-26T15:09:15.774+0200 language "English"
+				},
+				TextToken {
+					text
+					"Einige Belege konnten nicht erkannt werden. Bitte entnehmen Sie alle ungültigen Belege."
+					changeDate 2020-11-26T15:09:15.774+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, retire todo de la bandeja de entrada." language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesMediaInInfo_Instruction_CCDM" textList {
+				TextToken {
+					text
+					".[%WX_TEXT[GUI_DepositChequesMediaInInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_CCDM];يرجى إدخال الشيكات الخاصة بك. إيداع حتى [&CCCHCCDMTAFW_MEDIAONSTACKER_REMAINING;;&] شيكات %]\r\n"
+					changeDate 2023-02-14T02:36:32.626+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_CCDM];Please insert your cheques. Front side up and codeline aligned to the right. Inserted cheques up to: [&CCCHCCDMTAFW_MEDIAONSTACKER_REMAINING;;&]%]"
+					changeDate 2022-06-07T11:13:47.513+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_CCDM];Bitte legen Sie Ihre Schecks ein. Vorderseite nach oben und Codezeile rechts.%]"
+					changeDate 2015-02-17T16:26:58.496+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_CCDM];`Por favor, introduzca sus cheques. La parte delantera hacia arriba y la línea de código alineada a la derecha.%]"
+					changeDate 2017-11-20T13:07:41.497+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Label_PleaseAccept" textList {
+				TextToken {
+					text "\r\nالرجاء الموافقة" changeDate 2022-03-26T14:24:10.228+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Please accept..." changeDate 2014-08-21T14:18:56.425+0300 language
+					"English"
+				},
+				TextToken {
+					text "Bitte akzeptieren..." changeDate 2014-08-21T14:18:56.425+0300
+					language "German"
+				},
+				TextToken {
+					text "Por favor acepte..." changeDate 2017-11-16T15:12:19.985+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesMediaInInfo_Event_10007_HALFTIMEOUT_Message"
+			textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Event_10007_HALFTIMEOUT_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];الرجاء إيداع الشيكات، وإلا سيتم إلغاء المعاملة%]"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Event_10007_HALFTIMEOUT_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Please insert your cheques, otherwise the transaction will be cancelled!%]"
+					changeDate 2014-11-03T09:56:47.326+0200 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Event_10007_HALFTIMEOUT_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Bitte legen Sie Ihre Schecks ein, sonst wird die Transaktion abgebrochen!%]"
+					changeDate 2014-11-03T09:56:47.326+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Event_10007_HALFTIMEOUT_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];¡Por favor, introduzca sus cheques, o la transacción será cancelada!%]"
+					changeDate 2017-11-16T14:42:07.043+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesFlushingWait_Message_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesFlushingWait_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];ُرجى الانتظار قليلاً. إيداع الشيكات قيد التنفيذ%]"
+					changeDate 2023-01-30T13:46:57.485+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesFlushingWait_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Please wait a moment. Transporting your cheques.%]"
+					changeDate 2016-01-13T17:16:47.788+0200 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesFlushingWait_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Bitte haben Sie einen Moment Geduld. Ihre Schecks werden verarbeitet.%]"
+					changeDate 2016-01-13T17:16:47.788+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesFlushingWait_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Por favor, espere un momento. Se están procesando sus cheques.%]"
+					changeDate 2017-11-20T13:06:11.529+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesReadingChequesWait_AnimationText_ScanCheques"
+			textList {
+				TextToken {
+					text
+					"التحقق من رقم الشيك <span class=\'color11\'>{#flexMain.chequeNo;;#}</span> القيمة: <span class=\'color11\'>{#flexMain.chequeAmount;#M;#}</span>"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Reading cheque no. <span class=\'color03\'>{#flexMain.chequeNo;;#}</span> value: <span class=\'color03\'>{#flexMain.chequeAmount;#M;#}</span>"
+					changeDate 2016-12-21T13:07:36.669+0200 language "English"
+				},
+				TextToken {
+					text
+					"Lese Scheck-Nr. <span class=\'color03\'>{#flexMain.chequeNo;;#}</span> Wert: <span class=\'color03\'>{#flexMain.chequeAmount;#M;#}</span>"
+					changeDate 2016-12-21T13:07:36.669+0200 language "German"
+				},
+				TextToken {
+					text
+					"Leyendo cheque num.<span class=\'color03\'>{#flexMain.chequeNo;;#}</span> valor: <span class=\'color03\'>{#flexMain.chequeAmount;#M;#}</span>"
+					changeDate 2018-10-16T12:01:33.804+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesAmountTooHighInfo_Message" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooHighInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];The total cheque amount is too high.<br><br>The total cheque amount must be between [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;0&] and [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&].%]"
+					changeDate 2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooHighInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];The total cheque amount is too high.<br><br>The total cheque amount must be between [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;0&] and [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&].%]"
+					changeDate 2015-08-11T14:55:45.142+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooHighInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Der komplette Scheckbetrag ist zu hoch.<br><br>Der komplette Scheckbetrag muss zwischen [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;0&] und [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&] sein.%]"
+					changeDate 2015-08-11T14:55:45.142+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooHighInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];La cantidad total del cheque es demasiado alta.<br><br>La cantidad total del cheque debe estar entre [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;0&] y [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&].%]"
+					changeDate 2017-11-16T11:53:09.672+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesReadingChequesWait_Instruction_CIN" textList {
+				TextToken {
+					text "Please wait a moment. Reading your PayingIn Slip." changeDate
+					2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please wait a moment. Reading your PayingIn Slip." changeDate
+					2020-11-25T16:50:13.933+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte haben Sie einen Moment Geduld. Ihr Scheckbeleg werden gelesen."
+					changeDate 2020-11-25T16:50:13.933+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, espere un momento. Leyendo sus cheque documento."
+					changeDate 2020-11-25T16:50:13.933+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Button_Confirm_ADA" textList {
+				TextToken {
+					text "انتهت\r\n" changeDate 2022-09-11T13:27:07.225+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Confirm" changeDate 2022-09-11T13:27:07.225+0300 language "English"
+				},
+				TextToken {
+					text "Bestätigung Ihrer Einzahlung" changeDate
+					2014-08-19T11:11:19.107+0300 language "German"
+				},
+				TextToken {
+					text "Confirme su depósito" changeDate 2017-11-16T14:59:31.106+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_ChequeDeposit_ChequeBrandingData_CHEQUE_STATUS_U" textList {
+				TextToken {
+					text "Cheque branding data of state \'U\'" changeDate
+					2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text "Cheque branding data of state \'U\'" changeDate
+					2017-11-28T12:50:07.726+0200 language "English"
+				},
+				TextToken {
+					text "Scheck Druckzeile für Status \'U\'" changeDate
+					2017-11-28T12:50:07.726+0200 language "German"
+				},
+				TextToken {
+					text "Cheque línea de impresión para el estado \'U\'" changeDate
+					2017-11-28T12:50:07.726+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesAmountTooHighInfo_Instruction" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooHighInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];The total cheque amount is too high.%]"
+					changeDate 2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooHighInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];The total cheque amount is too high.%]"
+					changeDate 2015-08-11T14:59:27.291+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooHighInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Der komplette Scheckbetrag ist zu hoch.%]"
+					changeDate 2015-08-11T14:59:27.291+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooHighInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];La cantidad total del cheque es demasiado alta.%]"
+					changeDate 2017-11-16T11:53:02.359+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_ChequeDeposit_ChequeBrandingData_CHEQUE_STATUS_R" textList {
+				TextToken {
+					text "Cheque branding data of state \'R\'" changeDate
+					2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text "Cheque branding data of state \'R\'" changeDate
+					2017-11-28T12:50:07.726+0200 language "English"
+				},
+				TextToken {
+					text "Scheck Druckzeile für Status \'R\'" changeDate
+					2017-11-28T12:50:07.726+0200 language "German"
+				},
+				TextToken {
+					text "Cheque línea de impresión para el estado \'R\'" changeDate
+					2017-11-28T12:50:07.726+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesMediaInInfo_Message_ADA_CHCCDM" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Message_ADA_[&CCCHCCDMTAFW_SCANNER_TYPE;;CCDM&]];Please insert your cheques. Front side up and codeline aligned to the right.%] Up to [&CCCHCCDMTAFW_MEDIAONSTACKER_REMAINING;;&] items. Please do not insert any metal like clips, coins or other metal. No folded cheques. No envelopes.[%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Message_ADA_[&CCCHCCDMTAFW_SCANNER_TYPE;;CCDM&]];Please insert your cheques. Front side up and codeline aligned to the right.%] Up to [&CCCHCCDMTAFW_MEDIAONSTACKER_REMAINING;;&] items. Please do not insert any metal like clips, coins or other metal. No folded cheques. No envelopes.[%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2019-06-25T16:39:22.725+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Message_ADA_[&CCCHCCDMTAFW_SCANNER_TYPE;;CCDM&]];Bitte legen Sie Ihre Schecks ein. Vorderseite nach oben und Codezeile rechts.%] Bis zu [&CCCHCCDMTAFW_MEDIAONSTACKER_REMAINING;;&] Schecks.  Bitte keine metallischen Gegenstände wie Büroklammern, Münzen oder Ähnliches. Keine gefalteteten Schecks. Keine Umschläge.[%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2019-06-25T16:39:22.725+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Message_ADA_[&CCCHCCDMTAFW_SCANNER_TYPE;;CCDM&]];Por favor, inserte sus cheques. La parte delantera hacia arriba y la linea de código alineada a la derecha.%] Hasta [&CCCHCCDMTAFW_MEDIAONSTACKER_REMAINING;;&] cheques. Por favor, no introduzca ningún clip metálico, monedas u otros metales. Ni cheques doblados. Ni sobres.[%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2019-06-25T16:39:22.725+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesAmountTooLowInfo_Message" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];The total cheque amount is too low.<br><br>The total cheque amount must be between [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;&] and [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&].%]"
+					changeDate 2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];The total cheque amount is too low.<br><br>The total cheque amount must be between [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;&] and [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&].%]"
+					changeDate 2015-08-11T14:39:12.221+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Der komplette Scheckbetrag ist zu niedrig.<br><br>Der komplette Scheckbetrag muss zwischen [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;&] und [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&] sein.%]"
+					changeDate 2015-08-11T14:39:12.221+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];La cantidad total del cheque es demasiado baja.<br><br>La cantidad total del cheque debe estar entre [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;&] y [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&].%]"
+					changeDate 2017-11-16T12:43:24.905+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_ChequeDeposit_ChequeBrandingData_CHEQUE_STATUS_O" textList {
+				TextToken {
+					text "Cheque branding data of state \'O\'" changeDate
+					2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text "Cheque branding data of state \'O\'" changeDate
+					2017-11-28T12:50:07.726+0200 language "English"
+				},
+				TextToken {
+					text "Scheck Druckzeile für Status \'O\'" changeDate
+					2017-11-28T12:50:07.726+0200 language "German"
+				},
+				TextToken {
+					text "Cheque línea de impresión para el estado \'O\'" changeDate
+					2017-11-28T12:50:07.726+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Button_ConfirmDeposit" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesResult_Button_ConfirmDeposit_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];متابعة%]\r\n"
+					changeDate 2023-01-30T13:45:50.942+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesResult_Button_ConfirmDeposit_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Confirm%]"
+					changeDate 2023-02-14T02:32:27.276+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesResult_Button_ConfirmDeposit_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Einzahlen%]"
+					changeDate 2018-02-01T14:47:35.795+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesResult_Button_ConfirmDeposit_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Confirmar depósito%]"
+					changeDate 2018-02-01T14:47:35.795+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Label_Declined" textList {
+				TextToken {
+					text "مرفوض\r\n" changeDate 2022-03-26T14:24:10.228+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Declined" changeDate 2014-08-21T14:18:09.617+0300 language
+					"English"
+				},
+				TextToken {
+					text "Abgelehnt" changeDate 2014-08-21T14:18:09.617+0300 language
+					"German"
+				},
+				TextToken {
+					text "Rechazado" changeDate 2017-11-16T15:12:14.162+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesOutputNotEmptyInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesOutputNotEmptyInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];سيتم إرجاع بعض أو جميع الشيكات.لأحد الاسباب التالية: ألغيت المعاملة\r\n شيكات غير مقبولة\r\nأدخلت العديد من الشيكات \r\nهناك أجسام معدنية  \r\nلم توضع الشيكات بطريق صحيحة\r\n الرجاء إستلام الشيكات.%]"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesOutputNotEmptyInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Some or all of the cheques will be returned. Possible reasons: You have cancelled the transaction. The cheques have not been accepted. You have inserted too many of them. There may be metal objects in the input tray. The cheques will be presented to you now.%]"
+					changeDate 2014-11-03T10:02:02.003+0200 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesOutputNotEmptyInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Alle oder einige Schecks werden zurückgegeben. Mögliche Gründe: Sie haben die Transaktion abgebrochen. Die Schecks wurden nicht akzeptiert. Sie haben zu viele Schecks eingelegt. Es wurden metallische Gegenstände im Eingabefach erkannt. Diese Schecks werden jetzt zurückgegeben.%]"
+					changeDate 2014-11-03T10:02:02.003+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesOutputNotEmptyInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Algunos o todos los cheques han sido devueltos. Posibles razones: Usted ha cancelado la transacción. Los cheques no han sido aceptados. Ha introducido demasiados. Puede haber objetos metálicos en la bandeja de entrada. Los cheques se le presentarán ahora.%]"
+					changeDate 2017-11-16T15:26:22.719+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Button_ChangeAmount_ADA" textList {
+				TextToken {
+					text "Change amount" changeDate 2022-03-26T14:13:08.604+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Change amount" changeDate 2014-08-18T16:13:01.410+0300 language
+					"English"
+				},
+				TextToken {
+					text "Betrag ändern" changeDate 2014-08-18T16:13:01.410+0300 language
+					"German"
+				},
+				TextToken {
+					text "Cambiar cantidad" changeDate 2017-11-16T14:52:11.303+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_DepositChequesFlushOnError_Event_10013_CHEQUES_TAKEN_Instruction"
+			textList {
+				TextToken {
+					text "يرجى الإنتظار" changeDate 2022-04-25T22:49:09.274+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Please wait a moment." changeDate 2015-01-22T17:27:40.463+0200
+					language "English"
+				},
+				TextToken {
+					text "Bitte haben Sie einen Moment Geduld." changeDate
+					2015-01-22T17:27:40.463+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, espere un momento." changeDate
+					2017-11-16T16:17:55.605+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_CHCCDM_ADA" textList {
+				TextToken {
+					text "إيداع الشيكات" changeDate 2022-03-26T14:24:10.228+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cheque Deposit" changeDate 2013-07-09T12:07:02.686+0300 language
+					"English"
+				},
+				TextToken {
+					text "Scheckeinzahlung" changeDate 2013-07-11T18:26:43.414+0300 language
+					"German"
+				},
+				TextToken {
+					text "Depósito de Cheques" changeDate 2017-11-16T12:47:52.351+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesPleaseWait_Message_ADA" textList {
+				TextToken {
+					text "يرجى الإنتظار" changeDate 2022-04-25T22:49:40.353+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Please wait" changeDate 2022-04-25T22:49:40.353+0300 language
+					"English"
+				},
+				TextToken {
+					text "Bitte warten." changeDate 2013-07-12T10:25:27.536+0300 language
+					"German"
+				},
+				TextToken {
+					text "Por favor, espere." changeDate 2017-11-16T16:45:04.700+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesPresentMediaInfo_Message_ADA" textList {
+				TextToken {
+					text ".الرجاء استلام جميع الشيكات [%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2022-07-02T18:23:44.897+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please remove all cheques from the input tray.[%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2022-07-02T18:21:52.595+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte entnehmen Sie alles aus dem Ausgabefach.[%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2019-06-25T16:36:11.431+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, retire todo de la bandeja de entrada.[%WX_TEXT[GUI_ATM_COMPONENTS_CHQIN];%]"
+					changeDate 2019-06-25T16:36:11.431+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Message_ADA" textList {
+				TextToken {
+					text
+					"التحقق من إيداع الشيكات. لقد أدعت [&CCCHCCDMTAFW_MEDIAONSTACKER;;&] شيكات."
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please validate the cheques. You have inserted [&CCCHCCDMTAFW_MEDIAONSTACKER;;&] cheques. You can confirm your deposit only after you have validated each cheque and at least one cheque has been accepted."
+					changeDate 2022-09-14T17:58:55.647+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte validieren Sie Ihre Schecks. Sie haben [&CCCHCCDMTAFW_MEDIAONSTACKER;;&] Schecks eingelegt. Ihr derzeitiger Gesamtbetrag ist [&CCCHCCDMTAFW_SUM;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]. Sie können Ihre Schecks erst bestätigen, wenn Sie alle Schecks geprüft haben und mindestens ein Scheck akzeptiert wurde."
+					changeDate 2014-10-27T11:48:14.584+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, compruebe los cheques. Usted ha introducido [&CCCHCCDMTAFW_MEDIAONSTACKER;;&] cheques. Su cantidad total actual es [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCHCCDMTAFW_SUM;#C;&]. Usted puede confirmar sus cheques sólo tras haber validado cada cheque y al menos uno de los cheques ha sido aceptado."
+					changeDate 2017-11-20T13:16:32.722+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Instruction_softkey" textList {
+				TextToken {
+					text "موافقة أو إعادة الشيكات المودعة" changeDate
+					2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please validate your cheques." changeDate
+					2022-06-22T23:32:47.714+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte validieren Sie Ihre Schecks. Derzeitiger Gesamtbetrag:&nbsp;<span class=\'color03\'>{#flexMain.totalAmount;;#}</span>"
+					changeDate 2017-07-13T17:06:51.501+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, compruebe sus cheques. Cantidad total actual:&nbsp;<span class=\'color03\'>{#flexMain.totalAmount;;#}</span>"
+					changeDate 2017-11-16T14:49:40.061+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesMediaInInfo_Instruction_CCDM2" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_CCDM2];.إيداع حتى [&CCCHCCDMTAFW_MEDIAONSTACKER_REMAINING;;&] شيكات. يرجى التأكد من أن الجانب الأمامي للشيك محاذي للأعلى وأن رمز الشيك محاذي إلى اليمين %]\r\n"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_CCDM2];Please insert your cheques. Front side up and codeline aligned to the right.%]"
+					changeDate 2017-11-20T13:11:31.124+0200 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_CCDM2];Bitte legen Sie Ihre Schecks ein. Vorderseite nach oben und Codezeile rechts.%]"
+					changeDate 2017-11-20T13:11:31.124+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_CCDM2];Por favor, introduzca sus cheques. La parte delantera hacia arriba y la linea de codigo alineada a la derecha.%]"
+					changeDate 2017-11-20T13:11:31.124+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesMediaInInfo_Event_10013_ScanCheques_Instruction"
+			textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Event_10013_ScanCheques_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];يُرجى الانتظار بينما تتم معالجة الشيكات%]"
+					changeDate 2022-06-07T11:11:57.052+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Event_10013_ScanCheques_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Please wait, while your cheques are being processed.%]"
+					changeDate 2016-12-01T16:28:41.558+0200 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Event_10013_ScanCheques_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Bitte warten Sie, Ihre Schecks werden verarbeitet.%]"
+					changeDate 2016-12-05T14:24:28.627+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Event_10013_ScanCheques_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Por favor, espere mientras sus cheques estan siendo procesados.%]"
+					changeDate 2017-11-16T16:46:51.418+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_Label_ChequeNo" textList {
+				TextToken {
+					text " الشيك\r\n" changeDate 2022-03-26T14:24:10.228+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cheque" changeDate 2014-11-03T09:54:39.646+0200 language "English"
+				},
+				TextToken {
+					text "Scheck" changeDate 2014-11-03T09:54:39.646+0200 language "German"
+				},
+				TextToken {
+					text "Cheque" changeDate 2017-11-16T14:51:38.471+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesFlushingWait_Instruction" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesFlushingWait_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]]; يُرجى الانتظار قليلاً. إيداع الشيكات قيد التنفيذ%]"
+					changeDate 2023-01-30T13:46:47.677+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesFlushingWait_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Please wait a moment. Transporting your cheques.%]"
+					changeDate 2016-01-13T17:15:54.392+0200 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesFlushingWait_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Bitte haben Sie einen Moment Geduld. Ihre Schecks werden verarbeitet.%]"
+					changeDate 2016-01-13T17:15:54.392+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesFlushingWait_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Por favor, espere un momento. Procesando sus cheques.%]"
+					changeDate 2017-11-20T13:06:40.486+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesMediaInInfo_AnimationText_ScanNotes" textList {
+				TextToken {
+					text
+					"Validating note no. <span class=\'color11\'>{#flexMain.noteNo;;#}</span>"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Scanning note no. <span class=\'color03\'>{#flexMain.noteNo;;#}</span>"
+					changeDate 2016-12-21T13:08:17.669+0200 language "English"
+				},
+				TextToken {
+					text
+					"Prüfe Note-Nr. <span class=\'color03\'>{#flexMain.noteNo;;#}</span>"
+					changeDate 2016-12-21T13:08:17.669+0200 language "German"
+				},
+				TextToken {
+					text
+					"Escaneando billete num. <span class=\'color03\'>{#flexMain.noteNo;;#}</span>"
+					changeDate 2017-11-16T16:48:15.460+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_TotalAmount_ADA" textList {
+				TextToken {
+					text "Your current total cheque amount is {#totalAmount#}" changeDate
+					2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your current total cheque amount is {#totalAmount#}" changeDate
+					2016-08-09T19:34:08.947+0300 language "English"
+				},
+				TextToken {
+					text "Ihre aktuelle Schecksumme beträgt insgesamt {#totalAmount#}"
+					changeDate 2016-08-09T19:34:08.947+0300 language "German"
+				},
+				TextToken {
+					text "Su cantidad total del cheque es {#totalAmount#}" changeDate
+					2017-11-16T15:28:40.783+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesMediaInInfo_Instruction_SEAC" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_SEAC];إيداع حتى  [&CCCHCCDMTAFW_MEDIAONSTACKER_REMAINING;;&] شيكات. يرجى التأكد من أن الجانب الأمامي للشيك محاذي للأعلى وأن رمز الشيك محاذي إلى اليمين%]\r\n"
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_SEAC];Please insert your cheques left-aligned. Front side up and codeline aligned to the left.%]"
+					changeDate 2015-02-17T16:26:21.580+0200 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_SEAC];Bitte legen Sie Ihre Schecks linksbündig ein. Vorderseite nach oben und Codezeile links.%]"
+					changeDate 2015-02-17T16:55:03.316+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesMediaInInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_SEAC];Por favor, introduzca sus cheques alineados a la izquierda. La parte delantera hacia arriba y la línea de código alineada a la izquierda.%]"
+					changeDate 2017-11-20T13:07:33.468+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesAnotherBundleQuestion_Message" textList {
+				TextToken {
+					text "هل ترغب بإيداع شيكات أخرى؟\r\n" changeDate
+					2023-02-14T13:59:12.839+0300 language "Arabic"
+				},
+				TextToken {
+					text "Would you like to insert another bundle?" changeDate
+					2013-07-02T16:09:50.861+0300 language "English"
+				},
+				TextToken {
+					text "Möchten Sie ein weiteres Bündel einlegen?" changeDate
+					2015-07-06T12:59:45.571+0300 language "German"
+				},
+				TextToken {
+					text "¿Desea introducir otro fajo?" changeDate
+					2017-11-20T13:05:15.079+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesResult_AMOUNT_ENTRY_POPUP_Message" textList {
+				TextToken {
+					text ".الرجاء ادخال المبلغ" changeDate 2022-06-07T11:24:26.508+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Please enter the changed amount." changeDate
+					2014-09-05T16:07:17.060+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie den geänderten Betrag ein." changeDate
+					2014-09-05T16:07:28.148+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca la cantidad cambiada" changeDate
+					2017-11-16T14:51:19.942+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesSummaryResult_Button_Yes_ADA_Clicked" textList {
+				TextToken {
+					text "متابعة" changeDate 2023-01-30T13:45:34.458+0200 language "Arabic"
+				},
+				TextToken {
+					text "Confirm" changeDate 2023-02-14T02:32:02.403+0300 language "English"
+				},
+				TextToken {
+					text "Bestätigung der Einzahlung" language "German"
+				},
+				TextToken {
+					text "Confirmación de depósito" changeDate 2017-11-16T16:20:50.189+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesHardwareErrorInfo_Message_ADA" textList {
+				TextToken {
+					text "حدث خطأ في جهاز الصراف الآلي" changeDate
+					2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text "A device error has occurred." changeDate
+					2013-07-03T17:56:51.398+0300 language "English"
+				},
+				TextToken {
+					text "Ein Gerätefehler ist aufgetreten." changeDate
+					2013-09-17T13:09:27.132+0300 language "German"
+				},
+				TextToken {
+					text "Ha ocurrido un error de dispositivo." changeDate
+					2017-11-16T11:49:27.441+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesPleaseWait_AnimationText_ScanCheques" textList {
+				TextToken {
+					text
+					"<span class=\'color11\'>{#flexMain.chequeNo;;#}</span> يتم إيداع الشيكات  "
+					changeDate 2022-03-26T14:24:10.228+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Process cheque no. <span class=\'color03\'>{#flexMain.chequeNo;;#}</span>"
+					changeDate 2016-12-21T13:07:44.112+0200 language "English"
+				},
+				TextToken {
+					text
+					"Verarbeite Scheck-Nr. <span class=\'color03\'>{#flexMain.chequeNo;;#}</span>"
+					changeDate 2016-12-21T13:07:44.112+0200 language "German"
+				},
+				TextToken {
+					text
+					"Proces. cheque num. <span class=\'color03\'>{#flexMain.chequeNo;;#}</span>"
+					changeDate 2017-11-16T16:47:33.587+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_DepositChequesFlushOnError_Event_10013_CHEQUES_PRESENTED_Instruction"
+			textList {
+				TextToken {
+					text ".الرجاء استلام جميع الشيكات " changeDate
+					2022-07-02T18:23:00.452+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please remove all cheques from the input tray." changeDate
+					2022-07-02T18:21:33.553+0300 language "English"
+				},
+				TextToken {
+					text "Bitte entnehmen Sie alles aus dem Ausgabefach." changeDate
+					2015-07-06T16:04:34.920+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, retire todo de la bandeja de salida." changeDate
+					2017-11-16T16:17:31.839+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesAmountTooLowMoreEntryInfo_Message" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowMoreEntryInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];The total cheque amount is too low.<br><br>The total cheque amount must be between [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;&] and [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&].%]"
+					changeDate 2022-03-26T14:13:08.604+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowMoreEntryInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];The total cheque amount is too low.<br><br>The total cheque amount must be between [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;&] and [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&].%]"
+					changeDate 2015-08-11T14:50:59.608+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowMoreEntryInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Der komplette Scheckbetrag ist zu niedrig.<br><br>Der komplette Scheckbetrag muss zwischen [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;&] und [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&] sein.%]"
+					changeDate 2015-08-11T14:50:59.608+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesAmountTooLowMoreEntryInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];La cantidad total del cheque es demasiado baja.<br><br>La cantidad total del cheque debe estar entre [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MIN_AMOUNT_ACT;#C;&] y [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_MAX_AMOUNT_ACT;#C;0&].%]"
+					changeDate 2017-11-16T10:51:24.789+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesEjectWait_Instruction" textList {
+				TextToken {
+					text
+					".[%WX_TEXT[GUI_DepositChequesEjectWait_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];الرجاء الانتظار قليلاً. يتمّ إرجاع الشيكات%]"
+					changeDate 2022-06-07T10:56:28.247+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesEjectWait_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Please wait a moment. Returning your cheques.%]"
+					changeDate 2015-06-29T13:20:19.207+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesEjectWait_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Bitte haben Sie einen Moment Geduld. Ihre Schecks werden zurückgegeben.%]"
+					changeDate 2015-06-29T13:20:19.207+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_DepositChequesEjectWait_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Por favor, espere un momento. Devolviendo sus cheques.%]"
+					changeDate 2017-11-16T11:01:31.334+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DepositChequesMediaInInfo_AnimationText_ScanCheques_CIN"
+			textList {
+				TextToken {
+					text "Scanning PayingIn Slip" changeDate 2022-03-26T14:13:08.604+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Scanning PayingIn Slip" changeDate 2021-06-02T13:49:32.664+0300
+					language "English"
+				},
+				TextToken {
+					text "Einlesen Ihres Scheckbeleges" changeDate
+					2021-06-02T13:49:32.664+0300 language "German"
+				},
+				TextToken {
+					text "Escanear el vale de cheque" changeDate 2021-06-02T13:50:38.187+0300
+					language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.4"
+	}

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="ASCII"?>
+<parameter:Definition xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:parameter="http://www.wincornixdorf.com/parameter" feature="feature_qt_base_base">
+  <uiareas name="Errormanagement" alias="Errormanagement">
+    <parameters xsi:type="parameter:ParameterOverride" group="errormanager" value="1">
+      <realparameter xsi:type="parameter:MapParameter" href="feature_base.parameter#TRANSACTION\STARTUP\DEVICES.HOSTPROTOCOL_1"/>
+    </parameters>
+    <parameters xsi:type="parameter:MapParameter" name="TRANSACTION_PROCESSING" alias="TRANSACTION_PROCESSING" section="TRANSACTION\STARTUP\DEVICES" group="errormanager" value="1">
+      <mapbaseparameter href="Errormanager.metadata#TRANSACTION_PROCESSING"/>
+    </parameters>
+    <parameters xsi:type="parameter:MapParameter" name="BATCH_ENCRYPTION" alias="BATCH_ENCRYPTION" section="TRANSACTION\STARTUP\DEVICES" group="errormanager" value="1">
+      <mapbaseparameter href="Errormanager.metadata#BATCH_ENCRYPTION"/>
+    </parameters>
+  </uiareas>
+  <uiareas name="Currencies" alias="Currencies">
+    <parameters xsi:type="parameter:ParameterOverride" group="currencies" value="IQD">
+      <realparameter xsi:type="parameter:StringParameter" href="feature_base.parameter#TRANSACTION\GENERAL.DEFAULT_CURRENCY"/>
+    </parameters>
+  </uiareas>
+  <uiareas name="User Interface" alias="User Interface">
+    <parameters xsi:type="parameter:ParameterOverride" group="function" value="2">
+      <realparameter xsi:type="parameter:MapParameter" href="feature_base.parameter#TRANSACTION\GENERAL.DISABLE_MENU_BUTTON"/>
+    </parameters>
+  </uiareas>
+  <uiareas name="Communication" alias="Communication">
+    <parameters xsi:type="parameter:ParameterOverride" group="function" value="true">
+      <realparameter xsi:type="parameter:BooleanParameter" href="feature_base.parameter#TRANSACTION\GENERAL.ENABLE_HOST_CARD_CHECK"/>
+    </parameters>
+    <parameters xsi:type="parameter:ParameterOverride" group="function" value="true">
+      <realparameter xsi:type="parameter:BooleanParameter" href="feature_base.parameter#TRANSACTION\GENERAL.ENABLE_HOST_PIN_CHECK"/>
+    </parameters>
+  </uiareas>
+  <uiareas name="General" alias="General">
+    <parameters xsi:type="parameter:ParameterOverride" group="function" value="true">
+      <realparameter xsi:type="parameter:BooleanParameter" href="feature_base.parameter#TRANSACTION\GENERAL.SHOW_SESSION_END_INFO"/>
+    </parameters>
+  </uiareas>
+  <groups>
+    <group name="errormanager" file="errormanager.rc"/>
+    <group name="currencies" file="currencies.rc"/>
+    <group name="function" file="function.rc"/>
+  </groups>
+  <toolingVersion modelVersion="1.0" toolVersion="3.2.2.3"/>
+</parameter:Definition>

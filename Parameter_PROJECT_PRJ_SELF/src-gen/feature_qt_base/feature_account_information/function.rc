@@ -1,0 +1,22 @@
+/* ----------------------------------------------------------------------------------------------- \
+|  VCP-Pro Tooling Configuration File
+| Tool: Parameter
+| File: Parameter_PROJECT_PRJ_SELF/src-gen/feature_qt_base/feature_account_information/function.rc
+\- ---------------------------------------------------------------------------------------------- */
+
+/* Real Parameter --------------------------------------------------------------------------------*/
+
+
+/* Virtual Parameter -----------------------------------------------------------------------------*/
+
+
+/* Overrides of Real Parameters -----------------------------------------------------------------*/
+
+"TRANSACTION\AIN"    "RETURN_CARD"    "2"
+"TRANSACTION\AIN"    "ACCOUNT_INFORMATON_DISPLAY_OPTION"    "1"
+
+/* Overrides of Virtual Parameters ---------------------------------------------------------------*/
+
+
+/* Dynamic Set -----------------------------------------------------------------------------------*/
+

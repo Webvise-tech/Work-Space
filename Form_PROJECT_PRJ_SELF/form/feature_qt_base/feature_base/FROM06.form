@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="ASCII"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:al="http://eclipse.org/graphiti/mm/algorithms" xmlns:configuration="http://www.wincornixdorf.com/tools/forms/Configuration" xmlns:genericForm="http://www.wincornixdorf.com/tools/forms/generic/GenericForm" xmlns:pi="http://eclipse.org/graphiti/mm/pictograms">
+  <pi:Diagram visible="true" gridUnit="25" diagramTypeId="com.wincornixdorf.tools.forms.ui.editor.FormsDiagramType" name="FROM06" snapToGrid="true" pictogramLinks="/0/@children.0/@link /0/@children.0/@children.1/@link /0/@children.0/@children.2/@link" version="0.18.0">
+    <properties key="KeyEncoding" value="UNICODELITTLE"/>
+    <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.1" foreground="/0/@colors.0" lineWidth="1" transparency="0.0" width="1000" height="1000"/>
+    <children xsi:type="pi:ContainerShape" visible="true" active="true">
+      <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.3" foreground="/0/@colors.2" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="675" height="50" x="25" y="25"/>
+      <link businessObjects="/2"/>
+      <children visible="true">
+        <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.4" lineWidth="1" filled="false" transparency="0.0" width="675" height="20" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="FROM06"/>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="25" y="25"/>
+        <link businessObjects="/2/@fields.0"/>
+        <anchors xsi:type="pi:ChopboxAnchor" incomingConnections="/0/@connections.0"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="FROM"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="425" height="25" x="225" y="25"/>
+        <link businessObjects="/2/@fields.1"/>
+        <anchors xsi:type="pi:ChopboxAnchor" outgoingConnections="/0/@connections.0"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="425" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE{31}"/>
+        </children>
+      </children>
+    </children>
+    <connections xsi:type="pi:FreeFormConnection" visible="true" active="true" start="/0/@children.0/@children.2/@anchors.0" end="/0/@children.0/@children.1/@anchors.0">
+      <graphicsAlgorithm xsi:type="al:Polyline" foreground="/0/@colors.5" lineWidth="1" filled="false" transparency="0.0"/>
+      <connectionDecorators visible="true" active="true" locationRelative="true" location="0.5">
+        <properties key="MODEL_TYPE" value="CONNECTION_LABEL"/>
+      </connectionDecorators>
+      <connectionDecorators visible="true" locationRelative="true" location="1.0">
+        <graphicsAlgorithm xsi:type="al:Polygon" foreground="/0/@colors.5" lineWidth="1" filled="true" transparency="0.0">
+          <points x="-10" y="6"/>
+          <points/>
+          <points x="-10" y="-6"/>
+          <points x="-10" y="6"/>
+        </graphicsAlgorithm>
+      </connectionDecorators>
+    </connections>
+    <colors red="227" green="238" blue="249"/>
+    <colors red="255" green="255" blue="255"/>
+    <colors red="255" green="102"/>
+    <colors red="255" green="204" blue="153"/>
+    <colors red="51" green="51" blue="153"/>
+    <colors/>
+    <colors red="153" green="204" blue="255"/>
+    <colors red="153" green="51" blue="51"/>
+    <fonts name="Arial" size="8"/>
+    <fonts name="Arial" size="8" bold="true"/>
+  </pi:Diagram>
+  <configuration:FileConfiguration date="2013-07-03T01:52:34.636+0300"/>
+  <genericForm:Form name="FROM06" date="2024-01-26T17:20:11.535+0200">
+    <docImageHash hash="91ad2cb78bfab47ed94613b608a6b964"/>
+    <toolingVersion modelVersion="1.00" toolVersion="3.2.2.3"/>
+    <formUnit x="1" y="1"/>
+    <formSize width="27" height="2"/>
+    <formVersion major="2" minor="1" date="2015/04/3" author="WN"/>
+    <formLanguage language="0x0409"/>
+    <formCopyright copyright="Wincor Nixdorf International GmbH"/>
+    <formTitle title="PRINTING FOR ABORTED TRANSACTION"/>
+    <fields name="FROM">
+      <fieldPosition x="1" y="1"/>
+      <fieldSize width="8" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldCpi cpi="12"/>
+      <fieldInitialValue value="FROM:"/>
+    </fields>
+    <fields name="CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE{31}">
+      <fieldPosition x="9" y="1"/>
+      <fieldFollows fieldname="/2/@fields.0"/>
+      <fieldSize width="17" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldHorizontal justifyHorizontal="RIGHT"/>
+      <fieldCpi cpi="12"/>
+      <fieldFormat format="#Filter,delete(FROM)"/>
+    </fields>
+  </genericForm:Form>
+</xmi:XMI>

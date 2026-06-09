@@ -1,0 +1,33 @@
+/* ----------------------------------------------------------------------------------------------- \
+|  VCP-Pro Tooling Configuration File
+| Tool: Parameter
+| File: Parameter_PROJECT_PRJ_SELF/src-gen/feature_qt_base/feature_ndc/PCEFLEXDCPAR.rc
+\- ---------------------------------------------------------------------------------------------- */
+
+/* Real Parameter --------------------------------------------------------------------------------*/
+
+
+/* Virtual Parameter -----------------------------------------------------------------------------*/
+
+
+/* Overrides of Real Parameters -----------------------------------------------------------------*/
+
+"PCEFLEXDCPAR\CASH_DISPENSER"    "CURRENCY_1"    "IQD"
+"PCEFLEXDCPAR\CASH_DISPENSER"    "VALUE_1"    "500000"
+"PCEFLEXDCPAR\CASH_DISPENSER"    "CURRENCY_2"    "IQD"
+"PCEFLEXDCPAR\CASH_DISPENSER"    "VALUE_2"    "1000000"
+"PCEFLEXDCPAR\CASH_DISPENSER"    "CURRENCY_3"    "IQD"
+"PCEFLEXDCPAR\CASH_DISPENSER"    "VALUE_3"    "2500000"
+"PCEFLEXDCPAR\CASH_DISPENSER"    "CURRENCY_4"    "IQD"
+"PCEFLEXDCPAR\CASH_DISPENSER"    "VALUE_4"    "5000000"
+"PCEFLEXDCPAR\CASH_DISPENSER"    "NDC_SEND_CASS_LOW"    "1"
+"PCEFLEXDCPAR\PROTOCOL"    "DYNAMIC_EJ_OPTIONS_TIMERS"    "1"
+"PCEFLEXDCPAR\PROTOCOL"    "EJ_ACKNOWLEDGEMENT_TIMER60"    "255"
+"PCEFLEXDCPAR\APPLICATION"    "FINAL_DEVICE_SEVERITY_LIST"    "ALL"
+"PCEFLEXDCPAR\PROTOCOL"    "READY_STATUS_AMT_BUF_LEN_OPTION01"    "0"
+
+/* Overrides of Virtual Parameters ---------------------------------------------------------------*/
+
+
+/* Dynamic Set -----------------------------------------------------------------------------------*/
+

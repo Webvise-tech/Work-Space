@@ -1,0 +1,25 @@
+/* ----------------------------------------------------------------------------------------------- \
+|  VCP-Pro Tooling Configuration File
+| Tool: Parameter
+| File: Parameter_PROJECT_PRJ_SELF/src-gen/feature_qt_base/feature_account_information/print.rc
+\- ---------------------------------------------------------------------------------------------- */
+
+/* Real Parameter --------------------------------------------------------------------------------*/
+
+
+/* Virtual Parameter -----------------------------------------------------------------------------*/
+
+
+/* Overrides of Real Parameters -----------------------------------------------------------------*/
+
+"TRANSACTION\AIN"    "PROCEED_ON_PRINTER_ERROR"    "1"
+"TRANSACTION\AIN"    "IGNORE_RECEIPT_ERRORS"    "1"
+"TRANSACTION\AIN"    "FORM"    "HOST_DATA"
+"TRANSACTION\AIN"    "RECEIPT"    "1"
+"TRANSACTION\AIN"    "RECEIPT_PREFERENCE_RESTRICTION"    "PAPER,DISPLAY,EMAIL"
+
+/* Overrides of Virtual Parameters ---------------------------------------------------------------*/
+
+
+/* Dynamic Set -----------------------------------------------------------------------------------*/
+

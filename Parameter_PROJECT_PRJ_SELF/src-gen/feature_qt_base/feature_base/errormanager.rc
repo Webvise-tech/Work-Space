@@ -1,0 +1,23 @@
+/* ----------------------------------------------------------------------------------------------- \
+|  VCP-Pro Tooling Configuration File
+| Tool: Parameter
+| File: Parameter_PROJECT_PRJ_SELF/src-gen/feature_qt_base/feature_base/errormanager.rc
+\- ---------------------------------------------------------------------------------------------- */
+
+/* Real Parameter --------------------------------------------------------------------------------*/
+
+"TRANSACTION\STARTUP\DEVICES"    "TRANSACTION_PROCESSING"    "1"
+"TRANSACTION\STARTUP\DEVICES"    "BATCH_ENCRYPTION"    "1"
+
+/* Virtual Parameter -----------------------------------------------------------------------------*/
+
+
+/* Overrides of Real Parameters -----------------------------------------------------------------*/
+
+"TRANSACTION\STARTUP\DEVICES"    "HOSTPROTOCOL_1"    "1"
+
+/* Overrides of Virtual Parameters ---------------------------------------------------------------*/
+
+
+/* Dynamic Set -----------------------------------------------------------------------------------*/
+

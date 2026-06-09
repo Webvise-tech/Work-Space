@@ -1,0 +1,24 @@
+/* ----------------------------------------------------------------------------------------------- \
+|  VCP-Pro Tooling Configuration File
+| Tool: Parameter
+| File: Parameter_PROJECT_PRJ_SELF/src-gen/feature_qt_base/feature_base/function.rc
+\- ---------------------------------------------------------------------------------------------- */
+
+/* Real Parameter --------------------------------------------------------------------------------*/
+
+
+/* Virtual Parameter -----------------------------------------------------------------------------*/
+
+
+/* Overrides of Real Parameters -----------------------------------------------------------------*/
+
+"TRANSACTION\GENERAL"    "DISABLE_MENU_BUTTON"    "2"
+"TRANSACTION\GENERAL"    "ENABLE_HOST_CARD_CHECK"    "1"
+"TRANSACTION\GENERAL"    "ENABLE_HOST_PIN_CHECK"    "1"
+"TRANSACTION\GENERAL"    "SHOW_SESSION_END_INFO"    "1"
+
+/* Overrides of Virtual Parameters ---------------------------------------------------------------*/
+
+
+/* Dynamic Set -----------------------------------------------------------------------------------*/
+

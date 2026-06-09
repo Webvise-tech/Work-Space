@@ -1,0 +1,950 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_ValueItemNoAlternativeAmountsInfo_Instruction" textList {
+				TextToken {
+					text "Allgemeiner Fehler." changeDate 2015-06-29T14:43:37.821+0300
+					language "German"
+				},
+				TextToken {
+					text "Error general." changeDate 2017-11-20T10:14:34.554+0200 language
+					"Spanish"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:31:00.070+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:31:00.070+0300 language "English"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_VOUCHER" textList {
+				TextToken {
+					text "Voucher withdrawal" changeDate 2022-03-26T14:12:58.697+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Voucher withdrawal" changeDate 2014-11-21T10:11:20.289+0200
+					language "English"
+				},
+				TextToken {
+					text "Gutschein Auszahlung" changeDate 2014-11-21T10:11:20.289+0200
+					language "German"
+				},
+				TextToken {
+					text "Bono de retirada" changeDate 2017-11-20T10:07:07.279+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_WithdrawalNotesAndReceiptPresentation_Event_10007_STARTED_Message_VOUCHER"
+			textList {
+				TextToken {
+					text "Please take your vouchers, otherwise they will be retained."
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please take your vouchers, otherwise they will be retained."
+					changeDate 2013-05-21T12:21:05.915+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte entnehmen Sie Ihre Gutscheine, da sie sonst eingezogen werden."
+					changeDate 2013-05-21T12:21:05.915+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, retire sus bonos, de lo contrario serán capturados."
+					changeDate 2017-11-20T11:00:16.568+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_WithdrawalNotesAndReceiptPresentation_Event_10007_HALFTIMEOUT_Message_VOUCHER"
+			textList {
+				TextToken {
+					text "If you do not take your vouchers, they will be retained shortly!"
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text "If you do not take your vouchers, they will be retained shortly!"
+					changeDate 2013-06-13T15:56:08.385+0300 language "English"
+				},
+				TextToken {
+					text
+					"Wenn Sie Ihre Gutscheine nicht entnehmen, werden sie in Kürze eingezogen!"
+					changeDate 2013-06-13T15:56:08.385+0300 language "German"
+				},
+				TextToken {
+					text "¡Si usted no retira sus bonos, serán capturados en breve!"
+					changeDate 2017-11-20T17:23:06.202+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_VOUCHER_ADA" textList {
+				TextToken {
+					text "Voucher withdrawal" changeDate 2022-03-26T14:12:58.697+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Voucher withdrawal" changeDate 2015-01-14T13:14:17.937+0200
+					language "English"
+				},
+				TextToken {
+					text "Gutschein Auszahlung" changeDate 2015-02-26T19:21:41.803+0200
+					language "German"
+				},
+				TextToken {
+					text "Bono de retirada" changeDate 2017-11-20T10:07:21.693+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ValueItemAmountSelection_Button_5_ADA_Clicked" textList {
+				TextToken {
+					text
+					"Five vouchers of [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Five vouchers of [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+					changeDate 2015-03-12T14:01:16.423+0200 language "English"
+				},
+				TextToken {
+					text
+					"Fünf Gutscheine für [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+					changeDate 2015-03-12T14:01:16.423+0200 language "German"
+				},
+				TextToken {
+					text
+					"Cinco bonos de [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+					changeDate 2017-11-20T10:12:32.592+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ValueItemDispenseFailedInfo_Message" textList {
+				TextToken {
+					text
+					"We apologize, voucher withdrawal function failed due to internal error."
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"We apologize, voucher withdrawal function failed due to internal error."
+					changeDate 2015-03-12T14:38:46.033+0200 language "English"
+				},
+				TextToken {
+					text
+					"Wir bitten um Entschuldigung, die Gutschein Auszahlung wird aufgrund eines Fehlers abgebrochen."
+					changeDate 2015-03-12T14:39:09.242+0200 language "German"
+				},
+				TextToken {
+					text
+					"La función de retirada de bono falló debido a un error interno, disculpe las molestias."
+					changeDate 2017-11-20T17:20:43.070+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_VOUCHER" textList {
+				TextToken {
+					text "Voucher withdrawal" changeDate 2022-03-26T14:12:58.697+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Voucher withdrawal" changeDate 2014-11-21T10:12:27.766+0200
+					language "English"
+				},
+				TextToken {
+					text "Gutschein Auszahlung" changeDate 2014-11-21T10:12:27.766+0200
+					language "German"
+				},
+				TextToken {
+					text "Bono de retirada" changeDate 2017-11-20T10:07:35.717+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ValueItemAlternativeAmountConfirmation_Message" textList {
+				TextToken {
+					text
+					"You have entered vouchers with overall amount of [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]. Is this correct?"
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have entered vouchers with overall amount of [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]. Is this correct?"
+					changeDate 2013-05-21T12:21:05.572+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben Gutscheine im Gesamtwert von [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] ausgewählt. Ist das korrekt?"
+					changeDate 2013-05-21T12:21:05.572+0300 language "German"
+				},
+				TextToken {
+					text
+					"Ha introducido bonos por la cantidad total de [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]. ¿Es correcto?"
+					changeDate 2017-11-20T12:22:09.598+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ValueItemNoAlternativeAmountsInfo_Instruction_ADA" textList {
+				TextToken {
+					text
+					"We apologize, the voucher withdrawal function failed due to an internal error."
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"We apologize, the voucher withdrawal function failed due to an internal error."
+					changeDate 2017-11-20T10:20:09.926+0200 language "English"
+				},
+				TextToken {
+					text
+					"Wir bitten um Entschuldigung, die Gutschein Auszahlung wird aufgrund eines Fehlers abgebrochen."
+					changeDate 2017-11-20T10:20:09.926+0200 language "German"
+				},
+				TextToken {
+					text
+					"La función de retirada de bono falló debido a un error interno, disculpe las molestias."
+					changeDate 2017-11-20T10:20:09.926+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ValueItemAlternativeAmountConfirmation_Message_ADA" textList {
+				TextToken {
+					text
+					"You have entered vouchers with overall amount of [&CCTAFW_PROP_CURRENCY_ADA_TEXT[0];;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]. Is this correct?"
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have entered vouchers with overall amount of [&CCTAFW_PROP_CURRENCY_ADA_TEXT[0];;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]. Is this correct?"
+					changeDate 2013-05-21T12:21:05.572+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben Gutscheine im Gesamtwert von [&CCTAFW_PROP_CURRENCY_ADA_TEXT[0];;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] ausgewählt. Ist das korrekt?"
+					changeDate 2013-05-21T12:21:05.572+0300 language "German"
+				},
+				TextToken {
+					text
+					"Ha introducido bonos por la cantidad total de [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]. ¿Es correcto?"
+					changeDate 2017-11-20T12:22:13.654+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ValueItemAmountSelection_Button_1_ADA" textList {
+				TextToken {
+					text
+					"One voucher of [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"One voucher of [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+					changeDate 2015-03-12T13:59:44.707+0200 language "English"
+				},
+				TextToken {
+					text
+					"Ein Gutschein für [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+					changeDate 2015-03-12T13:59:44.707+0200 language "German"
+				},
+				TextToken {
+					text
+					"Un bono de [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+					changeDate 2017-11-20T10:05:07.654+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesDispenseInfo_Instruction_VOUCHER" textList {
+				TextToken {
+					text "Vouchers are being processed." changeDate
+					2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text "Vouchers are being processed." changeDate
+					2015-06-29T14:37:24.716+0300 language "English"
+				},
+				TextToken {
+					text "Gutscheine werden bearbeitet." changeDate
+					2015-06-29T14:37:24.716+0300 language "German"
+				},
+				TextToken {
+					text "Los bonos se están procesando." changeDate
+					2017-11-20T11:02:13.106+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesRetractInfo_Instruction_VOUCHER" textList {
+				TextToken {
+					text "The presented vouchers were retracted." changeDate
+					2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text "The presented vouchers were retracted." changeDate
+					2015-06-29T14:36:50.818+0300 language "English"
+				},
+				TextToken {
+					text "Die ausgegebenen Gutscheine wurden eingezogen." changeDate
+					2015-06-29T14:36:50.818+0300 language "German"
+				},
+				TextToken {
+					text "Los bonos presentados fueron capturados." changeDate
+					2017-11-20T10:53:11.744+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_VOUCHER_ADA" textList {
+				TextToken {
+					text "Voucher withdrawal" changeDate 2022-03-26T14:12:58.697+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Voucher withdrawal" changeDate 2014-11-21T10:13:30.984+0200
+					language "English"
+				},
+				TextToken {
+					text "Gutschein Auszahlung" changeDate 2014-11-21T10:13:47.444+0200
+					language "German"
+				},
+				TextToken {
+					text "Bono de retirada" changeDate 2017-11-20T10:07:45.592+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesErrorBeforeNotesInfo_Message_ADA_VOUCHER"
+			textList {
+				TextToken {
+					text
+					"A cash dispenser error occurred. The vouchers are not presented. Your account will not be charged."
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"A cash dispenser error occurred. The vouchers are not presented. Your account will not be charged."
+					changeDate 2013-08-01T20:28:39.907+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ein Gerätefehler ist aufgetreten. Die Gutscheine werden nicht ausgegeben. Ihr Konto wird nicht belastet."
+					changeDate 2013-08-01T20:28:39.907+0300 language "German"
+				},
+				TextToken {
+					text
+					"Ha ocurrido un error en el dispensador de efectivo. Los bonos no son presentados. No se hará ningún cargo en su cuenta."
+					changeDate 2017-11-20T10:49:57.307+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_VOUCHER_ADA_Clicked" textList {
+				TextToken {
+					text "Voucher withdrawal" changeDate 2022-03-26T14:12:58.697+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Voucher withdrawal" changeDate 2014-11-21T10:13:33.402+0200
+					language "English"
+				},
+				TextToken {
+					text "Gutschein Auszahlung" changeDate 2014-11-21T10:13:49.223+0200
+					language "German"
+				},
+				TextToken {
+					text "Bono de retirada" changeDate 2017-11-20T10:08:07.338+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesAndReceiptPresentation_AnimationText_TakeItems"
+			textList {
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_NOTE_DISPENSE_AMOUNT;#C;&]"
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_NOTE_DISPENSE_AMOUNT;#C;&]"
+					changeDate 2013-09-26T18:33:57.277+0300 language "English"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_NOTE_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2013-09-26T18:33:57.277+0300 language "German"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_NOTE_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2017-11-20T10:37:45.207+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ValueItemAlternativeAmountInput_Instruction" textList {
+				TextToken {
+					text "Please enter the number of vouchers." changeDate
+					2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please enter the number of vouchers." changeDate
+					2015-06-29T14:45:26.652+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie die Anzahl Gutscheine ein." changeDate
+					2015-06-29T14:45:26.652+0300 language "German"
+				},
+				TextToken {
+					text "Por favor introduzca el número de bonos" changeDate
+					2017-11-20T10:17:51.336+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ValueItemNoAlternativeAmountsInfo_Message" textList {
+				TextToken {
+					text
+					"We apologize, the voucher withdrawal function failed due to an internal error."
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"We apologize, the voucher withdrawal function failed due to an internal error."
+					changeDate 2015-06-29T14:42:53.417+0300 language "English"
+				},
+				TextToken {
+					text
+					"Wir bitten um Entschuldigung, die Gutschein Auszahlung wird aufgrund eines Fehlers abgebrochen."
+					changeDate 2015-11-03T16:23:19.095+0200 language "German"
+				},
+				TextToken {
+					text
+					"La función de retirada de bono falló debido a un error interno, disculpe las molestias."
+					changeDate 2017-11-20T17:21:16.236+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt0_VOUCHER"
+			textList {
+				TextToken {
+					text
+					"Please take your vouchers ([&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&])."
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please take your vouchers ([&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&])."
+					changeDate 2013-08-12T11:47:24.762+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte entnehmen Sie Ihre Gutscheine ([&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&])."
+					changeDate 2013-08-12T11:48:16.899+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, retire sus bonos ([&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&])."
+					changeDate 2017-11-20T10:55:50.327+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesRetractInfo_Message_VOUCHER" textList {
+				TextToken {
+					text
+					"The presented vouchers were retracted due to either a timeout or a hardware error. Your account might be charged. If you didn\'t have access to presented vouchers please contact your bank."
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The presented vouchers were retracted due to either a timeout or a hardware error. Your account might be charged. If you didn\'t have access to presented vouchers please contact your bank."
+					changeDate 2014-07-15T10:03:29.390+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die ausgegebenen Gutscheine wurden entweder aufgrund einer Zeitüberschreitung oder eines Fehlers eingezogen. Ihr Konto wird eventuell belastet. Falls Sie keine Gutscheine angeboten bekommen haben, wenden Sie sich bitte an Ihre Bank."
+					changeDate 2014-07-15T10:04:36.224+0300 language "German"
+				},
+				TextToken {
+					text
+					"Los bonos presentados fueron capturados debido a un tiempo de espera agotado o un error de hardware. Su cuenta puede ser cargada. Si no tuvo acceso a los bonos presentados, comuníquese con su banco."
+					changeDate 2017-11-20T17:22:31.366+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ValueItemDispenseFailedInfo_Instruction_ADA" textList {
+				TextToken {
+					text
+					"We apologize, the voucher withdrawal function failed due to an internal error."
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"We apologize, the voucher withdrawal function failed due to an internal error."
+					changeDate 2015-06-29T14:46:15.191+0300 language "English"
+				},
+				TextToken {
+					text
+					"Wir bitten um Entschuldigung, die Gutschein Auszahlung wird aufgrund eines Fehlers abgebrochen."
+					changeDate 2015-11-03T16:23:10.374+0200 language "German"
+				},
+				TextToken {
+					text
+					"La función de retirada de bono falló debido a un error interno, disculpe las molestias."
+					changeDate 2017-11-20T17:20:38.874+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesErrorBeforeNotesInfo_Message_VOUCHER" textList {
+				TextToken {
+					text
+					"A cash dispenser error occurred. The vouchers are not presented. Your account will not be charged."
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"A cash dispenser error occurred. The vouchers are not presented. Your account will not be charged."
+					changeDate 2014-09-22T16:14:33.590+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ein Gerätefehler ist aufgetreten. Die Gutscheine werden nicht ausgegeben. Ihr Konto wird nicht belastet."
+					changeDate 2014-09-22T16:14:33.590+0300 language "German"
+				},
+				TextToken {
+					text
+					"Ha ocurrido un error en el dispensador de efectivo. Los bonos no son presentados. No se hará ningún cargo en su cuenta."
+					changeDate 2017-11-20T17:21:40.930+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ValueItemDispenseFailedInfo_Instruction" textList {
+				TextToken {
+					text ".حدث خطأ عام\t" changeDate 2022-03-26T14:24:03.228+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "General error." changeDate 2015-06-29T14:43:37.821+0300 language
+					"English"
+				},
+				TextToken {
+					text "Allgemeiner Fehler." changeDate 2015-06-29T14:43:37.821+0300
+					language "German"
+				},
+				TextToken {
+					text "Error general." changeDate 2017-11-20T10:14:34.554+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_WithdrawalNotesAndReceiptPresentation_Event_10007_HALFTIMEOUT_Message_ADA_VOUCHER"
+			textList {
+				TextToken {
+					text "If you do not take your vouchers, they will be retained shortly!"
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text "If you do not take your vouchers, they will be retained shortly!"
+					changeDate 2013-06-13T15:56:19.363+0300 language "English"
+				},
+				TextToken {
+					text
+					"Wenn Sie Ihre Gutscheine nicht entnehmen, werden sie in Kürze eingezogen!"
+					changeDate 2013-06-13T15:56:19.363+0300 language "German"
+				},
+				TextToken {
+					text "¡Si usted no retira sus bonos, serán capturados en breve!"
+					changeDate 2017-11-20T17:23:12.910+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ValueItemAlternativeAmountInput_Instruction_ADA" textList {
+				TextToken {
+					text "Please enter the number of vouchers." changeDate
+					2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please enter the number of vouchers." changeDate
+					2015-06-29T14:44:27.328+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie die Anzahl Gutscheine ein." changeDate
+					2015-06-29T14:44:27.328+0300 language "German"
+				},
+				TextToken {
+					text "Por favor introduzca el número de bonos" changeDate
+					2017-11-20T10:18:03.285+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ValueItemAmountSelection_Instruction" textList {
+				TextToken {
+					text "Please select the number of vouchers." changeDate
+					2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please select the number of vouchers." changeDate
+					2015-06-29T14:43:57.446+0300 language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie die Anzahl Gutscheine." changeDate
+					2015-06-29T14:43:57.446+0300 language "German"
+				},
+				TextToken {
+					text "Por favor seleccione el número de bonos" changeDate
+					2017-11-20T10:12:54.525+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt0_ADA_VOUCHER"
+			textList {
+				TextToken {
+					text
+					"Please take your vouchers of value [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]."
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please take your vouchers of value [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]."
+					changeDate 2013-08-12T11:54:08.931+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte entnehmen Sie Ihre Gutscheine im Wert von [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]."
+					changeDate 2013-08-12T11:54:28.262+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, retire sus bonos de [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]."
+					changeDate 2017-11-20T10:56:20.221+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ValueItemAmountSelection_Button_1_ADA_Clicked" textList {
+				TextToken {
+					text
+					"One voucher of [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"One voucher of [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+					changeDate 2017-11-20T12:14:56.777+0200 language "English"
+				},
+				TextToken {
+					text
+					"Ein Gutschein für [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+					changeDate 2017-11-20T12:14:56.777+0200 language "German"
+				},
+				TextToken {
+					text
+					"Un bono de [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+					changeDate 2017-11-20T12:14:56.777+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ValueItemAmountSelection_Instruction_ADA" textList {
+				TextToken {
+					text "Please select the number of vouchers." changeDate
+					2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please select the number of vouchers." changeDate
+					2015-06-29T14:44:43.353+0300 language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie die Anzahl Gutscheine." changeDate
+					2015-06-29T14:46:38.440+0300 language "German"
+				},
+				TextToken {
+					text "Por favor seleccione el número de bonos" changeDate
+					2017-11-20T10:13:07.333+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesRejectInfo_Message_ADA_VOUCHER" textList {
+				TextToken {
+					text
+					"A cash dispenser error or customer timeout occurred. The vouchers were rejected and will not be presented. Your account will not be charged."
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"A cash dispenser error or customer timeout occurred. The vouchers were rejected and will not be presented. Your account will not be charged."
+					changeDate 2014-04-02T10:12:01.097+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ein Gerätefehler oder eine Zeitüberschreitung ist aufgetreten. Die Gutscheine wurden einbehalten und nicht ausgegeben. Ihr Konto wird nicht belastet."
+					changeDate 2014-04-02T10:12:01.097+0300 language "German"
+				},
+				TextToken {
+					text
+					"Error del dispensador de efectivo o tiempo de espera del cliente agotado. Los bonos fueron rechazados y no serán presentados. No se hará ningún cargo en su cuenta."
+					changeDate 2017-11-20T12:24:34.939+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ValueItemAmountSelection_Button_1" textList {
+				TextToken {
+					text
+					"One voucher of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&]"
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"One voucher of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&]"
+					changeDate 2017-11-20T12:21:29.907+0200 language "English"
+				},
+				TextToken {
+					text
+					"Ein Gutschein für [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2017-11-20T12:21:29.907+0200 language "German"
+				},
+				TextToken {
+					text
+					"Un bono de [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2017-11-20T12:21:29.907+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ValueItemAmountSelection_Button_5_ADA" textList {
+				TextToken {
+					text
+					"Five vouchers of [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Five vouchers of [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+					changeDate 2015-03-12T14:00:26.309+0200 language "English"
+				},
+				TextToken {
+					text
+					"Fünf Gutscheine für [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+					changeDate 2015-03-12T14:00:26.309+0200 language "German"
+				},
+				TextToken {
+					text
+					"Cinco bonos de [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+					changeDate 2017-11-20T10:08:40.098+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesRejectInfo_Message_VOUCHER" textList {
+				TextToken {
+					text
+					"A cash dispenser error or customer timeout occurred. The vouchers were rejected and will not be presented. Your account will not be charged."
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"A cash dispenser error or customer timeout occurred. The vouchers were rejected and will not be presented. Your account will not be charged."
+					changeDate 2014-04-02T10:11:39.007+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ein Gerätefehler oder eine Zeitüberschreitung ist aufgetreten. Die Gutscheine wurden einbehalten und nicht ausgegeben. Ihr Konto wird nicht belastet."
+					changeDate 2014-04-02T10:11:39.007+0300 language "German"
+				},
+				TextToken {
+					text
+					"Error del dispensador de efectivo o tiempo de espera del cliente agotado. Los bonos fueron rechazados y no serán presentados. No se hará ningún cargo en su cuenta."
+					changeDate 2017-11-20T12:24:26.375+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ValueItemAlternativeAmountConfirmation_Instruction" textList {
+				TextToken {
+					text "Please confirm your voucher selection." changeDate
+					2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please confirm your voucher selection." changeDate
+					2013-05-21T12:21:05.572+0300 language "English"
+				},
+				TextToken {
+					text "Bitte bestätigen Sie Ihre Gutscheinauswahl." changeDate
+					2013-05-21T12:21:05.572+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, confirme su selección de bonos." changeDate
+					2017-11-20T10:20:37.304+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ValueItemAlternativeAmountConfirmation_Instruction_ADA"
+			textList {
+				TextToken {
+					text "Please confirm your voucher selection." changeDate
+					2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please confirm your voucher selection." changeDate
+					2013-05-21T12:21:05.572+0300 language "English"
+				},
+				TextToken {
+					text "Bitte bestätigen Sie Ihre Gutscheinauswahl." changeDate
+					2013-05-21T12:21:05.572+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, confirme su selección de bonos." changeDate
+					2017-11-20T10:24:39.776+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_WithdrawalNotesAndReceiptPresentation_Event_10007_STARTED_Message_ADA_VOUCHER"
+			textList {
+				TextToken {
+					text "Please take your vouchers, otherwise they will be retained."
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please take your vouchers, otherwise they will be retained."
+					changeDate 2013-08-08T11:55:27.905+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte entnehmen Sie Ihre Gutscheine, da sie sonst eingezogen werden."
+					changeDate 2013-08-08T11:55:27.905+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, retire sus bonos, de lo contrario serán capturados."
+					changeDate 2017-11-20T11:00:39.136+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesRetractInfo_Message_ADA_VOUCHER" textList {
+				TextToken {
+					text
+					"The presented vouchers were retracted due to either a timeout or a hardware error. Your account might be charged. If you didn\'t have access to presented vouchers please contact your bank."
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The presented vouchers were retracted due to either a timeout or a hardware error. Your account might be charged. If you didn\'t have access to presented vouchers please contact your bank."
+					changeDate 2014-07-15T10:04:27.161+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die ausgegebenen Gutscheine wurden entweder aufgrund einer Zeitüberschreitung oder eines Fehlers eingezogen. Ihr Konto wird eventuell belastet. Falls Sie keine Gutscheine angeboten bekommen haben, wenden Sie sich bitte an Ihre Bank."
+					changeDate 2014-07-15T10:04:27.161+0300 language "German"
+				},
+				TextToken {
+					text
+					"Los bonos presentados fueron capturados debido a un tiempo de espera agotado o un error de hardware. Su cuenta puede ser cargada. Si no tuvo acceso a los bonos presentados, comuníquese con su banco."
+					changeDate 2017-11-20T17:22:41.554+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesDispenseInfo_Message_VOUCHER" textList {
+				TextToken {
+					text "Your vouchers are being processed." changeDate
+					2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your vouchers are being processed." changeDate
+					2014-03-19T10:26:22.237+0200 language "English"
+				},
+				TextToken {
+					text "Ihre Gutscheine werden bearbeitet." changeDate
+					2014-03-19T10:26:22.237+0200 language "German"
+				},
+				TextToken {
+					text "Sus bonos se están procesando." changeDate
+					2017-11-20T11:03:03.623+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesDispenseInfo_Message_ADA_VOUCHER" textList {
+				TextToken {
+					text "Your vouchers are being processed." changeDate
+					2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your vouchers are being processed." changeDate
+					2014-03-19T10:26:22.237+0200 language "English"
+				},
+				TextToken {
+					text "Ihre Gutscheine werden bearbeitet." changeDate
+					2014-03-19T10:26:22.237+0200 language "German"
+				},
+				TextToken {
+					text "Sus bonos se están procesando." changeDate
+					2017-11-20T11:03:17.294+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ValueItemAmountSelection_Button_5" textList {
+				TextToken {
+					text
+					"Five vouchers of  [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&]"
+					changeDate 2022-03-26T14:12:58.697+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Five vouchers of  [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&]"
+					changeDate 2015-03-12T14:00:12.556+0200 language "English"
+				},
+				TextToken {
+					text
+					"Fünf Gutscheine für [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2015-03-12T14:08:05.694+0200 language "German"
+				},
+				TextToken {
+					text
+					"Cinco bonos de [&CCTAFW_PROP_VALUE_ITEM_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2017-11-20T10:14:18.968+0200 language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.4"
+	}

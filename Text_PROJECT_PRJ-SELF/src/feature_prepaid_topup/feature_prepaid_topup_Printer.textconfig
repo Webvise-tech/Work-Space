@@ -1,0 +1,108 @@
+Feature {
+	context "Printer" textDescriptions {
+		LanguageText {
+			textID "PRINT_PREPAID_MINUTES_MINUTES" textList {
+				TextToken {
+					text "MINUTES: " changeDate 2022-03-26T14:12:53.448+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "MINUTES: " changeDate 2015-01-30T11:29:18.448+0200 language
+					"English"
+				},
+				TextToken {
+					text "MINUTEN: " changeDate 2015-01-30T11:29:18.448+0200 language
+					"German"
+				},
+				TextToken {
+					text "MINUTOS:" changeDate 2017-06-27T12:31:57.882+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_PREPAID_BODY_CHARG.-NR." textList {
+				TextToken {
+					text "CHARG.-NR.:" changeDate 2022-03-26T14:12:53.448+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "CHARG.-NR.:" changeDate 2018-06-28T11:25:17.239+0300 language
+					"English"
+				},
+				TextToken {
+					text "LADENUMMER:" changeDate 2018-06-28T11:25:17.239+0300 language
+					"German"
+				},
+				TextToken {
+					text "Nº RECARGA:" changeDate 2018-06-28T11:25:17.239+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_PREPAID_PHONE_PHONE" textList {
+				TextToken {
+					text "TEL.-NO.:" changeDate 2022-03-26T14:12:53.448+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "TEL.-NO.:" changeDate 2015-01-30T11:31:07.917+0200 language
+					"English"
+				},
+				TextToken {
+					text "TEL.: " changeDate 2015-01-30T11:31:07.917+0200 language "German"
+				},
+				TextToken {
+					text "Nº TEL.:" changeDate 2017-06-27T12:40:27.246+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_PREPAID_DESCRIPTION_DESCRIPTION" textList {
+				TextToken {
+					text "PREPAID TOP UP RECEIPT" changeDate 2022-03-26T14:12:53.448+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "PREPAID TOP UP RECEIPT" changeDate 2015-01-30T11:27:30.742+0200
+					language "English"
+				},
+				TextToken {
+					text "HANDY LADEN" changeDate 2015-01-30T11:27:30.742+0200 language
+					"German"
+				},
+				TextToken {
+					text "RECIBO DE RECARGA MÓVIL" changeDate 2017-06-27T12:43:13.221+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_PREPAID_PROVIDER_PROVIDER" textList {
+				TextToken {
+					text "PROVIDER: " changeDate 2022-03-26T14:12:53.448+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "PROVIDER: " changeDate 2015-01-30T11:32:34.843+0200 language
+					"English"
+				},
+				TextToken {
+					text "ANBIETER: " changeDate 2015-01-30T11:32:34.843+0200 language
+					"German"
+				},
+				TextToken {
+					text "PROVEEDOR:" changeDate 2017-06-27T12:32:05.475+0300 language
+					"Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.4"
+	}

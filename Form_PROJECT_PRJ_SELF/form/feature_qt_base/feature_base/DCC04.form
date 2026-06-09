@@ -1,0 +1,289 @@
+<?xml version="1.0" encoding="ASCII"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:al="http://eclipse.org/graphiti/mm/algorithms" xmlns:configuration="http://www.wincornixdorf.com/tools/forms/Configuration" xmlns:genericForm="http://www.wincornixdorf.com/tools/forms/generic/GenericForm" xmlns:pi="http://eclipse.org/graphiti/mm/pictograms">
+  <pi:Diagram visible="true" gridUnit="25" diagramTypeId="com.wincornixdorf.tools.forms.ui.editor.FormsDiagramType" name="DCC04" snapToGrid="true" pictogramLinks="/0/@children.0/@link /0/@children.0/@children.1/@link /0/@children.0/@children.2/@link /0/@children.0/@children.3/@link /0/@children.0/@children.4/@link /0/@children.0/@children.5/@link /0/@children.0/@children.6/@link /0/@children.0/@children.7/@link /0/@children.0/@children.8/@link /0/@children.0/@children.9/@link /0/@children.0/@children.10/@link /0/@children.0/@children.11/@link /0/@children.0/@children.12/@link /0/@children.0/@children.13/@link /0/@children.0/@children.14/@link /0/@children.0/@children.15/@link /0/@children.0/@children.16/@link /0/@children.0/@children.17/@link /0/@children.0/@children.18/@link" version="0.18.0">
+    <properties key="KeyEncoding" value="UNICODELITTLE"/>
+    <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.1" foreground="/0/@colors.0" lineWidth="1" transparency="0.0" width="1000" height="1000"/>
+    <children xsi:type="pi:ContainerShape" visible="true" active="true">
+      <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.3" foreground="/0/@colors.2" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="676" height="451" x="25" y="25"/>
+      <link businessObjects="/2"/>
+      <children visible="true">
+        <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.4" lineWidth="1" filled="false" transparency="0.0" width="676" height="20" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="DCC04"/>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="325" height="25" x="25" y="25"/>
+        <link businessObjects="/2/@fields.0"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="325" height="20" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="TXT_EXCHANGE_RATE"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="125" height="25" x="25" y="75"/>
+        <link businessObjects="/2/@fields.1"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="125" height="20" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="TXT_BASE_ONE"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="100" height="25" x="175" y="75"/>
+        <link businessObjects="/2/@fields.2"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="100" height="20" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCTAFW_PROP_DCC{3}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="25" height="25" x="300" y="75"/>
+        <link businessObjects="/2/@fields.3"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="25" height="20" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="TXT_EQUAL"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="300" height="25" x="25" y="125"/>
+        <link businessObjects="/2/@fields.4"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="300" height="20" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="TXT_DCC_AMOUNT"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="350" y="125"/>
+        <link businessObjects="/2/@fields.5"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="20" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCTAFW_PROP_DCC{8}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="575" y="125"/>
+        <link businessObjects="/2/@fields.6"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="20" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCTAFW_PROP_DCC{9}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="650" height="25" x="25" y="175"/>
+        <link businessObjects="/2/@fields.7"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="650" height="20" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="DUMMY_LINE"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="650" height="25" x="25" y="225"/>
+        <link businessObjects="/2/@fields.8"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="650" height="20" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="TXT_DCC_1"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="650" height="25" x="25" y="250"/>
+        <link businessObjects="/2/@fields.9"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="650" height="20" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="TXT_DCC_2"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="650" height="25" x="25" y="275"/>
+        <link businessObjects="/2/@fields.10"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="650" height="20" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="TXT_DCC_3"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="650" height="25" x="25" y="300"/>
+        <link businessObjects="/2/@fields.11"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="650" height="20" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="TXT_DCC_4"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="650" height="25" x="25" y="325"/>
+        <link businessObjects="/2/@fields.12"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="650" height="20" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="TXT_DCC_5"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="650" height="25" x="25" y="350"/>
+        <link businessObjects="/2/@fields.13"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="650" height="20" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="TXT_DCC_6"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="650" height="25" x="25" y="375"/>
+        <link businessObjects="/2/@fields.14"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="650" height="20" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="TXT_DCC_7"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="350" y="75"/>
+        <link businessObjects="/2/@fields.15"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="20" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCTAFW_PROP_DCC{1}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="575" y="75"/>
+        <link businessObjects="/2/@fields.16"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="20" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCTAFW_PROP_DCC{9}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="650" height="25" x="25" y="425"/>
+        <link businessObjects="/2/@fields.17"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="650" height="20" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="DUMMY_LINE_COPY"/>
+        </children>
+      </children>
+    </children>
+    <colors red="227" green="238" blue="249"/>
+    <colors red="255" green="255" blue="255"/>
+    <colors red="255" green="102"/>
+    <colors red="255" green="204" blue="153"/>
+    <colors red="51" green="51" blue="153"/>
+    <colors/>
+    <colors red="153" green="204" blue="255"/>
+    <colors red="153" green="51" blue="51"/>
+    <fonts name="Arial" size="8"/>
+    <fonts name="Arial" size="8" bold="true"/>
+  </pi:Diagram>
+  <configuration:FileConfiguration date="2013-07-03T01:52:34.230+0300"/>
+  <genericForm:Form name="DCC04" date="2024-03-06T15:34:12.736+0200">
+    <docImageHash hash="d624a2957d9fbd3d0eda5636ac99459b"/>
+    <toolingVersion modelVersion="1.00" toolVersion="3.2.2.3"/>
+    <formUnit x="1" y="1"/>
+    <formSize width="27" height="18"/>
+    <formVersion major="2" minor="1" date="2015/04/3" author="WN"/>
+    <formLanguage language="0x0409"/>
+    <formCopyright copyright="Wincor Nixdorf International GmbH"/>
+    <formTitle title="TRANSACTION FEE"/>
+    <fields name="TXT_EXCHANGE_RATE">
+      <fieldPosition x="1" y="1"/>
+      <fieldSize width="13" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="EXCHANGE RATE: "/>
+    </fields>
+    <fields name="TXT_BASE_ONE">
+      <fieldPosition x="1" y="3"/>
+      <fieldSize width="5" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldHorizontal justifyHorizontal="RIGHT"/>
+      <fieldInitialValue value="1"/>
+    </fields>
+    <fields name="CCTAFW_PROP_DCC{3}">
+      <fieldPosition x="7" y="3"/>
+      <fieldSize width="4" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldHorizontal/>
+    </fields>
+    <fields name="TXT_EQUAL">
+      <fieldPosition x="12" y="3"/>
+      <fieldSize width="1" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldHorizontal justifyHorizontal="CENTER"/>
+      <fieldInitialValue value="="/>
+    </fields>
+    <fields name="TXT_DCC_AMOUNT">
+      <fieldPosition x="1" y="5"/>
+      <fieldSize width="12" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="FINAL AMOUNT:"/>
+    </fields>
+    <fields name="CCTAFW_PROP_DCC{8}">
+      <fieldPosition x="14" y="5"/>
+      <fieldSize width="8" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldHorizontal justifyHorizontal="RIGHT"/>
+      <fieldFormat format="#C"/>
+    </fields>
+    <fields name="CCTAFW_PROP_DCC{9}">
+      <fieldPosition x="23" y="5"/>
+      <fieldSize width="3" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="DUMMY_LINE">
+      <fieldPosition x="1" y="7"/>
+      <fieldSize width="26" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="--------------------------------------"/>
+    </fields>
+    <fields name="TXT_DCC_1">
+      <fieldPosition x="1" y="9"/>
+      <fieldSize width="26" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="I ACCEPT THAT I HAVE BEEN"/>
+    </fields>
+    <fields name="TXT_DCC_2">
+      <fieldPosition x="1" y="10"/>
+      <fieldSize width="26" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="OFFERED A CHOICE OF CURRENCIES"/>
+    </fields>
+    <fields name="TXT_DCC_3">
+      <fieldPosition x="1" y="11"/>
+      <fieldSize width="26" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="FOR PAYMENT AND THAT THIS"/>
+    </fields>
+    <fields name="TXT_DCC_4">
+      <fieldPosition x="1" y="12"/>
+      <fieldSize width="26" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="CHOICE IS FINAL."/>
+    </fields>
+    <fields name="TXT_DCC_5">
+      <fieldPosition x="1" y="13"/>
+      <fieldSize width="26" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="I ACCEPT THE EXCHANGE RATE AND "/>
+    </fields>
+    <fields name="TXT_DCC_6">
+      <fieldPosition x="1" y="14"/>
+      <fieldSize width="26" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="THE FINAL AMOUNT IN TRANSACTION"/>
+    </fields>
+    <fields name="TXT_DCC_7">
+      <fieldPosition x="1" y="15"/>
+      <fieldSize width="26" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="CURRENCY."/>
+    </fields>
+    <fields name="CCTAFW_PROP_DCC{1}">
+      <fieldPosition x="14" y="3"/>
+      <fieldSize width="8" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldHorizontal justifyHorizontal="RIGHT"/>
+      <fieldFormat format="#C"/>
+    </fields>
+    <fields name="CCTAFW_PROP_DCC{9}">
+      <fieldPosition x="23" y="3"/>
+      <fieldSize width="3" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="DUMMY_LINE_COPY">
+      <fieldPosition x="1" y="17"/>
+      <fieldSize width="26" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="--------------------------------------"/>
+    </fields>
+  </genericForm:Form>
+</xmi:XMI>

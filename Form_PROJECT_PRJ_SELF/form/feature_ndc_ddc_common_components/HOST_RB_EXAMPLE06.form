@@ -1,0 +1,1067 @@
+<?xml version="1.0" encoding="ASCII"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:al="http://eclipse.org/graphiti/mm/algorithms" xmlns:configuration="http://www.wincornixdorf.com/tools/forms/Configuration" xmlns:genericForm="http://www.wincornixdorf.com/tools/forms/generic/GenericForm" xmlns:pi="http://eclipse.org/graphiti/mm/pictograms">
+  <pi:Diagram visible="true" gridUnit="25" diagramTypeId="com.wincornixdorf.tools.forms.ui.editor.FormsDiagramType" name="HOST_RB_EXAMPLE06" snapToGrid="true" pictogramLinks="/0/@children.0/@link /0/@children.0/@children.1/@link /0/@children.0/@children.2/@link /0/@children.0/@children.3/@link /0/@children.0/@children.4/@link /0/@children.0/@children.5/@link /0/@children.0/@children.6/@link /0/@children.0/@children.7/@link /0/@children.0/@children.8/@link /0/@children.0/@children.9/@link /0/@children.0/@children.10/@link /0/@children.0/@children.11/@link /0/@children.0/@children.12/@link /0/@children.0/@children.13/@link /0/@children.0/@children.14/@link /0/@children.0/@children.15/@link /0/@children.0/@children.16/@link /0/@children.0/@children.17/@link /0/@children.0/@children.18/@link /0/@children.0/@children.19/@link /0/@children.0/@children.20/@link /0/@children.0/@children.21/@link /0/@children.0/@children.22/@link /0/@children.0/@children.23/@link /0/@children.0/@children.24/@link /0/@children.0/@children.25/@link /0/@children.0/@children.26/@link /0/@children.0/@children.27/@link /0/@children.0/@children.28/@link /0/@children.0/@children.29/@link /0/@children.0/@children.30/@link /0/@children.0/@children.31/@link /0/@children.0/@children.32/@link /0/@children.0/@children.33/@link /0/@children.0/@children.34/@link /0/@children.0/@children.35/@link /0/@children.0/@children.36/@link /0/@children.0/@children.37/@link /0/@children.0/@children.38/@link /0/@children.0/@children.39/@link /0/@children.0/@children.40/@link /0/@children.0/@children.41/@link /0/@children.0/@children.42/@link /0/@children.0/@children.43/@link /0/@children.0/@children.44/@link /0/@children.0/@children.45/@link /0/@children.0/@children.46/@link /0/@children.0/@children.47/@link /0/@children.0/@children.48/@link /0/@children.0/@children.49/@link /0/@children.0/@children.50/@link /0/@children.0/@children.51/@link /0/@children.0/@children.52/@link /0/@children.0/@children.53/@link /0/@children.0/@children.54/@link /0/@children.0/@children.55/@link /0/@children.0/@children.56/@link /0/@children.0/@children.57/@link /0/@children.0/@children.58/@link /0/@children.0/@children.59/@link /0/@children.0/@children.60/@link /0/@children.0/@children.61/@link /0/@children.0/@children.62/@link /0/@children.0/@children.63/@link /0/@children.0/@children.64/@link /0/@children.0/@children.65/@link /0/@children.0/@children.66/@link /0/@children.0/@children.67/@link /0/@children.0/@children.68/@link /0/@children.0/@children.69/@link /0/@children.0/@children.70/@link /0/@children.0/@children.71/@link" version="0.18.0">
+    <properties key="KeyElementIndex0" value="1"/>
+    <properties key="KeyEncoding" value="UNICODELITTLE"/>
+    <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.1" foreground="/0/@colors.0" lineWidth="1" transparency="0.0" width="1000" height="1000"/>
+    <children xsi:type="pi:ContainerShape" visible="true" active="true">
+      <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.3" foreground="/0/@colors.2" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="676" height="676" x="25" y="25"/>
+      <link businessObjects="/2"/>
+      <children visible="true">
+        <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.4" lineWidth="1" filled="false" transparency="0.0" width="676" height="20" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="HOST_RB_EXAMPLE06"/>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="150" y="25"/>
+        <link businessObjects="/2/@fields.0"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{0}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="125" height="25" x="525" y="25"/>
+        <link businessObjects="/2/@fields.1"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="125" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{1}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="325" height="25" x="325" y="50"/>
+        <link businessObjects="/2/@fields.2"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="325" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{3}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="325" height="25" x="325" y="75"/>
+        <link businessObjects="/2/@fields.3"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="325" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{4}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="325" height="25" x="325" y="100"/>
+        <link businessObjects="/2/@fields.4"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="325" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{5}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="300" height="25" x="25" y="150"/>
+        <link businessObjects="/2/@fields.5"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="300" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{6}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="125" y="200"/>
+        <link businessObjects="/2/@fields.6"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{8}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="125" y="225"/>
+        <link businessObjects="/2/@fields.7"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{9}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="125" y="250"/>
+        <link businessObjects="/2/@fields.8"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{10}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="125" y="275"/>
+        <link businessObjects="/2/@fields.9"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{11}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="625" height="25" x="25"/>
+        <link businessObjects="/2/@fields.10"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="625" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="SETTLEMENT TRANSACTION"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="100" height="25" x="25" y="25"/>
+        <link businessObjects="/2/@fields.11"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="100" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="DATE"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="100" height="25" x="400" y="25"/>
+        <link businessObjects="/2/@fields.12"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="100" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="TIME"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="275" height="25" x="25" y="50"/>
+        <link businessObjects="/2/@fields.13"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="275" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="LOCATION"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="275" height="25" x="25" y="75"/>
+        <link businessObjects="/2/@fields.14"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="275" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CITY"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="275" height="25" x="25" y="100"/>
+        <link businessObjects="/2/@fields.15"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="275" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="STATE"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="25" y="175"/>
+        <link businessObjects="/2/@fields.16"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="START"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="25" y="200"/>
+        <link businessObjects="/2/@fields.17"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="INCREASE"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="25" y="225"/>
+        <link businessObjects="/2/@fields.18"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="DECREASE"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="25" y="250"/>
+        <link businessObjects="/2/@fields.19"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="DISPENSED"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="25" y="275"/>
+        <link businessObjects="/2/@fields.20"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="END"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="125" y="175"/>
+        <link businessObjects="/2/@fields.21"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{7}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="300" height="25" x="350" y="150"/>
+        <link businessObjects="/2/@fields.22"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="300" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{12}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="350" y="175"/>
+        <link businessObjects="/2/@fields.23"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="START"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="450" y="175"/>
+        <link businessObjects="/2/@fields.24"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{13}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="350" y="200"/>
+        <link businessObjects="/2/@fields.25"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="INCREASE"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="450" y="200"/>
+        <link businessObjects="/2/@fields.26"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{14}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="350" y="225"/>
+        <link businessObjects="/2/@fields.27"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="DECREASE"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="450" y="225"/>
+        <link businessObjects="/2/@fields.28"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{15}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="350" y="250"/>
+        <link businessObjects="/2/@fields.29"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="DISPENSED"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="450" y="250"/>
+        <link businessObjects="/2/@fields.30"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{16}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="350" y="275"/>
+        <link businessObjects="/2/@fields.31"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="END"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="450" y="275"/>
+        <link businessObjects="/2/@fields.32"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{17}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="300" height="25" x="25" y="325"/>
+        <link businessObjects="/2/@fields.33"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="300" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{18}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="25" y="350"/>
+        <link businessObjects="/2/@fields.34"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="START"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="125" y="350"/>
+        <link businessObjects="/2/@fields.35"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{19}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="25" y="375"/>
+        <link businessObjects="/2/@fields.36"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="INCREASE"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="125" y="375"/>
+        <link businessObjects="/2/@fields.37"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{20}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="25" y="400"/>
+        <link businessObjects="/2/@fields.38"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="DECREASE"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="125" y="400"/>
+        <link businessObjects="/2/@fields.39"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{21}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="25" y="425"/>
+        <link businessObjects="/2/@fields.40"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="DISPENSED"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="125" y="425"/>
+        <link businessObjects="/2/@fields.41"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{22}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="25" y="450"/>
+        <link businessObjects="/2/@fields.42"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="END"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="125" y="450"/>
+        <link businessObjects="/2/@fields.43"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{23}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="300" height="25" x="350" y="325"/>
+        <link businessObjects="/2/@fields.44"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="300" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{24}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="350" y="350"/>
+        <link businessObjects="/2/@fields.45"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="START"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="450" y="350"/>
+        <link businessObjects="/2/@fields.46"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{25}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="350" y="375"/>
+        <link businessObjects="/2/@fields.47"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="INCREASE"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="450" y="375"/>
+        <link businessObjects="/2/@fields.48"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{26}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="350" y="400"/>
+        <link businessObjects="/2/@fields.49"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="DECREASE"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="450" y="400"/>
+        <link businessObjects="/2/@fields.50"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{27}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="350" y="425"/>
+        <link businessObjects="/2/@fields.51"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="DISPENSED"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="450" y="425"/>
+        <link businessObjects="/2/@fields.52"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{28}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="350" y="450"/>
+        <link businessObjects="/2/@fields.53"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="END"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="450" y="450"/>
+        <link businessObjects="/2/@fields.54"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{29}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="275" height="25" x="25" y="500"/>
+        <link businessObjects="/2/@fields.55"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="275" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="Deposits"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="50" y="525"/>
+        <link businessObjects="/2/@fields.56"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="Count"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="175" height="25" x="125" y="525"/>
+        <link businessObjects="/2/@fields.57"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="175" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{30}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="125" height="25" x="325" y="525"/>
+        <link businessObjects="/2/@fields.58"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="125" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="DepTotal"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="450" y="525"/>
+        <link businessObjects="/2/@fields.59"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{31}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="275" height="25" x="25" y="550"/>
+        <link businessObjects="/2/@fields.60"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="275" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="Payments"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="75" height="25" x="50" y="575"/>
+        <link businessObjects="/2/@fields.61"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="75" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="Count"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="175" height="25" x="125" y="575"/>
+        <link businessObjects="/2/@fields.62"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="175" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{32}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="125" height="25" x="325" y="575"/>
+        <link businessObjects="/2/@fields.63"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="125" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="PayTotal"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="450" y="575"/>
+        <link businessObjects="/2/@fields.64"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{33}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="350" height="25" x="25" y="600"/>
+        <link businessObjects="/2/@fields.65"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="350" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CHQDEPCOUNT"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="450" y="600"/>
+        <link businessObjects="/2/@fields.66"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{34}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="350" height="25" x="25" y="625"/>
+        <link businessObjects="/2/@fields.67"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="350" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CASHDEPTOTAL"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="450" y="625"/>
+        <link businessObjects="/2/@fields.68"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{35}"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="350" height="25" x="25" y="650"/>
+        <link businessObjects="/2/@fields.69"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="350" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CARDRET"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="200" height="25" x="450" y="650"/>
+        <link businessObjects="/2/@fields.70"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="200" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCHPFW_PROP_PRINTER_VARIABLE{37}"/>
+        </children>
+      </children>
+    </children>
+    <colors red="227" green="238" blue="249"/>
+    <colors red="255" green="255" blue="255"/>
+    <colors red="255" green="102"/>
+    <colors red="255" green="204" blue="153"/>
+    <colors red="51" green="51" blue="153"/>
+    <colors/>
+    <colors red="153" green="204" blue="255"/>
+    <colors red="153" green="51" blue="51"/>
+    <fonts name="Arial" size="8"/>
+    <fonts name="Arial" size="8" bold="true"/>
+  </pi:Diagram>
+  <configuration:FileConfiguration date="2013-07-03T01:52:34.824+0300"/>
+  <genericForm:Form name="HOST_RB_EXAMPLE06" date="2024-02-09T15:39:18.805+0200">
+    <docImageHash hash="60e564a329149d19233208231b0a0a9f"/>
+    <toolingVersion modelVersion="1.00" toolVersion="3.2.2.3"/>
+    <formUnit x="1" y="1"/>
+    <formSize width="27" height="27"/>
+    <formVersion major="2" minor="1" date="2015/04/3" author="WN"/>
+    <formLanguage language="0x0409"/>
+    <formCopyright copyright="Wincor Nixdorf International GmbH"/>
+    <formTitle title="PRINTING FOR COUT"/>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{0}">
+      <fieldPosition x="6" y="1"/>
+      <fieldSize width="8" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{1}">
+      <fieldPosition x="21" y="1"/>
+      <fieldSize width="5" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{3}">
+      <fieldPosition x="13" y="2"/>
+      <fieldSize width="13" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{4}">
+      <fieldPosition x="13" y="3"/>
+      <fieldSize width="13" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{5}">
+      <fieldPosition x="13" y="4"/>
+      <fieldSize width="13" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{6}">
+      <fieldPosition x="1" y="6"/>
+      <fieldSize width="12" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldFormat format="#>@@@.00USD"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{8}">
+      <fieldPosition x="5" y="8"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{9}">
+      <fieldPosition x="5" y="9"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{10}">
+      <fieldPosition x="5" y="10"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{11}">
+      <fieldPosition x="5" y="11"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="SETTLEMENT TRANSACTION">
+      <fieldPosition x="1" y="0"/>
+      <fieldSize width="25" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="RB XML Example"/>
+    </fields>
+    <fields name="DATE">
+      <fieldPosition x="1" y="1"/>
+      <fieldSize width="4" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="Date"/>
+    </fields>
+    <fields name="TIME">
+      <fieldPosition x="16" y="1"/>
+      <fieldSize width="4" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="Time"/>
+    </fields>
+    <fields name="LOCATION">
+      <fieldPosition x="1" y="2"/>
+      <fieldSize width="11" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="Location"/>
+    </fields>
+    <fields name="CITY">
+      <fieldPosition x="1" y="3"/>
+      <fieldSize width="11" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="City"/>
+    </fields>
+    <fields name="STATE">
+      <fieldPosition x="1" y="4"/>
+      <fieldSize width="11" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="State"/>
+    </fields>
+    <fields name="START">
+      <fieldPosition x="1" y="7"/>
+      <fieldSize width="3" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="STR"/>
+    </fields>
+    <fields name="INCREASE">
+      <fieldPosition x="1" y="8"/>
+      <fieldSize width="3" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="INC"/>
+    </fields>
+    <fields name="DECREASE">
+      <fieldPosition x="1" y="9"/>
+      <fieldSize width="3" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="DEC"/>
+    </fields>
+    <fields name="DISPENSED">
+      <fieldPosition x="1" y="10"/>
+      <fieldSize width="3" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="OUT"/>
+    </fields>
+    <fields name="END">
+      <fieldPosition x="1" y="11"/>
+      <fieldSize width="3" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="END"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{7}">
+      <fieldPosition x="5" y="7"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{12}">
+      <fieldPosition x="14" y="6"/>
+      <fieldSize width="12" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldFormat format="#>@@@.00USD"/>
+    </fields>
+    <fields name="START">
+      <fieldPosition x="14" y="7"/>
+      <fieldSize width="3" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="STR"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{13}">
+      <fieldPosition x="18" y="7"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="INCREASE">
+      <fieldPosition x="14" y="8"/>
+      <fieldSize width="3" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="INC"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{14}">
+      <fieldPosition x="18" y="8"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="DECREASE">
+      <fieldPosition x="14" y="9"/>
+      <fieldSize width="3" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="DEC"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{15}">
+      <fieldPosition x="18" y="9"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="DISPENSED">
+      <fieldPosition x="14" y="10"/>
+      <fieldSize width="3" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="OUT"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{16}">
+      <fieldPosition x="18" y="10"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="END">
+      <fieldPosition x="14" y="11"/>
+      <fieldSize width="3" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="END"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{17}">
+      <fieldPosition x="18" y="11"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{18}">
+      <fieldPosition x="1" y="13"/>
+      <fieldSize width="12" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldFormat format="#>@@@.00USD"/>
+    </fields>
+    <fields name="START">
+      <fieldPosition x="1" y="14"/>
+      <fieldSize width="3" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="STR"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{19}">
+      <fieldPosition x="5" y="14"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="INCREASE">
+      <fieldPosition x="1" y="15"/>
+      <fieldSize width="3" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="INC"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{20}">
+      <fieldPosition x="5" y="15"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="DECREASE">
+      <fieldPosition x="1" y="16"/>
+      <fieldSize width="3" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="DEC"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{21}">
+      <fieldPosition x="5" y="16"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="DISPENSED">
+      <fieldPosition x="1" y="17"/>
+      <fieldSize width="3" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="OUT"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{22}">
+      <fieldPosition x="5" y="17"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="END">
+      <fieldPosition x="1" y="18"/>
+      <fieldSize width="3" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="END"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{23}">
+      <fieldPosition x="5" y="18"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{24}">
+      <fieldPosition x="14" y="13"/>
+      <fieldSize width="12" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldFormat format="#>@@@.00USD"/>
+    </fields>
+    <fields name="START">
+      <fieldPosition x="14" y="14"/>
+      <fieldSize width="3" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="STR"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{25}">
+      <fieldPosition x="18" y="14"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="INCREASE">
+      <fieldPosition x="14" y="15"/>
+      <fieldSize width="3" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="INC"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{26}">
+      <fieldPosition x="18" y="15"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="DECREASE">
+      <fieldPosition x="14" y="16"/>
+      <fieldSize width="3" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="DEC"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{27}">
+      <fieldPosition x="18" y="16"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="DISPENSED">
+      <fieldPosition x="14" y="17"/>
+      <fieldSize width="3" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="OUT"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{28}">
+      <fieldPosition x="18" y="17"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="END">
+      <fieldPosition x="14" y="18"/>
+      <fieldSize width="3" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="END"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{29}">
+      <fieldPosition x="18" y="18"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="Deposits">
+      <fieldPosition x="1" y="20"/>
+      <fieldSize width="11" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="Deposits"/>
+    </fields>
+    <fields name="Count">
+      <fieldPosition x="2" y="21"/>
+      <fieldSize width="3" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="CNT"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{30}">
+      <fieldPosition x="5" y="21"/>
+      <fieldSize width="7" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="DepTotal">
+      <fieldPosition x="13" y="21"/>
+      <fieldSize width="5" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="TOTAL"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{31}">
+      <fieldPosition x="18" y="21"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="Payments">
+      <fieldPosition x="1" y="22"/>
+      <fieldSize width="11" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="Payments"/>
+    </fields>
+    <fields name="Count">
+      <fieldPosition x="2" y="23"/>
+      <fieldSize width="3" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="CNT"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{32}">
+      <fieldPosition x="5" y="23"/>
+      <fieldSize width="7" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="PayTotal">
+      <fieldPosition x="13" y="23"/>
+      <fieldSize width="5" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="TOTAL"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{33}">
+      <fieldPosition x="18" y="23"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="CHQDEPCOUNT">
+      <fieldPosition x="1" y="24"/>
+      <fieldSize width="14" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="Check Dep Count"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{34}">
+      <fieldPosition x="18" y="24"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="CASHDEPTOTAL">
+      <fieldPosition x="1" y="25"/>
+      <fieldSize width="14" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="Cash Dep Total"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{35}">
+      <fieldPosition x="18" y="25"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+    <fields name="CARDRET">
+      <fieldPosition x="1" y="26"/>
+      <fieldSize width="14" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldInitialValue value="Card Retain"/>
+    </fields>
+    <fields name="CCHPFW_PROP_PRINTER_VARIABLE{37}">
+      <fieldPosition x="18" y="26"/>
+      <fieldSize width="8" height="1"/>
+      <fieldType/>
+      <fieldOverflow overflow="TRUNCATE"/>
+    </fields>
+  </genericForm:Form>
+</xmi:XMI>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metadata:ParameterMetaData xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:metadata="http://www.wincornixdorf.com/metadata">
+  <baseparameters xsi:type="metadata:NumericalBaseParameter" name="QT_AMOUNT_MAX" max="999999999"/>
+  <toolingVersion modelVersion="1.2" toolVersion="3.2.2.3"/>
+</metadata:ParameterMetaData>

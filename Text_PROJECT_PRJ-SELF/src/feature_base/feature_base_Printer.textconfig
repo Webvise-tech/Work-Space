@@ -1,0 +1,667 @@
+Feature {
+	context "Printer" textDescriptions {
+		LanguageText {
+			textID "PRINT_*_DISPLAY_Message_TAABORTRECEIPT_DESCRIPTION" textList {
+				TextToken {
+					text "Transaction [&CCTAFW_PROP_HEADLINE;;&] aborted!<BR>" changeDate
+					2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text "Transaction [&CCTAFW_PROP_HEADLINE;;&] aborted!<BR>" changeDate
+					2015-01-29T16:29:09.264+0200 language "English"
+				},
+				TextToken {
+					text "Transaktion [&CCTAFW_PROP_HEADLINE;;&] abgebrochen!<BR>" changeDate
+					2015-01-29T16:29:09.264+0200 language "German"
+				},
+				TextToken {
+					text "¡Transacción [&CCTAFW_PROP_HEADLINE;;&] abortada!<BR>" changeDate
+					2017-06-28T12:40:25.678+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_*_DISPLAY_Message_TO" textList {
+				TextToken {
+					text "To: [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[34];#Filter;&]<BR>"
+					changeDate 2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text "To: [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[34];#Filter;&]<BR>"
+					changeDate 2015-01-29T16:30:52.664+0200 language "English"
+				},
+				TextToken {
+					text "Zu: [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[34];#Filter;&]<BR>"
+					changeDate 2015-01-29T16:30:52.664+0200 language "German"
+				},
+				TextToken {
+					text "Para: [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[34];#Filter;&]<BR>"
+					changeDate 2017-06-28T12:40:25.678+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_TO_TO" textList {
+				TextToken {
+					text "TO:" changeDate 2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text "TO:" changeDate 2015-01-29T16:30:52.664+0200 language "English"
+				},
+				TextToken {
+					text "ZU:" changeDate 2015-01-29T16:30:52.664+0200 language "German"
+				},
+				TextToken {
+					text "PARA:" changeDate 2017-06-28T12:40:25.678+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_PRES_AMOUNT_AMOUNT" textList {
+				TextToken {
+					text "AMOUNT: " changeDate 2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text "AMOUNT: " changeDate 2015-01-29T16:26:48.095+0200 language
+					"English"
+				},
+				TextToken {
+					text "BETRAG: " changeDate 2015-01-29T16:26:48.095+0200 language "German"
+				},
+				TextToken {
+					text "IMPORTE:" changeDate 2017-06-28T12:40:25.678+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_*_DISPLAY_Message_MASTER_DATA_ADA" textList {
+				TextToken {
+					text
+					"Workstation: [&RCC_RSP_LOADMASTERDATA_WORKSTATION_NAME;;&]. Subsidiary: [&RCC_RSP_LOADMASTERDATA_WORKSTATION_SUBSIDIARY;;&]. \r\n[&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_STREET;;&] [&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_STREETNO;;&]. \r\n[&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_ZIPCODE;;&] [&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_CITY;;&]."
+					changeDate 2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Workstation: [&RCC_RSP_LOADMASTERDATA_WORKSTATION_NAME;;&]. Subsidiary: [&RCC_RSP_LOADMASTERDATA_WORKSTATION_SUBSIDIARY;;&]. \r\n[&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_STREET;;&] [&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_STREETNO;;&]. \r\n[&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_ZIPCODE;;&] [&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_CITY;;&]."
+					changeDate 2018-09-10T11:30:23.507+0300 language "English"
+				},
+				TextToken {
+					text
+					"Gerätenummer: [&RCC_RSP_LOADMASTERDATA_WORKSTATION_NAME;;&]. Filiale: [&RCC_RSP_LOADMASTERDATA_WORKSTATION_SUBSIDIARY;;&]. \r\n[&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_STREET;;&] [&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_STREETNO;;&]. \r\n[&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_ZIPCODE;;&] [&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_CITY;;&]."
+					changeDate 2018-09-10T11:30:51.238+0300 language "German"
+				},
+				TextToken {
+					text
+					"Puesto de trabajo: [&RCC_RSP_LOADMASTERDATA_WORKSTATION_NAME;;&]. Sucursal: [&RCC_RSP_LOADMASTERDATA_WORKSTATION_SUBSIDIARY;;&]. \r\n[&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_STREET;;&] [&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_STREETNO;;&]. \r\n[&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_ZIPCODE;;&] [&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_CITY;;&]."
+					changeDate 2018-09-10T11:30:51.238+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_BRANCH_TXT_FAX" textList {
+				TextToken {
+					text "FAX  : 9999 / 999 - 999" changeDate 2022-03-26T14:13:10.666+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "FAX  : 9999 / 999 - 999" changeDate 2015-01-29T16:13:34.638+0200
+					language "English"
+				},
+				TextToken {
+					text "TELEFAX: 9999 / 999 - 999" changeDate 2015-01-29T16:13:34.638+0200
+					language "German"
+				},
+				TextToken {
+					text "FAX  : 9999 / 999 - 999" changeDate 2017-06-28T12:40:25.678+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_*_DISPLAY_Message_PRES_AMOUNT" textList {
+				TextToken {
+					text
+					"Amount: [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY;;&]<BR>"
+					changeDate 2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Amount: [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY;;&]<BR>"
+					changeDate 2015-01-29T16:26:48.095+0200 language "English"
+				},
+				TextToken {
+					text
+					"Betrag: [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY;;&]<BR>"
+					changeDate 2015-01-29T16:26:48.095+0200 language "German"
+				},
+				TextToken {
+					text
+					"Importe: [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY;;&]<BR>"
+					changeDate 2017-06-28T12:40:25.678+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_*_DISPLAY_Message_TRANS_AMOUNT_ADA" textList {
+				TextToken {
+					text
+					"Amount: [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&]."
+					changeDate 2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Amount: [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&]."
+					changeDate 2013-09-05T12:40:56.234+0300 language "English"
+				},
+				TextToken {
+					text
+					"Betrag: [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&]."
+					changeDate 2013-09-05T12:40:56.234+0300 language "German"
+				},
+				TextToken {
+					text
+					"Importe: [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&]."
+					changeDate 2018-11-27T11:12:26.357+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_*_DISPLAY_Message_TAABORTRECEIPT_DESCRIPTION_ADA" textList {
+				TextToken {
+					text "Transaction [&CCTAFW_PROP_HEADLINE;;&] aborted!" changeDate
+					2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text "Transaction [&CCTAFW_PROP_HEADLINE;;&] aborted!" changeDate
+					2015-01-29T16:29:09.264+0200 language "English"
+				},
+				TextToken {
+					text "Transaktion [&CCTAFW_PROP_HEADLINE;;&] abgebrochen!" changeDate
+					2015-01-29T16:29:09.264+0200 language "German"
+				},
+				TextToken {
+					text "¡Transacción [&CCTAFW_PROP_HEADLINE;;&] abortada!" changeDate
+					2017-06-28T12:40:25.678+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_TAABORTRECEIPT_DESCRIPTION_DESCRIPTION" textList {
+				TextToken {
+					text "TRANSACTION ABORTED!" changeDate 2022-03-26T14:13:10.666+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "TRANSACTION ABORTED!" changeDate 2015-01-29T16:29:09.264+0200
+					language "English"
+				},
+				TextToken {
+					text "TRANSAKTION ABGEBROCHEN!" changeDate 2015-01-29T16:29:09.264+0200
+					language "German"
+				},
+				TextToken {
+					text "¡TRANSACCIÓN ABORTADA!" changeDate 2017-06-28T12:40:25.678+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_*_DISPLAY_Message_FEE" textList {
+				TextToken {
+					text
+					"Fee: [&CCTAFW_PROP_FEE_AMOUNT_ALL;#C;0&] [&CCTAFW_PROP_FEE_CURRENCY;;&]<BR>"
+					changeDate 2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Fee: [&CCTAFW_PROP_FEE_AMOUNT_ALL;#C;0&] [&CCTAFW_PROP_FEE_CURRENCY;;&]<BR>"
+					changeDate 2015-01-29T16:20:13.870+0200 language "English"
+				},
+				TextToken {
+					text
+					"Gebühr: [&CCTAFW_PROP_FEE_AMOUNT_ALL;#C;0&] [&CCTAFW_PROP_FEE_CURRENCY;;&]<BR>"
+					changeDate 2015-01-29T16:20:13.870+0200 language "German"
+				},
+				TextToken {
+					text
+					"Comisión: [&CCTAFW_PROP_FEE_AMOUNT_ALL;#C;0&] [&CCTAFW_PROP_FEE_CURRENCY;;&]<BR>"
+					changeDate 2017-06-29T13:43:49.265+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_*_DISPLAY_Message_PRES_AMOUNT_ADA" textList {
+				TextToken {
+					text
+					"Amount: [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]."
+					changeDate 2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Amount: [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]."
+					changeDate 2015-01-29T16:26:48.095+0200 language "English"
+				},
+				TextToken {
+					text
+					"Betrag: [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]."
+					changeDate 2015-01-29T16:26:48.095+0200 language "German"
+				},
+				TextToken {
+					text
+					"Importe: [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]."
+					changeDate 2017-06-28T12:40:25.678+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_*_DISPLAY_Message_FROM" textList {
+				TextToken {
+					text "From: [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#Filter;&]<BR>"
+					changeDate 2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text "From: [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#Filter;&]<BR>"
+					changeDate 2014-10-13T13:02:35.198+0300 language "English"
+				},
+				TextToken {
+					text "Von: [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#Filter;&]<BR>"
+					changeDate 2014-10-13T13:02:35.198+0300 language "German"
+				},
+				TextToken {
+					text "De: [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#Filter;&]<BR>"
+					changeDate 2017-06-28T12:40:25.678+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_BRANCH_TXT_TELEPHONE" textList {
+				TextToken {
+					text "PHONE: 9999 / 999 - 999" changeDate 2022-03-26T14:13:10.666+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "PHONE: 9999 / 999 - 999" changeDate 2015-01-29T16:04:00.898+0200
+					language "English"
+				},
+				TextToken {
+					text "TELEFON: 9999 / 999 - 999" changeDate 2015-01-29T16:04:00.898+0200
+					language "German"
+				},
+				TextToken {
+					text "TELÉFONO: 9999 / 999 - 999" changeDate 2017-06-28T12:40:25.678+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CARD_DATA_TXT_ACCOUNT" textList {
+				TextToken {
+					text "ACCOUNT: " changeDate 2022-03-26T14:13:10.666+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "ACCOUNT: " changeDate 2015-01-29T16:15:24.793+0200 language
+					"English"
+				},
+				TextToken {
+					text "KTO.NR.: " changeDate 2015-01-29T16:15:24.793+0200 language
+					"German"
+				},
+				TextToken {
+					text "CUENTA:" changeDate 2018-11-27T11:14:21.945+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_*_DISPLAY_Message_ERROR_FOOT_ADA" textList {
+				TextToken {
+					text "Printing error." changeDate 2022-03-26T14:13:10.666+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Printing error." changeDate 2015-01-29T16:15:24.793+0200 language
+					"English"
+				},
+				TextToken {
+					text "Druckfehler." changeDate 2015-01-29T16:15:24.793+0200 language
+					"German"
+				},
+				TextToken {
+					text "Error Impresión." changeDate 2017-06-28T12:40:25.678+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_*_DISPLAY_Message_FEE_ADA" textList {
+				TextToken {
+					text
+					"Fee: [&CCTAFW_PROP_FEE_AMOUNT_ALL;#C;0&] [&CCTAFW_PROP_FEE_CURRENCY_ADA_TEXT;;&]."
+					changeDate 2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Fee: [&CCTAFW_PROP_FEE_AMOUNT_ALL;#C;0&] [&CCTAFW_PROP_FEE_CURRENCY_ADA_TEXT;;&]."
+					changeDate 2015-01-29T16:20:13.870+0200 language "English"
+				},
+				TextToken {
+					text
+					"Gebühr: [&CCTAFW_PROP_FEE_AMOUNT_ALL;#C;0&] [&CCTAFW_PROP_FEE_CURRENCY_ADA_TEXT;;&]."
+					changeDate 2015-01-29T16:20:13.870+0200 language "German"
+				},
+				TextToken {
+					text
+					"Comisión: [&CCTAFW_PROP_FEE_AMOUNT_ALL;#C;0&] [&CCTAFW_PROP_FEE_CURRENCY_ADA_TEXT;;&]."
+					changeDate 2017-06-29T13:43:49.265+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_*_DISPLAY_Message_FROM_ADA" textList {
+				TextToken {
+					text "From: [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#Filter;&]. "
+					changeDate 2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text "From: [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#Filter;&]. "
+					changeDate 2014-10-13T13:02:50.126+0300 language "English"
+				},
+				TextToken {
+					text "Von: [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#Filter;&]. "
+					changeDate 2014-10-13T13:02:50.126+0300 language "German"
+				},
+				TextToken {
+					text "De: [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#Filter;&]."
+					changeDate 2017-06-28T12:40:25.678+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_*_DISPLAY_Message_BRANCH_ADA" textList {
+				TextToken {
+					text
+					"Contact: Phone: [%WX_TEXT[GUI_ADA_ANNOTATION_START_PHONE_NUMBER];%]9999 / 999 - 999[%WX_TEXT[GUI_ADA_ANNOTATION_STOP_PHONE_NUMBER];%]. Fax: [%WX_TEXT[GUI_ADA_ANNOTATION_START_PHONE_NUMBER];%]9999 / 999 - 999[%WX_TEXT[GUI_ADA_ANNOTATION_STOP_PHONE_NUMBER];%]."
+					changeDate 2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Contact: Phone: [%WX_TEXT[GUI_ADA_ANNOTATION_START_PHONE_NUMBER];%]9999 / 999 - 999[%WX_TEXT[GUI_ADA_ANNOTATION_STOP_PHONE_NUMBER];%]. Fax: [%WX_TEXT[GUI_ADA_ANNOTATION_START_PHONE_NUMBER];%]9999 / 999 - 999[%WX_TEXT[GUI_ADA_ANNOTATION_STOP_PHONE_NUMBER];%]."
+					changeDate 2015-01-29T16:02:48.309+0200 language "English"
+				},
+				TextToken {
+					text
+					"Rückfragen: Telefon: [%WX_TEXT[GUI_ADA_ANNOTATION_START_PHONE_NUMBER];%]9999 / 999 - 999[%WX_TEXT[GUI_ADA_ANNOTATION_STOP_PHONE_NUMBER];%]. Telefax: [%WX_TEXT[GUI_ADA_ANNOTATION_START_PHONE_NUMBER];%]9999 / 999 - 999[%WX_TEXT[GUI_ADA_ANNOTATION_STOP_PHONE_NUMBER];%]."
+					changeDate 2015-01-29T16:02:48.309+0200 language "German"
+				},
+				TextToken {
+					text
+					"Contacto: Teléfono: [%WX_TEXT[GUI_ADA_ANNOTATION_START_PHONE_NUMBER];%]9999 / 999 - 999[%WX_TEXT[GUI_ADA_ANNOTATION_STOP_PHONE_NUMBER];%]. Fax: [%WX_TEXT[GUI_ADA_ANNOTATION_START_PHONE_NUMBER];%]9999 / 999 - 999[%WX_TEXT[GUI_ADA_ANNOTATION_STOP_PHONE_NUMBER];%]."
+					changeDate 2017-06-28T12:40:25.678+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_FEE_TXT_FEE" textList {
+				TextToken {
+					text "FEE: " changeDate 2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text "FEE: " changeDate 2015-01-29T16:20:13.870+0200 language "English"
+				},
+				TextToken {
+					text "GEBUEHR: " changeDate 2015-01-29T16:20:13.870+0200 language
+					"German"
+				},
+				TextToken {
+					text "COMISIÓN:" changeDate 2017-06-29T13:43:49.265+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_*_DISPLAY_Message_BRANCH" textList {
+				TextToken {
+					text "Contact: Phone: 9999 / 999 - 999<BR>Fax: 9999 / 999 - 999<BR>"
+					changeDate 2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text "Contact: Phone: 9999 / 999 - 999<BR>Fax: 9999 / 999 - 999<BR>"
+					changeDate 2015-01-29T16:02:48.309+0200 language "English"
+				},
+				TextToken {
+					text
+					"Rückfragen: Telefon: 9999 / 999 - 999<BR>Telefax: 9999 / 999 - 999<BR>"
+					changeDate 2015-01-29T16:02:48.309+0200 language "German"
+				},
+				TextToken {
+					text "Contacto: Teléfono: 9999 / 999 - 999<BR>Fax: 9999 / 999 - 999<BR>"
+					changeDate 2017-06-28T12:40:25.678+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CARD_DATA_TXT_BANKCODE" textList {
+				TextToken {
+					text "BANKCODE: " changeDate 2022-03-26T14:13:10.666+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "BANKCODE: " changeDate 2015-01-29T16:17:01.110+0200 language
+					"English"
+				},
+				TextToken {
+					text "BLZ: " changeDate 2015-01-29T16:17:01.110+0200 language "German"
+				},
+				TextToken {
+					text "CÓDIGO BANCARIO:" changeDate 2017-06-28T12:40:25.678+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_BRANCH_TXT_OFFICE" textList {
+				TextToken {
+					text "CONTACT:" changeDate 2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text "CONTACT:" changeDate 2015-01-29T16:02:48.309+0200 language
+					"English"
+				},
+				TextToken {
+					text "RUECKFRAGEN:" changeDate 2015-01-29T16:02:48.309+0200 language
+					"German"
+				},
+				TextToken {
+					text "CONTACTO:" changeDate 2017-06-28T12:40:25.678+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_FROM_FROM" textList {
+				TextToken {
+					text "FROM:" changeDate 2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text "FROM:" changeDate 2015-01-29T16:23:39.344+0200 language "English"
+				},
+				TextToken {
+					text "VON:" changeDate 2015-01-29T16:23:39.344+0200 language "German"
+				},
+				TextToken {
+					text "DE:" changeDate 2017-06-28T12:40:25.678+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_*_DISPLAY_Message_MASTER_DATA" textList {
+				TextToken {
+					text
+					"Workstation: [&RCC_RSP_LOADMASTERDATA_WORKSTATION_NAME;;&]<BR>Subsidiary: [&RCC_RSP_LOADMASTERDATA_WORKSTATION_SUBSIDIARY;;&]<BR>\r\n[&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_STREET;;&] [&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_STREETNO;;&]<BR><BR>\r\n[&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_ZIPCODE;;&] [&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_CITY;;&]<BR>"
+					changeDate 2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Workstation: [&RCC_RSP_LOADMASTERDATA_WORKSTATION_NAME;;&]<BR>Subsidiary: [&RCC_RSP_LOADMASTERDATA_WORKSTATION_SUBSIDIARY;;&]<BR>\r\n[&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_STREET;;&] [&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_STREETNO;;&]<BR><BR>\r\n[&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_ZIPCODE;;&] [&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_CITY;;&]<BR>"
+					changeDate 2018-09-10T11:23:01.671+0300 language "English"
+				},
+				TextToken {
+					text
+					"Gerätenummer: [&RCC_RSP_LOADMASTERDATA_WORKSTATION_NAME;;&]<BR>Filiale: [&RCC_RSP_LOADMASTERDATA_WORKSTATION_SUBSIDIARY;;&]<BR>\r\n[&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_STREET;;&] [&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_STREETNO;;&]<BR><BR>\r\n[&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_ZIPCODE;;&] [&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_CITY;;&]<BR>"
+					changeDate 2018-09-10T11:23:01.671+0300 language "German"
+				},
+				TextToken {
+					text
+					"Puesto de trabajo: [&RCC_RSP_LOADMASTERDATA_WORKSTATION_NAME;;&]<BR>Sucursal: [&RCC_RSP_LOADMASTERDATA_WORKSTATION_SUBSIDIARY;;&]<BR>\r\n[&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_STREET;;&] [&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_STREETNO;;&]<BR><BR>\r\n[&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_ZIPCODE;;&] [&RCC_RSP_LOADMASTERDATA_WORKSTATION_ADRESSDATA_CITY;;&]<BR>"
+					changeDate 2018-09-10T11:23:01.671+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_*_DISPLAY_Message_TO_ADA" textList {
+				TextToken {
+					text "To: [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[34];#Filter;&]."
+					changeDate 2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text "To: [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[34];#Filter;&]."
+					changeDate 2015-01-29T16:30:52.664+0200 language "English"
+				},
+				TextToken {
+					text "Zu: [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[34];#Filter;&]."
+					changeDate 2015-01-29T16:30:52.664+0200 language "German"
+				},
+				TextToken {
+					text "Para: [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[34];#Filter;&]."
+					changeDate 2017-06-28T12:40:25.678+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_*_DISPLAY_Message_ERROR_FOOT" textList {
+				TextToken {
+					text "Printing error.<BR>" changeDate 2022-03-26T14:13:10.666+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Printing error.<BR>" changeDate 2015-01-29T16:15:24.793+0200
+					language "English"
+				},
+				TextToken {
+					text "Druckfehler.<BR>" changeDate 2015-01-29T16:15:24.793+0200 language
+					"German"
+				},
+				TextToken {
+					text "Error Impresión.<BR>" changeDate 2017-06-28T12:40:25.678+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_TRANS_AMOUNT_AMOUNT" textList {
+				TextToken {
+					text "AMOUNT: " changeDate 2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text "AMOUNT: " changeDate 2015-01-29T16:32:22.741+0200 language
+					"English"
+				},
+				TextToken {
+					text "BETRAG:" changeDate 2015-01-29T16:32:22.741+0200 language "German"
+				},
+				TextToken {
+					text "IMPORTE:" changeDate 2017-06-28T12:40:25.678+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_*_DISPLAY_Message_TRANS_AMOUNT" textList {
+				TextToken {
+					text
+					"Amount: [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY;;&]<BR>"
+					changeDate 2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Amount: [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY;;&]<BR>"
+					changeDate 2013-09-05T12:40:56.234+0300 language "English"
+				},
+				TextToken {
+					text
+					"Betrag: [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY;;&]<BR>"
+					changeDate 2013-09-05T12:40:56.234+0300 language "German"
+				},
+				TextToken {
+					text
+					"Importe: [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY;;&]<BR>"
+					changeDate 2018-11-27T11:13:06.978+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_*_DISPLAY_Message_CARD_DATA_ADA" textList {
+				TextToken {
+					text
+					"Account: <spell>[&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]</spell>. Bankcode: <spell>[&CCTAFW_PROP_CARDHOLDER_BANKCODE;#Filter;&]</spell>."
+					changeDate 2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Account: <spell>[&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]</spell>. Bankcode: <spell>[&CCTAFW_PROP_CARDHOLDER_BANKCODE;#Filter;&]</spell>."
+					changeDate 2019-09-27T11:08:23.160+0300 language "English"
+				},
+				TextToken {
+					text
+					"Kontonummer: <spell>[&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]</spell>. Bankleitzahl: <spell>[&CCTAFW_PROP_CARDHOLDER_BANKCODE;#Filter;&]</spell>."
+					changeDate 2019-09-27T11:08:23.160+0300 language "German"
+				},
+				TextToken {
+					text
+					"Cuenta: <spell>[&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]</spell>. Código Bancario: <spell>[&CCTAFW_PROP_CARDHOLDER_BANKCODE;#Filter;&]</spell>."
+					changeDate 2019-09-27T11:08:23.160+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_*_DISPLAY_Message_CARD_DATA" textList {
+				TextToken {
+					text
+					"Account: [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]<BR>Bankcode: [&CCTAFW_PROP_CARDHOLDER_BANKCODE;#Filter;&]<BR>"
+					changeDate 2022-03-26T14:13:10.666+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Account: [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]<BR>Bankcode: [&CCTAFW_PROP_CARDHOLDER_BANKCODE;#Filter;&]<BR>"
+					changeDate 2015-01-29T16:15:24.793+0200 language "English"
+				},
+				TextToken {
+					text
+					"Kontonummer: [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]<BR>Bankleitzahl: [&CCTAFW_PROP_CARDHOLDER_BANKCODE;#Filter;&]<BR>"
+					changeDate 2015-01-29T16:15:24.793+0200 language "German"
+				},
+				TextToken {
+					text
+					"Cuenta: [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]<BR>Código Bancario: [&CCTAFW_PROP_CARDHOLDER_BANKCODE;#Filter;&]<BR>"
+					changeDate 2017-06-28T12:40:25.678+0300 language "Spanish"
+				}
+			}
+		},
+		GeneralText {
+			textID "PRINT_*_ERECEIPT_Parameters" text
+			"{\"FUNCTION_CODE\":\"[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE[0];;&]\",\"Receipt0\":\"[&CCHPFW_PROP_PRINTER_VARIABLE[0];;&]\",\"Receipt1\":\"[&CCHPFW_PROP_PRINTER_VARIABLE[1];;&]\",\"Receipt2\":\"[&CCHPFW_PROP_PRINTER_VARIABLE[2];;&]\",\"Receipt3\":\"[&CCHPFW_PROP_PRINTER_VARIABLE[3];;&]\",\"Receipt4\":\"[&CCHPFW_PROP_PRINTER_VARIABLE[4];;&]\",\"Receipt5\":\"[&CCHPFW_PROP_PRINTER_VARIABLE[5];;&]\",\"Receipt6\":\"[&CCHPFW_PROP_PRINTER_VARIABLE[6];;&]\",\"Receipt7\":\"[&CCHPFW_PROP_PRINTER_VARIABLE[7];;&]\",\"Receipt8\":\"[&CCHPFW_PROP_PRINTER_VARIABLE[8];;&]\",\"Receipt9\":\"[&CCHPFW_PROP_PRINTER_VARIABLE[9];;&]\",\"Receipt10\":\"[&CCHPFW_PROP_PRINTER_VARIABLE[10];;&]\",\"Receipt11\":\"[&CCHPFW_PROP_PRINTER_VARIABLE[11];;&]\",\"Receipt12\":\"[&CCHPFW_PROP_PRINTER_VARIABLE[12];;&]\",\"Receipt13\":\"[&CCHPFW_PROP_PRINTER_VARIABLE[13];;&]\",\"Receipt14\":\"[&CCHPFW_PROP_PRINTER_VARIABLE[14];;&]\",\"Receipt15\":\"[&CCHPFW_PROP_PRINTER_VARIABLE[15];;&]\",\"Receipt16\":\"[&CCHPFW_PROP_PRINTER_VARIABLE[16];;&]\",\"Receipt17\":\"[&CCHPFW_PROP_PRINTER_VARIABLE[17];;&]\",\"Receipt18\":\"[&CCHPFW_PROP_PRINTER_VARIABLE[18];;&]\",\"Receipt19\":\"[&CCHPFW_PROP_PRINTER_VARIABLE[19];;&]\",\"Receipt20\":\"[&CCHPFW_PROP_PRINTER_VARIABLE[20];;&]\",\"Receipt21\":\"[&CCHPFW_PROP_PRINTER_VARIABLE[21];;&]\"}"
+			changeDate 2023-09-06T03:21:43.653+0300
+		},
+		GeneralText {
+			textID "PRINT_*_EMAIL_Parameters" text
+			"[%WX_TEXT[PRINT_*_ERECEIPT_Parameters];%]" changeDate
+			2022-09-03T21:00:53.887+0300
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.4"
+	}

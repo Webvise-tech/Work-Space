@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="ASCII"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:al="http://eclipse.org/graphiti/mm/algorithms" xmlns:configuration="http://www.wincornixdorf.com/tools/forms/Configuration" xmlns:genericForm="http://www.wincornixdorf.com/tools/forms/generic/GenericForm" xmlns:pi="http://eclipse.org/graphiti/mm/pictograms">
+  <pi:Diagram visible="true" gridUnit="25" diagramTypeId="com.wincornixdorf.tools.forms.ui.editor.FormsDiagramType" name="CARD_DATA01" snapToGrid="true" pictogramLinks="/0/@children.0/@link /0/@children.0/@children.1/@link /0/@children.0/@children.2/@link /0/@children.0/@children.3/@link /0/@children.0/@children.4/@link" version="0.18.0">
+    <properties key="KeyEncoding" value="UNICODELITTLE"/>
+    <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.1" foreground="/0/@colors.0" lineWidth="1" transparency="0.0" width="1000" height="1000"/>
+    <children xsi:type="pi:ContainerShape" visible="true" active="true">
+      <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.3" foreground="/0/@colors.2" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="675" height="75" x="25" y="25"/>
+      <link businessObjects="/2"/>
+      <children visible="true">
+        <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.4" lineWidth="1" filled="false" transparency="0.0" width="675" height="20" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CARD_DATA01"/>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="225" height="25" x="25" y="25"/>
+        <link businessObjects="/2/@fields.0"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="225" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="TXT_ACCOUNT"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="350" height="25" x="300" y="25"/>
+        <link businessObjects="/2/@fields.1"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="350" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCTAFW_PROP_CARDHOLDER_ACCOUNT"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="250" height="25" x="25" y="50"/>
+        <link businessObjects="/2/@fields.2"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="250" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="TXT_BANKCODE"/>
+        </children>
+      </children>
+      <children xsi:type="pi:ContainerShape" visible="true" active="true">
+        <graphicsAlgorithm xsi:type="al:Rectangle" background="/0/@colors.6" foreground="/0/@colors.5" lineWidth="1" lineStyle="UNSPECIFIED" transparency="90.0" width="350" height="25" x="300" y="50"/>
+        <link businessObjects="/2/@fields.3"/>
+        <anchors xsi:type="pi:ChopboxAnchor"/>
+        <children visible="true">
+          <graphicsAlgorithm xsi:type="al:Text" foreground="/0/@colors.7" lineWidth="1" filled="false" transparency="0.0" width="350" height="25" x="20" font="/0/@fonts.0" verticalAlignment="ALIGNMENT_TOP" value="CCTAFW_PROP_CARDHOLDER_BANKCODE"/>
+        </children>
+      </children>
+    </children>
+    <colors red="227" green="238" blue="249"/>
+    <colors red="255" green="255" blue="255"/>
+    <colors red="255" green="102"/>
+    <colors red="255" green="204" blue="153"/>
+    <colors red="51" green="51" blue="153"/>
+    <colors/>
+    <colors red="153" green="204" blue="255"/>
+    <colors red="153" green="51" blue="51"/>
+    <fonts name="Arial" size="8"/>
+    <fonts name="Arial" size="8" bold="true"/>
+  </pi:Diagram>
+  <configuration:FileConfiguration date="2013-07-03T01:52:33.215+0300"/>
+  <genericForm:Form name="CARD_DATA01" date="2024-01-26T17:17:29.224+0200">
+    <docImageHash hash="8a103a326bd5de615da4fddf24475bd7"/>
+    <toolingVersion modelVersion="1.00" toolVersion="3.2.2.3"/>
+    <formUnit x="1" y="1"/>
+    <formSize width="27" height="3"/>
+    <formVersion major="2" minor="1" date="2013/04/25" author="WN"/>
+    <formLanguage language="0x0409"/>
+    <formCopyright copyright="Wincor Nixdorf International GmbH"/>
+    <formTitle title="FUNCTION BASE CARD DATA"/>
+    <fields name="TXT_ACCOUNT">
+      <fieldPosition x="1" y="1"/>
+      <fieldSize width="9" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldCpi cpi="12"/>
+      <fieldInitialValue value="ACCOUNT: "/>
+    </fields>
+    <fields name="CCTAFW_PROP_CARDHOLDER_ACCOUNT">
+      <fieldPosition x="12" y="1"/>
+      <fieldSize width="14" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldCpi cpi="12"/>
+      <fieldFormat format="#Filter,delete( TXT_ACCOUNT,CCTAFW_PROP_CARDHOLDER_ACCOUNT)"/>
+    </fields>
+    <fields name="TXT_BANKCODE">
+      <fieldPosition x="1" y="2"/>
+      <fieldSize width="10" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldCpi cpi="12"/>
+      <fieldInitialValue value="BANKCODE: "/>
+    </fields>
+    <fields name="CCTAFW_PROP_CARDHOLDER_BANKCODE">
+      <fieldPosition x="12" y="2"/>
+      <fieldSize width="14" height="1"/>
+      <fieldOverflow overflow="TRUNCATE"/>
+      <fieldCpi cpi="12"/>
+      <fieldFormat format="#Filter,delete(TXT_BANKCODE,CCTAFW_PROP_CARDHOLDER_BANKCODE)"/>
+    </fields>
+  </genericForm:Form>
+</xmi:XMI>

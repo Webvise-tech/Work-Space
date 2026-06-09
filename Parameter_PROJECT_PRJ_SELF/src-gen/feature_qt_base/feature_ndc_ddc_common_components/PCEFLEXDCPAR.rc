@@ -1,0 +1,29 @@
+/* ----------------------------------------------------------------------------------------------- \
+|  VCP-Pro Tooling Configuration File
+| Tool: Parameter
+| File: Parameter_PROJECT_PRJ_SELF/src-gen/feature_qt_base/feature_ndc_ddc_common_components/PCEFLEXDCPAR.rc
+\- ---------------------------------------------------------------------------------------------- */
+
+/* Real Parameter --------------------------------------------------------------------------------*/
+
+"PCEFLEXDCPAR\PROTOCOL"    "DYNAMIC_FIT_CUSTOM_CLEANUP"    "1"
+
+/* Virtual Parameter -----------------------------------------------------------------------------*/
+
+
+/* Overrides of Real Parameters -----------------------------------------------------------------*/
+
+"PCEFLEXDCPAR\EMV"    "TRACK2DATA_FOR_CENTRAL"    "1"
+"PCEFLEXDCPAR\APPLICATION"    "WITHDRAWAL_HOST_BASE"    "-2"
+"PCEFLEXDCPAR\APPLICATION"    "CASHIN_MESSAGE_MODE"    "BNA"
+"PCEFLEXDCPAR\PROTOCOL"    "SEND_POWER_UP_MSG"    "ONCE"
+"PCEFLEXDCPAR\APPLICATION"    "STATUS_SYNC_GOOD_MSG_LIST"    "ALL"
+"PCEFLEXDCPAR\PROTOCOL"    "DYNAMIC_AID_LOAD"    "1"
+"PCEFLEXDCPAR\PROTOCOL"    "DYNAMIC_FIT_LOAD"    "1"
+"PCEFLEXDCPAR\PROTOCOL"    "DYNAMIC_FIT_PIN_AUTO_CONFIRM"    "1"
+
+/* Overrides of Virtual Parameters ---------------------------------------------------------------*/
+
+
+/* Dynamic Set -----------------------------------------------------------------------------------*/
+

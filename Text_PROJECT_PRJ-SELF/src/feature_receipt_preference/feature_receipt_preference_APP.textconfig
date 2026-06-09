@@ -1,0 +1,1157 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_*_Button_RECCHG" textList {
+				TextToken {
+					text "الطريقة المفضلة لإستلام الإيصال\r\n" changeDate
+					2022-04-25T22:21:15.406+0300 language "Arabic"
+				},
+				TextToken {
+					text "Receipt preferences" changeDate 2014-05-08T12:34:36.125+0300
+					language "English"
+				},
+				TextToken {
+					text "Belegeinstellungen" changeDate 2014-05-08T12:34:36.125+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de recibo" changeDate 2017-11-20T13:16:06.545+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceMultipleChoiceSelection_Label_EMAIL_ADA"
+			textList {
+				TextToken {
+					text
+					"to change the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_EMAIL];%]\'"
+					changeDate 2022-03-26T14:12:52.995+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"to change the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_EMAIL];%]\'"
+					changeDate 2020-06-15T15:06:43.890+0300 language "English"
+				},
+				TextToken {
+					text
+					"wenn Sie die Option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_EMAIL];%]\' ändern möchten "
+					changeDate 2020-06-15T15:06:43.890+0300 language "German"
+				},
+				TextToken {
+					text
+					"para cambiar de la opción \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_EMAIL];%]\'"
+					changeDate 2020-06-15T15:06:43.890+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_ReceiptPreferenceMultipleChoiceSelection_Input_TEXTMESSAGE_ErrorText"
+			textList {
+				TextToken {
+					text "!يرجى إدخال رقم الهاتف الخليوي الصحيح" changeDate
+					2023-02-14T03:04:06.790+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please enter a valid mobile phone number!" changeDate
+					2016-10-11T18:09:04.961+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie eine gültige Mobilnummer an!" changeDate
+					2016-10-11T18:09:04.961+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, introduca un número de teléfono móvil válido."
+					changeDate 2017-11-20T14:09:51.191+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceMultipleChoiceSelection_Label_NO_ADA" textList
+			{
+				TextToken {
+					text
+					"to change the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_NO];%]\'"
+					changeDate 2022-03-26T14:12:52.995+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"to change the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_NO];%]\'"
+					changeDate 2020-06-15T15:08:46.816+0300 language "English"
+				},
+				TextToken {
+					text
+					"wenn Sie die Option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_NO];%]\' ändern möchten"
+					changeDate 2020-06-15T15:08:46.816+0300 language "German"
+				},
+				TextToken {
+					text
+					"para cambiar de la opción \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_NO];%]\'"
+					changeDate 2020-06-15T15:08:46.816+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_RECCHG_ADA" textList {
+				TextToken {
+					text "الطريقة المفضلة لإستلام الإيصال\r\n" changeDate
+					2022-04-25T22:21:24.828+0300 language "Arabic"
+				},
+				TextToken {
+					text "Receipt preferences" changeDate 2014-05-08T12:35:36.795+0300
+					language "English"
+				},
+				TextToken {
+					text "Belegeinstellungen" changeDate 2014-05-08T12:35:36.795+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de recibo" changeDate 2017-11-20T13:16:19.150+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceMultipleChoiceSelection_Input_EMAIL_ErrorText"
+			textList {
+				TextToken {
+					text "!من فضلك أدخل بريد إلكتروني صحيح" changeDate
+					2023-02-14T03:08:33.521+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please enter a valid email address!" changeDate
+					2016-10-11T17:55:40.564+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie eine gültige E-Mail Adresse ein!" changeDate
+					2016-10-11T17:55:40.564+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, escriba una dirección de correo electrónico válida."
+					changeDate 2017-11-20T14:02:03.492+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceConfirmation_Instruction" textList {
+				TextToken {
+					text "تفضيلات الإيصال" changeDate 2023-02-14T03:05:34.632+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Receipt preference confirmation" changeDate
+					2022-06-07T11:37:27.920+0300 language "English"
+				},
+				TextToken {
+					text "Bestätigung der Belegeinstellungen." changeDate
+					2015-06-29T15:47:22.393+0300 language "German"
+				},
+				TextToken {
+					text "Cofirmación de preferencia de recibo." changeDate
+					2017-11-20T13:47:48.066+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceMultipleChoiceSelection_Label_TEXTMESSAGE_ADA"
+			textList {
+				TextToken {
+					text
+					"to change the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_TEXTMESSAGE];%]\'"
+					changeDate 2022-03-26T14:12:52.995+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"to change the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_TEXTMESSAGE];%]\'"
+					changeDate 2020-06-15T15:11:13.909+0300 language "English"
+				},
+				TextToken {
+					text
+					"wenn Sie die Option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_TEXTMESSAGE];%]\' ändern möchten"
+					changeDate 2020-06-15T15:11:13.909+0300 language "German"
+				},
+				TextToken {
+					text
+					"para cambiar de la opción \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_TEXTMESSAGE];%]\'"
+					changeDate 2020-06-15T15:11:13.909+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceMultipleChoiceSelection_ADA_RepeatOnHelpFixed"
+			textList {
+				TextToken {
+					text
+					"Current selections are as follows: (#checkboxesChecked#) Please press \'Confirm\' to accept the activated options. (#checkboxesUnchecked#). (#checkboxes#)"
+					changeDate 2022-03-26T14:12:52.995+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Current selections are as follows: (#checkboxesChecked#) Please press \'Confirm\' to accept the activated options. (#checkboxesUnchecked#). (#checkboxes#)"
+					changeDate 2016-09-09T09:10:37.834+0300 language "English"
+				},
+				TextToken {
+					text
+					"Momentan haben Sie Folgendes eingestellt: Aktivierte Optionen: (#checkboxesChecked#) Drücken Sie \'Bestätigung\' zum Annehmen der aktivierten Funktionen. Nicht aktivierte Funktionen: (#checkboxesUnchecked#). (#checkboxes#)"
+					changeDate 2016-09-09T09:10:37.834+0300 language "German"
+				},
+				TextToken {
+					text
+					"Las selección actual es la siguiente: (#checkboxesChecked#) Por favor, presione \'Confirmar\' para aceptar las opciones activadas. (#checkboxesUnchecked#). (#checkboxes#)"
+					changeDate 2017-11-20T14:00:14.669+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_ReceiptPreferenceMultipleChoiceSelection_Label_TWITTER_ADA_Clicked"
+			textList {
+				TextToken {
+					text
+					"You have {#flexMain.currentItemSelected;#conditional{\"1\":\"activated\", \"0\":\"deactivated\"};#} the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_TWITTER];%]\'."
+					changeDate 2022-03-26T14:12:52.995+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have {#flexMain.currentItemSelected;#conditional{\"1\":\"activated\", \"0\":\"deactivated\"};#} the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_TWITTER];%]\'."
+					changeDate 2020-06-18T10:49:15.243+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben die Option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_TWITTER];%]\' {#flexMain.currentItemSelected;#conditional{\"1\":\"aktiviert.\", \"0\":\"deaktiviert.\"};#}"
+					changeDate 2020-06-18T10:49:15.243+0300 language "German"
+				},
+				TextToken {
+					text
+					"Ha {#flexMain.currentItemSelected;#conditional{\"1\":\"activado\", \"0\":\"desactivado\"};#} la opción \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_TWITTER];%]\'."
+					changeDate 2020-06-18T10:49:15.243+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceMultipleChoiceSelection_Input_FACEBOOK_Label"
+			textList {
+				TextToken {
+					text "Please type in your facebook account." changeDate
+					2022-03-26T14:12:52.995+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please type in your facebook account." changeDate
+					2016-10-11T18:07:49.221+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie Ihren Facebook Account an." changeDate
+					2016-10-11T18:07:49.221+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca su cuenta de facebook." changeDate
+					2017-11-20T14:08:02.648+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceConfirmation_Instruction_ADA" textList {
+				TextToken {
+					text "تفضيلات الإيصال" changeDate 2023-02-14T03:05:43.364+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Receipt preference confirmation." changeDate
+					2015-06-29T15:47:35.625+0300 language "English"
+				},
+				TextToken {
+					text "Bestätigung der Belegeinstellungen." changeDate
+					2015-06-29T15:47:51.602+0300 language "German"
+				},
+				TextToken {
+					text "Cofirmación de preferencia de recibo." changeDate
+					2017-11-20T13:47:59.047+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceMultipleChoiceSelection_Instruction_ADA"
+			textList {
+				TextToken {
+					text ".يرجى تحديد خيار واحد على الاقل" changeDate
+					2023-02-14T03:03:42.652+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please select at least one option." changeDate
+					2023-02-14T03:03:52.593+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte wählen Sie mindestens eine Option aus, wie Ihr Beleg erstellt werden soll und drücken Sie Bestätigung. Bei Mehrfachauswahl müssen Sie bei einer Transaktion einen der Favoriten auszuwählen."
+					changeDate 2018-11-30T13:34:30.027+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, selccione una opción sobre cómo quiere obtener su recibo y presione Confirmar. En caso de tener múltiples selecciones, será preguntado para que selccione una opción durante la transacción."
+					changeDate 2018-11-30T13:36:04.175+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceMultipleChoiceSelection_Input_EMAIL_Label"
+			textList {
+				TextToken {
+					text "يرجى تحديد عنوان بريدك الإلكتروني\r\n" changeDate
+					2023-02-14T03:08:46.982+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please type in your e-mail address." changeDate
+					2016-10-11T17:52:47.134+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie Ihre E-Mail Adresse ein." changeDate
+					2016-10-11T17:52:47.134+0300 language "German"
+				},
+				TextToken {
+					text "Escriba su dirección de correo electrónico por favor." changeDate
+					2017-11-20T14:00:47.803+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceSelectionFailedInfo_Message_ADA" textList {
+				TextToken {
+					text
+					".لم ينجح إختيارك في تفضيلات الايصال، لم يتغر إختيارك لاستلام الايصال\r\n"
+					changeDate 2022-03-26T14:23:42.502+0200 language "Arabic"
+				},
+				TextToken {
+					text "The receipt preference selection have not been changed." changeDate
+					2023-04-10T11:09:48.387+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die Auswahl der Belegeinstellungen ist fehlgeschlagen, die Belegeinstellungen wurden nicht geändert."
+					changeDate 2014-05-08T15:17:29.095+0300 language "German"
+				},
+				TextToken {
+					text
+					"La selección de preferencia de recibo ha fallado, las opciones no se han cambiado."
+					changeDate 2017-11-20T13:45:10.150+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_ReceiptPreferenceMultipleChoiceSelection_Label_PAPER_ADA_Clicked"
+			textList {
+				TextToken {
+					text
+					"You have {#flexMain.currentItemSelected;#conditional{\"1\":\"activated\", \"0\":\"deactivated\"};#} the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_PAPER];%]\'."
+					changeDate 2022-03-26T14:12:52.995+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have {#flexMain.currentItemSelected;#conditional{\"1\":\"activated\", \"0\":\"deactivated\"};#} the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_PAPER];%]\'."
+					changeDate 2020-06-18T10:47:42.623+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben die Option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_PAPER];%]\' {#flexMain.currentItemSelected;#conditional{\"1\":\"aktiviert.\", \"0\":\"deaktiviert.\"};#}"
+					changeDate 2020-06-18T10:47:42.623+0300 language "German"
+				},
+				TextToken {
+					text
+					"Ha {#flexMain.currentItemSelected;#conditional{\"1\":\"activado\", \"0\":\"desactivado\"};#} la opción \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_PAPER];%]\'."
+					changeDate 2020-06-18T10:47:42.623+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_ReceiptPreferenceMultipleChoiceSelection_Label_DISPLAY_ADA_Clicked"
+			textList {
+				TextToken {
+					text
+					"You have {#flexMain.currentItemSelected;#conditional{\"1\":\"activated\", \"0\":\"deactivated\"};#} the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_DISPLAY];%]\'."
+					changeDate 2022-03-26T14:12:52.995+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have {#flexMain.currentItemSelected;#conditional{\"1\":\"activated\", \"0\":\"deactivated\"};#} the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_DISPLAY];%]\'."
+					changeDate 2020-06-18T10:45:34.643+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben die Option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_DISPLAY];%]\' {#flexMain.currentItemSelected;#conditional{\"1\":\"aktiviert\", \"0\":\"deaktiviert\"};#}"
+					changeDate 2020-06-18T10:45:34.643+0300 language "German"
+				},
+				TextToken {
+					text
+					"Ha {#flexMain.currentItemSelected;#conditional{\"1\":\"activado\", \"0\":\"desactivado\"};#} la opción \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_DISPLAY];%]\'."
+					changeDate 2020-06-18T10:45:34.643+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceSelectionFailedInfo_Instruction_ADA" textList
+			{
+				TextToken {
+					text ".لم ينجح إختيارك في تفضيلات الايصال\r\n" changeDate
+					2022-03-26T14:23:42.502+0200 language "Arabic"
+				},
+				TextToken {
+					text "Receipt preference selection failed." changeDate
+					2015-06-29T15:47:03.583+0300 language "English"
+				},
+				TextToken {
+					text "Auswahl der Belegeinstellungen fehlgeschlagen." changeDate
+					2015-06-29T15:47:03.583+0300 language "German"
+				},
+				TextToken {
+					text "La selección de preferencia de recibo ha fallado." changeDate
+					2017-11-20T13:42:18.578+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_ReceiptPreferenceMultipleChoiceSelection_Label_FACEBOOK_ADA_Clicked"
+			textList {
+				TextToken {
+					text
+					"You have {#flexMain.currentItemSelected;#conditional{\"1\":\"activated\", \"0\":\"deactivated\"};#} the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_FACEBOOK];%]\'."
+					changeDate 2022-03-26T14:12:52.995+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have {#flexMain.currentItemSelected;#conditional{\"1\":\"activated\", \"0\":\"deactivated\"};#} the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_FACEBOOK];%]\'."
+					changeDate 2020-06-18T10:46:59.143+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben die Option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_FACEBOOK];%]\' {#flexMain.currentItemSelected;#conditional{\"1\":\"aktiviert.\", \"0\":\"deaktiviert.\"};#}"
+					changeDate 2020-06-18T10:46:59.143+0300 language "German"
+				},
+				TextToken {
+					text
+					"Ha {#flexMain.currentItemSelected;#conditional{\"1\":\"activado\", \"0\":\"desactivado\"};#} la opción \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_FACEBOOK];%]\'."
+					changeDate 2020-06-18T10:46:59.143+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_ReceiptPreferenceMultipleChoiceSelection_Label_TEXTMESSAGE_ADA_Clicked"
+			textList {
+				TextToken {
+					text
+					"You have {#flexMain.currentItemSelected;#conditional{\"1\":\"activated\", \"0\":\"deactivated\"};#} the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_TEXTMESSAGE];%]\'."
+					changeDate 2022-03-26T14:12:52.995+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have {#flexMain.currentItemSelected;#conditional{\"1\":\"activated\", \"0\":\"deactivated\"};#} the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_TEXTMESSAGE];%]\'."
+					changeDate 2020-06-18T10:48:33.083+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben die Option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_TEXTMESSAGE];%]\' {#flexMain.currentItemSelected;#conditional{\"1\":\"aktiviert.\", \"0\":\"deaktiviert.\"};#}"
+					changeDate 2020-06-18T10:48:33.083+0300 language "German"
+				},
+				TextToken {
+					text
+					"Ha {#flexMain.currentItemSelected;#conditional{\"1\":\"activado\", \"0\":\"desactivado\"};#} la opción \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_TEXTMESSAGE];%]\'."
+					changeDate 2020-06-18T10:50:20.955+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_ReceiptPreferenceMultipleChoiceSelection_Input_TWITTER_ErrorText"
+			textList {
+				TextToken {
+					text "Please enter a valid twitter account!" changeDate
+					2022-03-26T14:12:52.995+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please enter a valid twitter account!" changeDate
+					2016-10-11T18:04:54.178+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie einen gültigen Twitter Account ein!" changeDate
+					2016-10-11T18:04:54.178+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, escriba una dirección de twitter válida." changeDate
+					2017-11-20T14:03:59.789+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceMultipleChoiceSelection_ConfirmText" textList
+			{
+				TextToken {
+					text ".يرجى التحقق من إختيارك والضغط على التأكيد للمتابعة" changeDate
+					2023-02-14T03:04:37.584+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please verify your choice and press CONFIRM to continue."
+					changeDate 2016-10-11T18:01:47.361+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte überprüfen Sie Ihre Auswahl. Mit BESTÄTIGUNG können Sie fortfahren."
+					changeDate 2016-10-11T18:01:47.361+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, verifíque su selección y presione CONFIRMAR para continuar."
+					changeDate 2017-11-20T14:03:12.610+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceCompleteInfo_Message" textList {
+				TextToken {
+					text ".لقد تمّ تغيير إختيار إستلام الإيصال بنجاح" changeDate
+					2023-06-17T12:07:50.255+0300 language "Arabic"
+				},
+				TextToken {
+					text "The receipt preferences have been changed successfully" changeDate
+					2023-04-05T15:08:51.927+0300 language "English"
+				},
+				TextToken {
+					text "Die Belegeinstellungen wurden erfolgreich geändert." changeDate
+					2014-05-08T15:31:07.386+0300 language "German"
+				},
+				TextToken {
+					text "Las preferencias de recibo se han cambiado." changeDate
+					2017-11-20T13:46:12.709+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_RECCHG" textList {
+				TextToken {
+					text "" changeDate 2023-03-30T02:09:30.874+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-03-30T02:09:30.874+0300 language "English"
+				},
+				TextToken {
+					text "Belegeinstellungen" changeDate 2014-05-08T12:34:43.738+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de Recibo" changeDate 2017-11-20T13:15:28.646+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceCompleteInfo_Message_ADA" textList {
+				TextToken {
+					text ".لقد تمّ تغيير إختيار إستلام الإيصال بنجاح" changeDate
+					2023-06-17T12:07:44.241+0300 language "Arabic"
+				},
+				TextToken {
+					text "The receipt preferences have successfully been changed." changeDate
+					2014-05-08T15:30:22.915+0300 language "English"
+				},
+				TextToken {
+					text "Die Belegeinstellungen wurden erfolgreich geändert." changeDate
+					2014-05-08T15:31:09.576+0300 language "German"
+				},
+				TextToken {
+					text "Las preferencias de recibo se han cambiado." changeDate
+					2017-11-20T13:47:21.649+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceConfirmation_Message_ADA" textList {
+				TextToken {
+					text
+					"You have chosen the following receipt preferences. Is this correct? [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[1];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[1];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[2];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[2];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[3];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[3];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[4];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[4];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[5];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[5];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[6];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[6];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[7];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[7];;&]. In case of multiple selections done you will be asked to select one of your choices during a transaction."
+					changeDate 2022-03-26T14:12:52.995+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have chosen the following receipt preferences. Is this correct? [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[1];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[1];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[2];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[2];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[3];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[3];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[4];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[4];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[5];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[5];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[6];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[6];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[7];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[7];;&]. In case of multiple selections done you will be asked to select one of your choices during a transaction."
+					changeDate 2014-05-14T11:29:30.834+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben die folgenden Belegeinstellungen gewählt. Ist das korrekt? [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[1];;&]_ADA];%], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[2];;&]_ADA];%], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[3];;&]_ADA];%], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[4];;&]_ADA];%], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[5];;&]_ADA];%], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[6];;&]_ADA];%], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[7];;&]_ADA];%]. Im Falle einer Mehrfachauswahl werden Sie bei einer Transaktion aufgefordert, einen der Favoriten auszuwählen."
+					changeDate 2014-05-14T11:29:30.834+0300 language "German"
+				},
+				TextToken {
+					text
+					"Ha seleccionado las sigiuentes preferencias de recibo. ¿Es correcto? [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[1];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[1];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[2];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[2];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[3];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[3];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[4];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[4];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[5];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[5];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[6];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[6];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[7];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[7];;&]. En caso de tener selecciones múltiples será preguntado durante la transacción para que seleccione una de las opciones."
+					changeDate 2017-11-20T13:57:24.101+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_RECCHG_ADA" textList {
+				TextToken {
+					text "الطريقة المفضلة لإستلام الإيصال\r\n" changeDate
+					2022-04-25T22:21:54.828+0300 language "Arabic"
+				},
+				TextToken {
+					text "You are in receipt preferences" changeDate
+					2014-05-08T12:34:41.866+0300 language "English"
+				},
+				TextToken {
+					text "Sie befinden sich in den Belegeinstellungen" changeDate
+					2014-05-08T12:34:41.866+0300 language "German"
+				},
+				TextToken {
+					text "Usted está en preferencias de recibo" changeDate
+					2017-11-20T13:15:55.946+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceMultipleChoiceSelection_Instruction" textList
+			{
+				TextToken {
+					text "يرجى تحديد خيار واحد على الاقل" changeDate
+					2023-04-02T13:17:01.032+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please select at least one option." changeDate
+					2023-02-14T03:03:35.495+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte wählen Sie mindestens eine Option aus, wie Ihr Beleg erstellt werden soll und drücken Sie Bestätigung. Bei Mehrfachauswahl müssen Sie bei einer Transaktion einen der Favoriten auszuwählen."
+					changeDate 2018-11-30T12:56:41.851+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, selccione una opción sobre cómo quiere obtener su recibo y presione Confirmar. En caso de tener múltiples selecciones, será preguntado para que selccione una opción durante la transacción."
+					changeDate 2018-11-30T13:36:15.253+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceCompleteInfo_Instruction_ADA" textList {
+				TextToken {
+					text "" changeDate 2023-02-14T02:44:25.493+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-02-14T02:44:25.493+0300 language "English"
+				},
+				TextToken {
+					text "Bevorzugte Belegeinstellungen gespeichert." changeDate
+					2014-05-08T15:30:40.275+0300 language "German"
+				},
+				TextToken {
+					text "Preferencia de recibo cambiada." changeDate
+					2017-11-20T13:45:41.200+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_ReceiptPreferenceMultipleChoiceSelection_Input_TEXTMESSAGE_Label"
+			textList {
+				TextToken {
+					text "يرجى تحديد رقم هاتفك الخليوي\r\n" changeDate
+					2022-03-26T14:23:42.502+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please type in your mobile phone number." changeDate
+					2016-10-11T18:09:38.472+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie Ihre Mobilnummer ein." changeDate
+					2016-10-11T18:09:38.472+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca su número de teléfono móvil." changeDate
+					2017-11-20T14:09:44.208+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceSelectionFailedInfo_Message" textList {
+				TextToken {
+					text
+					"لم ينجح إختيارك في تفضيلات الايصال، لم يتغر إختيارك لاستلام الايصال\r\n"
+					changeDate 2023-04-10T11:08:15.203+0300 language "Arabic"
+				},
+				TextToken {
+					text "The receipt preference selection have not been changed" changeDate
+					2023-04-10T11:08:15.203+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die Auswahl der Belegeinstellungen ist fehlgeschlagen, die Belegeinstellungen wurden nicht geändert."
+					changeDate 2014-05-08T15:17:25.365+0300 language "German"
+				},
+				TextToken {
+					text
+					"La selección de preferencia de recibo ha fallado, las opciones no se han cambiado."
+					changeDate 2017-11-20T13:44:52.857+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_ReceiptPreferenceMultipleChoiceSelection_Input_FACEBOOK_ErrorText"
+			textList {
+				TextToken {
+					text "Please enter a valid facebook account!" changeDate
+					2022-03-26T14:12:52.995+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please enter a valid facebook account!" changeDate
+					2016-10-11T18:07:05.337+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie einen gültigen Facebook Account an!" changeDate
+					2016-10-11T18:07:05.337+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca una cuenta de facebook válida." changeDate
+					2017-11-20T14:06:13.402+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_RECCHG_ADA_Clicked" textList {
+				TextToken {
+					text "الطريقة المفضلة لإستلام الإيصال\r\n" changeDate
+					2022-04-25T22:21:35.437+0300 language "Arabic"
+				},
+				TextToken {
+					text "Receipt preferences" changeDate 2014-05-08T12:35:36.795+0300
+					language "English"
+				},
+				TextToken {
+					text "Belegeinstellungen" changeDate 2014-05-08T12:35:36.795+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de recibo" changeDate 2017-11-20T13:16:29.008+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceMultipleChoiceSelection_Label_FACEBOOK_ADA"
+			textList {
+				TextToken {
+					text
+					"to change the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_FACEBOOK];%]\'"
+					changeDate 2022-03-26T14:12:52.995+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"to change the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_FACEBOOK];%]\'"
+					changeDate 2020-06-15T15:07:51.652+0300 language "English"
+				},
+				TextToken {
+					text
+					"wenn Sie die Option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_FACEBOOK];%]\' ändern möchten "
+					changeDate 2020-06-15T15:07:51.652+0300 language "German"
+				},
+				TextToken {
+					text
+					"para cambiar de la opción \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_FACEBOOK];%]\'"
+					changeDate 2020-06-15T15:07:51.652+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceMultipleChoiceSelection_Input_TWITTER_Label"
+			textList {
+				TextToken {
+					text "Please enter your twitter account." changeDate
+					2022-03-26T14:12:52.995+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please enter your twitter account." changeDate
+					2016-10-11T18:05:48.100+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie Ihren Twitter Account an." changeDate
+					2016-10-11T18:05:48.100+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca su cuenta de twitter." changeDate
+					2017-11-20T14:04:41.888+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_ReceiptPreferenceMultipleChoiceSelection_Label_EMAIL_ADA_Clicked"
+			textList {
+				TextToken {
+					text
+					"You have {#flexMain.currentItemSelected;#conditional{\"1\":\"activated\", \"0\":\"deactivated\"};#} the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_EMAIL];%]\'."
+					changeDate 2022-03-26T14:12:52.995+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have {#flexMain.currentItemSelected;#conditional{\"1\":\"activated\", \"0\":\"deactivated\"};#} the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_EMAIL];%]\'."
+					changeDate 2020-06-18T10:46:17.333+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben die Option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_EMAIL];%]\' {#flexMain.currentItemSelected;#conditional{\"1\":\"aktiviert.\", \"0\":\"deaktiviert.\"};#}"
+					changeDate 2020-06-18T10:46:17.333+0300 language "German"
+				},
+				TextToken {
+					text
+					"Ha {#flexMain.currentItemSelected;#conditional{\"1\":\"activado\", \"0\":\"desactivado\"};#} la opción \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_EMAIL];%]\'."
+					changeDate 2020-06-18T10:46:17.333+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceMultipleChoiceSelection_Label_NO_ADA_Clicked"
+			textList {
+				TextToken {
+					text
+					"You have {#flexMain.currentItemSelected;#conditional{\"1\":\"activated\", \"0\":\"deactivated\"};#} the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_NO];%]\'."
+					changeDate 2022-03-26T14:12:52.995+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have {#flexMain.currentItemSelected;#conditional{\"1\":\"activated\", \"0\":\"deactivated\"};#} the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_NO];%]\'."
+					changeDate 2020-06-18T10:43:03.753+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben die Option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_NO];%]\' {#flexMain.currentItemSelected;#conditional{\"1\":\"aktiviert.\", \"0\":\"deaktiviert.\"};#}"
+					changeDate 2020-06-18T10:43:38.873+0300 language "German"
+				},
+				TextToken {
+					text
+					"Ha {#flexMain.currentItemSelected;#conditional{\"1\":\"activado\", \"0\":\"desactivado\"};#} la opción \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_NO];%]\'."
+					changeDate 2020-06-18T10:43:38.873+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_ReceiptPreferenceMultipleChoiceSelection_Input_EMAIL_PlaceHolder"
+			textList {
+				TextToken {
+					text "john.doe@example.com" changeDate 2022-03-26T14:12:52.995+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "john.doe@example.com" changeDate 2016-10-11T17:54:47.966+0300
+					language "English"
+				},
+				TextToken {
+					text "max.mustermann@beispiel.de" changeDate 2016-10-11T17:54:47.966+0300
+					language "German"
+				},
+				TextToken {
+					text "manolo.gonzalez@ejemplo.es" changeDate 2017-11-20T14:01:35.221+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceMultipleChoiceSelection_Label_PAPER_ADA"
+			textList {
+				TextToken {
+					text
+					"to change the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_PAPER];%]\'"
+					changeDate 2022-03-26T14:12:52.995+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"to change the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_PAPER];%]\'"
+					changeDate 2020-06-15T15:10:11.190+0300 language "English"
+				},
+				TextToken {
+					text
+					"wenn Sie die Option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_PAPER];%]\' ändern möchten"
+					changeDate 2020-06-15T15:10:11.190+0300 language "German"
+				},
+				TextToken {
+					text
+					"para cambiar de la opción \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_PAPER];%]\'"
+					changeDate 2020-06-15T15:10:11.190+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceCompleteInfo_Instruction" textList {
+				TextToken {
+					text "" changeDate 2023-02-14T02:44:16.072+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-02-14T02:44:16.072+0300 language "English"
+				},
+				TextToken {
+					text "Bevorzugte Belegeinstellungen gespeichert." changeDate
+					2014-05-08T15:30:37.155+0300 language "German"
+				},
+				TextToken {
+					text "Preferencia de recibo cambiada." changeDate
+					2017-11-20T13:45:30.548+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceMultipleChoiceSelection_Label_DISPLAY_ADA"
+			textList {
+				TextToken {
+					text
+					"to change the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_DISPLAY];%]\'"
+					changeDate 2022-03-26T14:12:52.995+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"to change the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_DISPLAY];%]\'"
+					changeDate 2020-06-15T15:05:07.055+0300 language "English"
+				},
+				TextToken {
+					text
+					"wenn Sie die Option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_DISPLAY];%]\' ändern möchten "
+					changeDate 2020-06-15T15:05:07.055+0300 language "German"
+				},
+				TextToken {
+					text
+					"para cambiar de la opción \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_DISPLAY];%]\'"
+					changeDate 2020-06-15T15:05:07.055+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceMultipleChoiceSelection_Label_TWITTER_ADA"
+			textList {
+				TextToken {
+					text
+					"to change the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_TWITTER];%]\'"
+					changeDate 2022-03-26T14:12:52.995+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"to change the option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_TWITTER];%]\'"
+					changeDate 2020-06-15T15:12:13.464+0300 language "English"
+				},
+				TextToken {
+					text
+					"wenn Sie die Option \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_TWITTER];%]\' ändern möchten"
+					changeDate 2020-06-15T15:12:13.464+0300 language "German"
+				},
+				TextToken {
+					text
+					"para cambiar de la opción \'[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_TWITTER];%]\'"
+					changeDate 2020-06-15T15:12:13.464+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceSelectionFailedInfo_Instruction" textList {
+				TextToken {
+					text ".لم ينجح إختيارك في تفضيلات الايصال\r\n" changeDate
+					2022-03-26T14:23:42.502+0200 language "Arabic"
+				},
+				TextToken {
+					text "Receipt preference selection failed." changeDate
+					2015-06-29T15:46:59.159+0300 language "English"
+				},
+				TextToken {
+					text "Auswahl der Belegeinstellungen fehlgeschlagen." changeDate
+					2015-06-29T15:46:59.159+0300 language "German"
+				},
+				TextToken {
+					text "La selección de preferencia de recibo ha fallado." changeDate
+					2017-11-20T13:42:02.874+0200 language "Spanish"
+				}
+			}
+		},
+		GeneralText {
+			textID "GUI_ReceiptPreferenceConfirmation_Message_DISPLAY" text
+			"[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_DISPLAY];%]" changeDate
+			2022-07-02T18:29:45.624+0300
+		},
+		GeneralText {
+			textID "GUI_ReceiptPreferenceConfirmation_Message_EMAIL" text
+			"[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_EMAIL];%]" changeDate
+			2022-07-02T18:29:55.503+0300
+		},
+		GeneralText {
+			textID "GUI_ReceiptPreferenceConfirmation_Message_FACEBOOK" text
+			"[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_FACEBOOK];%]" changeDate
+			2022-07-02T18:30:09.405+0300
+		},
+		GeneralText {
+			textID "GUI_ReceiptPreferenceConfirmation_Message_NO" text
+			"[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_NO];%]" changeDate
+			2022-07-02T18:30:21.788+0300
+		},
+		GeneralText {
+			textID "GUI_ReceiptPreferenceConfirmation_Message_PAPER" text
+			"[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_PAPER];%]" changeDate
+			2022-07-02T18:30:31.442+0300
+		},
+		GeneralText {
+			textID "GUI_ReceiptPreferenceConfirmation_Message_TEXTMESSAGE" text
+			"[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_TEXTMESSAGE];%]"
+			changeDate 2022-07-02T18:30:42.149+0300
+		},
+		GeneralText {
+			textID "GUI_ReceiptPreferenceConfirmation_Message_TWITTER" text
+			"[%WX_TEXT[GUI_ReceiptPreferenceSelection_Button_TWITTER];%]" changeDate
+			2022-07-02T18:30:53.262+0300
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceCompleteInfo_Headline" textList {
+				TextToken {
+					text "" changeDate 2023-02-14T02:44:16.072+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-02-14T02:44:16.072+0300 language "English"
+				},
+				TextToken {
+					text "Bevorzugte Belegeinstellungen gespeichert." changeDate
+					2014-05-08T15:30:37.155+0300 language "German"
+				},
+				TextToken {
+					text "Preferencia de recibo cambiada." changeDate
+					2017-11-20T14:45:30.548+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceConfirmation_Message" textList {
+				TextToken {
+					text
+					"<div class=\"centerAlign\">\r\nYou have chosen the following receipt preference(s). Is this correct?\r\n<br/>\r\n<br/>\r\n[%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[1];;&]];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[1];;&]<br/>\r\n[%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[2];;&]];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[2];;&]<br/>\r\n[%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[3];;&]];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[3];;&]<br/>\r\n[%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[4];;&]];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[4];;&]<br/>\r\n</div>"
+					changeDate 2023-08-30T16:17:39.381+0300 language "English"
+				},
+				TextToken {
+					text
+					"<div class=\"centerAlign\">\r\nلقد اخترت تفضيلات الإيصال التالية. هل هذا صحيح؟\r\n<br/>\r\n\r\n<br/>\r\n[%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[1];;&]];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[1];;&]<br/>\r\n[%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[2];;&]];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[2];;&]<br/>\r\n[%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[3];;&]];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[3];;&]<br/>\r\n[%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[4];;&]];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[4];;&]<br/>\r\n</div>"
+					changeDate 2023-08-30T16:17:39.381+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Sie haben die folgende(n) Belegeinstellung(en) gewählt. Ist das korrekt?<p class=\'font03\'>(Im Falle einer Mehrfachauswahl werden Sie bei einer Transaktion aufgefordert, einen der Favoriten auszuwählen.)</p><ul>[%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[1];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[1];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[2];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[2];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[3];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[3];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[4];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[4];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[5];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[5];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[6];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[6];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[7];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[7];;&]</p></ul>"
+					changeDate 2014-05-14T11:29:30.834+0300 language "German"
+				},
+				TextToken {
+					text
+					"Ha seleccionado las siguientes preferencias de recibo. Es correcto?<p class=\'font03\'>(En caso de tener múltiples selecciones, será preguntado durante la transacción para que seleccione una de las opciones.)</p><ul>[%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[1];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[1];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[2];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[2];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[3];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[3];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[4];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[4];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[5];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[5];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[6];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[6];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[7];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[7];;&]</p></ul>"
+					changeDate 2017-11-20T14:57:51.916+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_QTReceiptPreferenceConfirmation_Instruction" textList {
+				TextToken {
+					text "تفضيلات الإيصال" changeDate 2023-02-14T03:05:34.632+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Receipt preference confirmation" changeDate
+					2022-06-07T11:37:27.920+0300 language "English"
+				},
+				TextToken {
+					text "Bestätigung der Belegeinstellungen." changeDate
+					2015-06-29T15:47:22.393+0300 language "German"
+				},
+				TextToken {
+					text "Cofirmación de preferencia de recibo." changeDate
+					2017-11-20T14:47:48.066+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_QTReceiptPreferenceConfirmation_Instruction_ADA" textList {
+				TextToken {
+					text "تفضيلات الإيصال" changeDate 2023-02-14T03:05:43.364+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Receipt preference confirmation." changeDate
+					2015-06-29T15:47:35.625+0300 language "English"
+				},
+				TextToken {
+					text "Bestätigung der Belegeinstellungen." changeDate
+					2015-06-29T15:47:51.602+0300 language "German"
+				},
+				TextToken {
+					text "Cofirmación de preferencia de recibo." changeDate
+					2017-11-20T14:47:59.047+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_QTReceiptPreferenceConfirmation_Message" textList {
+				TextToken {
+					text "[%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message];%]" changeDate
+					2023-02-21T19:02:09.894+0300 language "English"
+				},
+				TextToken {
+					text "[%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message];%]" changeDate
+					2023-02-21T19:02:09.894+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Sie haben die folgende(n) Belegeinstellung(en) gewählt. Ist das korrekt?<p class=\'font03\'>(Im Falle einer Mehrfachauswahl werden Sie bei einer Transaktion aufgefordert, einen der Favoriten auszuwählen.)</p><ul>[%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[1];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[1];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[2];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[2];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[3];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[3];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[4];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[4];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[5];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[5];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[6];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[6];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[7];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[7];;&]</p></ul>"
+					changeDate 2014-05-14T11:29:30.834+0300 language "German"
+				},
+				TextToken {
+					text
+					"Ha seleccionado las siguientes preferencias de recibo. Es correcto?<p class=\'font03\'>(En caso de tener múltiples selecciones, será preguntado durante la transacción para que seleccione una de las opciones.)</p><ul>[%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[1];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[1];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[2];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[2];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[3];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[3];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[4];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[4];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[5];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[5];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[6];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[6];;&]</p> [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[7];;&]];%]<p class=\'font03\'>[&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[7];;&]</p></ul>"
+					changeDate 2017-11-20T14:57:51.916+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_QTReceiptPreferenceConfirmation_Message_ADA" textList {
+				TextToken {
+					text "[%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_ADA];%]"
+					changeDate 2023-02-21T19:02:59.705+0300 language "Arabic"
+				},
+				TextToken {
+					text "[%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_ADA];%]"
+					changeDate 2023-02-21T19:02:59.705+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben die folgenden Belegeinstellungen gewählt. Ist das korrekt? [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[1];;&]_ADA];%], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[2];;&]_ADA];%], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[3];;&]_ADA];%], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[4];;&]_ADA];%], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[5];;&]_ADA];%], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[6];;&]_ADA];%], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[7];;&]_ADA];%]. Im Falle einer Mehrfachauswahl werden Sie bei einer Transaktion aufgefordert, einen der Favoriten auszuwählen."
+					changeDate 2014-05-14T11:29:30.834+0300 language "German"
+				},
+				TextToken {
+					text
+					"Ha seleccionado las sigiuentes preferencias de recibo. ¿Es correcto? [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[1];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[1];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[2];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[2];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[3];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[3];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[4];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[4];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[5];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[5];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[6];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[6];;&], [%WX_TEXT[GUI_ReceiptPreferenceConfirmation_Message_[&CCTAFW_PROP_RECEIPT_PREFERENCE[7];;&]_ADA];%] [&CCTAFW_PROP_RECEIPT_PREFERENCE_DETAILS[7];;&]. En caso de tener selecciones múltiples será preguntado durante la transacción para que seleccione una de las opciones."
+					changeDate 2017-11-20T14:57:24.101+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ReceiptPreferenceSelectionFailedInfo_Headline" textList {
+				TextToken {
+					text "" changeDate 2023-02-21T20:11:10.459+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-02-21T20:11:10.459+0300 language "English"
+				},
+				TextToken {
+					text "Auswahl der Belegeinstellungen fehlgeschlagen." changeDate
+					2015-06-29T15:46:59.159+0300 language "German"
+				},
+				TextToken {
+					text "La selección de preferencia de recibo ha fallado." changeDate
+					2017-11-20T14:42:02.874+0300 language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.4"
+	}

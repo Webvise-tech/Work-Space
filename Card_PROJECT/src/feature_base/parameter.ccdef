@@ -1,0 +1,133 @@
+/*
+ * Card Class Parameter
+ */
+package "VCP-Pro" {
+
+	PARAMETERS
+
+	/*
+	 * Definition of Card Table Parameters. The Parameters may be referenced by the various Card Classes.
+	 * The Card Classes will set their own related value. All values which can be used by Card Classes
+	 * must be specified here in the values list or as a regular expression.
+	 * 
+	 * After version bas_tfw.dll 4228 all parameters are optional if the parameter is not set the default value
+	 * is used
+	 */
+	parameters {
+		name "PIN_FLAG" {
+			description "Specifies in which communication point the encrypted pin data will be sent to the host
+							optional:
+										TA_PIN_FLAG_AUTH_CHECK = 1  encrypted pin data applied at authorization request
+										TA_PIN_FLAG_PIN_CHECK = 2  encrypted pin data applied at pin check request
+										TA_PIN_FLAG_AUTH_AND_PIN = 3  encrypted pin data applied at authorization and pin check request"
+			values { "1" , "2" , "3" } // default is "3"
+		}
+		name "PIN_PAD" {
+			description "Specifies the character that is used to pad the PIN before it is encrypted and placed in the transaction record.
+							optional"
+// values {"0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "A", "B", "C", "D", "E", "F"}
+			expression "[0-9A-F]|0x0F"
+			hint "allowed padding characters are 0..1 and A..F"
+		}
+		name "PIN_FORMAT" {
+			description "Specifies the format of the PIN when it is placed in the transaction record. (optional)\r\n0 = 3624_ECI2, 1 = ANSI, 2 = ISO_0, 3 = ECI_3_VISA, 4 = ISO_1, 5 = ECI_2, 6 = VISA, 7 = DIEBOLD, 8 = ISO_3, 9 = ISO_4"
+			values { "<not supported>" , "0" , "1" , "2" , "3" , "4" , "5" , "6" , "7" , "8" , "9" }
+		}
+
+		// NOTE: CARD CLASS PARAMETER "COMMENT" should be taken from Description field
+		// GRP_ID_TRK -> CardValidationFW
+		// GRP_ID_VALUE -> CardValidationFW
+		name "LANGUAGE" {
+			description "Defines the card language(s). If one language is given, the language is automatically changed. In case of multiple languages given (comma separated) a language selection 
+							view is shown, allowing to select from the given languages (example: 'ENGLISH' or 'ENGLISH,GERMAN').
+							optional"
+			expression ".*" // default is ""
+		}
+		name "LANGUAGE_AFTER_COM" {
+			description "Defines to wait with the language selection or change after CV from host to wait if language preferences send form host."
+			values { "TRUE" , "1" } // default is not in card table
+		}
+		name "ADMIN_CARD" {
+			description "Defines whether cards of this type are operator cards.
+							optional"
+			values { "0" , "1" } // default is "0"
+		}
+		name "FEE_ACTIVATION" {
+			description "If the FEE_ACTIVATION parameter of a function is set to �1� (i.e. optional) and this semicolon-separated list contains the function name, a fee will be 
+						applied to customers using cards matching the table this value is in.
+						optional"
+			values { "" , "AIN" , "ACCLIST" , "ALL" , "BAL" , "BARCODE" , "BILLPAY" , "COININ" , "CINMIXED" , "CIN" , "COINOUT" , "COUTMIXED" , "COUT" , "CEXMIXED" , "CEXNOTES" , "CHCCDM" , "PAY" , "SHOP" , "ENV" , "COUTFAST" , "FCCHG" , "ORDCASH" , "ORDCURR" , "ORDPOST" , "INF" , "FIXDEP" , "LANGCHG" , "MCOUTWITHDRAWAL" , "STPM" , "MCOUTORDER" , "PBKUPD" , "ENVPAY" , "PAYSPOT" , "PINCHG" , "PREPAID" , "SHOP_POSTALPF" , "RECCHG" , "STAMP" , "SHOP_POSTALST" , "STP" , "TRA" , "CHQVIEW" , "ASCOININ" , "ASCINMIXED" , "ASCIN" , "ASCOUT" , "ASCEXMIXED" , "ASCEXNOTES" }
+		}
+		name "EMV_LANGUAGE_SELECTION" {
+			description "Specifies whether an automatic EMV language selection shall be made.
+							optional"
+			values { "0" , "1" } // default is "0"
+		}
+
+		// This is an optional parameter
+		name "EXPLICIT_DENY" {
+			description "Specifies whether a card classified in this card table is denied or not. The parameter is optional.
+							optional"
+			values { "yes" , "no" } // default no denial
+		}
+		// This is an optional parameter
+		name "CUSTOMER_CONTENTS" {
+			description "This parameter is used to define receipt logo(s) card class specific. At the maximum 8 different contents can be configured, separated by a '|'.
+							optional"
+			expression ".*"
+		}
+		name "PIN_OPTIONS" {
+			description "Defines the minimum and maximum amount of PIN digits to enter and whether the input should auto confirm (min,max,auto confirm).
+							optional"
+			values { "4,6,0" , "4,4,1" , "4,6,1" , "4,12,0" , "4,4,0" }
+		}
+		name "PIN_KEY_NAME" {
+			description "In each card class in the card table the parameter PIN_KEY_NAME may be introduced.
+							optional"
+			expression ".*" // e.g. "PTASC_PAC"
+		}
+		// Account type filtering 
+		name "ACCOUNT_TYPE" {
+			description "Specifies the type(s) of accounts supported for (account selection of) the customer function (comma separated list).
+							optional"
+			expression ".*"
+		}
+		name "FROM_ACCOUNT_TYPE" {
+			description "Specifies the type(s) of accounts supported for a from account selection of the customer function (comma separated list).
+					This parameter overrides the parameter ACCOUNT_TYPE
+					optional"
+			expression ".*"
+		}
+		name "TO_ACCOUNT_TYPE" {
+			description "Specifies the type(s) of accounts supported for a to account selection of the customer function (comma separated list).
+					This parameter overrides the parameter ACCOUNT_TYPE
+					optional"
+			expression ".*"
+		}
+		name "DYNAMIC_FIT_BLACK_LIST" {
+			description "Specifies list of card table parameters (or '*' = all), which will not be deleted and set by a FIT download. If DYNAMIC_FIT_CUSTOM_CLEANUP is set to �1�, this parameter can be used in DEFAULT CARD TABLES.
+							optional (ONLY supported by VCP-Pro/NDC)"
+			expression ".*" // default is ""
+		}
+		name "MENU" {
+			description "Optional parameter that specifies the menu order and the submenus of the menu.\r\nFurthermore, it specifies which functions will be enabled in the menu!\r\n\r\nExample:\r\n\"order\":[\"COUTFAST\",\"COUT\",\"DEPOSIT_OPTIONS\",\"BAL\",\"TRA\"],\"submenus\":[{\"DEPOSIT_OPTIONS\":[\"CIN\",\"COININ\",\"CINMIXED\",\"CHCCDM\",\"MIXEDMEDIA\",\"CHQCASH\",\"ENV\",\"PARALLELMEDIA\"]}]\r\nThe \'extendedpriorities\' of the MenuSelection / MenuSelectionVCP viewkey have to be set to CCTAFW_PROP_MENU_PREFERENCE_CARD.\r\nThe parameters MENU, MENU_STATICPOS and MENU_PROMINENT belong together. If one of these parameters is set, the \'extendedpriorities\' of the MenuSelection / MenuSelectionVCP viewkey will be ignored!\r\nIf not set, the priorities\' settings \'order\' and \'submenus\' defined in the viewkey MenuSelection / MenuSelectionVCP will be valid."
+			expression "^$"
+		}
+		name "MENU_STATICPOS" {
+			description "Optional parameter that specifies the static positions of the menu items in a softkey viewset.\r\nExample:\r\n\"staticpos\":[\"COUTFAST=2\",\"COUT=3\",\"DEPOSIT_OPTIONS=4\",\"BAL=6\",\"TRA=7\"]\r\nThe \'extendedpriorities\' of the MenuSelection / MenuSelectionVCP viewkey have to be set to CCTAFW_PROP_MENU_PREFERENCE_CARD.\r\nIf not set, the priorities\' settings \'staticpos\' defined in the viewkey MenuSelection / MenuSelectionVCP will be valid.\r\nThe parameters MENU, MENU_STATICPOS and MENU_PROMINENT belong together. If one of these parameters is set, the \'extendedpriorities\' of the MenuSelection / MenuSelectionVCP viewkey will be ignored!"
+			expression "^$"
+		}
+		name "MENU_PROMINENT" {
+			description "Optional parameter that specifies the prominent items of the menu etc.\r\nExample:\r\n\"prominent\":[\"COUTFAST=prominentItem\",\"BAL\"=prominentItem\",\"DEPOSIT_OPTIONS=subMenuItem\"]\r\nThe extendedpriorities of the MenuSelection / MenuSelectionVCP viewkey have to be set to CCTAFW_PROP_MENU_PREFERENCE_CARD.\r\nIf not set, the priorities\' settings \'prominent\' defined in the viewkey MenuSelection / MenuSelectionVCP will be valid.\r\nThe parameters MENU, MENU_STATICPOS and MENU_PROMINENT belong together. If one of these parameters is set, the \'extendedpriorities\' of the MenuSelection / MenuSelectionVCP viewkey will be ignored!"
+			expression "^$"
+		}
+		name "MENU_ITEM" {
+			description ""
+			values { "ACCOUNTCHG" , "TRA" , "BAL" , "BILLPAY" , "BILLPAYCASH" , "BILLPAYCHEQUE" , "COININ" , "CINMIXED" , "CIN" , "COINOUT" , "COUTMIXED" , "COUT" , "CHQCASH" , "CHCCDM" , "VOUCHER" , "ENV" , "COUTFAST" , "FCCHG" , "ORDCHQ" , "ORDCURR" , "ORDCASH" , "ORDPOST" , "LANGCHG" , "MENUCHG" , "STPM" , "MIXEDMEDIA" , "PARALLELMEDIA" , "ENVPAY" , "PINCHG" , "PINUNLOCK" , "VCPPREFS" , "PREPAID" , "CIN_PRESTAGED" , "COUT_PRESTAGED" , "RECCHG" , "CLEARPREFCHG" , "STP" }
+		}
+	}
+}
+ToolingVersion {
+	modelVersion "1.00"
+	toolVersion "3.2.2.3"
+}

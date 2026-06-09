@@ -1,0 +1,4279 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_*_Button_CARDLESS_ADA_Clicked" textList {
+				TextToken {
+					text "بدون بطاقة" changeDate 2022-06-05T10:42:08.406+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cardless" changeDate 2015-06-12T12:26:28.405+0300 language
+					"English"
+				},
+				TextToken {
+					text "Ohne Karte" changeDate 2015-06-12T12:26:28.405+0300 language
+					"German"
+				},
+				TextToken {
+					text "Sin tarjeta" changeDate 2017-06-27T14:03:11.575+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceCheckCashingProcessedInfoWithChanges_Instruction"
+			textList {
+				TextToken {
+					text "Cheque cashing approved. Please press Confirm." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Cheque cashing approved. Please press Confirm." changeDate
+					2015-06-29T15:49:59.859+0300 language "English"
+				},
+				TextToken {
+					text
+					"Genehmigung Scheckauszahlung beendet. Bitte drücken Sie Bestätigung."
+					changeDate 2015-06-29T15:49:59.859+0300 language "German"
+				},
+				TextToken {
+					text "Retirada con cheque aprobada. Por favor pulse Confirmar."
+					changeDate 2017-06-28T09:01:26.608+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ImageValidationInfo_Message_TRANSACTION_PENDING_AGAIN_ADA"
+			textList {
+				TextToken {
+					text "Your request for image validation will soon be processed."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for image validation will soon be processed."
+					changeDate 2017-06-14T16:21:49.184+0300 language "English"
+				},
+				TextToken {
+					text "Ihre Validierungsanfrage wird in Kürze bearbeitet." changeDate
+					2017-06-16T08:44:04.616+0300 language "German"
+				},
+				TextToken {
+					text "Su solicitud de validación de imagen se procesará en breve."
+					changeDate 2017-11-20T13:03:33.687+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_AssistanceDepositChequesProcessedInfoWithChanges_Message_ADA_MIXEDMEDIA"
+			textList {
+				TextToken {
+					text
+					"Total amount notes: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCAINTAFW_PROP_TRANSACTION_DATA_SUM_MINOR;#C;0&]"
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Total amount notes: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCAINTAFW_PROP_TRANSACTION_DATA_SUM_MINOR;#C;0&]"
+					changeDate 2018-11-26T18:13:49.158+0200 language "English"
+				},
+				TextToken {
+					text
+					"Gesamtbetrag Noten: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCAINTAFW_PROP_TRANSACTION_DATA_SUM_MINOR;#C;0&]"
+					changeDate 2018-11-26T18:13:49.158+0200 language "German"
+				},
+				TextToken {
+					text
+					"Importe total de billetes: [&CCCAINTAFW_PROP_TRANSACTION_DATA_SUM_MINOR;#C;0&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2018-11-26T18:13:49.158+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessDualIdentificationSelection_Label_RightColumn" textList
+			{
+				TextToken {
+					text "Something I have" changeDate 2022-03-26T14:12:50.496+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Something I have" changeDate 2018-10-11T17:57:50.697+0300 language
+					"English"
+				},
+				TextToken {
+					text "Etwas das ich bei mir habe" changeDate 2018-10-11T17:57:50.697+0300
+					language "German"
+				},
+				TextToken {
+					text "Algo que tengo" changeDate 2018-10-11T17:57:50.697+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdEntry_Input_SSN_HelpText" textList {
+				TextToken {
+					text
+					"Please enter your [%WX_TEXT[GUI_CardlessIdEntry_Input_SSN_Label];%] and press Confirm."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please enter your [%WX_TEXT[GUI_CardlessIdEntry_Input_SSN_Label];%] and press Confirm."
+					changeDate 2017-05-18T11:56:04.259+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte geben Sie Ihre [%WX_TEXT[GUI_CardlessIdEntry_Input_SSN_Label];%] ein und drücken Sie Bestätigung."
+					changeDate 2017-05-18T11:56:04.259+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, introduzca su [%WX_TEXT[GUI_CardlessIdEntry_Input_SSN_Label];%] y presione Confirmar."
+					changeDate 2017-11-20T12:35:24.519+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_AssistanceDepositChequesApprovalInfo_Message_TRANSACTION_CLAIMED"
+			textList {
+				TextToken {
+					text "Your request for deposit is being processed." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for deposit is being processed." changeDate
+					2016-03-23T14:49:53.565+0200 language "English"
+				},
+				TextToken {
+					text "Ihr Auftrag zur Genehmigung der Einzahlung wird bearbeitet."
+					changeDate 2016-03-23T14:49:53.565+0200 language "German"
+				},
+				TextToken {
+					text "Su solicitud de depósito está siendo procesada." changeDate
+					2017-06-27T12:49:43.811+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_StoreTransactionSettingsSuccessInfo_Instruction" textList {
+				TextToken {
+					text "" changeDate 2023-06-17T12:17:50.827+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-06-17T12:17:50.827+0300 language "English"
+				},
+				TextToken {
+					text "Einstellungen erfolgreich gespeichert." changeDate
+					2015-07-01T10:24:24.254+0300 language "German"
+				},
+				TextToken {
+					text "Configuración guardada correctamente." changeDate
+					2017-06-27T14:37:03.375+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdEntry_Input_Account_ErrorText" textList {
+				TextToken {
+					text "Please enter exactly 10 digits." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please enter exactly 10 digits." changeDate
+					2017-05-18T12:37:00.273+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie genau 10 Ziffern ein." changeDate
+					2017-05-18T12:37:00.273+0300 language "German"
+				},
+				TextToken {
+					text "Introduzca exactamente 10 dígitos por favor." changeDate
+					2017-11-20T12:56:34.258+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_StoreTransactionSettingsSuccessInfo_Message" textList {
+				TextToken {
+					text
+					"The settings  of the current withdrawal transaction were stored successfully."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The settings  of the current withdrawal transaction were stored successfully."
+					changeDate 2015-07-01T10:17:23.791+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die Einstellungen der aktuellen Auszahltransaktion wurden erfolgreich gespeichert."
+					changeDate 2015-07-01T10:17:29.672+0300 language "German"
+				},
+				TextToken {
+					text
+					"La configuración de la transacción de retirada actual se guardó correctamente."
+					changeDate 2017-06-28T08:55:25.728+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_TwoStepATMValidationInfo_Instruction" textList {
+				TextToken {
+					text "Please check if this ATM beep and flash." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please check if this ATM beep and flash." changeDate
+					2020-12-14T13:42:40.482+0200 language "English"
+				},
+				TextToken {
+					text "Bitte prüfen Sie, ob dieser Geldautomat piept und blinkt."
+					changeDate 2020-12-09T14:49:41.298+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, comprueba si este cajero automático pita y parpadea."
+					changeDate 2020-12-09T14:49:41.298+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceDepositChequesProcessedInfo_Message_MIXEDMEDIA"
+			textList {
+				TextToken {
+					text
+					"Your request for cheque deposit approval has been finished.<br>All verifiable cheques have been accepted.<br><br>Total amount of [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] requested cheques: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCHCCDMTAFW_SUM;#C;&]<br>Total amount notes: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCAINTAFW_PROP_TRANSACTION_DATA_SUM_MINOR;#C;0&]"
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your request for cheque deposit approval has been finished.<br>All verifiable cheques have been accepted.<br><br>Total amount of [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] requested cheques: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCHCCDMTAFW_SUM;#C;&]<br>Total amount notes: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCAINTAFW_PROP_TRANSACTION_DATA_SUM_MINOR;#C;0&]"
+					changeDate 2016-08-29T17:35:53.943+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Auftrag zur Genehmigung des Scheckdeposit wurde beendet.<br>Alle prüfbaren Schecks wurden genehmigt.<br><br>Gesamtbetrag von [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] angeforderten Schecks: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCHCCDMTAFW_SUM;#C;&]<br>Gesamtbetrag Noten: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCAINTAFW_PROP_TRANSACTION_DATA_SUM_MINOR;#C;0&]"
+					changeDate 2016-08-29T17:35:53.943+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su solicitud de aprobación de retirada con cheque finalizó.<br>Se aceptaron todos los cheques verificables.<br><br>Importe total de [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] cheques solicitados: [&CCCHCCDMTAFW_SUM;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]<br>Importe total de billetes: [&CCCAINTAFW_PROP_TRANSACTION_DATA_SUM_MINOR;#C;0&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]\r\n"
+					changeDate 2017-06-28T09:08:02.901+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ImageValidationInfo_Message_TRANSACTION_CLAIMED_ADA" textList {
+				TextToken {
+					text "Your request for image validation has been claimed by a teller."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for image validation has been claimed by a teller."
+					changeDate 2017-06-14T16:22:48.629+0300 language "English"
+				},
+				TextToken {
+					text "Ihre Validierungsanfrage ist in Bearbeitung." changeDate
+					2017-06-16T08:44:22.913+0300 language "German"
+				},
+				TextToken {
+					text "Su solicitud de validación de imagen está en proceso." changeDate
+					2017-11-20T13:05:11.704+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceLimitApprovalInfo_Message_INIT" textList {
+				TextToken {
+					text "يرجى الإنتظار" changeDate 2022-04-25T22:46:07.801+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Please wait..." changeDate 2016-07-21T16:42:41.870+0300 language
+					"English"
+				},
+				TextToken {
+					text "Bitte warten..." changeDate 2016-07-21T16:42:41.870+0300 language
+					"German"
+				},
+				TextToken {
+					text "Espere por favor..." changeDate 2017-06-27T15:15:19.139+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DocumentScanPrepare_Instruction_SSN_BACK" textList {
+				TextToken {
+					text
+					"Please put the back of your social security card on the scanner and press SCAN."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please put the back of your social security card on the scanner and press SCAN."
+					changeDate 2017-05-03T14:35:50.482+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte legen Sie die Rückseite Ihres Sozialversicherungsausweises auf den Scanner und drücken Sie SCANNEN."
+					changeDate 2017-05-03T14:35:50.482+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, ponga la parte de atrás de su tarjeta de la seguridad social en el escaner y presione ESCANEAR."
+					changeDate 2017-05-03T14:35:50.482+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceSupportInfo_Message_REQUEST_WAITING" textList {
+				TextToken {
+					text "Looking for an assistant" changeDate 2022-03-26T14:12:50.496+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Looking for an assistant" changeDate 2014-12-11T17:07:05.134+0200
+					language "English"
+				},
+				TextToken {
+					text "Unterstützung wird angefragt" changeDate
+					2014-12-11T17:07:05.134+0200 language "German"
+				},
+				TextToken {
+					text "Solicitando asistencia" changeDate 2017-06-27T12:28:19.063+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceCancelledInfo_Instruction" textList {
+				TextToken {
+					text "Assistance canceled." changeDate 2022-03-26T14:12:50.496+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Assistance canceled." changeDate 2015-06-29T15:49:13.784+0300
+					language "English"
+				},
+				TextToken {
+					text "Unterstützung abgebrochen." changeDate 2015-06-29T15:49:13.784+0300
+					language "German"
+				},
+				TextToken {
+					text "Asistencia cancelada." changeDate 2017-06-27T12:48:56.348+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceLimitApprovalInfo_Message_INIT_ADA" textList {
+				TextToken {
+					text "يرجى الإنتظار" changeDate 2022-04-25T22:46:13.332+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Please wait..." changeDate 2016-07-21T16:42:24.164+0300 language
+					"English"
+				},
+				TextToken {
+					text "Bitte warten..." changeDate 2016-07-21T16:42:24.164+0300 language
+					"German"
+				},
+				TextToken {
+					text "Espere por favor..." changeDate 2017-06-27T15:15:27.374+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessDualIdentificationSelection_Headline" textList {
+				TextToken {
+					text "Two forms of ID required" changeDate 2022-03-26T14:12:50.496+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Two forms of ID required" changeDate 2018-10-11T17:49:46.182+0300
+					language "English"
+				},
+				TextToken {
+					text "Zwei Arten einer Identifikation benötigt" changeDate
+					2018-10-11T18:00:06.584+0300 language "German"
+				},
+				TextToken {
+					text "Se necesitan dos tipos de identificación" changeDate
+					2018-10-11T18:00:06.584+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdentificationSelection_Button_Account" textList {
+				TextToken {
+					text "Account number" changeDate 2022-03-26T14:12:50.496+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Account number" changeDate 2017-04-27T17:08:03.191+0300 language
+					"English"
+				},
+				TextToken {
+					text "Kontonummer" changeDate 2017-04-27T17:08:03.191+0300 language
+					"German"
+				},
+				TextToken {
+					text "Número de cuenta" changeDate 2017-11-20T12:12:23.266+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_CARDLESS" textList {
+				TextToken {
+					text "بدون بطاقة" changeDate 2022-06-05T10:41:53.188+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cardless" changeDate 2015-06-12T12:24:40.272+0300 language
+					"English"
+				},
+				TextToken {
+					text "Ohne Karte" changeDate 2015-06-12T12:24:40.272+0300 language
+					"German"
+				},
+				TextToken {
+					text "Sin tarjeta" changeDate 2017-06-27T14:03:06.244+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_StoreTransactionSettingsFailedInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"The settings of the current withdrawal transaction were not stored."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The settings of the current withdrawal transaction were not stored."
+					changeDate 2015-07-01T10:13:51.274+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die Einstellungen der aktuellen Auszahltransaktion wurden nicht gespeichert."
+					changeDate 2015-07-01T10:14:00.010+0300 language "German"
+				},
+				TextToken {
+					text
+					"La configuración de la transacción de retirada actual no se pudo guardar."
+					changeDate 2017-06-28T08:54:28.982+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ImageValidationRescanInfo_Message" textList {
+				TextToken {
+					text
+					"The host system has declined the quality of the uploaded image(s), you need to process them again."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The host system has declined the quality of the uploaded image(s), you need to process them again."
+					changeDate 2014-12-11T17:04:36.144+0200 language "English"
+				},
+				TextToken {
+					text
+					"Der Host hat die Qualität der Dokumente abgelehnt und Sie müssen den Vorgang wiederholen."
+					changeDate 2014-12-11T17:04:36.144+0200 language "German"
+				},
+				TextToken {
+					text
+					"El sistema ha rechazado la calidad de las imagenes cargadas, tienen que ser procesadas de nuevo."
+					changeDate 2017-11-20T11:33:02.998+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ImageValidationInfo_Message_TRANSACTION_PENDING_ADA" textList {
+				TextToken {
+					text "Your request for image validation will soon be processed."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for image validation will soon be processed."
+					changeDate 2017-06-14T16:20:24.138+0300 language "English"
+				},
+				TextToken {
+					text "Ihre Validierungsanfrage wird in Kürze bearbeitet." changeDate
+					2017-06-16T08:43:53.823+0300 language "German"
+				},
+				TextToken {
+					text "Su solicitud de validación de imagen se procesará en breve."
+					changeDate 2017-11-20T13:02:38.141+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_AssistanceDepositChequesApprovalInfo_Message_TRANSACTION_CLAIMED_ADA"
+			textList {
+				TextToken {
+					text "Your request for deposit is being processed." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for deposit is being processed." changeDate
+					2016-03-23T14:50:25.296+0200 language "English"
+				},
+				TextToken {
+					text "Ihr Auftrag zur Genehmigung der Einzahlung wird bearbeitet."
+					changeDate 2016-03-23T14:50:25.296+0200 language "German"
+				},
+				TextToken {
+					text "Su solicitud de depósito está siendo procesada." changeDate
+					2017-06-27T12:49:47.167+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedInitializationFailedInfo_Instruction" textList {
+				TextToken {
+					text "Bitte beachten Sie." changeDate 2015-06-25T11:44:49.962+0300
+					language "German"
+				},
+				TextToken {
+					text "Por favor considere." changeDate 2017-06-27T14:06:39.865+0300
+					language "Spanish"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:30:19.975+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:30:19.975+0300 language "English"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedTransactionConfirmation_Message_PRESTAGED_CASHIN"
+			textList {
+				TextToken {
+					text "Do you want to run your prestaged cash deposit transaction?"
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Do you want to run your prestaged cash deposit transaction?"
+					changeDate 2017-04-10T12:40:40.256+0300 language "English"
+				},
+				TextToken {
+					text "Möchten Sie Ihre vorbereitete Geldeinzahl-Transaktion durchführen"
+					changeDate 2017-04-10T12:40:40.256+0300 language "German"
+				},
+				TextToken {
+					text
+					"¿Desea realizar la transacción de depósito de efectivo preestablecida?"
+					changeDate 2017-11-20T11:55:10.781+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdEntry_Button_Cancel_ADA_Clicked" textList {
+				TextToken {
+					text "You have pressed  [%WX_TEXT[GUI_*_Button_Cancel_ADA];%]. "
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "You have pressed  [%WX_TEXT[GUI_*_Button_Cancel_ADA];%]. "
+					changeDate 2017-05-18T14:47:34.946+0300 language "English"
+				},
+				TextToken {
+					text "Sie haben [%WX_TEXT[GUI_*_Button_Cancel_ADA];%] gedrückt. "
+					changeDate 2017-05-18T14:47:34.946+0300 language "German"
+				},
+				TextToken {
+					text "Ha presionado [%WX_TEXT[GUI_*_Button_Cancel_ADA];%]. " changeDate
+					2017-11-20T13:01:20.169+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceSupportInfo_Message_REQUEST_TAKEN" textList {
+				TextToken {
+					text "Assistant is coming" changeDate 2022-03-26T14:12:50.496+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Assistant is coming" changeDate 2014-12-11T17:08:33.308+0200
+					language "English"
+				},
+				TextToken {
+					text "Mitarbeiter ist informiert und wird gleich vorbeikommen" changeDate
+					2014-12-11T17:08:33.308+0200 language "German"
+				},
+				TextToken {
+					text "La ayuda está llegando" changeDate 2017-06-27T12:31:44.153+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_AssistanceDepositChequesApprovalInfo_Message_TRANSACTION_PROCESSED_WITH_CHANGES"
+			textList {
+				TextToken {
+					text "Your request for deposit approval has been finished with changes."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for deposit approval has been finished with changes."
+					changeDate 2016-03-23T14:52:52.423+0200 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Auftrag zur Genehmigung der Einzahlung wurde mit Änderungen beendet."
+					changeDate 2016-03-23T14:52:52.423+0200 language "German"
+				},
+				TextToken {
+					text "Su solicitud de aprobación de depósito finalizó con cambios."
+					changeDate 2017-06-28T08:42:39.842+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Label_DocumentType_SSN" textList {
+				TextToken {
+					text "Social security card" changeDate 2022-03-26T14:12:50.496+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Social security card" changeDate 2017-04-27T17:25:26.913+0300
+					language "English"
+				},
+				TextToken {
+					text "Sozialversicherungsausweis" changeDate 2017-04-27T17:25:26.913+0300
+					language "German"
+				},
+				TextToken {
+					text "Tarjeta de la seguridad social" changeDate
+					2017-11-20T12:20:41.921+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DocumentScanning_Instruction_DriversLicense" textList {
+				TextToken {
+					text "Your driver\'s license is being scanned." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your driver\'s license is being scanned." changeDate
+					2017-05-03T14:45:37.839+0300 language "English"
+				},
+				TextToken {
+					text "Ihr Führerschein wird gescannt." changeDate
+					2017-05-03T14:45:37.839+0300 language "German"
+				},
+				TextToken {
+					text "Su carnet de conducir se está escaneando." changeDate
+					2017-11-20T12:32:31.737+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedTransactionCodeInput_Instruction_ADA" textList {
+				TextToken {
+					text ".الرجاء ادخال الرقم المرجعي للعملية" changeDate
+					2022-09-04T01:37:16.337+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please enter a valid transaction reference code." changeDate
+					2022-09-04T01:37:03.761+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte geben Sie einen gültigen Zugangscode für vorbereitete Transaktionen ein und drücken Sie Bestätigung."
+					changeDate 2015-06-12T12:20:02.679+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor introduzca un código de acceso válido para las transacciones preestablecidas y pulse Confirmar."
+					changeDate 2017-06-27T13:59:05.466+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_AssistanceDepositChequesApprovalInfo_Message_TRANSACTION_PENDING_AGAIN_ADA"
+			textList {
+				TextToken {
+					text
+					"Your request for deposit approval has been canceled. It will soon be processed again."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your request for deposit approval has been canceled. It will soon be processed again."
+					changeDate 2018-02-14T17:27:12.381+0200 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Auftrag zur Genehmigung der Einzahlung wurde abgebrochen. Er wird gleich wieder bearbeitet."
+					changeDate 2018-02-14T17:27:22.630+0200 language "German"
+				},
+				TextToken {
+					text
+					"Se canceló su solicitud de aprobación de depósito. Pronto será procesado nuevamente."
+					changeDate 2018-02-14T17:27:32.600+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceCheckCashingProcessedInfoWithChanges_Message_ADA"
+			textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceCheckCashingProcessedInfoWithChanges_Message_[&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]];Your request for cheque cashing approval has been finished. Some cheques have been changed/declined. Total amount of [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] approved cheques: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] Total cashout amount: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]%]"
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceCheckCashingProcessedInfoWithChanges_Message_[&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]];Your request for cheque cashing approval has been finished. Some cheques have been changed/declined. Total amount of [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] approved cheques: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] Total cashout amount: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]%]"
+					changeDate 2015-10-20T11:13:23.428+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceCheckCashingProcessedInfoWithChanges_Message_[&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]];Ihr Auftrag zur Genehmigung der Scheckauszahlung wurde beendet. Einige Schecks wurden geändert/abgelehnt. Gesamtbetrag von [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] genehmigten Schecks: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] Gesamtbetrag Auszahlung: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]%]"
+					changeDate 2015-11-03T17:18:33.872+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceCheckCashingProcessedInfoWithChanges_Message_[&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]];Su solicitud de aprobación de retirada con cheque finalizó. Algunos cheques fueron cambiados/rechazados. Importe total de [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] approved cheques: [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]. Importe total de retirada: [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]%] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2017-06-28T09:03:49.676+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessDualIdentificationSelection_Instruction" textList {
+				TextToken {
+					text "Please select one from each column, then press Confirm." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please select one from each column, then press Confirm." changeDate
+					2018-10-11T17:53:03.419+0300 language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie aus jeder Spalte, dann drücken Sie Bestätigung."
+					changeDate 2018-10-11T17:53:03.419+0300 language "German"
+				},
+				TextToken {
+					text "Por favor seleccione de cada columna, luego presione Confirmar."
+					changeDate 2018-10-11T17:53:03.419+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdEntry_Input_Passport_Label_ADA" textList {
+				TextToken {
+					text
+					"For [%WX_TEXT[GUI_CardlessIdEntry_Input_Passport_Label];%] you have entered <spell>(#value#)</spell>."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"For [%WX_TEXT[GUI_CardlessIdEntry_Input_Passport_Label];%] you have entered <spell>(#value#)</spell>."
+					changeDate 2018-11-23T14:12:17.296+0200 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben den Wert <spell>(#value#)</spell> für [%WX_TEXT[GUI_CardlessIdEntry_Input_Passport_Label];%] eingegeben."
+					changeDate 2018-11-23T14:11:42.412+0200 language "German"
+				},
+				TextToken {
+					text
+					"En [%WX_TEXT[GUI_CardlessIdEntry_Input_Passport_Label];%] usted a introducido <spell>(#value#)</spell>."
+					changeDate 2018-11-23T14:11:59.682+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessDualIdentificationSelection_Instruction_ADA" textList {
+				TextToken {
+					text "Please select one from each column, then press Confirm." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please select one from each column, then press Confirm." changeDate
+					2018-10-11T17:53:31.611+0300 language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie aus jeder Spalte, dann drücken Sie Bestätigung."
+					changeDate 2018-10-11T17:53:03.419+0300 language "German"
+				},
+				TextToken {
+					text "Por favor seleccione de cada columna, luego presione Confirmar."
+					changeDate 2018-10-11T17:53:03.419+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DocumentScanPrepare_Instruction_SSN_FRONT" textList {
+				TextToken {
+					text
+					"Please put the front of your social security card on the scanner and press SCAN."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please put the front of your social security card on the scanner and press SCAN."
+					changeDate 2017-05-03T14:35:22.536+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte legen Sie die Vorderseite Ihres Sozialversicherungsausweises auf den Scanner und drücken Sie SCANNEN.\r\n"
+					changeDate 2017-05-03T14:35:22.536+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, ponga la parte delantera de su tarjeta de la seguridad social en el escaner y presione ESCANEAR."
+					changeDate 2017-11-20T12:15:54.451+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ImageValidationInfo_Message_TRANSACTION_RESCAN_ADA" textList {
+				TextToken {
+					text "A rescan of your identification documents is required." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "A rescan of your identification documents is required." changeDate
+					2017-06-14T16:24:42.087+0300 language "English"
+				},
+				TextToken {
+					text "Ein erneutes Scannen Ihrer Dokumente ist erforderlich." changeDate
+					2017-06-16T08:45:37.319+0300 language "German"
+				},
+				TextToken {
+					text "Se necesita volver a escanear su documento de identificación."
+					changeDate 2017-11-20T13:07:19.957+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_TwoStepATMValidationInfo_Message" textList {
+				TextToken {
+					text
+					"If cash tray light is flashing and the terminal is beeping,<br><br>refer to your mobile device to continue the transaction."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"If cash tray light is flashing and the terminal is beeping,<br><br>refer to your mobile device to continue the transaction."
+					changeDate 2020-12-14T14:02:47.436+0200 language "English"
+				},
+				TextToken {
+					text
+					"Wenn das Geldausgabefach blinkt und Hinweistöne zu hören sind,<br><br>wenden Sie sich an Ihr mobiles Gerät, um die Transaktion fortzusetzen."
+					changeDate 2020-12-14T14:02:47.436+0200 language "German"
+				},
+				TextToken {
+					text
+					"Si esta luz parpadea y la terminal emite un pitido,<br><br>diríjase a su dispositivo móvil para continuar la transacción."
+					changeDate 2020-12-14T14:02:47.436+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessDualIdentificationSelection_Label_RightColumn_ADA"
+			textList {
+				TextToken {
+					text "Something I have" changeDate 2022-03-26T14:12:50.496+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Something I have" changeDate 2018-10-11T17:57:50.697+0300 language
+					"English"
+				},
+				TextToken {
+					text "Etwas das ich bei mir habe" changeDate 2018-10-11T17:57:50.697+0300
+					language "German"
+				},
+				TextToken {
+					text "Algo que tengo conmigo" changeDate 2018-10-11T17:58:28.050+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceLimitApprovalInfo_Headline" textList {
+				TextToken {
+					text "Amount Approval" changeDate 2022-03-26T14:12:50.496+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Amount Approval" changeDate 2014-12-12T10:34:45.266+0200 language
+					"English"
+				},
+				TextToken {
+					text "Betrag genehmigen" changeDate 2014-12-12T10:34:45.266+0200 language
+					"German"
+				},
+				TextToken {
+					text "Aprobación de importe" changeDate 2017-06-27T12:43:07.145+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceTimeoutInfo_Message" textList {
+				TextToken {
+					text "The assistance request is timed out." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "The assistance request is timed out." changeDate
+					2016-01-21T17:17:24.680+0200 language "English"
+				},
+				TextToken {
+					text "Die Unterstützungsanfrage wurde abgebrochen." changeDate
+					2016-01-21T17:17:24.680+0200 language "German"
+				},
+				TextToken {
+					text "La solicitud de asistencia caducó." changeDate
+					2017-06-27T15:15:47.268+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceLimitApprovalInfo_Message_TRANSACTION_PENDING"
+			textList {
+				TextToken {
+					text
+					"Your request for approval of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] will soon be processed."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your request for approval of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] will soon be processed."
+					changeDate 2016-08-08T12:09:11.355+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Antrag auf Genehmigung von [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] wird gleich bearbeitet."
+					changeDate 2016-08-08T12:09:11.355+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su solicitud de aprobación de [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] pronto será procesada."
+					changeDate 2017-06-28T15:33:57.247+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdEntry_Input_Id_ErrorText" textList {
+				TextToken {
+					text "Please enter exactly 10 digits." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please enter exactly 10 digits." changeDate
+					2017-05-18T12:23:41.169+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie genau 10 Ziffern ein." changeDate
+					2017-05-18T12:23:41.169+0300 language "German"
+				},
+				TextToken {
+					text "Introduzca exactamente 10 dígitos por favor." changeDate
+					2017-11-20T12:45:54.708+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_PrestagedInitializationFailedInfo_Message_TRANSACTION_NOT_FOUND"
+			textList {
+				TextToken {
+					text ".الرقم المرجعي المدخل غير صحيح, الرجاء المحاولة مرة اخرى"
+					changeDate 2022-09-04T01:26:37.489+0300 language "Arabic"
+				},
+				TextToken {
+					text "The entered transaction code is invalid, kindly re-enter it."
+					changeDate 2022-09-04T01:24:52.652+0300 language "English"
+				},
+				TextToken {
+					text "Der eingegebene Zugangscode ist ungültig." changeDate
+					2015-06-16T10:06:53.810+0300 language "German"
+				},
+				TextToken {
+					text "El código de acceso introducido no es válido." changeDate
+					2017-06-27T14:03:26.003+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_PrestagedInitializationFailedInfo_Message_ADA_TRANSACTION_NOT_FOUND"
+			textList {
+				TextToken {
+					text "The entered access code is invalid." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "The entered access code is invalid." changeDate
+					2015-06-16T10:43:44.300+0300 language "English"
+				},
+				TextToken {
+					text "Der eingegebene Zugangscode ist ungültig." changeDate
+					2015-06-16T10:44:04.770+0300 language "German"
+				},
+				TextToken {
+					text "El código de acceso introducido no es válido." changeDate
+					2017-06-27T14:03:28.512+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceSupportInfo_Message_REQUEST_WAITING_ADA" textList {
+				TextToken {
+					text "Looking for an assistant" changeDate 2022-03-26T14:12:50.496+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Looking for an assistant" changeDate 2014-12-11T17:07:17.412+0200
+					language "English"
+				},
+				TextToken {
+					text "Unterstützung wird angefragt" changeDate
+					2014-12-11T17:07:24.198+0200 language "German"
+				},
+				TextToken {
+					text "Solicitando asistencia" changeDate 2017-06-27T12:28:22.039+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdEntry_Input_DriversLicense_Label" textList {
+				TextToken {
+					text "Driver\'s license number" changeDate 2022-03-26T14:12:50.496+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Driver\'s license number" changeDate 2017-05-18T13:15:42.497+0300
+					language "English"
+				},
+				TextToken {
+					text "Führerscheinnummer" changeDate 2017-05-18T13:15:42.497+0300
+					language "German"
+				},
+				TextToken {
+					text "Número de carnet de conducir" changeDate
+					2017-11-20T12:56:57.946+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_StoreTransactionSettingsQuestion_Instruction" textList {
+				TextToken {
+					text "Store withdrawal settings." changeDate 2022-03-26T14:12:50.496+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Store withdrawal settings." changeDate 2015-06-25T11:54:11.330+0300
+					language "English"
+				},
+				TextToken {
+					text "Speichern der Auszahl-Einstellungen." changeDate
+					2015-06-25T11:54:11.330+0300 language "German"
+				},
+				TextToken {
+					text "Guardar la configuración de retirada." changeDate
+					2017-06-27T14:29:07.786+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdEntry_Input_DriversLicense_Label_ADA" textList {
+				TextToken {
+					text
+					"For [%WX_TEXT[GUI_CardlessIdEntry_Input_DriversLicense_Label];%] you have entered <spell>(#value#)</spell>."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"For [%WX_TEXT[GUI_CardlessIdEntry_Input_DriversLicense_Label];%] you have entered <spell>(#value#)</spell>."
+					changeDate 2018-11-23T14:15:06.660+0200 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben den Wert <spell>(#value#)</spell> für [%WX_TEXT[GUI_CardlessIdEntry_Input_DriversLicense_Label];%] eingegeben."
+					changeDate 2018-11-23T14:15:30.063+0200 language "German"
+				},
+				TextToken {
+					text
+					"En [%WX_TEXT[GUI_CardlessIdEntry_Input_DriversLicense_Label];%] usted a introducido <spell>(#value#)</spell>."
+					changeDate 2018-11-23T14:14:42.369+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdEntry_Input_Account_Label" textList {
+				TextToken {
+					text "Account number" changeDate 2022-03-26T14:12:50.496+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Account number" changeDate 2017-05-18T12:34:29.680+0300 language
+					"English"
+				},
+				TextToken {
+					text "Kontonummer" changeDate 2017-05-18T12:34:29.680+0300 language
+					"German"
+				},
+				TextToken {
+					text "Número de cuenta" changeDate 2017-11-20T14:14:24.904+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DocumentScanPrepare_Instruction_Passport_BACK" textList {
+				TextToken {
+					text
+					"Please put the back of your passport on the scanner and press SCAN."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please put the back of your passport on the scanner and press SCAN."
+					changeDate 2017-05-03T14:37:00.865+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte legen Sie die Rückseite Ihres Personalausweises auf den Scanner und drücken Sie SCANNEN."
+					changeDate 2017-05-03T14:37:00.865+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, ponga la parte trasera de su pasaporte en el escaner y presione ESCANEAR."
+					changeDate 2017-11-20T14:16:03.391+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdentificationSelection_Button_Passport" textList {
+				TextToken {
+					text "Passport" changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Passport" changeDate 2017-04-27T17:09:30.993+0300 language
+					"English"
+				},
+				TextToken {
+					text "Ausweis" changeDate 2017-04-27T17:09:30.993+0300 language "German"
+				},
+				TextToken {
+					text "Pasaporte" changeDate 2017-04-27T17:09:30.993+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_CardlessTransactions" textList {
+				TextToken {
+					text "خدمات بدون بطاقة" changeDate 2022-09-11T11:25:15.030+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cardless Transactions" changeDate 2022-09-07T11:34:58.093+0300
+					language "English"
+				},
+				TextToken {
+					text "Kartenlose Transaktionen" changeDate 2014-02-18T10:48:49.403+0200
+					language "German"
+				},
+				TextToken {
+					text "Transacciones sin tarjeta" changeDate 2017-11-20T11:55:28.285+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdEntry_Button_Confirm_ADA_Clicked" textList {
+				TextToken {
+					text "You have pressed  [%WX_TEXT[GUI_*_Button_Confirm_ADA];%]. "
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "You have pressed  [%WX_TEXT[GUI_*_Button_Confirm_ADA];%]. "
+					changeDate 2017-06-19T17:17:49.673+0300 language "English"
+				},
+				TextToken {
+					text "Sie haben [%WX_TEXT[GUI_*_Button_Confirm_ADA];%] gedrückt. "
+					changeDate 2017-06-19T17:17:49.673+0300 language "German"
+				},
+				TextToken {
+					text "Ha presionado [%WX_TEXT[GUI_*_Button_Confirm_ADA];%]. " changeDate
+					2017-11-20T13:00:46.432+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceLimitApprovalInfo_Instruction" textList {
+				TextToken {
+					text "يرجى الإنتظار" changeDate 2022-04-25T22:46:01.567+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Please wait." changeDate 2015-06-29T15:49:09.504+0300 language
+					"English"
+				},
+				TextToken {
+					text "Bitte warten." changeDate 2015-06-29T15:49:09.504+0300 language
+					"German"
+				},
+				TextToken {
+					text "Espere por favor." changeDate 2017-06-27T12:35:10.047+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceCheckCashingProcessedInfo_Message" textList {
+				TextToken {
+					text
+					"Your request for cheque cashing approval has been finished.<br>All verifiable cheques have been accepted.<br><br>Total amount of [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] requested cheques: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&]<br>Total cashout amount: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]"
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your request for cheque cashing approval has been finished.<br>All verifiable cheques have been accepted.<br><br>Total amount of [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] requested cheques: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&]<br>Total cashout amount: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]"
+					changeDate 2015-12-17T14:52:59.222+0200 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Auftrag zur Genehmigung der Scheckauszahlung wurde beendet.<br>Alle prüfbaren Schecks wurden genehmigt.<br><br>Gesamtbetrag von [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] angeforderten Schecks: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&]<br>Gesamtbetrag Auszahlung: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]"
+					changeDate 2015-12-17T14:52:59.222+0200 language "German"
+				},
+				TextToken {
+					text
+					"Su solicitud de retirada con cheque finalizó. <br>Se aceptaron todos los cheques verificables.<br><br>Importe total de [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] cheques solicitados: [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]<br>Importe total de retirada: [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2017-06-28T08:59:15.588+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdentificationSelection_Button_Passport_ADA" textList {
+				TextToken {
+					text "Passport" changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Passport" changeDate 2017-04-27T17:09:25.935+0300 language
+					"English"
+				},
+				TextToken {
+					text "Ausweis" changeDate 2017-04-27T17:09:25.935+0300 language "German"
+				},
+				TextToken {
+					text "Pasaporte" changeDate 2017-11-20T12:14:31.766+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DocumentScanResult_Instruction_Account" textList {
+				TextToken {
+					text "Please verify your account document." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please verify your account document." changeDate
+					2017-05-03T14:34:06.857+0300 language "English"
+				},
+				TextToken {
+					text "Bitte bestätigen Sie Ihre Kontounterlagen." changeDate
+					2017-05-03T14:34:06.857+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, verifíque sus documentos de cuenta." changeDate
+					2017-11-20T14:18:25.754+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdEntry_Input_DriversLicense_HelpText" textList {
+				TextToken {
+					text
+					"Please enter your [%WX_TEXT[GUI_CardlessIdEntry_Input_DriversLicense_Label];%] and press Confirm."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please enter your [%WX_TEXT[GUI_CardlessIdEntry_Input_DriversLicense_Label];%] and press Confirm."
+					changeDate 2017-05-18T13:18:42.281+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte geben Sie Ihre [%WX_TEXT[GUI_CardlessIdEntry_Input_DriversLicense_Label];%] ein und drücken Sie Bestätigung."
+					changeDate 2017-05-18T13:18:42.281+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, introduzca su [%WX_TEXT[GUI_CardlessIdEntry_Input_DriversLicense_Label];%] y presione Confirmar."
+					changeDate 2017-11-20T12:59:44.368+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdEntry_Input_Passport_Label" textList {
+				TextToken {
+					text "Passport number" changeDate 2022-03-26T14:12:50.496+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Passport number" changeDate 2017-05-18T11:54:58.695+0300 language
+					"English"
+				},
+				TextToken {
+					text "Personalausweisnummer" changeDate 2017-05-18T11:54:58.695+0300
+					language "German"
+				},
+				TextToken {
+					text "Número de pasaporte" changeDate 2017-11-20T12:43:52.003+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceLimitApprovalInfo_Message_TRANSACTION_PENDING_AGAIN"
+			textList {
+				TextToken {
+					text
+					"Your request for approval has been canceled. Your request for approval of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] will soon be processed again."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your request for approval has been canceled. Your request for approval of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] will soon be processed again."
+					changeDate 2016-08-08T12:11:03.485+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die Bearbeitung Ihres Antrags wurde abgebrochen. Ihr Antrag auf Genehmigung von [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] wird gleich erneut bearbeitet."
+					changeDate 2016-08-08T12:11:03.485+0300 language "German"
+				},
+				TextToken {
+					text
+					"Se canceló su solicitud de aprobación. Su solicitud de aprobación de [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] será procesada nuevamente."
+					changeDate 2017-06-28T08:39:14.455+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_StoreTransactionSettingsFailedInfo_Message" textList {
+				TextToken {
+					text
+					"The settings of the current withdrawal transaction were not stored."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The settings of the current withdrawal transaction were not stored."
+					changeDate 2015-07-01T10:13:20.184+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die Einstellungen der aktuellen Auszahltransaktion wurden nicht gespeichert."
+					changeDate 2015-07-01T10:13:20.184+0300 language "German"
+				},
+				TextToken {
+					text
+					"La configuración de la transacción de retirada actual no se pudo guardar."
+					changeDate 2017-06-28T08:54:04.359+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_AssistanceCheckCashingApprovalInfo_Message_TRANSACTION_PROCESSED_WITH_CHANGES_ADA"
+			textList {
+				TextToken {
+					text
+					"Your request for cheque cashing approval has been finished with changes."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your request for cheque cashing approval has been finished with changes."
+					changeDate 2015-03-18T17:27:25.398+0200 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Auftrag zur Genehmigung der Scheckauszahlung wurde mit Änderungen beendet."
+					changeDate 2015-06-29T15:51:51.562+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su solicitud de aprobación de retirada con cheque finalizó con cambios."
+					changeDate 2017-06-27T14:49:16.473+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceTimeoutInfo_Instruction" textList {
+				TextToken {
+					text "Assistance timed out." changeDate 2022-03-26T14:12:50.496+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Assistance timed out." changeDate 2016-01-21T17:14:16.782+0200
+					language "English"
+				},
+				TextToken {
+					text "Unterstützung abgebrochen." changeDate 2016-01-21T17:14:16.782+0200
+					language "German"
+				},
+				TextToken {
+					text "Asistencia finalizada." changeDate 2017-06-27T15:08:52.157+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_AssistanceCheckCashingApprovalInfo_Message_TRANSACTION_PENDING_AGAIN_ADA"
+			textList {
+				TextToken {
+					text
+					"Your request for cheque cashing approval has been canceled. It will soon be processed again."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your request for cheque cashing approval has been canceled. It will soon be processed again."
+					changeDate 2018-02-14T17:28:48.978+0200 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Auftrag zur Genehmigung der Scheckauszahlung wurde abgebrochen. Er wird gleich wieder bearbeitet."
+					changeDate 2018-02-14T17:29:02.870+0200 language "German"
+				},
+				TextToken {
+					text
+					"Su solicitud de aprobación de retirada con cheque fue cancelada. Pronto será procesado nuevamente."
+					changeDate 2018-02-14T17:29:32.147+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceLimitApprovalInfo_Message_TRANSACTION_DECLINED_ADA"
+			textList {
+				TextToken {
+					text
+					"Your request for approval of [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] has been declined."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your request for approval of [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] has been declined."
+					changeDate 2016-08-08T12:10:22.482+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Antrag auf [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] wurde abgelehnt."
+					changeDate 2016-08-08T12:10:22.482+0300 language "German"
+				},
+				TextToken {
+					text
+					"Se rechazó su solicitud de aprobación de [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]."
+					changeDate 2017-06-27T12:41:21.997+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_AssistanceDepositChequesApprovalInfo_Message_TRANSACTION_PENDING_AGAIN"
+			textList {
+				TextToken {
+					text
+					"Your request for deposit approval has been canceled.<br>It will soon be processed again."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your request for deposit approval has been canceled.<br>It will soon be processed again."
+					changeDate 2018-02-14T17:24:35.422+0200 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Auftrag zur Genehmigung der Einzahlung wurde abgebrochen.<br>Er wird gleich wieder bearbeitet."
+					changeDate 2018-02-14T17:26:21.628+0200 language "German"
+				},
+				TextToken {
+					text
+					"Se canceló su solicitud de aprobación de depósito.<br>Pronto será procesado nuevamente."
+					changeDate 2018-02-14T17:26:21.628+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_StoreTransactionSettingsQuestion_Message_ADA" textList {
+				TextToken {
+					text
+					"Do you want to store the settings of the current withdrawal transaction as fast-cash transaction settings?"
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Do you want to store the settings of the current withdrawal transaction as fast-cash transaction settings?"
+					changeDate 2015-06-25T11:58:10.631+0300 language "English"
+				},
+				TextToken {
+					text
+					"Wollen Sie die Einstellungen der aktuellen Auszahltransaktion als Voreinstellung für Ihre Schnellauszahlungstransaktionen übernehmen?"
+					changeDate 2015-06-25T11:58:19.975+0300 language "German"
+				},
+				TextToken {
+					text
+					"¿Desea guardar la configuración de la transacción de retirada actual como configuración de transacciones de efectivo rápidas?"
+					changeDate 2017-06-28T08:53:12.059+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdEntry_Input_DriversLicense_ErrorText" textList {
+				TextToken {
+					text "Please enter exactly 12 digits or characters." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please enter exactly 12 digits or characters." changeDate
+					2017-07-12T11:35:53.296+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie genau 12 Zeichen ein." changeDate
+					2017-07-12T11:35:53.296+0300 language "German"
+				},
+				TextToken {
+					text "Introduzca exactamente 12 dígitos o caracteres." changeDate
+					2017-11-20T13:00:18.023+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceSupportInfo_Message_REQUEST_WAITING_AGAIN_ADA"
+			textList {
+				TextToken {
+					text "Looking for an assistant" changeDate 2022-03-26T14:12:50.496+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Looking for an assistant" changeDate 2015-03-03T12:09:40.366+0200
+					language "English"
+				},
+				TextToken {
+					text "Unterstützung wird angefragt" changeDate
+					2015-03-03T12:10:14.157+0200 language "German"
+				},
+				TextToken {
+					text "Solicitando asistencia" changeDate 2017-06-27T12:34:54.747+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_AssistanceDepositChequesApprovalInfo_Message_TRANSACTION_PENDING"
+			textList {
+				TextToken {
+					text "Your request for deposit approval will soon be processed."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for deposit approval will soon be processed."
+					changeDate 2016-03-23T14:48:40.680+0200 language "English"
+				},
+				TextToken {
+					text "Ihr Auftrag zur Genehmigung der Einzahlung wird gleich bearbeitet."
+					changeDate 2016-03-23T14:49:24.190+0200 language "German"
+				},
+				TextToken {
+					text "Su solicitud de aprobación de depósito pronto será procesada."
+					changeDate 2017-06-27T12:49:26.271+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdEntry_Input_Id_HelpText" textList {
+				TextToken {
+					text
+					"Please enter your [%WX_TEXT[GUI_CardlessIdEntry_Input_Id_Label];%] and press Confirm."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please enter your [%WX_TEXT[GUI_CardlessIdEntry_Input_Id_Label];%] and press Confirm."
+					changeDate 2017-05-18T12:17:31.273+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte geben Sie Ihre [%WX_TEXT[GUI_CardlessIdEntry_Input_Id_Label];%] ein und drücken Sie Bestätigung."
+					changeDate 2017-05-18T12:17:31.273+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, introduzca su [%WX_TEXT[GUI_CardlessIdEntry_Input_Id_Label];%] y presione Confirmar."
+					changeDate 2017-11-20T12:45:17.373+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceDepositChequesProcessedInfo_Message" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceDepositChequesProcessedInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Your request for cheque deposit approval has been finished.<br>All verifiable cheques have been accepted.<br><br>Total amount of [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] requested cheques: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&]%]"
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceDepositChequesProcessedInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Your request for cheque deposit approval has been finished.<br>All verifiable cheques have been accepted.<br><br>Total amount of [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] requested cheques: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&]%]"
+					changeDate 2016-03-23T17:43:26.290+0200 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceDepositChequesProcessedInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Ihr Auftrag zur Genehmigung des Scheckdeposit wurde beendet.<br>Alle prüfbaren Schecks wurden genehmigt.<br><br>Gesamtbetrag von [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] angeforderten Schecks: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&]%]"
+					changeDate 2016-03-23T17:43:26.290+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceDepositChequesProcessedInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Su solicitud de aprobación de depósito de cheques finalizó.<br>Se aceptaron todos los cheques verificables.<br><br>Importe total de [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] cheques solicitados: [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&]%] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]\r\n"
+					changeDate 2017-06-28T08:44:37.281+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DocumentScanning_Instruction_SSN" textList {
+				TextToken {
+					text "Your social security card is being scanned." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your social security card is being scanned." changeDate
+					2017-04-27T17:19:33.463+0300 language "English"
+				},
+				TextToken {
+					text "Ihr Sozialversicherungsausweis wird gescannt." changeDate
+					2017-05-03T14:44:58.245+0300 language "German"
+				},
+				TextToken {
+					text "Su tarjeta de la seguridad social está siendo escaneada."
+					changeDate 2017-11-20T12:17:01.920+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ImageValidationInfo_Message_TRANSACTION_DECLINED" textList {
+				TextToken {
+					text "Your request for image validation has been declined." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for image validation has been declined." changeDate
+					2017-06-16T08:47:11.142+0300 language "English"
+				},
+				TextToken {
+					text "Ihre Validierungsanfrage wurde bestätigt." changeDate
+					2017-06-16T08:47:24.023+0300 language "German"
+				},
+				TextToken {
+					text "Su solicitud de validación de imagen ha sido rechazada." changeDate
+					2017-11-20T13:08:06.409+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_AssistanceCheckCashingApprovalInfo_Message_TRANSACTION_PENDING_AGAIN"
+			textList {
+				TextToken {
+					text
+					"Your request for cheque cashing approval has been canceled.<br>It will soon be processed again."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your request for cheque cashing approval has been canceled.<br>It will soon be processed again."
+					changeDate 2018-02-14T17:28:25.945+0200 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Auftrag zur Genehmigung der Scheckauszahlung wurde abgebrochen.<br>Er wird gleich wieder bearbeitet."
+					changeDate 2018-02-14T17:28:25.945+0200 language "German"
+				},
+				TextToken {
+					text
+					"Su solicitud de aprobación de retirada con cheque fue cancelada.<br>Pronto será procesado nuevamente."
+					changeDate 2018-02-14T17:29:27.433+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_Deposit_Text_CIN_PRESTAGED_Button_DisplayResult_InsertMore1"
+			textList {
+				TextToken {
+					text "إيداع المزيد من الأوراق النقدية" changeDate
+					2023-04-18T12:07:56.217+0300 language "Arabic"
+				},
+				TextToken {
+					text "Insert more notes" changeDate 2015-11-02T14:38:39.007+0200 language
+					"English"
+				},
+				TextToken {
+					text "Weitere Scheine" changeDate 2015-11-02T14:39:08.705+0200 language
+					"German"
+				},
+				TextToken {
+					text "Inserte más billetes" changeDate 2017-06-27T15:04:22.591+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceDepositChequesApprovalInfo_Instruction" textList {
+				TextToken {
+					text "يرجى الإنتظار" changeDate 2022-04-25T22:45:53.864+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Please wait." changeDate 2015-06-29T15:49:22.472+0300 language
+					"English"
+				},
+				TextToken {
+					text "Bitte warten." changeDate 2015-06-29T15:49:30.769+0300 language
+					"German"
+				},
+				TextToken {
+					text "Espere por favor." changeDate 2017-06-27T12:49:07.281+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_StoreTransactionSettingsSuccessInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"The settings  of the current withdrawal transaction were stored successfully."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The settings  of the current withdrawal transaction were stored successfully."
+					changeDate 2015-07-01T10:16:56.632+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die Einstellungen der aktuellen Auszahltransaktion wurden erfolgreich gespeichert."
+					changeDate 2015-07-01T10:16:56.632+0300 language "German"
+				},
+				TextToken {
+					text
+					"La configuración de la transacción de retirada actual se guardó correctamente."
+					changeDate 2017-06-28T08:55:15.852+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdEntry_Input_Account_Label_ADA" textList {
+				TextToken {
+					text
+					"For [%WX_TEXT[GUI_CardlessIdEntry_Input_Account_Label];%] you have entered <spell>(#value#)</spell>."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"For [%WX_TEXT[GUI_CardlessIdEntry_Input_Account_Label];%] you have entered <spell>(#value#)</spell>."
+					changeDate 2018-11-23T14:16:18.142+0200 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben den Wert <spell>(#value#)</spell> für [%WX_TEXT[GUI_CardlessIdEntry_Input_Account_Label];%] eingegeben."
+					changeDate 2018-11-23T14:15:55.883+0200 language "German"
+				},
+				TextToken {
+					text
+					"En [%WX_TEXT[GUI_CardlessIdEntry_Input_Account_Label];%] usted a introducido <spell>(#value#)</spell>."
+					changeDate 2018-11-23T14:16:40.161+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceDepositChequesProcessedInfoWithChanges_Message_0"
+			textList {
+				TextToken {
+					text
+					"Your request for deposit approval has been finished.<br>All cheques have been declined."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your request for deposit approval has been finished.<br>All cheques have been declined."
+					changeDate 2016-04-01T16:51:44.355+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Auftrag zur Genehmigung des Scheckdeposit wurde beendet.<br>Alle Schecks wurden abgelehnt."
+					changeDate 2016-04-01T16:52:08.536+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su solicitud de aprobación de depósito finalizó. <br>Todos los cheques fueron rechazados."
+					changeDate 2017-06-28T08:46:03.705+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceDepositChequesProcessedInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceDepositChequesProcessedInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Your request for cheque deposit approval has been finished. All verifiable cheques have been accepted. Total amount of [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] requested cheques: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&]%]"
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceDepositChequesProcessedInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Your request for cheque deposit approval has been finished. All verifiable cheques have been accepted. Total amount of [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] requested cheques: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&]%]"
+					changeDate 2016-03-23T17:44:56.070+0200 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceDepositChequesProcessedInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Ihr Auftrag zur Genehmigung des Scheckdeposit wurde beendet. Alle prüfbaren Schecks wurden genehmigt. Gesamtbetrag von [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] angeforderten Schecks: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&]%]"
+					changeDate 2016-03-23T17:44:56.070+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceDepositChequesProcessedInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];Su solicitud de aprobación de depósito de cheques finalizó. Se aceptaron todos los cheques verificables. Importe total de [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] cheques solicitados: [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&]%] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]\r\n"
+					changeDate 2017-06-28T08:45:11.717+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_AssistanceCheckCashingApprovalInfo_Message_TRANSACTION_PENDING_ADA"
+			textList {
+				TextToken {
+					text "Your request for cheque cashing approval will soon be processed."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for cheque cashing approval will soon be processed."
+					changeDate 2015-03-18T17:22:58.255+0200 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Auftrag zur Genehmigung der Scheckauszahlung wird gleich bearbeitet."
+					changeDate 2015-06-29T15:51:08.031+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su solicitud de aprobación de retirada con cheque pronto será procesada."
+					changeDate 2017-06-28T08:56:38.312+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdEntry_Input_Id_Label" textList {
+				TextToken {
+					text "ID number" changeDate 2022-03-26T14:12:50.496+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "ID number" changeDate 2017-07-17T15:57:39.615+0300 language
+					"English"
+				},
+				TextToken {
+					text "ID Nummer" changeDate 2017-07-17T15:57:39.615+0300 language
+					"German"
+				},
+				TextToken {
+					text "Número de identificación" changeDate 2017-11-20T12:44:22.289+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceLimitApprovalInfo_Message_TRANSACTION_APPROVED"
+			textList {
+				TextToken {
+					text
+					"Your requested amount [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] has been approved."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your requested amount [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] has been approved."
+					changeDate 2016-08-08T12:09:48.486+0300 language "English"
+				},
+				TextToken {
+					text
+					"Der angeforderte Betrag von [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] wurde genehmigt."
+					changeDate 2016-08-08T12:09:48.486+0300 language "German"
+				},
+				TextToken {
+					text
+					"Se aprobó el importe solicitado de [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]."
+					changeDate 2017-06-28T08:36:38.095+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DocumentScanPrepare_Instruction_Id_FRONT" textList {
+				TextToken {
+					text
+					"Please put the front of your id card on the scanner and press SCAN."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please put the front of your id card on the scanner and press SCAN."
+					changeDate 2017-05-03T14:37:29.309+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte legen Sie die Vorderseite Ihrer ID auf den Scanner und drücken Sie SCANNEN."
+					changeDate 2017-05-03T14:47:12.771+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, ponga la parte delantera de su tarjeta de identificación en el escaner y presione ESCANEAR."
+					changeDate 2017-11-20T12:23:44.466+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_AssistanceLimitApprovalInfo_Message_TRANSACTION_APPROVED_ALTERNATE_AMOUNT_ADA"
+			textList {
+				TextToken {
+					text
+					"An alternate amount of [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] has been approved."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"An alternate amount of [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] has been approved."
+					changeDate 2016-08-08T12:10:44.807+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ein alternativer Betrag von [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] wurde genehmigt."
+					changeDate 2016-08-08T12:10:44.807+0300 language "German"
+				},
+				TextToken {
+					text
+					"Se aprobó un importe alternativo de [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]."
+					changeDate 2017-06-28T08:38:06.189+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdentificationSelection_Button_PRESTAGED_CODE_ADA"
+			textList {
+				TextToken {
+					text "I have a transaction code" changeDate 2022-03-26T14:12:50.496+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "I have a transaction code" changeDate 2017-05-04T11:24:39.855+0300
+					language "English"
+				},
+				TextToken {
+					text "Ich habe einen Transaktionscode" changeDate
+					2017-05-04T11:24:39.855+0300 language "German"
+				},
+				TextToken {
+					text "Tengo un código de transacción" changeDate
+					2017-11-20T12:34:04.422+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceDepositChequesProcessedInfo_Instruction" textList {
+				TextToken {
+					text "Deposit approved. Please press Confirm." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Deposit approved. Please press Confirm." changeDate
+					2016-03-23T14:54:22.779+0200 language "English"
+				},
+				TextToken {
+					text "Genehmigung der Einzahlung beendet. Bitte drücken Sie Bestätigung."
+					changeDate 2016-03-23T14:54:22.779+0200 language "German"
+				},
+				TextToken {
+					text "Depósito aprobado. Por favor, pulse Confirmar." changeDate
+					2017-11-20T11:43:39.865+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdEntry_Input_Passport_ErrorText" textList {
+				TextToken {
+					text
+					"Please enter at least 8 digits and characters and 12 digits and characters in maximum."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please enter at least 8 digits and characters and 12 digits and characters in maximum."
+					changeDate 2017-05-18T11:53:42.185+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie mindestens 8 und höchstens 12 Zeichen ein."
+					changeDate 2017-05-18T11:53:42.185+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, introduzca 8 digitos y caracteres como mínimo y 12 dígitos y caracteres como máximo."
+					changeDate 2017-11-20T12:43:09.685+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "Gui_DocumentScanResult_Instruction_DriversLicense" textList {
+				TextToken {
+					text "Please verify your driver\'s license." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please verify your driver\'s license." changeDate
+					2017-05-03T14:32:57.639+0300 language "English"
+				},
+				TextToken {
+					text "Bitte bestätigen Sie Ihren Führerschein." changeDate
+					2017-05-03T14:33:07.892+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, verifíque su carnet de conducir." changeDate
+					2017-11-20T12:32:53.920+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_RequestSupport_ADA" textList {
+				TextToken {
+					text "Call for Help" changeDate 2022-03-26T14:12:50.496+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Call for Help" changeDate 2014-12-17T15:34:01.495+0200 language
+					"English"
+				},
+				TextToken {
+					text "Hilfe" changeDate 2014-12-17T15:34:29.961+0200 language "German"
+				},
+				TextToken {
+					text "Llamar por ayuda" changeDate 2017-06-27T12:48:02.124+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceCheckCashingProcessedInfoWithChanges_Message"
+			textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceCheckCashingProcessedInfoWithChanges_Message_[&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]];Your request for cheque cashing approval has been finished.<br>Some cheques have been changed/declined.<br><br>Total amount of [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] approved cheques: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&]<br>Total cashout amount: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]%]"
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceCheckCashingProcessedInfoWithChanges_Message_[&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]];Your request for cheque cashing approval has been finished.<br>Some cheques have been changed/declined.<br><br>Total amount of [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] approved cheques: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&]<br>Total cashout amount: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]%]"
+					changeDate 2015-10-20T11:11:39.255+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceCheckCashingProcessedInfoWithChanges_Message_[&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]];Ihr Auftrag zur Genehmigung der Scheckauszahlung wurde beendet.<br>Einige Schecks wurden geändert/abgelehnt.<br><br>Gesamtbetrag von [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] genehmigten Schecks: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&]<br>Gesamtbetrag Auszahlung: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]%]"
+					changeDate 2015-10-20T11:11:39.255+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceCheckCashingProcessedInfoWithChanges_Message_[&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]];Su solicitud de aprobación de retirada con cheque finalizó.<br>Algunos cheques fueron cambiados/rechazados.<br><br>Importe total de [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] cheques aprobados: [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]<br>Importe total de retirada: [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]%] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2017-06-28T09:03:14.176+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DocumentScanning_Instruction_Account" textList {
+				TextToken {
+					text "Your account document is being scanned." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your account document is being scanned." changeDate
+					2017-05-03T14:49:18.100+0300 language "English"
+				},
+				TextToken {
+					text "Ihre Kontodokumente werden gescannt." changeDate
+					2017-05-03T14:49:18.100+0300 language "German"
+				},
+				TextToken {
+					text "Sus documentos de cuenta se están escaneando." changeDate
+					2017-11-20T14:17:46.167+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdEntry_Button_Correct_ADA_Clicked" textList {
+				TextToken {
+					text "You have pressed  [%WX_TEXT[GUI_*_Button_Correct_ADA];%]. "
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "You have pressed  [%WX_TEXT[GUI_*_Button_Correct_ADA];%]. "
+					changeDate 2017-05-18T14:46:37.691+0300 language "English"
+				},
+				TextToken {
+					text "Sie haben [%WX_TEXT[GUI_*_Button_Correct_ADA];%] gedrückt. "
+					changeDate 2017-05-18T14:46:37.691+0300 language "German"
+				},
+				TextToken {
+					text "Ha presionado [%WX_TEXT[GUI_*_Button_Correct_ADA];%]. " changeDate
+					2017-11-20T13:01:05.693+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessDualIdentificationSelection_Headline_ADA" textList {
+				TextToken {
+					text "Two forms of ID required" changeDate 2022-03-26T14:12:50.496+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Two forms of ID required" changeDate 2018-10-11T17:49:46.182+0300
+					language "English"
+				},
+				TextToken {
+					text "Zwei Arten einer Identifikation benötigt" changeDate
+					2018-10-11T18:00:24.820+0300 language "German"
+				},
+				TextToken {
+					text "Se necesitan dos tipos de identificación" changeDate
+					2018-10-11T18:00:24.820+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_Deposit_Text_CIN_PRESTAGED_Button_DisplayResult_DepositMoney_ADA"
+			textList {
+				TextToken {
+					text "إيداع نقدي" changeDate 2022-04-25T21:41:12.430+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cash Deposit" changeDate 2022-04-25T21:41:12.430+0300 language
+					"English"
+				},
+				TextToken {
+					text "Scheine einzahlen" changeDate 2015-11-02T14:38:07.685+0200 language
+					"German"
+				},
+				TextToken {
+					text "Deposite billetes" changeDate 2017-11-20T11:51:29.642+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceCheckCashingProcessedInfoWithChanges_Message_0"
+			textList {
+				TextToken {
+					text
+					"Your request for cheque cashing approval has been finished.<br>All cheques have been declined."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your request for cheque cashing approval has been finished.<br>All cheques have been declined."
+					changeDate 2015-10-20T09:56:43.293+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Auftrag zur Genehmigung der Scheckauszahlung wurde beendet.<br>Alle Schecks wurden abgelehnt."
+					changeDate 2015-11-03T17:18:15.591+0200 language "German"
+				},
+				TextToken {
+					text
+					"Su solicitud de aprobación de retirada con cheque finalizó. <br>Todos los cheques fueron rechazados."
+					changeDate 2017-06-28T09:02:00.362+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceLimitApprovalInfo_Message_TRANSACTION_PENDING_ADA"
+			textList {
+				TextToken {
+					text
+					"Your request for approval of [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] will soon be processed."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your request for approval of [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] will soon be processed."
+					changeDate 2016-08-08T12:09:20.266+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Antrag auf Genehmigung von [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] wird gleich bearbeitet."
+					changeDate 2016-08-08T12:09:20.266+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su solicitud de aprobación de [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] pronto será procesada."
+					changeDate 2017-06-28T15:34:05.777+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_StoreTransactionSettingsQuestion_Instruction_ADA" textList {
+				TextToken {
+					text "Store withdrawal settings." changeDate 2022-03-26T14:12:50.496+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Store withdrawal settings." changeDate 2015-06-25T11:54:34.498+0300
+					language "English"
+				},
+				TextToken {
+					text "Speichern der Auszahl-Einstellungen." changeDate
+					2015-06-25T11:54:40.223+0300 language "German"
+				},
+				TextToken {
+					text "Guardar la configuración de retirada." changeDate
+					2017-06-27T14:29:04.641+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedInitializationFailedInfo_Message_ADA_DEFAULT" textList
+			{
+				TextToken {
+					text "Error initiating the prestaged transaction" changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Error initiating the prestaged transaction" changeDate
+					2015-06-16T12:42:13.919+0300 language "English"
+				},
+				TextToken {
+					text "Fehler beim Initiieren der vorbereiteten Transaktion" changeDate
+					2015-06-16T12:42:32.779+0300 language "German"
+				},
+				TextToken {
+					text "Error al iniciar la transacción preestablecida." changeDate
+					2017-06-27T14:03:42.226+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceTimeoutInfo_Message_ADA" textList {
+				TextToken {
+					text "The assistance request is timed out." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "The assistance request is timed out." changeDate
+					2016-01-21T17:17:24.680+0200 language "English"
+				},
+				TextToken {
+					text "Die Unterstützungsanfrage wurde abgebrochen." changeDate
+					2016-01-21T17:17:24.680+0200 language "German"
+				},
+				TextToken {
+					text "La solicitud de asistencia caducó." changeDate
+					2017-06-27T15:15:07.887+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ImageValidationInfo_Message_TRANSACTION_RESCAN" textList {
+				TextToken {
+					text "A rescan of your identification documents is required." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "A rescan of your identification documents is required." changeDate
+					2017-06-14T16:24:34.412+0300 language "English"
+				},
+				TextToken {
+					text "Ein erneutes Scannen Ihrer Dokumente ist erforderlich." changeDate
+					2017-06-16T08:45:31.558+0300 language "German"
+				},
+				TextToken {
+					text "Se necesita volver a escanear sus documentos de identificación."
+					changeDate 2017-11-20T13:06:48.867+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceDepositChequesProcessedInfoWithChanges_Message_ADA"
+			textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceDepositChequesProcessedInfoWithChanges_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_[&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]];Your request for cheque deposit approval has been finished. Some cheques have been changed/declined. Total amount of [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] approved cheques: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&]%]"
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceDepositChequesProcessedInfoWithChanges_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_[&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]];Your request for cheque deposit approval has been finished. Some cheques have been changed/declined. Total amount of [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] approved cheques: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&]%]"
+					changeDate 2015-10-20T11:25:00.717+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceDepositChequesProcessedInfoWithChanges_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_[&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]];Ihr Auftrag zur Genehmigung des Scheckdeposit wurde beendet. Einige Schecks wurden geändert/abgelehnt. Gesamtbetrag von [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] genehmigten Schecks: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&]%]"
+					changeDate 2015-11-03T17:19:41.929+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceDepositChequesProcessedInfoWithChanges_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]_[&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]];Su solicitud de aprobación de depósito de cheques finalizó. Algunos cheques fueron cambiados/rechazados. Importe total de [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] cheques aprobados: [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&]%] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2017-06-28T08:47:58.015+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceDepositChequesProcessedInfo_Message_ADA_MIXEDMEDIA"
+			textList {
+				TextToken {
+					text
+					"Your request for cheque deposit approval has been finished. All verifiable cheques have been accepted. Total amount of [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] requested cheques: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCHCCDMTAFW_SUM;#C;&]Total amount notes: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCAINTAFW_PROP_TRANSACTION_DATA_SUM_MINOR;#C;0&]"
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your request for cheque deposit approval has been finished. All verifiable cheques have been accepted. Total amount of [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] requested cheques: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCHCCDMTAFW_SUM;#C;&]Total amount notes: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCAINTAFW_PROP_TRANSACTION_DATA_SUM_MINOR;#C;0&]"
+					changeDate 2016-08-29T17:36:17.437+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Auftrag zur Genehmigung des Scheckdeposit wurde beendet. Alle prüfbaren Schecks wurden genehmigt. Gesamtbetrag von [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] angeforderten Schecks: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCHCCDMTAFW_SUM;#C;&]Gesamtbetrag Noten: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCAINTAFW_PROP_TRANSACTION_DATA_SUM_MINOR;#C;0&]"
+					changeDate 2016-08-29T17:36:17.437+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su solicitud de aprobación de retirada con cheque finalizó. Se aceptaron todos los cheques verificables. Importe total de [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] cheques solicitados: [&CCCHCCDMTAFW_SUM;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]. Importe total de billetes: [&CCCAINTAFW_PROP_TRANSACTION_DATA_SUM_MINOR;#C;0&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2017-06-28T09:09:00.002+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceCheckCashingProcessedInfo_Instruction" textList {
+				TextToken {
+					text "Cheque cashing approved. Please press Confirm." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Cheque cashing approved. Please press Confirm." changeDate
+					2015-06-29T15:50:06.251+0300 language "English"
+				},
+				TextToken {
+					text
+					"Genehmigung Scheckauszahlung beendet. Bitte drücken Sie Bestätigung."
+					changeDate 2015-11-03T17:18:43.840+0200 language "German"
+				},
+				TextToken {
+					text "Retirada con cheque aprobada. Por favor, pulse Confirmar."
+					changeDate 2017-11-20T11:49:38.662+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DocumentScanPrepare_Instruction_Id_BACK" textList {
+				TextToken {
+					text "Please put the back of your id card on the scanner and press SCAN."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please put the back of your id card on the scanner and press SCAN."
+					changeDate 2017-05-03T14:37:46.571+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte legen Sie die Rückseite Ihrer ID auf den Scanner und drücken Sie SCANNEN."
+					changeDate 2017-05-03T14:47:24.914+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, ponga la parte de atrás de su tarjeta de identificación en el escaner y presione ESCANEAR."
+					changeDate 2017-11-20T12:24:00.743+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceLimitApprovalInfo_Message_TRANSACTION_APPROVED_ADA"
+			textList {
+				TextToken {
+					text
+					"Your requested amount [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] has been approved."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your requested amount [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] has been approved."
+					changeDate 2016-08-08T12:09:57.949+0300 language "English"
+				},
+				TextToken {
+					text
+					"Der angeforderte Betrag von [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] wurde genehmigt."
+					changeDate 2016-08-08T12:09:57.949+0300 language "German"
+				},
+				TextToken {
+					text
+					"Se aprobó el importe solicitado de [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]."
+					changeDate 2017-06-28T08:37:04.906+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DocumentScanPrepare_Instruction_DirversLicense_BACK" textList {
+				TextToken {
+					text
+					"Please put the back of your driver\'s license on the scanner and press \\\"SCAN\\\"."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please put the back of your driver\'s license on the scanner and press \\\"SCAN\\\"."
+					changeDate 2017-05-02T12:24:37.230+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte legen Sie die Rückseite Ihres Führerscheins auf den Scanner und drücken Sie SCANNEN."
+					changeDate 2017-05-03T14:47:55.758+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, ponga la parte trasera de su carnet de conducir en el escaner y presione \\\"ESCANEAR\\\"."
+					changeDate 2017-11-20T14:19:03.340+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceLimitApprovalInfo_Message_TRANSACTION_DECLINED"
+			textList {
+				TextToken {
+					text
+					"Your request for approval of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] has been declined."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your request for approval of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] has been declined."
+					changeDate 2016-08-08T12:10:12.491+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Antrag auf [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] wurde abgelehnt."
+					changeDate 2016-08-08T12:10:12.491+0300 language "German"
+				},
+				TextToken {
+					text
+					"Se rechazó su solicitud de aprobación de [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]."
+					changeDate 2017-06-28T08:37:33.051+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceCancelledInfo_Message" textList {
+				TextToken {
+					text "The assistance request is canceled." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "The assistance request is canceled." changeDate
+					2016-01-21T17:16:23.932+0200 language "English"
+				},
+				TextToken {
+					text "Die Unterstützungsanfrage wurde abgebrochen." changeDate
+					2016-01-21T17:16:23.932+0200 language "German"
+				},
+				TextToken {
+					text "Se canceló la solicitud de asistencia." changeDate
+					2017-06-27T12:48:41.173+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DocumentScanning_Instruction_Id" textList {
+				TextToken {
+					text "Your id card is being scanned." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your id card is being scanned." changeDate
+					2017-05-03T14:46:10.044+0300 language "English"
+				},
+				TextToken {
+					text "Ihre ID wird gescannt." changeDate 2017-05-03T14:46:10.044+0300
+					language "German"
+				},
+				TextToken {
+					text "Su tarjeta de identificación se está escaneando." changeDate
+					2017-11-20T12:27:02.926+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DocumentScanPrepare_Instruction_Passport_FRONT" textList {
+				TextToken {
+					text
+					"Please put the front of your passport on the scanner and press SCAN."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please put the front of your passport on the scanner and press SCAN."
+					changeDate 2017-05-03T14:37:11.055+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte legen Sie die Vorderseite Ihres Personalausweises auf den Scanner und drücken Sie SCANNEN."
+					changeDate 2017-05-03T14:37:11.055+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, ponga la parte delantera de su pasaporte en el escaner y presione ESCANEAR."
+					changeDate 2017-11-20T12:21:24.474+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ImageValidationInfo_Message_TRANSACTION_APPROVED_ADA" textList
+			{
+				TextToken {
+					text "Your request for image validation has been approved by a teller."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for image validation has been approved by a teller."
+					changeDate 2017-06-14T16:23:26.479+0300 language "English"
+				},
+				TextToken {
+					text "Ihre Validierungsanfrage wurde bestätigt." changeDate
+					2017-06-16T08:44:47.779+0300 language "German"
+				},
+				TextToken {
+					text "Su solicitud de validación de imagen ha sido aprobada." changeDate
+					2017-11-20T13:06:04.460+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DocumentScanResult_Instruction_Passport" textList {
+				TextToken {
+					text "Please verify your passport." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please verify your passport." changeDate
+					2017-05-03T14:31:47.638+0300 language "English"
+				},
+				TextToken {
+					text "Bitte bestätigen Sie Ihren Personalausweis." changeDate
+					2017-05-03T14:31:59.034+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, verifíque su pasaporte." changeDate
+					2017-11-20T12:22:53.020+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_AssistanceDepositChequesProcessedInfoWithChanges_Message_MIXEDMEDIA"
+			textList {
+				TextToken {
+					text
+					"<br>Total amount notes: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCAINTAFW_PROP_TRANSACTION_DATA_SUM_MINOR;#C;0&]"
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"<br>Total amount notes: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCAINTAFW_PROP_TRANSACTION_DATA_SUM_MINOR;#C;0&]"
+					changeDate 2016-08-29T17:36:36.282+0300 language "English"
+				},
+				TextToken {
+					text
+					"<br>Gesamtbetrag Noten: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCAINTAFW_PROP_TRANSACTION_DATA_SUM_MINOR;#C;0&]"
+					changeDate 2016-08-29T17:36:36.282+0300 language "German"
+				},
+				TextToken {
+					text
+					"<br>Importe total de billetes: [&CCCAINTAFW_PROP_TRANSACTION_DATA_SUM_MINOR;#C;0&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2017-06-28T09:09:34.333+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_RequestSupport" textList {
+				TextToken {
+					text "Call for Help" changeDate 2022-03-26T14:12:50.496+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Call for Help" changeDate 2014-12-17T15:33:59.282+0200 language
+					"English"
+				},
+				TextToken {
+					text "Hilfe" changeDate 2014-12-17T15:34:32.281+0200 language "German"
+				},
+				TextToken {
+					text "Llamar por ayuda" changeDate 2017-06-27T12:47:59.220+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdentificationSelection_Instruction" textList {
+				TextToken {
+					text
+					"Please select an identification method. {#*.vmContainer.viewHelper.viewType;#conditional{\"touch\":\"If you don\'t see all items, swipe on the touch screen.\", \"softkey\":\"\"};#}"
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please select an identification method. {#*.vmContainer.viewHelper.viewType;#conditional{\"touch\":\"If you don\'t see all items, swipe on the touch screen.\", \"softkey\":\"\"};#}"
+					changeDate 2016-12-09T12:15:27.963+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte wählen Sie eine Identifikationsmethode. {#*.vmContainer.viewHelper.viewType;#conditional{\"touch\":\"Wenn Sie nicht alle Elemente sehen, streichen Sie mit dem Finger über den Bildschirm.\", \"softkey\":\"\"};#}"
+					changeDate 2016-12-09T12:19:36.044+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, seleccione un método de identificación. {#*.vmContainer.viewHelper.viewType;#conditional{\"touch\":\"Si no puede ver todas las opciones, deslice el dedo en la pantalla táctil.\", \"softkey\":\"\"};#}"
+					changeDate 2017-11-20T12:12:08.094+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Label_DocumentType_Account" textList {
+				TextToken {
+					text "Account" changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Account" changeDate 2017-04-27T17:33:22.068+0300 language "English"
+				},
+				TextToken {
+					text "Konto" changeDate 2017-04-27T17:33:22.068+0300 language "German"
+				},
+				TextToken {
+					text "Cuenta" changeDate 2017-11-20T12:27:41.947+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedTransactionCodeInput_Instruction" textList {
+				TextToken {
+					text "الرجاء ادخال الرقم المرجعي" changeDate 2023-03-30T02:26:06.061+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Please enter the reference code." changeDate
+					2023-03-30T02:27:13.018+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte geben Sie einen gültigen Zugangscode für vorbereitete Transaktionen ein und drücken Sie Bestätigung."
+					changeDate 2015-06-12T12:20:02.679+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor introduzca un código de acceso válido para las transacciones preestablecidas y pulse Confirmar."
+					changeDate 2017-06-27T13:59:02.666+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_AssistanceLimitApprovalInfo_Message_TRANSACTION_PENDING_AGAIN_ADA"
+			textList {
+				TextToken {
+					text
+					"Your request for approval has been canceled. Your request for approval of [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] will soon be processed again."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your request for approval has been canceled. Your request for approval of [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] will soon be processed again."
+					changeDate 2016-08-08T12:11:22.491+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die Bearbeitung Ihres Antrags wurde abgebrochen. Ihr Antrag auf Genehmigung von [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] wird gleich erneut bearbeitet."
+					changeDate 2016-08-08T12:11:22.491+0300 language "German"
+				},
+				TextToken {
+					text
+					"Se canceló su solicitud de aprobación. Su solicitud de aprobación de [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] será procesada nuevamente.\r\n"
+					changeDate 2017-06-28T08:39:31.266+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_AssistanceDepositChequesApprovalInfo_Message_TRANSACTION_PROCESSED_WITH_CHANGES_ADA"
+			textList {
+				TextToken {
+					text "Your request for deposit approval has been finished with changes."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for deposit approval has been finished with changes."
+					changeDate 2016-03-23T14:53:22.594+0200 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Auftrag zur Genehmigung der Einzahlung wurde mit Änderungen beendet."
+					changeDate 2016-03-23T14:53:22.594+0200 language "German"
+				},
+				TextToken {
+					text "Su solicitud de aprobación de depósito finalizó con cambios."
+					changeDate 2017-06-28T08:42:54.872+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Label_DocumentType_Id" textList {
+				TextToken {
+					text "Id card" changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Id card" changeDate 2017-04-27T17:29:58.994+0300 language "English"
+				},
+				TextToken {
+					text "ID" changeDate 2017-04-27T17:29:58.994+0300 language "German"
+				},
+				TextToken {
+					text "Tarjeta de identificación" changeDate 2017-11-20T12:23:15.265+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdEntry_Input_SSN_Label" textList {
+				TextToken {
+					text "Social security number" changeDate 2022-03-26T14:12:50.496+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Social security number" changeDate 2017-05-17T14:10:45.425+0300
+					language "English"
+				},
+				TextToken {
+					text "Sozialversicherungsnummer" changeDate 2018-12-17T11:58:00.648+0200
+					language "German"
+				},
+				TextToken {
+					text "Número de la seguridad social" changeDate
+					2017-11-20T12:34:23.432+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ImageValidationInfo_Message_TRANSACTION_PENDING_AGAIN" textList
+			{
+				TextToken {
+					text "Your request for image validation will soon be processed."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for image validation will soon be processed."
+					changeDate 2017-06-14T16:21:32.991+0300 language "English"
+				},
+				TextToken {
+					text "Ihre Validierungsanfrage wird in Kürze bearbeitet." changeDate
+					2017-06-16T08:43:59.231+0300 language "German"
+				},
+				TextToken {
+					text "Su solicitud de validación de imagen se procesará en breve."
+					changeDate 2017-11-20T13:03:27.542+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdentificationSelection_Button_SSN_ADA" textList {
+				TextToken {
+					text "Social security number" changeDate 2022-03-26T14:12:50.496+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Social security number" changeDate 2017-04-27T17:08:38.466+0300
+					language "English"
+				},
+				TextToken {
+					text "Sozialversicherungsnummer" changeDate 2017-04-27T17:08:38.466+0300
+					language "German"
+				},
+				TextToken {
+					text "Número de la seguridad social" changeDate
+					2017-11-20T12:13:19.152+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_Deposit_Text_CIN_PRESTAGED_Button_DisplayResult_DepositMoney"
+			textList {
+				TextToken {
+					text "إيداع نقدي" changeDate 2022-04-25T21:40:52.560+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cash Deposit" changeDate 2022-04-25T21:40:52.560+0300 language
+					"English"
+				},
+				TextToken {
+					text "Scheine einzahlen" changeDate 2015-11-02T14:38:10.310+0200 language
+					"German"
+				},
+				TextToken {
+					text "Deposite billetes" changeDate 2017-11-20T11:51:09.395+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceCheckCashingProcessedInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"Your request for cheque cashing approval has been finished. All verifiable cheques have been accepted. Total amount of [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] requested cheques: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] Total cashout amount: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]"
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your request for cheque cashing approval has been finished. All verifiable cheques have been accepted. Total amount of [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] requested cheques: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] Total cashout amount: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]"
+					changeDate 2015-12-17T14:53:13.894+0200 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Auftrag zur Genehmigung der Scheckauszahlung wurde beendet. Alle prüfbaren Schecks wurden genehmigt. Gesamtbetrag von [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] angeforderten Schecks: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] Gesamtbetrag Auszahlung: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&]"
+					changeDate 2015-12-17T14:53:13.894+0200 language "German"
+				},
+				TextToken {
+					text
+					"Su solicitud de retirada con cheque finalizó. Se aceptaron todos los cheques verificables. Importe total de [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] cheques solicitados: [&CCTAFW_PROP_TRANSACTION_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]. Importe total de retirada: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2017-06-28T09:01:01.633+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ImageValidationRescanInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"The host system has declined the quality of the uploaded image(s), you need to process them again."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The host system has declined the quality of the uploaded image(s), you need to process them again."
+					changeDate 2014-12-11T17:04:36.144+0200 language "English"
+				},
+				TextToken {
+					text
+					"Der Host hat die Qualität der Dokumente abgelehnt und Sie müssen den Vorgang wiederholen."
+					changeDate 2014-12-11T17:04:36.144+0200 language "German"
+				},
+				TextToken {
+					text
+					"El sistema ha rechazado la calidad de las imagenes cargadas, tienen que ser procesadas de nuevo."
+					changeDate 2017-11-20T11:33:30.787+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_AssistanceCheckCashingApprovalInfo_Message_TRANSACTION_PROCESSED_WITH_CHANGES"
+			textList {
+				TextToken {
+					text
+					"Your request for cheque cashing approval has been finished with changes."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your request for cheque cashing approval has been finished with changes."
+					changeDate 2015-03-18T17:27:25.398+0200 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Auftrag zur Genehmigung der Scheckauszahlung wurde mit Änderungen beendet."
+					changeDate 2015-06-29T15:51:46.042+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su solicitud de aprobación de retirada con cheque finalizó con cambios."
+					changeDate 2017-06-27T14:49:14.084+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DocumentScanning_Instruction_Passport" textList {
+				TextToken {
+					text "Your passport is being scanned." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your passport is being scanned." changeDate
+					2017-05-03T14:46:28.785+0300 language "English"
+				},
+				TextToken {
+					text "Ihr Ausweis wird gescannt." changeDate 2017-05-03T14:46:28.785+0300
+					language "German"
+				},
+				TextToken {
+					text "Su pasaporte se está escaneando." changeDate
+					2017-11-20T12:22:33.887+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceLimitApprovalInfo_Message_TRANSACTION_CLAIMED_ADA"
+			textList {
+				TextToken {
+					text
+					"The amount [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] is being approved."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The amount [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] is being approved."
+					changeDate 2016-08-08T12:09:39.855+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Antrag auf Genehmigung von [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] wird bearbeitet."
+					changeDate 2016-08-08T12:09:39.855+0300 language "German"
+				},
+				TextToken {
+					text
+					"El importe de [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] está siendo aprobado."
+					changeDate 2017-06-28T08:36:10.187+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_AssistanceCheckCashingApprovalInfo_Message_TRANSACTION_CLAIMED_ADA"
+			textList {
+				TextToken {
+					text "Your request for cheque cashing is being processed." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for cheque cashing is being processed." changeDate
+					2015-03-18T17:25:12.280+0200 language "English"
+				},
+				TextToken {
+					text "Ihr Auftrag zur Genehmigung der Scheckauszahlung wird bearbeitet."
+					changeDate 2015-06-29T15:51:18.656+0300 language "German"
+				},
+				TextToken {
+					text "Su solicitud de retirada con cheque está siendo procesada."
+					changeDate 2017-06-27T14:45:32.185+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdentificationSelection_Message_ADA" textList {
+				TextToken {
+					text "You are in the cardless identification menu." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "You are in the cardless identification menu." changeDate
+					2013-07-11T19:33:11.475+0300 language "English"
+				},
+				TextToken {
+					text "Sie befinden sich in der Auswahl zur kartenlosen Identifikation."
+					changeDate 2013-07-11T19:33:11.475+0300 language "German"
+				},
+				TextToken {
+					text "Está en el menú de identificación sin tarjeta." changeDate
+					2017-11-20T11:56:15.146+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdentificationSelection_Button_DriversLicense_ADA"
+			textList {
+				TextToken {
+					text "Driver\'s license" changeDate 2022-03-26T14:12:50.496+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Driver\'s license" changeDate 2017-11-20T12:31:02.122+0200 language
+					"English"
+				},
+				TextToken {
+					text "Führerschein" changeDate 2017-11-20T12:31:02.122+0200 language
+					"German"
+				},
+				TextToken {
+					text "Carnet de conducir" changeDate 2017-11-20T12:31:02.122+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_AssistanceLimitApprovalInfo_Message_TRANSACTION_APPROVED_ALTERNATE_AMOUNT"
+			textList {
+				TextToken {
+					text
+					"An alternate amount of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] has been approved."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"An alternate amount of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] has been approved."
+					changeDate 2016-08-08T12:10:34.257+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ein alternativer Betrag von [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] wurde genehmigt."
+					changeDate 2016-08-08T12:10:34.257+0300 language "German"
+				},
+				TextToken {
+					text
+					"Se aprobó un importe alternativo de [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]."
+					changeDate 2017-06-28T08:38:10.923+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_StoreTransactionSettingsFailedInfo_Instruction" textList {
+				TextToken {
+					text "Store settings failed." changeDate 2022-03-26T14:12:50.496+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Store settings failed." changeDate 2015-07-01T10:24:10.994+0300
+					language "English"
+				},
+				TextToken {
+					text "Speichern der Einstellungen fehlgeschlagen." changeDate
+					2015-07-01T10:24:10.994+0300 language "German"
+				},
+				TextToken {
+					text "Se produjo un error al guardar la configuración." changeDate
+					2017-06-27T14:33:50.820+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdEntry_Input_SSN_ErrorText" textList {
+				TextToken {
+					text "Please enter exactly 9 digits." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please enter exactly 9 digits." changeDate
+					2017-05-17T14:17:44.122+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie genau 9 Ziffern ein." changeDate
+					2017-05-17T14:17:44.122+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca exactamente 9 dígitos." changeDate
+					2017-11-20T12:36:13.659+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessDualIdentificationSelection_Label_LeftColumn_ADA"
+			textList {
+				TextToken {
+					text "Something I know" changeDate 2022-03-26T14:12:50.496+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Something I know" changeDate 2018-10-11T17:55:27.386+0300 language
+					"English"
+				},
+				TextToken {
+					text "Etwas das ich weiß" changeDate 2018-10-11T17:55:27.386+0300
+					language "German"
+				},
+				TextToken {
+					text "Algo que sé" changeDate 2018-10-11T17:55:27.386+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceLimitApprovalInfo_Message_TRANSACTION_CLAIMED"
+			textList {
+				TextToken {
+					text
+					"The amount [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] is being approved."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The amount [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] is being approved."
+					changeDate 2016-08-08T12:09:28.865+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Antrag auf Genehmigung von [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] wird bearbeitet."
+					changeDate 2016-08-08T12:09:28.865+0300 language "German"
+				},
+				TextToken {
+					text
+					"El importe de [&CCHPFW_PROP_APPROVAL_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] está siendo aprobado."
+					changeDate 2017-06-28T08:35:54.630+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ImageValidationInfo_Message_TRANSACTION_DECLINED_ADA" textList
+			{
+				TextToken {
+					text "Your request for image validation has been declined." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for image validation has been declined." changeDate
+					2017-06-16T08:47:13.934+0300 language "English"
+				},
+				TextToken {
+					text "Ihre Validierungsanfrage wurde bestätigt." changeDate
+					2017-06-16T08:47:26.335+0300 language "German"
+				},
+				TextToken {
+					text "Su solicitud de validación de imagen ha sido rechazada." changeDate
+					2017-11-20T13:08:19.147+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ImageValidationRescanInfo_Instruction" textList {
+				TextToken {
+					text "يرجى الملاحظة\r\n" changeDate 2022-03-26T14:23:41.782+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Please note." changeDate 2015-06-29T15:49:03.303+0300 language
+					"English"
+				},
+				TextToken {
+					text "Bitte beachten Sie." changeDate 2015-06-29T15:49:03.303+0300
+					language "German"
+				},
+				TextToken {
+					text "Tenga en cuenta." changeDate 2017-06-28T12:40:25.678+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DocumentScanPrepare_Instruction_DirversLicense_FRONT" textList
+			{
+				TextToken {
+					text
+					"Please put the front of your driver\'s license on the scanner and press \\\"SCAN\\\"."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please put the front of your driver\'s license on the scanner and press \\\"SCAN\\\"."
+					changeDate 2017-05-02T12:24:24.752+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte legen Sie die Vorderseite Ihres Führerscheins auf den Scanner und drücken Sie SCANNEN."
+					changeDate 2017-05-03T14:47:44.639+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, ponga la parte delantera de su carnet de conducir en el escaner y presione \\\"ESCANEAR\\\"."
+					changeDate 2017-11-20T12:31:53.283+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedLowerAmountQuestion_Message_ADA" textList {
+				TextToken {
+					text
+					"Your prestaged amount of [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]is not dispensable. Do you want to dispense [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]? Only the dispensed amount will be credited from your account."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your prestaged amount of [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]is not dispensable. Do you want to dispense [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]? Only the dispensed amount will be credited from your account."
+					changeDate 2015-06-25T11:30:39.602+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihr vorbereiteter Betrag von [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] ist nicht auszahlbar. Wollen Sie stattdessen [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] auszahlen? Ihr Konto wird nur mit dem ausgezahlten Betrag belastet."
+					changeDate 2015-11-03T17:20:34.666+0200 language "German"
+				},
+				TextToken {
+					text
+					"Su importe preestablecido de [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] no es dispensable. ¿Desea dispensar [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]?. Solamente el importe dispensado será acreditado de su cuenta."
+					changeDate 2017-06-28T15:35:31.795+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_Deposit_Text_CIN_PRESTAGED_Button_DisplayResult_InsertMore1_ADA"
+			textList {
+				TextToken {
+					text "إيداع المزيد من الأوراق النقدية" changeDate
+					2023-04-18T12:08:01.339+0300 language "Arabic"
+				},
+				TextToken {
+					text "Insert more notes" changeDate 2015-11-02T14:38:35.247+0200 language
+					"English"
+				},
+				TextToken {
+					text "Weitere Scheine einlegen" changeDate 2015-11-02T14:39:06.081+0200
+					language "German"
+				},
+				TextToken {
+					text "Inserte más billetes" changeDate 2017-06-27T15:04:24.915+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ImageValidationInfo_Message_TRANSACTION_APPROVED" textList {
+				TextToken {
+					text "Your request for image validation has been approved by a teller."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for image validation has been approved by a teller."
+					changeDate 2017-06-14T16:23:21.455+0300 language "English"
+				},
+				TextToken {
+					text "Ihre Validierungsanfrage wurde bestätigt." changeDate
+					2017-06-16T08:44:44.195+0300 language "German"
+				},
+				TextToken {
+					text "Su solicitud de validación de imagen ha sido aprobada." changeDate
+					2017-11-20T13:05:57.178+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_RequestSupport_ADA_Clicked" textList {
+				TextToken {
+					text "Call for Help" changeDate 2022-03-26T14:12:50.496+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Call for Help" changeDate 2014-12-17T15:34:05.383+0200 language
+					"English"
+				},
+				TextToken {
+					text "Hilfe" changeDate 2014-12-17T15:34:27.232+0200 language "German"
+				},
+				TextToken {
+					text "Llamar por ayuda" changeDate 2017-06-27T12:48:05.602+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_StoreTransactionSettingsQuestion_Message" textList {
+				TextToken {
+					text
+					"Do you want to store the settings of the current withdrawal transaction as fast-cash transaction settings?"
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Do you want to store the settings of the current withdrawal transaction as fast-cash transaction settings?"
+					changeDate 2015-06-25T11:57:34.531+0300 language "English"
+				},
+				TextToken {
+					text
+					"Wollen Sie die Einstellungen der aktuellen Auszahltransaktion als Voreinstellung für Ihre Schnellauszahlungstransaktionen übernehmen?"
+					changeDate 2015-06-25T11:57:34.531+0300 language "German"
+				},
+				TextToken {
+					text
+					"¿Desea guardar la configuración de la transacción de retirada actual como configuración de transacciones de efectivo rápidas?"
+					changeDate 2017-06-28T08:52:44.817+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceSupportInfo_Headline" textList {
+				TextToken {
+					text "Looking for an assistant" changeDate 2022-03-26T14:12:50.496+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Looking for an assistant" changeDate 2014-12-11T17:04:36.144+0200
+					language "English"
+				},
+				TextToken {
+					text "Unterstützung wird angefragt" changeDate
+					2014-12-11T17:04:36.144+0200 language "German"
+				},
+				TextToken {
+					text "Solicitando asistencia" changeDate 2017-06-27T12:28:01.344+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceSupportInfo_Instruction" textList {
+				TextToken {
+					text "يرجى الإنتظار" changeDate 2022-04-25T22:46:19.399+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Please wait." changeDate 2015-06-29T15:49:03.303+0300 language
+					"English"
+				},
+				TextToken {
+					text "Bitte warten." changeDate 2015-06-29T15:49:03.303+0300 language
+					"German"
+				},
+				TextToken {
+					text "Espere por favor." changeDate 2017-06-27T12:27:34.907+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceSupportInfo_Message_REQUEST_WAITING_AGAIN" textList {
+				TextToken {
+					text "Looking for an assistant" changeDate 2022-03-26T14:12:50.496+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Looking for an assistant" changeDate 2015-03-03T12:09:32.800+0200
+					language "English"
+				},
+				TextToken {
+					text "Unterstützung wird angefragt" changeDate
+					2015-03-03T12:10:09.539+0200 language "German"
+				},
+				TextToken {
+					text "Solicitando asistencia" changeDate 2017-06-27T12:34:51.581+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Label_DocumentType_DriversLicense" textList {
+				TextToken {
+					text "Driver\'s license" changeDate 2022-03-26T14:12:50.496+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Driver\'s license" changeDate 2017-05-02T12:20:03.289+0300 language
+					"English"
+				},
+				TextToken {
+					text "Führerschein" changeDate 2017-05-02T12:20:03.289+0300 language
+					"German"
+				},
+				TextToken {
+					text "Carnet de conducir" changeDate 2017-11-20T12:30:51.896+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdentificationSelection_Button_DriversLicense" textList
+			{
+				TextToken {
+					text "Driver\'s license" changeDate 2022-03-26T14:12:50.496+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Driver\'s license" changeDate 2017-05-02T12:18:21.492+0300 language
+					"English"
+				},
+				TextToken {
+					text "Führerschein" changeDate 2017-05-02T12:18:21.492+0300 language
+					"German"
+				},
+				TextToken {
+					text "Carnet de conducir" changeDate 2017-11-20T12:30:28.550+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_AssistanceDepositChequesApprovalInfo_Message_TRANSACTION_PROCESSED_ADA"
+			textList {
+				TextToken {
+					text "Your request for deposit approval has been finished." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for deposit approval has been finished." changeDate
+					2016-03-23T14:52:26.510+0200 language "English"
+				},
+				TextToken {
+					text "Ihr Auftrag zur Genehmigung der Einzahlung wurde beendet."
+					changeDate 2016-03-23T14:52:26.510+0200 language "German"
+				},
+				TextToken {
+					text "Su solicitud de aprobación de depósito finalizó." changeDate
+					2017-06-28T08:42:17.181+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedInitializationFailedInfo_Message_DEFAULT" textList {
+				TextToken {
+					text "Error initiating the prestaged transaction." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Error initiating the prestaged transaction." changeDate
+					2015-06-25T11:27:35.760+0300 language "English"
+				},
+				TextToken {
+					text "Fehler beim Initiieren der vorbereiteten Transaktion." changeDate
+					2015-06-25T11:27:35.760+0300 language "German"
+				},
+				TextToken {
+					text "Error al iniciar la transacción preestablecida." changeDate
+					2017-06-27T14:03:39.878+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceDepositChequesProcessedInfoWithChanges_Instruction"
+			textList {
+				TextToken {
+					text "Deposit approved. Please press Confirm." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Deposit approved. Please press Confirm." changeDate
+					2016-03-23T14:55:36.834+0200 language "English"
+				},
+				TextToken {
+					text "Genehmigung zur Einzahlung beendet. Bitte drücken Sie Bestätigung."
+					changeDate 2016-03-23T14:55:36.834+0200 language "German"
+				},
+				TextToken {
+					text "Depósito aprobado. Por favor pulse Confirmar." changeDate
+					2017-06-28T08:45:34.313+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdentificationSelection_Button_SSN" textList {
+				TextToken {
+					text "Social security number" changeDate 2022-03-26T14:12:50.496+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Social security number" changeDate 2017-04-27T17:08:47.289+0300
+					language "English"
+				},
+				TextToken {
+					text "Sozialversicherungs-<br>nummer" changeDate
+					2018-12-17T11:57:45.480+0200 language "German"
+				},
+				TextToken {
+					text "Número de la seguridad social" changeDate
+					2017-11-20T12:12:59.842+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceCheckCashingApprovalInfo_Message_TRANSACTION_PENDING"
+			textList {
+				TextToken {
+					text "Your request for cheque cashing approval will soon be processed."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for cheque cashing approval will soon be processed."
+					changeDate 2015-03-18T17:22:58.255+0200 language "English"
+				},
+				TextToken {
+					text
+					"Ihr Auftrag zur Genehmigung der Scheckauszahlung wird gleich bearbeitet."
+					changeDate 2015-06-29T15:51:01.727+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su solicitud de aprobación de retirada con cheque pronto será procesada."
+					changeDate 2017-06-28T08:56:22.833+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdEntry_Input_Account_HelpText" textList {
+				TextToken {
+					text
+					"Please enter your [%WX_TEXT[GUI_CardlessIdEntry_Input_Account_Label];%] and press Confirm."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please enter your [%WX_TEXT[GUI_CardlessIdEntry_Input_Account_Label];%] and press Confirm."
+					changeDate 2017-11-20T12:58:02.530+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte geben Sie Ihre [%WX_TEXT[GUI_CardlessIdEntry_Input_Account_Label];%] ein und drücken Sie Bestätigung."
+					changeDate 2017-11-20T12:58:02.530+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, introduzca su [%WX_TEXT[GUI_CardlessIdEntry_Input_Account_Label];%] y presione Confirmar."
+					changeDate 2017-11-20T12:58:02.530+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DocumentScanPrepare_Instruction_Account_FRONT" textList {
+				TextToken {
+					text
+					"Please put the front of your account document on the scanner and press SCAN."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please put the front of your account document on the scanner and press SCAN."
+					changeDate 2017-05-03T14:38:12.400+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte legen Sie die Vorderseite Ihrer Kontodokumente auf den Scanner und drücken Sie SCANNEN."
+					changeDate 2017-05-03T14:48:13.980+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, ponga la parte delantera de su documento de cuenta en el escaner y presione ESCANEAR."
+					changeDate 2017-11-20T12:29:14.155+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceCheckCashingApprovalInfo_Instruction" textList {
+				TextToken {
+					text "يرجى الإنتظار" changeDate 2022-04-25T22:45:47.254+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Please wait." changeDate 2015-06-29T15:49:22.472+0300 language
+					"English"
+				},
+				TextToken {
+					text "Bitte warten." changeDate 2015-06-29T15:49:30.769+0300 language
+					"German"
+				},
+				TextToken {
+					text "Espere por favor." changeDate 2017-06-27T14:37:17.527+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdentificationSelection_Button_Id" textList {
+				TextToken {
+					text "Id card" changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Id card" changeDate 2017-04-27T17:09:42.436+0300 language "English"
+				},
+				TextToken {
+					text "ID" changeDate 2017-04-27T17:09:59.873+0300 language "German"
+				},
+				TextToken {
+					text "Tarjeta de identificación" changeDate 2017-11-20T12:13:56.608+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DocumentScanResult_Instruction_Id" textList {
+				TextToken {
+					text "Please verify your id card." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please verify your id card." changeDate
+					2017-05-03T14:32:33.327+0300 language "English"
+				},
+				TextToken {
+					text "Bitte bestätigen Sie Ihre ID" changeDate
+					2017-05-03T14:32:33.327+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, verifíque su tarjeta de identificación." changeDate
+					2017-11-20T12:27:31.388+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdEntry_Input_Passport_HelpText" textList {
+				TextToken {
+					text
+					"Please enter your [%WX_TEXT[GUI_CardlessIdEntry_Input_Passport_Label];%] and press Confirm."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please enter your [%WX_TEXT[GUI_CardlessIdEntry_Input_Passport_Label];%] and press Confirm."
+					changeDate 2017-05-18T11:51:25.338+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte geben Sie Ihre [%WX_TEXT[GUI_CardlessIdEntry_Input_Passport_Label];%] ein und drücken Sie Bestätigung."
+					changeDate 2017-05-18T11:51:25.338+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, introduzca su [%WX_TEXT[GUI_CardlessIdEntry_Input_Passport_Label];%] y presione Confirmar."
+					changeDate 2017-11-20T12:38:41.366+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdEntry_Input_SSN_Label_ADA" textList {
+				TextToken {
+					text
+					"For [%WX_TEXT[GUI_CardlessIdEntry_Input_SSN_Label];%] you have entered <spell>(#value#)</spell>."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"For [%WX_TEXT[GUI_CardlessIdEntry_Input_SSN_Label];%] you have entered <spell>(#value#)</spell>."
+					changeDate 2018-11-23T14:10:22.510+0200 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben den Wert <spell>(#value#)</spell> für [%WX_TEXT[GUI_CardlessIdEntry_Input_SSN_Label];%] eingegeben."
+					changeDate 2018-11-23T14:10:22.510+0200 language "German"
+				},
+				TextToken {
+					text
+					"En [%WX_TEXT[GUI_CardlessIdEntry_Input_SSN_Label];%] usted a introducido <spell>(#value#)</spell>."
+					changeDate 2018-11-23T14:10:22.510+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_AssistanceDepositChequesApprovalInfo_Message_TRANSACTION_PROCESSED"
+			textList {
+				TextToken {
+					text "Your request for deposit approval has been finished." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for deposit approval has been finished." changeDate
+					2016-03-23T14:51:58.336+0200 language "English"
+				},
+				TextToken {
+					text "Ihr Auftrag zur Genehmigung der Einzahlung wurde beendet."
+					changeDate 2016-03-23T14:51:58.336+0200 language "German"
+				},
+				TextToken {
+					text "Su solicitud de aprobación de depósito finalizó." changeDate
+					2017-06-28T08:42:05.427+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedLowerAmountQuestion_Message" textList {
+				TextToken {
+					text
+					"Your prestaged amount of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] is not dispensable.<BR><BR>Do you want to dispense [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&]? Only the dispensed amount will be credited from your account."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your prestaged amount of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] is not dispensable.<BR><BR>Do you want to dispense [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&]? Only the dispensed amount will be credited from your account."
+					changeDate 2015-06-16T14:56:00.895+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihr vorbereiteter Betrag von [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] ist nicht auszahlbar.<BR><BR>Wollen Sie stattdessen [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] auszahlen? Ihr Konto wird nur mit dem ausgezahlten Betrag belastet."
+					changeDate 2015-06-16T14:56:44.185+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su importe preestablecido de [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] no es dispensable.<BR><BR>¿Desea dispensar [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]?. Solamente el importe dispensado será acreditado de su cuenta."
+					changeDate 2017-06-28T15:35:24.291+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DocumentScanResult_Instruction_SSN" textList {
+				TextToken {
+					text "Please verify your social security card." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please verify your social security card." changeDate
+					2017-05-03T14:31:10.816+0300 language "English"
+				},
+				TextToken {
+					text "Bitte bestätigen Sie Ihren Sozilaversicherungsausweis." changeDate
+					2017-05-03T14:31:16.280+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, verifíque su tarjeta de la seguridad social." changeDate
+					2017-11-20T12:20:24.637+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedSecureCodeInput_Instruction" textList {
+				TextToken {
+					text ".(OTP) الرجاء إدخال رمز التحقق" changeDate
+					2022-09-04T01:39:23.172+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please enter the secure code (OTP)." changeDate
+					2022-09-04T01:39:23.172+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte geben Sie Ihren Sicherheitscode ein und drücken Sie Bestätigung."
+					changeDate 2015-06-12T12:20:33.818+0300 language "German"
+				},
+				TextToken {
+					text "Por favor introduzca su código de seguridad y pulse Confirmar."
+					changeDate 2017-06-28T08:49:06.880+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedLowerAmountQuestion_Instruction" textList {
+				TextToken {
+					text "Prestaged amount not dispensable." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Prestaged amount not dispensable." changeDate
+					2015-06-25T11:21:23.690+0300 language "English"
+				},
+				TextToken {
+					text "Vorbereiteter Betrag nicht auszahlbar." changeDate
+					2015-06-25T11:21:23.690+0300 language "German"
+				},
+				TextToken {
+					text "Importe preestablecido no dispensable." changeDate
+					2017-06-27T14:27:59.502+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ImageValidationRescanInfo_Headline" textList {
+				TextToken {
+					text "Looking for an assistant" changeDate 2022-03-26T14:12:50.496+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Looking for an assistant" changeDate 2014-12-11T17:04:36.144+0200
+					language "English"
+				},
+				TextToken {
+					text "Unterstützung wird angefragt" changeDate
+					2014-12-11T17:04:36.144+0200 language "German"
+				},
+				TextToken {
+					text "Solicitando asistencia" changeDate 2017-06-27T12:28:19.063+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedSecureCodeInput_Instruction_ADA" textList {
+				TextToken {
+					text ".(OTP) الرجاء إدخال رمز التحقق" changeDate
+					2022-09-04T01:39:36.486+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please enter the secure code (OTP)." changeDate
+					2022-09-04T01:39:48.940+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte geben Sie Ihren Sicherheitscode ein und drücken Sie Bestätigung."
+					changeDate 2015-06-12T12:20:33.818+0300 language "German"
+				},
+				TextToken {
+					text "Por favor introduzca su código de seguridad y pulse Confirmar."
+					changeDate 2017-06-28T08:49:18.627+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_AssistanceCheckCashingApprovalInfo_Message_TRANSACTION_PROCESSED"
+			textList {
+				TextToken {
+					text "Your request for cheque cashing approval has been finished."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for cheque cashing approval has been finished."
+					changeDate 2015-03-18T17:26:38.478+0200 language "English"
+				},
+				TextToken {
+					text "Ihr Auftrag zur Genehmigung der Scheckauszahlung wurde beendet."
+					changeDate 2015-06-29T15:51:35.905+0300 language "German"
+				},
+				TextToken {
+					text "Su solicitud de aprobación de retirada con cheque finalizó."
+					changeDate 2017-06-27T14:47:49.509+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdentificationSelection_Button_PRESTAGED_CODE" textList
+			{
+				TextToken {
+					text "I have a transaction code" changeDate 2022-03-26T14:12:50.496+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "I have a transaction code" changeDate 2017-05-04T11:24:02.199+0300
+					language "English"
+				},
+				TextToken {
+					text "Ich habe einen Transaktionscode" changeDate
+					2017-05-04T11:24:02.199+0300 language "German"
+				},
+				TextToken {
+					text "Tengo un código de transacción." changeDate
+					2017-11-20T12:33:44.101+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdentificationSelection_Button_Id_ADA" textList {
+				TextToken {
+					text "Id card" changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Id card" changeDate 2017-04-27T17:09:48.565+0300 language "English"
+				},
+				TextToken {
+					text "ID" changeDate 2017-04-27T17:10:06.155+0300 language "German"
+				},
+				TextToken {
+					text "Tarjeta de identificación" changeDate 2017-11-20T12:14:10.696+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_AssistanceDepositChequesApprovalInfo_Message_TRANSACTION_PENDING_ADA"
+			textList {
+				TextToken {
+					text "Your request for deposit approval will soon be processed."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for deposit approval will soon be processed."
+					changeDate 2016-03-23T14:49:15.126+0200 language "English"
+				},
+				TextToken {
+					text "Ihr Auftrag zur Genehmigung der Einzahlung wird gleich bearbeitet."
+					changeDate 2016-03-23T14:49:15.126+0200 language "German"
+				},
+				TextToken {
+					text "Su solicitud de aprobación de depósito pronto será procesada."
+					changeDate 2017-06-27T12:49:29.278+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceCheckCashingApprovalInfo_Message_TRANSACTION_CLAIMED"
+			textList {
+				TextToken {
+					text "Your request for cheque cashing is being processed." changeDate
+					2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for cheque cashing is being processed." changeDate
+					2015-03-18T17:25:12.280+0200 language "English"
+				},
+				TextToken {
+					text "Ihr Auftrag zur Genehmigung der Scheckauszahlung wird bearbeitet."
+					changeDate 2015-06-29T15:51:13.504+0300 language "German"
+				},
+				TextToken {
+					text "Su solicitud de retirada con cheque está siendo procesada."
+					changeDate 2017-06-27T14:44:34.197+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceCancelledInfo_Message_ADA" textList {
+				TextToken {
+					text "" changeDate 2023-03-13T12:38:26.998+0300 language "Arabic"
+				},
+				TextToken {
+					text "The assistance request is canceled." changeDate
+					2015-02-24T13:41:38.393+0200 language "English"
+				},
+				TextToken {
+					text "Die Unterstützungsanfrage wurde abgebrochen." changeDate
+					2015-02-24T13:42:26.489+0200 language "German"
+				},
+				TextToken {
+					text "Se canceló la solicitud de asistencia." changeDate
+					2017-06-27T12:48:44.387+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_CARDLESS_ADA" textList {
+				TextToken {
+					text "بدون بطاقة" changeDate 2022-06-05T10:42:00.844+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cardless" changeDate 2015-06-12T12:25:33.590+0300 language
+					"English"
+				},
+				TextToken {
+					text "Ohne Karte" changeDate 2015-06-12T12:25:46.762+0300 language
+					"German"
+				},
+				TextToken {
+					text "Sin tarjeta" changeDate 2017-06-27T14:03:08.781+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ImageValidationInfo_Message_TRANSACTION_PENDING" textList {
+				TextToken {
+					text "Your request for image validation will soon be processed.\r\n"
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for image validation will soon be processed.\r\n"
+					changeDate 2017-06-14T16:20:18.786+0300 language "English"
+				},
+				TextToken {
+					text "Ihre Validierungsanfrage wird in Kürze bearbeitet." changeDate
+					2017-06-16T08:43:49.495+0300 language "German"
+				},
+				TextToken {
+					text "Su solicitud de validación de imagen se procesará en breve."
+					changeDate 2017-11-20T13:02:28.033+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_ImageValidationInfo_Message_TRANSACTION_CLAIMED" textList {
+				TextToken {
+					text "Your request for image validation has been claimed by a teller."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for image validation has been claimed by a teller."
+					changeDate 2017-06-14T16:22:44.981+0300 language "English"
+				},
+				TextToken {
+					text "Ihre Validierungsanfrage ist in Bearbeitung." changeDate
+					2017-06-16T09:02:30.370+0300 language "German"
+				},
+				TextToken {
+					text "Su solicitud de validación de imagen está en proceso." changeDate
+					2017-11-20T13:05:01.853+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessDualIdentificationSelection_Label_LeftColumn" textList
+			{
+				TextToken {
+					text "Something I know" changeDate 2022-03-26T14:12:50.496+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Something I know" changeDate 2018-10-11T17:55:27.386+0300 language
+					"English"
+				},
+				TextToken {
+					text "Etwas das ich weiß" changeDate 2018-10-11T17:55:27.386+0300
+					language "German"
+				},
+				TextToken {
+					text "Algo que sé" changeDate 2018-10-11T17:55:27.386+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceSupportInfo_Message_REQUEST_TAKEN_ADA" textList {
+				TextToken {
+					text "An assistant is coming." changeDate 2022-03-26T14:12:50.496+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "An assistant is coming." changeDate 2015-02-26T19:36:20.932+0200
+					language "English"
+				},
+				TextToken {
+					text "Ein Mitarbeiter ist informiert und wird gleich vorbeikommen."
+					changeDate 2015-02-26T19:36:20.932+0200 language "German"
+				},
+				TextToken {
+					text "Un asistente está llegando." changeDate
+					2017-06-27T12:34:41.275+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdEntry_Input_Id_Label_ADA" textList {
+				TextToken {
+					text
+					"For [%WX_TEXT[GUI_CardlessIdEntry_Input_Id_Label];%] you have entered <spell>(#value#)</spell>."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"For [%WX_TEXT[GUI_CardlessIdEntry_Input_Id_Label];%] you have entered <spell>(#value#)</spell>."
+					changeDate 2018-11-23T14:13:06.434+0200 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben den Wert <spell>(#value#)</spell> für [%WX_TEXT[GUI_CardlessIdEntry_Input_Id_Label];%] eingegeben."
+					changeDate 2018-11-23T14:13:28.615+0200 language "German"
+				},
+				TextToken {
+					text
+					"En [%WX_TEXT[GUI_CardlessIdEntry_Input_Id_Label];%] usted a introducido <spell>(#value#)</spell>."
+					changeDate 2018-11-23T14:13:53.572+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedTransactionConfirmation_Message_PRESTAGED_CASHOUT"
+			textList {
+				TextToken {
+					text
+					"Do you want to run your prestaged cash withdrawal transaction?\r\n<br>\r\nThe withdrawal amount is [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;0&]."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Do you want to run your prestaged cash withdrawal transaction?\r\n<br>\r\nThe withdrawal amount is [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;0&]."
+					changeDate 2017-04-10T12:43:03.655+0300 language "English"
+				},
+				TextToken {
+					text
+					"Möchten Sie Ihre vorbereitete Geldauszahl-Transaktion durchführen?\r\n<br>\r\nDer Auszahlbetrag ist [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;0&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]."
+					changeDate 2017-04-10T12:43:03.655+0300 language "German"
+				},
+				TextToken {
+					text
+					"¿Desea realizar la transacción de retirada de efectivo preestablecida?\r\n<br>\r\nLa cantidad retirada es [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#C;0&]."
+					changeDate 2017-11-20T11:54:23.584+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_CardlessIdentificationSelection_Button_Account_ADA" textList {
+				TextToken {
+					text "Account number" changeDate 2022-03-26T14:12:50.496+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Account number" changeDate 2017-04-27T17:08:12.598+0300 language
+					"English"
+				},
+				TextToken {
+					text "Kontonummer" changeDate 2017-04-27T17:08:12.598+0300 language
+					"German"
+				},
+				TextToken {
+					text "Número de cuenta" changeDate 2017-11-20T12:12:36.810+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AssistanceDepositChequesProcessedInfoWithChanges_Message"
+			textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceDepositChequesProcessedInfoWithChanges_Message_[&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]];Your request for cheque deposit approval has been finished.<br>Some cheques have been changed/declined.<br><br>Total amount of [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] approved cheques: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCHCCDMTAFW_SUM;#C;&]%] [%WX_TEXT[GUI_AssistanceDepositChequesProcessedInfoWithChanges_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];%]"
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceDepositChequesProcessedInfoWithChanges_Message_[&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]];Your request for cheque deposit approval has been finished.<br>Some cheques have been changed/declined.<br><br>Total amount of [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] approved cheques: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCHCCDMTAFW_SUM;#C;&]%] [%WX_TEXT[GUI_AssistanceDepositChequesProcessedInfoWithChanges_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];%]"
+					changeDate 2015-10-20T11:22:48.199+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceDepositChequesProcessedInfoWithChanges_Message_[&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]];Ihre Anfrage zur Genehmigung des Scheckdeposit wurde beendet.<br>Einige Schecks wurden geändert/abgelehnt.<br><br>Gesamtbetrag von [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] genehmigten Schecks: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCHCCDMTAFW_SUM;#C;&]%] [%WX_TEXT[GUI_AssistanceDepositChequesProcessedInfoWithChanges_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];%]"
+					changeDate 2015-10-20T11:22:48.199+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_AssistanceDepositChequesProcessedInfoWithChanges_Message_[&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]];Su solicitud de aprobación de depósito de cheques finalizó.<br>Algunos cheques fueron cambiados/rechazados.<br><br>Importe total de [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] cheques aprobados: [&CCCHCCDMTAFW_SUM;#C;&]%] [%WX_TEXT[GUI_AssistanceDepositChequesProcessedInfoWithChanges_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;CHCCDM&]];%][&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2017-06-28T08:46:52.976+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_AssistanceCheckCashingApprovalInfo_Message_TRANSACTION_PROCESSED_ADA"
+			textList {
+				TextToken {
+					text "Your request for cheque cashing approval has been finished."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your request for cheque cashing approval has been finished."
+					changeDate 2015-03-18T17:26:38.478+0200 language "English"
+				},
+				TextToken {
+					text "Ihr Auftrag zur Genehmigung der Scheckauszahlung wurde beendet."
+					changeDate 2015-06-29T15:51:40.833+0300 language "German"
+				},
+				TextToken {
+					text "Su solicitud de aprobación de retirada con cheque finalizó."
+					changeDate 2017-06-27T14:47:54.549+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Label_DocumentType_Transaction_Code" textList {
+				TextToken {
+					text "Transaction code" changeDate 2022-03-26T14:12:50.496+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Transaction code" changeDate 2018-10-11T17:45:49.011+0300 language
+					"English"
+				},
+				TextToken {
+					text "Transaktionscode" changeDate 2018-10-11T17:45:49.011+0300 language
+					"German"
+				},
+				TextToken {
+					text "Código de transacción" changeDate 2018-10-11T17:45:49.011+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_DocumentScanPrepare_Instruction_Account_BACK" textList {
+				TextToken {
+					text
+					"Please put the back of your account document on the scanner and press SCAN."
+					changeDate 2022-03-26T14:12:50.496+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please put the back of your account document on the scanner and press SCAN."
+					changeDate 2017-05-03T14:38:26.166+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte legen Sie die Rückseite Ihrer Kontodokumente auf den Scanner und drücken Sie SCANNEN."
+					changeDate 2017-05-03T14:48:28.114+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, ponga la parte trasera de su documento de cuenta en el escaner y presione ESCANEAR."
+					changeDate 2017-11-20T14:16:44.194+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_PrestagedInitializationFailedInfo_Message_TRANSACTION_SECURE_CODE_INVALID"
+			textList {
+				TextToken {
+					text ".رمز التحقق الذي أدخلته غير صحيح, الرجاء المحاولة مرة اخرى"
+					changeDate 2022-09-04T01:26:23.584+0300 language "Arabic"
+				},
+				TextToken {
+					text "The entered OTP is invalid, kindly re-enter it." changeDate
+					2022-09-04T01:26:23.584+0300 language "English"
+				},
+				TextToken {
+					text "Der eingegebene Zugangscode ist ungültig." changeDate
+					2015-06-16T10:06:53.810+0300 language "German"
+				},
+				TextToken {
+					text "El código de acceso introducido no es válido." changeDate
+					2017-06-27T14:03:26.003+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedInitializationFailedInfo_Message_TRANSACTION_RESCAN"
+			textList {
+				TextToken {
+					text
+					".الذي أدخلته غير صحيح, الرجاء إعادة مسح الرمز\r\n QR رمز ال \r\n\r\n "
+					changeDate 2022-09-04T01:34:02.377+0300 language "Arabic"
+				},
+				TextToken {
+					text "The scanned QR is invalid, kindly re-scan it." changeDate
+					2022-09-04T01:34:02.377+0300 language "English"
+				},
+				TextToken {
+					text "Der eingegebene Zugangscode ist ungültig." changeDate
+					2015-06-16T10:06:53.810+0300 language "German"
+				},
+				TextToken {
+					text "El código de acceso introducido no es válido." changeDate
+					2017-06-27T14:03:26.003+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedInitializationFailedInfo_Message_TRANSACTION_EXPIRED"
+			textList {
+				TextToken {
+					text ".العملية منتهية الصلاحية. الرجاء إجراء عملية جديدة" changeDate
+					2022-09-11T11:32:48.760+0300 language "Arabic"
+				},
+				TextToken {
+					text "The transaction is expired. Kindly re-initiate a new one."
+					changeDate 2022-09-04T02:11:51.716+0300 language "English"
+				},
+				TextToken {
+					text "Der eingegebene Zugangscode ist ungültig." changeDate
+					2015-06-16T10:06:53.810+0300 language "German"
+				},
+				TextToken {
+					text "El código de acceso introducido no es válido." changeDate
+					2017-06-27T14:03:26.003+0300 language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.6"
+	}

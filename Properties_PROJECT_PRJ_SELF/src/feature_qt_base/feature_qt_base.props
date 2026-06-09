@@ -1,0 +1,87 @@
+ package "qt_AMB"{ feature "feature_qt_base" {
+
+		properties {
+			property "QT_HOST_TRANSACTION_PHASE" {
+				owner "feature_base.CCTransactionFW"
+				type string
+				description {
+					brief "This property contains the transaction phase used in NDC host communication."
+				}
+				default ""
+				steploader {
+					setSupported TRUE
+					returnNotSet TRUE
+					initStep TRANSACTION
+				}
+
+			}
+			
+			property "QT_BALANCE_ACCOUNT_NB" {
+				owner "feature_base.CCTransactionFW"
+				type string
+				description {
+					brief "This property contains the account number for customer taken from switch balance request"
+				}
+				default ""
+				steploader {
+					setSupported TRUE
+					returnNotSet TRUE
+					initStep TRANSACTION
+				}
+
+			}
+			property "QT_DEFAULT_CARD_TABLE_CONSUMER_GROUP_LEVEL" {
+				owner "feature_base.CCTransactionFW"
+				type string
+				description {
+					brief "QT_DEFAULT_CARD_TABLE_GROUP"
+					full " Possible values:\n
+	                      'INSTITUTE_OWN' \n
+	                      'MANDATOR_OWN' \n
+                          'NATIONAL' \n
+                          'NETWORK' \n
+                          'INTERNATIONAL' \n
+                          'UNKNOWN' "
+				}
+				default "UNKNOWN"
+				steploader {
+					setSupported TRUE
+					returnNotSet TRUE
+					initStep SESSION
+				}
+			}
+			property "QT_NEXT_STATE" {
+				owner "feature_base.CCTransactionFW"
+				type string
+				description {
+					brief "This property contains the next state sent by the switch."
+				}
+				default ""
+				steploader {
+					setSupported TRUE
+					returnNotSet TRUE
+					initStep TRANSACTION
+				}
+			}
+			property "QT_NEXT_STATE_REASON" {
+				owner "feature_base.CCTransactionFW"
+				type string
+				description {
+					brief "This property contains the rejection reason sent by the switch."
+				}
+				default ""
+				steploader {
+					setSupported TRUE
+					returnNotSet TRUE
+					initStep TRANSACTION
+				}
+			}
+		}
+		
+	}
+}
+
+ToolingVersion {
+	modelVersion "1.02"
+	toolVersion "3.2.2.3"
+}

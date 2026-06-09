@@ -1,0 +1,337 @@
+<?xml version="1.0" encoding="ASCII"?>
+<OpCodeMapping:OpCodeMapping xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:OpCodeMapping="http://www.wincornixdorf.com/tools/ndc/opcode/mapping" generateFastCashAmounts="true" targetFeature="feature_ndc/feature_fast_cash_preference" keyword="AMOUNT" deletePreviousConfiguration="true">
+  <toolingVersion modelVersion="1.00" toolVersion="3.2.2.3"/>
+  <transactionGroups>
+    <messageId name="TDR_AA"/>
+    <functionSelectionCode codeLabel="BI"/>
+    <layout>
+      <keywords name="LANGUAGE"/>
+      <keywords name="RECEIPT"/>
+      <keywords name="HOSTTRANSACTIONPHASE"/>
+      <keywords name="CARDTABLEGROUP"/>
+    </layout>
+    <defaultBuffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+    <transactions opcode="FFADIH  ">
+      <mapping value="EN-US" keyword="//@transactionGroups.0/@layout/@keywords.0"/>
+      <mapping value="" keyword="//@transactionGroups.0/@layout/@keywords.1"/>
+      <mapping value="FINALIZE" keyword="//@transactionGroups.0/@layout/@keywords.2"/>
+      <mapping value="INTERNATIONAL" keyword="//@transactionGroups.0/@layout/@keywords.3"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+    </transactions>
+    <transactions opcode="FDADIH  ">
+      <mapping value="EN-US" keyword="//@transactionGroups.0/@layout/@keywords.0"/>
+      <mapping value="RCT" keyword="//@transactionGroups.0/@layout/@keywords.1"/>
+      <mapping value="FINALIZE" keyword="//@transactionGroups.0/@layout/@keywords.2"/>
+      <mapping value="INTERNATIONAL" keyword="//@transactionGroups.0/@layout/@keywords.3"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+    </transactions>
+    <transactions opcode="FFADI   ">
+      <mapping value="EN-US" keyword="//@transactionGroups.0/@layout/@keywords.0"/>
+      <mapping value="" keyword="//@transactionGroups.0/@layout/@keywords.1"/>
+      <mapping value="FINALIZE" keyword="//@transactionGroups.0/@layout/@keywords.2"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.0/@layout/@keywords.3"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferO="true"/>
+    </transactions>
+    <transactions opcode="FDADI   ">
+      <mapping value="EN-US" keyword="//@transactionGroups.0/@layout/@keywords.0"/>
+      <mapping value="RCT" keyword="//@transactionGroups.0/@layout/@keywords.1"/>
+      <mapping value="FINALIZE" keyword="//@transactionGroups.0/@layout/@keywords.2"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.0/@layout/@keywords.3"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+    </transactions>
+    <transactions opcode="F ADI   ">
+      <mapping value="EN-US" keyword="//@transactionGroups.0/@layout/@keywords.0"/>
+      <mapping value="" keyword="//@transactionGroups.0/@layout/@keywords.1"/>
+      <mapping value="OAR" keyword="//@transactionGroups.0/@layout/@keywords.2"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.0/@layout/@keywords.3"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+    </transactions>
+    <transactions opcode="F ADI   ">
+      <mapping value="EN-US" keyword="//@transactionGroups.0/@layout/@keywords.0"/>
+      <mapping value="RCT" keyword="//@transactionGroups.0/@layout/@keywords.1"/>
+      <mapping value="OAR" keyword="//@transactionGroups.0/@layout/@keywords.2"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.0/@layout/@keywords.3"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+    </transactions>
+  </transactionGroups>
+  <transactionGroups>
+    <messageId name="TDR_AA"/>
+    <functionSelectionCode codeLabel="CH"/>
+    <layout>
+      <keywords name="LANGUAGE"/>
+      <keywords name="HOSTTRANSACTIONPHASE"/>
+      <keywords name="CARDTABLEGROUP"/>
+    </layout>
+    <defaultBuffers buffer2="true" bufferA="true" bufferE="true" bufferO="true" bufferP="true"/>
+    <transactions opcode="F ADG   ">
+      <mapping value="EN-US" keyword="//@transactionGroups.1/@layout/@keywords.0"/>
+      <mapping value="OLD_PIN" keyword="//@transactionGroups.1/@layout/@keywords.1"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.1/@layout/@keywords.2"/>
+      <buffers buffer2="true" bufferA="true" bufferO="true" bufferP="true"/>
+    </transactions>
+    <transactions opcode="F ADG   ">
+      <mapping value="EN-US" keyword="//@transactionGroups.1/@layout/@keywords.0"/>
+      <mapping value="NEW_PIN" keyword="//@transactionGroups.1/@layout/@keywords.1"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.1/@layout/@keywords.2"/>
+      <buffers buffer2="true" bufferE="true" bufferO="true" bufferP="true"/>
+    </transactions>
+    <transactions opcode="D ADG   " buffersNotation="Extend">
+      <mapping value="AR-AR" keyword="//@transactionGroups.1/@layout/@keywords.0"/>
+      <mapping value="OLD_PIN" keyword="//@transactionGroups.1/@layout/@keywords.1"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.1/@layout/@keywords.2"/>
+      <buffers buffer2="true" bufferA="true" bufferO="true" bufferP="true"/>
+    </transactions>
+    <transactions opcode="D ADG   ">
+      <mapping value="AR-AR" keyword="//@transactionGroups.1/@layout/@keywords.0"/>
+      <mapping value="NEW_PIN" keyword="//@transactionGroups.1/@layout/@keywords.1"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.1/@layout/@keywords.2"/>
+      <buffers buffer2="true" bufferE="true" bufferO="true" bufferP="true"/>
+    </transactions>
+  </transactionGroups>
+  <transactionGroups>
+    <messageId name="TDR_AA"/>
+    <functionSelectionCode codeLabel="GA"/>
+    <layout>
+      <keywords name="LANGUAGE"/>
+      <keywords name="RECEIPT"/>
+      <keywords name="CARDTABLEGROUP"/>
+    </layout>
+    <defaultBuffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true"/>
+    <transactions opcode="FDA D   ">
+      <mapping value="EN-US" keyword="//@transactionGroups.2/@layout/@keywords.0"/>
+      <mapping value="RCT" keyword="//@transactionGroups.2/@layout/@keywords.1"/>
+      <mapping value="INTERNATIONAL" keyword="//@transactionGroups.2/@layout/@keywords.2"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+    </transactions>
+    <transactions opcode="FFA D   ">
+      <mapping value="EN-US" keyword="//@transactionGroups.2/@layout/@keywords.0"/>
+      <mapping value="" keyword="//@transactionGroups.2/@layout/@keywords.1"/>
+      <mapping value="INTERNATIONAL" keyword="//@transactionGroups.2/@layout/@keywords.2"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+    </transactions>
+    <transactions opcode="FDA A   ">
+      <mapping value="EN-US" keyword="//@transactionGroups.2/@layout/@keywords.0"/>
+      <mapping value="RCT" keyword="//@transactionGroups.2/@layout/@keywords.1"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.2/@layout/@keywords.2"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true"/>
+    </transactions>
+    <transactions opcode="FFA A   ">
+      <mapping value="EN-US" keyword="//@transactionGroups.2/@layout/@keywords.0"/>
+      <mapping value="" keyword="//@transactionGroups.2/@layout/@keywords.1"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.2/@layout/@keywords.2"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true"/>
+    </transactions>
+    <transactions opcode="DDA D   ">
+      <mapping value="ar-AR" keyword="//@transactionGroups.2/@layout/@keywords.0"/>
+      <mapping value="RCT" keyword="//@transactionGroups.2/@layout/@keywords.1"/>
+      <mapping value="INTERNATIONAL" keyword="//@transactionGroups.2/@layout/@keywords.2"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true"/>
+    </transactions>
+    <transactions opcode="DFA D   ">
+      <mapping value="ar-AR" keyword="//@transactionGroups.2/@layout/@keywords.0"/>
+      <mapping value="" keyword="//@transactionGroups.2/@layout/@keywords.1"/>
+      <mapping value="INTERNATIONAL" keyword="//@transactionGroups.2/@layout/@keywords.2"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true"/>
+    </transactions>
+    <transactions opcode="DDA A   ">
+      <mapping value="ar-AR" keyword="//@transactionGroups.2/@layout/@keywords.0"/>
+      <mapping value="RCT" keyword="//@transactionGroups.2/@layout/@keywords.1"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.2/@layout/@keywords.2"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true"/>
+    </transactions>
+    <transactions opcode="DFA AS  ">
+      <mapping value="ar-AR" keyword="//@transactionGroups.2/@layout/@keywords.0"/>
+      <mapping value="" keyword="//@transactionGroups.2/@layout/@keywords.1"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.2/@layout/@keywords.2"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true"/>
+    </transactions>
+  </transactionGroups>
+  <transactionGroups>
+    <messageId name="TDR_AA"/>
+    <functionSelectionCode codeLabel="GB"/>
+    <layout>
+      <keywords name="LANGUAGE"/>
+      <keywords name="RECEIPT"/>
+      <keywords name="CARDTABLEGROUP"/>
+    </layout>
+    <defaultBuffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+    <transactions opcode="DDA A   ">
+      <mapping value="AR-AR" keyword="//@transactionGroups.3/@layout/@keywords.0"/>
+      <mapping value="RCT" keyword="//@transactionGroups.3/@layout/@keywords.1"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.3/@layout/@keywords.2"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true"/>
+    </transactions>
+    <transactions opcode="DFA A   ">
+      <mapping value="AR-AR" keyword="//@transactionGroups.3/@layout/@keywords.0"/>
+      <mapping value="" keyword="//@transactionGroups.3/@layout/@keywords.1"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.3/@layout/@keywords.2"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true"/>
+    </transactions>
+    <transactions opcode="FDA A   ">
+      <mapping value="EN-US" keyword="//@transactionGroups.3/@layout/@keywords.0"/>
+      <mapping value="RCT" keyword="//@transactionGroups.3/@layout/@keywords.1"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.3/@layout/@keywords.2"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true"/>
+    </transactions>
+    <transactions opcode="FFA A   ">
+      <mapping value="EN-US" keyword="//@transactionGroups.3/@layout/@keywords.0"/>
+      <mapping value="" keyword="//@transactionGroups.3/@layout/@keywords.1"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.3/@layout/@keywords.2"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true"/>
+    </transactions>
+    <transactions opcode="FDA D   ">
+      <mapping value="EN-US" keyword="//@transactionGroups.3/@layout/@keywords.0"/>
+      <mapping value="RCT" keyword="//@transactionGroups.3/@layout/@keywords.1"/>
+      <mapping value="INTERNATIONAL" keyword="//@transactionGroups.3/@layout/@keywords.2"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+    </transactions>
+    <transactions opcode="FFA D   ">
+      <mapping value="EN-US" keyword="//@transactionGroups.3/@layout/@keywords.0"/>
+      <mapping value="" keyword="//@transactionGroups.3/@layout/@keywords.1"/>
+      <mapping value="INTERNATIONAL" keyword="//@transactionGroups.3/@layout/@keywords.2"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+    </transactions>
+    <transactions opcode="DDA D   ">
+      <mapping value="AR-AR" keyword="//@transactionGroups.3/@layout/@keywords.0"/>
+      <mapping value="RCT" keyword="//@transactionGroups.3/@layout/@keywords.1"/>
+      <mapping value="INTERNATIONAL" keyword="//@transactionGroups.3/@layout/@keywords.2"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+    </transactions>
+    <transactions opcode="DFA D   ">
+      <mapping value="AR-AR" keyword="//@transactionGroups.3/@layout/@keywords.0"/>
+      <mapping value="" keyword="//@transactionGroups.3/@layout/@keywords.1"/>
+      <mapping value="INTERNATIONAL" keyword="//@transactionGroups.3/@layout/@keywords.2"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+    </transactions>
+  </transactionGroups>
+  <transactionGroups>
+    <messageId name="TDR_AA"/>
+    <functionSelectionCode codeLabel="CI"/>
+    <layout>
+      <keywords name="LANGUAGE"/>
+      <keywords name="RECEIPT"/>
+      <keywords name="HOSTTRANSACTIONPHASE"/>
+      <keywords name="CARDTABLEGROUP"/>
+    </layout>
+    <defaultBuffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+    <transactions opcode="DDADI   ">
+      <mapping value="AR-AR" keyword="//@transactionGroups.4/@layout/@keywords.0"/>
+      <mapping value="RCT" keyword="//@transactionGroups.4/@layout/@keywords.1"/>
+      <mapping value="FINALIZE" keyword="//@transactionGroups.4/@layout/@keywords.2"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.4/@layout/@keywords.3"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferO="true"/>
+    </transactions>
+    <transactions opcode="DFADI   ">
+      <mapping value="AR-AR" keyword="//@transactionGroups.4/@layout/@keywords.0"/>
+      <mapping value="" keyword="//@transactionGroups.4/@layout/@keywords.1"/>
+      <mapping value="FINALIZE" keyword="//@transactionGroups.4/@layout/@keywords.2"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.4/@layout/@keywords.3"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferO="true"/>
+    </transactions>
+    <transactions opcode="D ADI   ">
+      <mapping value="AR-AR" keyword="//@transactionGroups.4/@layout/@keywords.0"/>
+      <mapping value="RCT" keyword="//@transactionGroups.4/@layout/@keywords.1"/>
+      <mapping value="OAR" keyword="//@transactionGroups.4/@layout/@keywords.2"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.4/@layout/@keywords.3"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true"/>
+    </transactions>
+    <transactions opcode="D ADI   ">
+      <mapping value="AR-AR" keyword="//@transactionGroups.4/@layout/@keywords.0"/>
+      <mapping value="" keyword="//@transactionGroups.4/@layout/@keywords.1"/>
+      <mapping value="OAR" keyword="//@transactionGroups.4/@layout/@keywords.2"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.4/@layout/@keywords.3"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true"/>
+    </transactions>
+    <transactions opcode="FDADI   ">
+      <mapping value="EN-US" keyword="//@transactionGroups.4/@layout/@keywords.0"/>
+      <mapping value="RCT" keyword="//@transactionGroups.4/@layout/@keywords.1"/>
+      <mapping value="FINALIZE" keyword="//@transactionGroups.4/@layout/@keywords.2"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.4/@layout/@keywords.3"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferO="true"/>
+    </transactions>
+    <transactions opcode="FFADI   ">
+      <mapping value="EN-US" keyword="//@transactionGroups.4/@layout/@keywords.0"/>
+      <mapping value="" keyword="//@transactionGroups.4/@layout/@keywords.1"/>
+      <mapping value="FINALIZE" keyword="//@transactionGroups.4/@layout/@keywords.2"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.4/@layout/@keywords.3"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferO="true"/>
+    </transactions>
+    <transactions opcode="F ADI   ">
+      <mapping value="EN-US" keyword="//@transactionGroups.4/@layout/@keywords.0"/>
+      <mapping value="" keyword="//@transactionGroups.4/@layout/@keywords.1"/>
+      <mapping value="OAR" keyword="//@transactionGroups.4/@layout/@keywords.2"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.4/@layout/@keywords.3"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true"/>
+    </transactions>
+    <transactions opcode="F ADI   ">
+      <mapping value="EN-US" keyword="//@transactionGroups.4/@layout/@keywords.0"/>
+      <mapping value="RCT" keyword="//@transactionGroups.4/@layout/@keywords.1"/>
+      <mapping value="OAR" keyword="//@transactionGroups.4/@layout/@keywords.2"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.4/@layout/@keywords.3"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true"/>
+    </transactions>
+  </transactionGroups>
+  <transactionGroups>
+    <messageId name="TDR_AA"/>
+    <functionSelectionCode codeLabel="KA"/>
+    <layout>
+      <keywords name="LANGUAGE"/>
+      <keywords name="HOSTTRANSACTIONPHASE"/>
+    </layout>
+    <defaultBuffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+    <transactions opcode="F ADH   ">
+      <mapping value="EN-US" keyword="//@transactionGroups.5/@layout/@keywords.0"/>
+      <mapping value="OAR" keyword="//@transactionGroups.5/@layout/@keywords.1"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+    </transactions>
+    <transactions opcode="F ADH   ">
+      <mapping value="EN-US" keyword="//@transactionGroups.5/@layout/@keywords.0"/>
+      <mapping value="FINALIZE" keyword="//@transactionGroups.5/@layout/@keywords.1"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+    </transactions>
+    <transactions opcode="D ADH   ">
+      <mapping value="ar-AR" keyword="//@transactionGroups.5/@layout/@keywords.0"/>
+      <mapping value="OAR" keyword="//@transactionGroups.5/@layout/@keywords.1"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+    </transactions>
+    <transactions opcode="D ADH   ">
+      <mapping value="ar-AR" keyword="//@transactionGroups.5/@layout/@keywords.0"/>
+      <mapping value="FINALIZE" keyword="//@transactionGroups.5/@layout/@keywords.1"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+    </transactions>
+  </transactionGroups>
+  <transactionGroups deletePreviousConfiguration="true">
+    <messageId name="TDR_AA"/>
+    <functionSelectionCode codeLabel="PV"/>
+    <layout>
+      <keywords name="FUNCTIONSELECTCODE"/>
+      <keywords name="LANGUAGE"/>
+      <keywords name="CARDTABLEGROUP"/>
+    </layout>
+    <defaultBuffers buffer2="true" bufferA="true" bufferE="true" bufferO="true" bufferP="true"/>
+    <transactions opcode="F AAAAAA">
+      <mapping value="PV" keyword="//@transactionGroups.6/@layout/@keywords.0"/>
+      <mapping value="EN-US" keyword="//@transactionGroups.6/@layout/@keywords.1"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.6/@layout/@keywords.2"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+    </transactions>
+    <transactions opcode="D AAAAAA">
+      <mapping value="PV" keyword="//@transactionGroups.6/@layout/@keywords.0"/>
+      <mapping value="ar-AR" keyword="//@transactionGroups.6/@layout/@keywords.1"/>
+      <mapping value="INSTITUTE_OWN" keyword="//@transactionGroups.6/@layout/@keywords.2"/>
+      <buffers buffer2="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true"/>
+    </transactions>
+  </transactionGroups>
+  <transactionGroups deletePreviousConfiguration="true">
+    <messageId name="TDR_PC"/>
+    <functionSelectionCode codeLabel="PC"/>
+    <layout>
+      <keywords name="LANGUAGE"/>
+    </layout>
+    <defaultBuffers buffer1="true" buffer2="true" buffer3="true" bufferA="true" bufferB="true" bufferC="true" bufferE="true" bufferO="true" bufferP="true" bufferU="true" bufferV="true"/>
+    <transactions opcode="PL      ">
+      <mapping value="EN-US" keyword="//@transactionGroups.7/@layout/@keywords.0"/>
+      <buffers buffer2="true" bufferA="true" bufferO="true" bufferP="true"/>
+    </transactions>
+  </transactionGroups>
+</OpCodeMapping:OpCodeMapping>

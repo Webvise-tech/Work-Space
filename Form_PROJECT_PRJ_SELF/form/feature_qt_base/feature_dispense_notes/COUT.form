@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="ASCII"?>
+<genericForm:DynamicForm xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:genericForm="http://www.wincornixdorf.com/tools/forms/generic/GenericForm" name="COUT" date="2018-10-31T18:30:18.267+0100">
+  <docImageHash hash="c3fcb108b1bd9ff1e1536fc28261543e"/>
+  <toolingVersion modelVersion="1.00" toolVersion="2.0.20.0"/>
+  <dynamicSubForms name="EMPTY_LINE" posIndex="1">
+    <loop/>
+    <conditions type="P_NUM" check="CCTAFW_PROP_SESSION_BASED_RECEIPT_COUNT" parameter=">0"/>
+  </dynamicSubForms>
+  <dynamicSubForms name="VOUCHER" posIndex="5">
+    <loop/>
+    <conditions type="P" check="GUIDM_RECEIPT_IMAGE_PATH" parameter="EX:SET"/>
+  </dynamicSubForms>
+  <dynamicSubForms name="HEAD" posIndex="10">
+    <loop/>
+    <conditions type="P_NUM" check="CCTAFW_PROP_SESSION_BASED_RECEIPT_COUNT" parameter="&lt;1"/>
+  </dynamicSubForms>
+  <dynamicSubForms name="COUT_DESCRIPTION" posIndex="30">
+    <loop/>
+    <conditions/>
+  </dynamicSubForms>
+  <dynamicSubForms name="FROM" posIndex="44">
+    <loop/>
+    <conditions type="P" check="CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31]" parameter="EX:SET"/>
+  </dynamicSubForms>
+  <dynamicSubForms name="PRES_AMOUNT" posIndex="50">
+    <loop/>
+    <conditions/>
+  </dynamicSubForms>
+  <dynamicSubForms name="FEE" posIndex="56">
+    <loop/>
+    <conditions type="P_NUM" check="CCTAFW_PROP_FEE_AMOUNT" parameter=">0"/>
+  </dynamicSubForms>
+  <dynamicSubForms name="DCC" posIndex="57">
+    <loop/>
+    <conditions type="P" check="CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[79]" parameter="1"/>
+  </dynamicSubForms>
+  <dynamicSubForms name="FCC" posIndex="58">
+    <loop/>
+    <conditions type="P" check="CCTAFW_PROP_FCC[0]" parameter="1"/>
+  </dynamicSubForms>
+  <dynamicSubForms name="CARD_DATA" posIndex="60">
+    <loop/>
+    <conditions type="P" check="CCTAFW_PROP_CARDHOLDER_ACCOUNT" parameter="EX:!EMPTY"/>
+  </dynamicSubForms>
+  <dynamicSubForms name="EMV" posIndex="170">
+    <loop/>
+    <conditions type="P" check="CCTAFW_PROP_TRANSACTION_TECHNOLOGY" parameter="1"/>
+  </dynamicSubForms>
+  <dynamicSubForms name="BRANCH" posIndex="180">
+    <loop/>
+    <conditions type="P" check="CCTAFW_PROP_SESSION_BASED_RECEIPT" parameter="EX:!1"/>
+  </dynamicSubForms>
+  <dynamicSubForms name="MASTER_DATA" posIndex="190">
+    <loop/>
+    <conditions type="P" check="RCC_RSP_LOADMASTERDATA_WORKSTATION_NAME" parameter="EX:SET"/>
+  </dynamicSubForms>
+  <dynamicSubForms name="FOOT" posIndex="200">
+    <loop/>
+    <conditions type="P" check="CCTAFW_PROP_SESSION_BASED_RECEIPT" parameter="EX:!1"/>
+  </dynamicSubForms>
+</genericForm:DynamicForm>

@@ -1,0 +1,294 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_MenuPreferenceFailedInfo_Instruction" textList {
+				TextToken {
+					text "" changeDate 2023-03-21T13:07:48.822+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-03-21T13:07:48.822+0300 language "English"
+				},
+				TextToken {
+					text "Auswahl der Menüeinstellungen fehlgeschlagen." changeDate
+					2015-06-29T15:06:20.510+0300 language "German"
+				},
+				TextToken {
+					text "Selección de preferencias de menú fallida." changeDate
+					2017-11-20T16:03:46.806+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_MENUCHG_ADA_Clicked" textList {
+				TextToken {
+					text "تفضيلات القائمة الرئيسية" changeDate 2022-06-01T12:31:15.125+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Menu preferences" changeDate 2014-05-08T12:35:36.795+0300 language
+					"English"
+				},
+				TextToken {
+					text "Menü Einstellungen" changeDate 2014-05-08T12:35:36.795+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de menú" changeDate 2017-11-20T16:03:01.930+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_MENUCHG_ADA" textList {
+				TextToken {
+					text "تفضيلات القائمة الرئيسية" changeDate 2022-06-01T12:31:33.844+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "You are in menu preferences" changeDate
+					2014-05-08T12:34:41.866+0300 language "English"
+				},
+				TextToken {
+					text "Sie sind im Menü Einstellungen" changeDate
+					2014-05-08T12:34:41.866+0300 language "German"
+				},
+				TextToken {
+					text "Usted está en Preferencias de menú" changeDate
+					2017-11-20T16:02:50.450+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_MenuPreferenceCompleteInfo_Instruction" textList {
+				TextToken {
+					text "" changeDate 2023-03-30T02:17:06.733+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-03-30T02:17:06.733+0300 language "English"
+				},
+				TextToken {
+					text "Bevorzugte Menüeinstellungen gespeichert." changeDate
+					2014-05-08T15:30:37.155+0300 language "German"
+				},
+				TextToken {
+					text "Preferencias de menú cambiadas." changeDate
+					2017-11-20T16:05:54.418+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_MENUCHG" textList {
+				TextToken {
+					text "تفضيلات القائمة الرئيسية" changeDate 2022-06-01T12:31:26.377+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Menu preferences" changeDate 2014-05-08T12:34:43.738+0300 language
+					"English"
+				},
+				TextToken {
+					text "Menü Einstellungen" changeDate 2014-05-08T12:34:43.738+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de menú" changeDate 2017-11-20T16:02:34.644+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_MenuPreferenceFailedInfo_Message" textList {
+				TextToken {
+					text "لم يتم تغيير تفضيلات القائمة الرئيسية  " changeDate
+					2022-06-01T12:40:50.483+0300 language "Arabic"
+				},
+				TextToken {
+					text "The menu preference selection have not been changed." changeDate
+					2023-04-10T11:10:00.067+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die Auswahl der Menüeinstellungen ist fehlgeschlagen, die Menüeinstellungen wurden nicht geändert."
+					changeDate 2015-02-26T19:30:59.876+0200 language "German"
+				},
+				TextToken {
+					text
+					"La selección de preferencias de menú ha fallado, las opciones del menú no han sido cambiadas."
+					changeDate 2017-11-20T16:05:32.593+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_MenuPreferenceFailedInfo_Message_ADA" textList {
+				TextToken {
+					text "لم يتم تغيير تفضيلات القائمة الرئيسية  " changeDate
+					2022-06-01T12:41:03.155+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"The menu preference selection failed, the menu options have not been changed."
+					changeDate 2014-05-08T15:15:59.539+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die Auswahl der Menüeinstellungen ist fehlgeschlagen, die Menüeinstellungen wurden nicht geändert."
+					changeDate 2014-05-08T15:17:29.095+0300 language "German"
+				},
+				TextToken {
+					text
+					"La selección de preferencias de menú ha fallado, las opciones del menú no han sido cambiadas."
+					changeDate 2017-11-20T16:05:37.925+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_MENUCHG" textList {
+				TextToken {
+					text "تفضيلات القائمة الرئيسية" changeDate 2022-06-01T12:27:05.898+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Menu preferences" changeDate 2014-05-08T12:34:36.125+0300 language
+					"English"
+				},
+				TextToken {
+					text "Menü Einstellungen" changeDate 2014-05-08T12:34:36.125+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de menú" changeDate 2017-11-20T16:02:54.915+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_MENUCHG_ADA" textList {
+				TextToken {
+					text "تفضيلات القائمة الرئيسية" changeDate 2022-06-01T12:27:24.695+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Menu preferences" changeDate 2014-05-08T12:35:36.795+0300 language
+					"English"
+				},
+				TextToken {
+					text "Menü Einstellungen" changeDate 2014-05-08T12:35:36.795+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de menú" changeDate 2017-11-20T16:02:58.105+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_MenuPreferenceCompleteInfo_Instruction_ADA" textList {
+				TextToken {
+					text "تم تغيير تفضيلات القائمة الرئيسية" changeDate
+					2022-06-01T12:32:06.718+0300 language "Arabic"
+				},
+				TextToken {
+					text "Menu preference changed." changeDate 2014-05-08T15:29:38.784+0300
+					language "English"
+				},
+				TextToken {
+					text "Bevorzugte Menüeinstellungen gespeichert." changeDate
+					2014-05-08T15:30:40.275+0300 language "German"
+				},
+				TextToken {
+					text "Preferencias de menú cambiadas." changeDate
+					2017-11-20T16:05:58.130+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_MenuPreferenceSelection_Instruction" textList {
+				TextToken {
+					text
+					"أعد ترتيب قائمتك الرئيسية \r\n<br>\r\nيمكنك نقل أو تغيير حجم الأيقونة حسب إختيارك "
+					changeDate 2023-08-30T13:42:37.850+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Rearrange your main menu <br>\r\nYou may move or resize the menu icons as you prefer"
+					changeDate 2023-08-30T13:42:37.850+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie können Ihre bevorzugte Reihenfolge der Menüelemente und deren Buttongröße einstellen. Um die Position oder Buttongröße zu verändern, wählen Sie bitte zunächst ein Menüelement aus."
+					changeDate 2014-11-14T19:52:01.576+0200 language "German"
+				},
+				TextToken {
+					text
+					"Puede personalizar el orden de sus elementos de menú favoritos y el tamaño del botones. Por favor, seleccione un elemento del menú para moverlo o cambiar su tamaño."
+					changeDate 2017-11-20T16:08:32.379+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_MenuPreferenceFailedInfo_Instruction_ADA" textList {
+				TextToken {
+					text "لم يتم تغيير تفضيلات القائمة الرئيسية  " changeDate
+					2022-06-01T12:40:25.168+0300 language "Arabic"
+				},
+				TextToken {
+					text "Menu preference selection failed" changeDate
+					2014-05-08T15:15:32.508+0300 language "English"
+				},
+				TextToken {
+					text "Auswahl der Menüeinstellungen fehlgeschlagen" changeDate
+					2014-05-08T15:16:34.122+0300 language "German"
+				},
+				TextToken {
+					text "Selección de preferencias de menú fallida." changeDate
+					2017-11-20T16:03:51.759+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_MenuPreferenceCompleteInfo_Message" textList {
+				TextToken {
+					text ".لقد تمّ تغيير تفضيلات القائمة الرئيسية بنجاح" changeDate
+					2023-06-17T12:04:46.570+0300 language "Arabic"
+				},
+				TextToken {
+					text "Your menu preferences have been successfully changed." changeDate
+					2023-06-17T12:12:17.439+0300 language "English"
+				},
+				TextToken {
+					text "Die Menüeinstellungen wurden erfolgreich geändert." changeDate
+					2014-05-08T15:31:07.386+0300 language "German"
+				},
+				TextToken {
+					text "Las preferencias de menú han sido cambiadas correctamente."
+					changeDate 2017-11-20T16:06:45.169+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_MenuPreferenceCompleteInfo_Message_ADA" textList {
+				TextToken {
+					text ".لقد تمّ تغيير تفضيلات القائمة الرئيسية بنجاح" changeDate
+					2023-06-17T12:04:49.272+0300 language "Arabic"
+				},
+				TextToken {
+					text "Your menu preferences have been successfully changed." changeDate
+					2023-06-17T12:12:30.331+0300 language "English"
+				},
+				TextToken {
+					text "Die Menüeinstellungen wurden erfolgreich geändert." changeDate
+					2014-05-08T15:31:09.576+0300 language "German"
+				},
+				TextToken {
+					text "Las preferencias de menú han sido cambiadas correctamente."
+					changeDate 2017-11-20T16:06:49.417+0200 language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.4"
+	}

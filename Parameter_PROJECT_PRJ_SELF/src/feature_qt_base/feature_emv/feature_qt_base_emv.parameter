@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="ASCII"?>
+<parameter:Definition xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:parameter="http://www.wincornixdorf.com/parameter" feature="feature_qt_base_emv">
+  <uiareas name="General" alias="General">
+    <parameters xsi:type="parameter:ParameterOverride" group="emv" value="true">
+      <realparameter xsi:type="parameter:BooleanParameter" href="feature_emv.parameter#TRANSACTION\GENERAL.EMV_ENABLE_PINAUTH"/>
+    </parameters>
+    <parameters xsi:type="parameter:ParameterOverride" group="emv" value="true">
+      <realparameter xsi:type="parameter:BooleanParameter" href="feature_emv.parameter#TRANSACTION\GENERAL.EMV_ENABLE_CARD_VALIDATE_TAG_57"/>
+    </parameters>
+  </uiareas>
+  <groups>
+    <group name="emv" file="emv.rc"/>
+  </groups>
+  <toolingVersion modelVersion="1.0" toolVersion="3.2.2.3"/>
+</parameter:Definition>

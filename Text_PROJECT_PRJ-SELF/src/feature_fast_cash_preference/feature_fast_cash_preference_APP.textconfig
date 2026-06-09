@@ -1,0 +1,494 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_FastCashPreferenceConfirmation_Instruction" textList {
+				TextToken {
+					text "" changeDate 2023-03-30T02:18:49.044+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-03-30T02:18:49.044+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte bestätigen Sie Ihre geänderten Schnellauszahlungseinstellungen."
+					changeDate 2014-03-10T11:16:13.470+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, confirme sus preferencias cambiadas para el efectivo rápido."
+					changeDate 2017-11-20T12:27:50.105+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_FastCashPreferenceCompleteInfo_Instruction_ADA" textList {
+				TextToken {
+					text "Schnellauszahlungsbetrag erfolgreich geändert." changeDate
+					2014-03-10T11:42:33.684+0200 language "German"
+				},
+				TextToken {
+					text "El importe para el efectivo rápido cambió correctamente."
+					changeDate 2017-11-20T12:30:42.023+0200 language "Spanish"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:25:59.338+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:25:59.338+0300 language "English"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_FastCashPreferenceFailedInfo_Message" textList {
+				TextToken {
+					text "لم يتم تغيير مبلغ السحب النقدي السريع الخاص بكم\r\n" changeDate
+					2022-03-26T14:23:59.025+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your fast cash amount has not been changed." changeDate
+					2014-03-10T11:49:31.618+0200 language "English"
+				},
+				TextToken {
+					text "Ihr Schnellauszahlungsbetrag wurde nicht geändert." changeDate
+					2014-03-10T11:49:47.890+0200 language "German"
+				},
+				TextToken {
+					text "Su importe para el efectivo rápido no ha sido cambiado." changeDate
+					2017-11-20T12:29:37.015+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_FastCashPreferenceCompleteInfo_Instruction" textList {
+				TextToken {
+					text "Schnellauszahlungsbetrag erfolgreich geändert." changeDate
+					2014-03-17T18:36:07.088+0200 language "German"
+				},
+				TextToken {
+					text "El importe para el efectivo rápido cambió correctamente."
+					changeDate 2017-11-20T12:30:37.622+0200 language "Spanish"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:25:53.072+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:25:53.072+0300 language "English"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_FCCHG_ADA" textList {
+				TextToken {
+					text "تفضيلات السحب النقدي السريع\r\n" changeDate
+					2022-03-26T14:23:59.025+0200 language "Arabic"
+				},
+				TextToken {
+					text "Fast cash preferences" changeDate 2014-03-10T10:20:24.816+0200
+					language "English"
+				},
+				TextToken {
+					text "Schnellauszahlung-Einstellungen" changeDate
+					2014-03-10T10:20:24.816+0200 language "German"
+				},
+				TextToken {
+					text "Preferencias de efectivo rápido" changeDate
+					2017-11-20T11:03:47.241+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_FastCashPreferenceConfirmation_Message" textList {
+				TextToken {
+					text
+					"تأكيد تفضيلات السحب السريع الجديدة \r\n<br>\r\n[&CCTAFW_PROP_COUTFAST_CURRENCY[1];;&] [&CCTAFW_PROP_COUTFAST_AMOUNT[1];;&]\r\n<br>\r\n"
+					changeDate 2023-03-30T02:20:58.938+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Confirm your new fast cash amount\r\n<br>\r\n[&CCTAFW_PROP_COUTFAST_CURRENCY[1];;&] [&CCTAFW_PROP_COUTFAST_AMOUNT[1];;&]\r\n<br>\r\n"
+					changeDate 2023-03-30T02:20:58.938+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihr neuer Schnellauszahlungsbetrag ist [&CCTAFW_PROP_COUTFAST_AMOUNT[1];;&] [&CCTAFW_PROP_COUTFAST_CURRENCY[1];;&]. Ist das korrekt?"
+					changeDate 2014-04-15T18:13:41.574+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su nuevo importe para el efectivo rápido es [&CCTAFW_PROP_COUTFAST_AMOUNT[1];;&] [&CCTAFW_PROP_COUTFAST_CURRENCY[1];;&]. ¿Es correcto?"
+					changeDate 2017-11-20T12:28:53.924+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_FastCashPreferenceFailedInfo_Instruction" textList {
+				TextToken {
+					text "مبلغ السحب النقدي السريع  لم يتغير\r\n" changeDate
+					2022-03-26T14:23:59.025+0200 language "Arabic"
+				},
+				TextToken {
+					text "Fast cash amount not changed." changeDate
+					2014-03-10T11:47:55.660+0200 language "English"
+				},
+				TextToken {
+					text "Schnellauszahlungsbetrag nicht geändert." changeDate
+					2014-03-10T11:47:55.660+0200 language "German"
+				},
+				TextToken {
+					text "El importe para el efectivo rápido no cambió." changeDate
+					2017-11-20T12:30:16.639+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_FCCHG" textList {
+				TextToken {
+					text "تفضيلات السحب النقدي السريع\r\n" changeDate
+					2022-03-26T14:23:59.025+0200 language "Arabic"
+				},
+				TextToken {
+					text "Fast cash preferences" changeDate 2014-03-10T10:17:13.711+0200
+					language "English"
+				},
+				TextToken {
+					text "Schnellauszahlung-Einstellungen" changeDate
+					2014-03-10T10:17:13.711+0200 language "German"
+				},
+				TextToken {
+					text "Preferencias de efectivo rápido" changeDate
+					2017-11-20T11:03:15.784+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_FastCashPreferenceConfirmation_Message_ADA" textList {
+				TextToken {
+					text
+					".تفضيلات السحب السريع الجديدة [&CCTAFW_PROP_COUTFAST_CURRENCY[1];;&] [&CCTAFW_PROP_COUTFAST_AMOUNT[1];;&]\r\n<br>\r\nتأكيد؟"
+					changeDate 2022-06-07T10:31:59.531+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your new fast cash amount is [&CCTAFW_PROP_COUTFAST_CURRENCY[1];;&] [&CCTAFW_PROP_COUTFAST_AMOUNT[1];;&]. \r\n<br>\r\nConfirm?"
+					changeDate 2022-06-07T10:31:49.123+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihr neuer Schnellauszahlungsbetrag ist  [&CCTAFW_PROP_COUTFAST_AMOUNT[1];;&] [&CCTAFW_PROP_COUTFAST_CURRENCY[2];;&]. Ist das korrekt?"
+					changeDate 2014-04-15T18:14:28.982+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su nuevo importe para el efectivo rápido es [&CCTAFW_PROP_COUTFAST_AMOUNT[1];;&] [&CCTAFW_PROP_COUTFAST_CURRENCY[2];;&]. ¿Es correcto?"
+					changeDate 2017-11-20T12:28:58.944+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_FastCashPreferenceCurrencySelection_Instruction_ADA" textList {
+				TextToken {
+					text "يرجى تحديد مبلغ السحب النقدي السريع المفضل لديكم\r\n" changeDate
+					2022-09-11T13:33:00.260+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please select your preferred fast cash currency." changeDate
+					2014-03-10T10:24:16.351+0200 language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie Ihre bevorzugte Schnellauszahlungswährung."
+					changeDate 2014-03-10T10:24:16.351+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, seleccione su moneda preferida para el efectivo rápido."
+					changeDate 2017-11-20T12:21:02.206+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_FastCashPreferenceFailedInfo_Message_ADA" textList {
+				TextToken {
+					text "لم يتم تغيير مبلغ السحب النقدي السريع الخاص بكم\r\n" changeDate
+					2022-03-26T14:23:59.025+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your fast cash amount has not been changed." changeDate
+					2014-03-10T11:49:34.848+0200 language "English"
+				},
+				TextToken {
+					text "Ihr Schnellauszahlungsbetrag wurde nicht geändert." changeDate
+					2014-03-10T11:49:50.776+0200 language "German"
+				},
+				TextToken {
+					text "Su importe para el efectivo rápido no ha sido cambiado." changeDate
+					2017-11-20T12:29:40.331+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_FCCHG_ADA" textList {
+				TextToken {
+					text "تفضيلات السحب النقدي السريع\r\n" changeDate
+					2022-03-26T14:23:59.025+0200 language "Arabic"
+				},
+				TextToken {
+					text "You are in fast cash preferences" changeDate
+					2014-03-10T10:18:42.135+0200 language "English"
+				},
+				TextToken {
+					text "Sie befinden sich in den Schnellauszahlung-Einstellungen"
+					changeDate 2014-03-10T10:18:42.135+0200 language "German"
+				},
+				TextToken {
+					text "Usted está en Preferencias de efectivo rápido" changeDate
+					2017-11-20T11:03:34.817+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_FastCashPreferenceAmountSelection_Instruction" textList {
+				TextToken {
+					text "اختر المبلغ المفضل لديك\r\n" changeDate
+					2022-03-26T14:23:59.025+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please select your preferred fast cash amount." changeDate
+					2015-06-29T14:51:15.219+0300 language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie Ihren bevorzugten Schnellauszahlungsbetrag."
+					changeDate 2015-11-03T16:23:42.551+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, seleccione su importe preferido para el efectivo rápido."
+					changeDate 2017-11-20T12:21:47.382+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_FastCashPreferenceCurrencySelection_Instruction" textList {
+				TextToken {
+					text "يرجى تحديد مبلغ السحب النقدي السريع المفضل لديكم\r\n" changeDate
+					2022-09-11T13:32:54.704+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please select your preferred fast cash currency." changeDate
+					2014-03-10T10:23:24.194+0200 language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie Ihre bevorzugte Schnellauszahlungswährung."
+					changeDate 2014-03-10T10:23:24.194+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, seleccione su moneda preferida para el efectivo rápido."
+					changeDate 2017-11-20T12:20:56.048+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_FastCashPreferenceAmountSelection_Instruction_ADA" textList {
+				TextToken {
+					text "اختر المبلغ المفضل لديك\r\n" changeDate
+					2022-03-26T14:23:59.025+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please select your preferred fast cash amount." changeDate
+					2014-03-10T10:56:57.806+0200 language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie Ihren bevorzugten Schnellauszahlungsbetrag."
+					changeDate 2014-03-10T10:57:22.533+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, seleccione su importe preferido para el efectivo rápido."
+					changeDate 2017-11-20T12:21:52.877+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_FastCashPreferenceCompleteInfo_Message" textList {
+				TextToken {
+					text "Ihr Schnellauszahlungsbetrag wurde erfolgreich geändert."
+					changeDate 2014-03-10T11:44:43.916+0200 language "German"
+				},
+				TextToken {
+					text "Su importe para el efectivo rápido ha sido cambiado correctamente."
+					changeDate 2017-11-20T12:29:13.395+0200 language "Spanish"
+				},
+				TextToken {
+					text ".لقد تمّ تغيير مبلغ السحب النقدي بنجاح" changeDate
+					2023-06-17T12:02:49.580+0300 language "Arabic"
+				},
+				TextToken {
+					text "Your fast cash amount has been successfully changed." changeDate
+					2023-06-17T12:11:33.807+0300 language "English"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_FCCHG" textList {
+				TextToken {
+					text "تفضيلات السحب النقدي السريع\r\n" changeDate
+					2022-03-26T14:23:59.025+0200 language "Arabic"
+				},
+				TextToken {
+					text "Fast cash preferences" changeDate 2014-03-10T10:19:43.039+0200
+					language "English"
+				},
+				TextToken {
+					text "Schnellauszahlung-Einstellungen" changeDate
+					2014-03-10T10:19:43.039+0200 language "German"
+				},
+				TextToken {
+					text "Preferencias de efectivo rápido" changeDate
+					2017-11-20T11:03:44.569+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_FastCashPreferenceCompleteInfo_Message_ADA" textList {
+				TextToken {
+					text "Ihr Schnellauszahlungsbetrag wurde erfolgreich geändert."
+					changeDate 2014-03-10T11:44:47.520+0200 language "German"
+				},
+				TextToken {
+					text "Su importe para el efectivo rápido ha sido cambiado correctamente."
+					changeDate 2017-11-20T12:29:17.240+0200 language "Spanish"
+				},
+				TextToken {
+					text "Your fast cash amount has been successfully changed." changeDate
+					2023-06-17T12:11:36.759+0300 language "English"
+				},
+				TextToken {
+					text ".لقد تمّ تغيير مبلغ السحب النقدي بنجاح" changeDate
+					2023-06-17T12:03:54.322+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_FastCashPreferenceConfirmation_Instruction_ADA" textList {
+				TextToken {
+					text "تأكيد تفاصيل التفضيلات\r\n" changeDate 2022-03-26T14:23:59.025+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Please confirm your changed fast cash preferences." changeDate
+					2014-03-10T11:16:44.521+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte bestätigen Sie Ihre geänderten Schnellauszahlungseinstellungen."
+					changeDate 2014-03-10T11:16:50.996+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, confirme sus preferencias cambiadas para el efectivo rápido."
+					changeDate 2017-11-20T12:27:59.720+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_FastCashPreferenceAmountInput_Instruction" textList {
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] {#*.config.maxAmount;#aTRM0;#} و [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] {#*.config.minAmount;#aTRM0;#} الرجاء إدخال مبلغ السحب النقدي المفضل لديك بين <br>.ثم اضغط تـأكيد"
+					changeDate 2023-09-04T11:54:07.931+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please enter your preferred fast cash amount between {#*.config.minAmount;#aTRM0;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] and {#*.config.maxAmount;#aTRM0;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&], then press CONFIRM."
+					changeDate 2022-09-19T14:11:40.892+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte geben Sie Ihren bevorzugten Schnellauszahlungsbetrag zwischen {#*.config.minAmount;#ATRM0;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] und {#*.config.maxAmount;#ATRM0;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] ein und drücken BESTÄTIGUNG."
+					changeDate 2016-11-02T15:33:23.577+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, introduzca su importe preferido para el efectivo rápido entre {#*.config.minAmount;#ATRM0;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] y {#*.config.maxAmount;#ATRM0;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&], luego presione CONFIRMAR."
+					changeDate 2017-11-20T12:25:00.025+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_FCCHG_ADA_Clicked" textList {
+				TextToken {
+					text "تفضيلات السحب النقدي السريع\r\n" changeDate
+					2022-03-26T14:23:59.025+0200 language "Arabic"
+				},
+				TextToken {
+					text "Fast cash preferences" changeDate 2014-03-10T10:20:24.816+0200
+					language "English"
+				},
+				TextToken {
+					text "Schnellauszahlung-Einstellungen" changeDate
+					2014-03-10T10:20:24.816+0200 language "German"
+				},
+				TextToken {
+					text "Preferencias de efectivo rápido" changeDate
+					2017-11-20T11:03:49.985+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_FastCashPreferenceFailedInfo_Instruction_ADA" textList {
+				TextToken {
+					text "مبلغ السحب النقدي السريع  لم يتغير\r\n" changeDate
+					2022-03-26T14:23:59.025+0200 language "Arabic"
+				},
+				TextToken {
+					text "Fast cash amount not changed." changeDate
+					2014-03-10T11:48:16.237+0200 language "English"
+				},
+				TextToken {
+					text "Schnellauszahlungsbetrag nicht geändert." changeDate
+					2014-03-10T11:48:24.006+0200 language "German"
+				},
+				TextToken {
+					text "El importe para el efectivo rápido no cambió." changeDate
+					2017-11-20T12:30:23.236+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_FastCashPreferenceAmountInputMultiple_Instruction" textList {
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] {#*.config.maxAmount;#aTRM0;#} و [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] {#*.config.minAmount;#aTRM0;#} الرجاء إدخال مبلغ السحب النقدي المفضل لديك بين <br>.ثم اضغط تـأكيد"
+					changeDate 2023-09-04T11:54:03.000+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please enter your preferred fast cash amount between {#*.config.minAmount;#aTRM0;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] and {#*.config.maxAmount;#aTRM0;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&], then press CONFIRM."
+					changeDate 2022-09-19T14:11:40.892+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte geben Sie Ihren bevorzugten Schnellauszahlungsbetrag zwischen {#*.config.minAmount;#ATRM0;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] und {#*.config.maxAmount;#ATRM0;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] ein und drücken BESTÄTIGUNG."
+					changeDate 2016-11-02T15:33:23.577+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, introduzca su importe preferido para el efectivo rápido entre {#*.config.minAmount;#ATRM0;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] y {#*.config.maxAmount;#ATRM0;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&], luego presione CONFIRMAR."
+					changeDate 2017-11-20T12:25:00.025+0200 language "Spanish"
+				}
+			}
+		},
+		GeneralText {
+			textID "GUI_FastCashPreferenceAmountInputMultiple_Instruction_ADA" text
+			"[%WX_TEXT[GUI_*_InputHint_MinMax_Message];%] [%WX_TEXT[GUI_*_InputHint_Multiplier_Message];%]."
+			changeDate 2016-11-03T10:41:57.104+0200
+		},
+		GeneralText {
+			textID "GUI_FastCashPreferenceAmountSelection_Button_Other_Icon1" text ""
+			changeDate 2023-04-17T12:22:33.519+0300
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.4"
+	}

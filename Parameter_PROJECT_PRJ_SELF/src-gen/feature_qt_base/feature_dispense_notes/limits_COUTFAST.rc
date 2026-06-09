@@ -1,0 +1,23 @@
+/* ----------------------------------------------------------------------------------------------- \
+|  VCP-Pro Tooling Configuration File
+| Tool: Parameter
+| File: Parameter_PROJECT_PRJ_SELF/src-gen/feature_qt_base/feature_dispense_notes/limits_COUTFAST.rc
+\- ---------------------------------------------------------------------------------------------- */
+
+/* Real Parameter --------------------------------------------------------------------------------*/
+
+
+/* Virtual Parameter -----------------------------------------------------------------------------*/
+
+
+/* Overrides of Real Parameters -----------------------------------------------------------------*/
+
+"TRANSACTION\COUTFAST\LIMITS"    "MIN_MAX_CURRENCIES_DEFAULT"    "IQD"
+"TRANSACTION\COUTFAST\LIMITS"    "MIN_AMOUNT_DEFAULT"    "000000000010000"
+"TRANSACTION\COUTFAST\LIMITS"    "MAX_AMOUNT_DEFAULT"    "001000000000000"
+
+/* Overrides of Virtual Parameters ---------------------------------------------------------------*/
+
+
+/* Dynamic Set -----------------------------------------------------------------------------------*/
+

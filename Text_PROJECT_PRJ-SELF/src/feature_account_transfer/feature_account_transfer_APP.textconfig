@@ -1,0 +1,356 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_*_Button_TRA_ADA" textList {
+				TextToken {
+					text "التحويل بين الحسابات" changeDate 2022-07-02T17:40:02.003+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Transfer between accounts" changeDate 2022-07-02T17:39:39.859+0300
+					language "English"
+				},
+				TextToken {
+					text "Kontenübertrag" changeDate 2013-05-21T12:21:05.915+0300 language
+					"German"
+				},
+				TextToken {
+					text "Transferencia" changeDate 2017-06-27T10:19:42.910+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_TransferAmountConfirmation_Button_Yes" textList {
+				TextToken {
+					text "التأكيد\r\n" changeDate 2022-03-26T14:24:19.839+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Yes" changeDate 2013-05-07T14:13:49.586+0300 language "English"
+				},
+				TextToken {
+					text "Ja" changeDate 2013-05-07T14:13:49.586+0300 language "German"
+				},
+				TextToken {
+					text "Sí" changeDate 2017-06-27T10:27:20.463+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_TransferAmountConfirmation_Button_Yes_ADA" textList {
+				TextToken {
+					text "الموافقة" changeDate 2023-04-04T10:46:20.612+0300 language "Arabic"
+				},
+				TextToken {
+					text "Yes, accept input" changeDate 2013-10-31T18:07:41.809+0200 language
+					"English"
+				},
+				TextToken {
+					text "Ja, Eingabe akzeptieren" changeDate 2013-10-31T18:07:41.809+0200
+					language "German"
+				},
+				TextToken {
+					text "Sí, aceptar" changeDate 2017-06-27T10:36:10.605+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_TRA_ADA_Clicked" textList {
+				TextToken {
+					text "التحويل بين الحسابات" changeDate 2022-07-02T17:40:10.977+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Transfer between accounts" changeDate 2022-07-02T17:39:49.203+0300
+					language "English"
+				},
+				TextToken {
+					text "Kontenübertrag" changeDate 2013-07-11T18:28:28.638+0300 language
+					"German"
+				},
+				TextToken {
+					text "Transferencia" changeDate 2017-06-27T10:19:45.878+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_TRA" textList {
+				TextToken {
+					text "التحويل بين الحسابات" changeDate 2022-07-02T17:39:25.067+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Transfer between accounts" changeDate 2022-07-02T17:39:25.067+0300
+					language "English"
+				},
+				TextToken {
+					text "Kontenübertrag" changeDate 2013-05-21T12:21:05.915+0300 language
+					"German"
+				},
+				TextToken {
+					text "Transferencia" changeDate 2017-06-27T10:19:39.896+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_TransferAmountConfirmation_Message" textList {
+				TextToken {
+					text
+					"Amount: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT[0];#C;&]<br><br>From:  [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#x+-4:4;&]<br><br>To:  [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[34];#x+-4:4;&]<br><br>Is this correct?"
+					changeDate 2022-03-26T14:20:52.549+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Amount: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT[0];#C;&]<br><br>From:  [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#x+-4:4;&]<br><br>To:  [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[34];#x+-4:4;&]<br><br>Is this correct?"
+					changeDate 2013-05-07T14:13:49.586+0300 language "English"
+				},
+				TextToken {
+					text
+					"Betrag: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT[0];#C;&]<br><br>Von Konto:  [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#x+-4:4;&]<br><br>Zu Konto:  [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[34];#x+-4:4;&]<br><br>Ist das korrekt?"
+					changeDate 2013-05-07T14:13:49.586+0300 language "German"
+				},
+				TextToken {
+					text
+					"Importe: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_TRANSACTION_AMOUNT[0];#C;&]<br><br>Desde:  [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#x+-4:4;&]<br><br>A:  [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[34];#x+-4:4;&]<br><br>¿Es correcto?"
+					changeDate 2017-06-28T08:10:21.304+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_TransferCompleteInfo_Message" textList {
+				TextToken {
+					text ".لقد تمّ التحويل بنجاح" changeDate 2023-06-17T12:00:52.901+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Your transfer has been successfully processed." changeDate
+					2023-06-17T12:08:25.103+0300 language "English"
+				},
+				TextToken {
+					text "Danke. Ihr Kontenübertrag war erfolgreich." changeDate
+					2013-05-07T14:13:49.586+0300 language "German"
+				},
+				TextToken {
+					text "Gracias. Su transferencia se realizó con éxito." changeDate
+					2017-06-27T10:39:37.841+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_TRA_ADA" textList {
+				TextToken {
+					text "خدمة التحويل" changeDate 2022-07-02T17:40:52.502+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Transfer Service" changeDate 2022-07-02T17:41:06.640+0300 language
+					"English"
+				},
+				TextToken {
+					text "Sie befinden sich im Kontenübertrag." changeDate
+					2013-07-29T16:48:08.800+0300 language "German"
+				},
+				TextToken {
+					text "Usted está en transferencias." changeDate
+					2017-06-27T10:17:57.636+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_TransferAmountConfirmation_Button_No" textList {
+				TextToken {
+					text "إعادة إدخال المبلغ\r\n" changeDate 2022-03-26T14:24:19.839+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "No, reenter" changeDate 2013-05-07T14:13:49.586+0300 language
+					"English"
+				},
+				TextToken {
+					text "Nein" changeDate 2013-05-07T14:13:49.586+0300 language "German"
+				},
+				TextToken {
+					text "No, reintroducir" changeDate 2017-06-27T11:35:57.489+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_TransferAmountInput_Instruction" textList {
+				TextToken {
+					text ".أدخل المبلغ المطلوب  " changeDate 2022-07-02T17:31:09.978+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Please enter a transfer amount." changeDate
+					2022-07-02T17:31:09.978+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte geben Sie einen Kontenübertragsbetrag zwischen {#*.config.minAmount;#C;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] und {#*.config.maxAmount;#C;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] ein und drücken BESTÄTIGUNG."
+					changeDate 2016-11-02T15:44:33.239+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor introduzca un importe entre {#*.config.minAmount;#C;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] y {#*.config.minAmount;#C;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&], luego pulse CONFIRMAR."
+					changeDate 2017-06-28T08:11:44.731+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_TransferCompleteInfo_Message_ADA" textList {
+				TextToken {
+					text ".لقد تمّ التحويل بنجاح" changeDate 2023-06-17T12:00:56.180+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Your transfer has been successfully processed." changeDate
+					2023-06-17T12:08:28.885+0300 language "English"
+				},
+				TextToken {
+					text "Danke. Ihr Kontenübertrag war erfolgreich." changeDate
+					2013-05-07T14:13:49.586+0300 language "German"
+				},
+				TextToken {
+					text "Gracias. Su transferencia se realizó con éxito." changeDate
+					2017-06-27T10:40:16.571+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_TRA" textList {
+				TextToken {
+					text "خدمة التحويل" changeDate 2022-07-02T16:32:42.748+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Transfer Service" changeDate 2022-07-02T16:32:42.748+0300 language
+					"English"
+				},
+				TextToken {
+					text "Kontenübertrag" changeDate 2013-05-21T12:21:05.915+0300 language
+					"German"
+				},
+				TextToken {
+					text "Transferencia" changeDate 2017-06-27T10:00:57.401+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_TransferAmountConfirmation_Instruction" textList {
+				TextToken {
+					text "تأكيد التحويل\r\n" changeDate 2022-03-26T14:24:19.839+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Please confirm your transfer transaction" changeDate
+					2013-05-07T14:13:49.586+0300 language "English"
+				},
+				TextToken {
+					text "Bitte bestätigen Sie Ihre Kontenübertragstransaktion" changeDate
+					2013-05-07T14:13:49.586+0300 language "German"
+				},
+				TextToken {
+					text "Por favor confirme su transferencia" changeDate
+					2017-11-15T11:26:02.631+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_TransferCompleteInfo_Instruction" textList {
+				TextToken {
+					text "" changeDate 2023-06-17T12:01:01.729+0300 language "English"
+				},
+				TextToken {
+					text "Kontenübertrag erfolgreich." changeDate
+					2015-06-29T13:02:10.639+0300 language "German"
+				},
+				TextToken {
+					text "Transferencia realizada con éxito" changeDate
+					2017-06-27T10:39:10.434+0300 language "Spanish"
+				},
+				TextToken {
+					text "" changeDate 2023-06-17T12:01:01.729+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_TransferAmountConfirmation_Message_ADA" textList {
+				TextToken {
+					text
+					"You want to transfer an amount of [&CCTAFW_PROP_TRANSACTION_AMOUNT[0];#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] from [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#x+-4:4;&] to [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[34];#x+-4:4;&]. Is this correct?"
+					changeDate 2022-03-26T14:20:52.549+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You want to transfer an amount of [&CCTAFW_PROP_TRANSACTION_AMOUNT[0];#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] from [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#x+-4:4;&] to [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[34];#x+-4:4;&]. Is this correct?"
+					changeDate 2013-05-07T14:13:49.586+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie möchten einen Betrag von [&CCTAFW_PROP_TRANSACTION_AMOUNT[0];#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] von [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#x+-4:4;&] zu [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[34];#x+-4:4;&] übertragen. Ist das korrekt?"
+					changeDate 2013-05-07T14:13:49.586+0300 language "German"
+				},
+				TextToken {
+					text
+					"Usted desea transferir el importe de [&CCTAFW_PROP_TRANSACTION_AMOUNT[0];#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] desde [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#x+-4:4;&] a [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[34];#x+-4:4;&]. ¿Es correcto?"
+					changeDate 2017-06-27T12:14:35.528+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_TransferAmountConfirmation_Button_No_ADA" textList {
+				TextToken {
+					text "إعادَةْ إدخَالْ المَبلغْ" changeDate 2023-03-08T02:35:25.625+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "No, reenter data" changeDate 2013-10-31T18:05:17.396+0200 language
+					"English"
+				},
+				TextToken {
+					text "Nein, Daten neu eingeben" changeDate 2013-10-31T18:05:17.396+0200
+					language "German"
+				},
+				TextToken {
+					text "No, reintroducir datos" changeDate 2017-06-27T10:36:38.541+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_TransferAmountInput_Message" textList {
+				TextToken {
+					text
+					".يرجى ادخال مبلغ التحويل من [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] {#*.config.minAmount;#C;#} الى [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] {#*.config.maxAmount;#C;#} ثم اضغط تأكيد"
+					changeDate 2022-07-02T17:36:42.164+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please enter a transfer amount between [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] {#*.config.minAmount;#C;#} and [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] {#*.config.maxAmount;#C;#}, then press CONFIRM."
+					changeDate 2016-11-02T15:44:33.239+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte geben Sie einen Kontenübertragsbetrag zwischen {#*.config.minAmount;#C;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] und {#*.config.maxAmount;#C;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] ein und drücken BESTÄTIGUNG."
+					changeDate 2016-11-02T15:44:33.239+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor introduzca un importe entre {#*.config.minAmount;#C;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] y {#*.config.minAmount;#C;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&], luego pulse CONFIRMAR."
+					changeDate 2017-06-28T08:11:44.731+0300 language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.6"
+	}

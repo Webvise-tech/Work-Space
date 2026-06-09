@@ -1,0 +1,68 @@
+Feature {
+	context "Printer" textDescriptions {
+		LanguageText {
+			textID "PRINT_BILLPAY_BODY_PAYEENAME" textList {
+				TextToken {
+					text "PAYEE\\\'S NAME:" changeDate 2022-03-26T14:13:10.232+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "PAYEE\\\'S NAME:" changeDate 2015-01-30T15:41:30.077+0200 language
+					"English"
+				},
+				TextToken {
+					text "FIRMA:" changeDate 2015-01-30T15:41:30.077+0200 language "German"
+				},
+				TextToken {
+					text "BENEFICIARIO:" changeDate 2017-06-27T11:35:25.862+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_BILLPAY_BODY_BILL" textList {
+				TextToken {
+					text "BILL REF NO:" changeDate 2022-03-26T14:13:10.232+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "BILL REF NO:" changeDate 2018-06-28T11:48:01.955+0300 language
+					"English"
+				},
+				TextToken {
+					text "RECHNUNGS-NR.:" changeDate 2018-06-28T11:48:01.955+0300 language
+					"German"
+				},
+				TextToken {
+					text "NÚM. FACTURA:" changeDate 2018-06-28T11:48:01.955+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_BILLPAY_DESCRIPTION_DESCRIPTION" textList {
+				TextToken {
+					text "UTILITY BILL PAYMENT" changeDate 2022-03-26T14:13:10.232+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "UTILITY BILL PAYMENT" changeDate 2015-01-30T15:52:38.091+0200
+					language "English"
+				},
+				TextToken {
+					text "RECHNUNGSBEZAHLUNG" changeDate 2017-06-27T11:35:08.865+0300
+					language "German"
+				},
+				TextToken {
+					text "PAGO DE FACTURA" changeDate 2017-06-27T11:35:08.865+0300 language
+					"Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.4"
+	}

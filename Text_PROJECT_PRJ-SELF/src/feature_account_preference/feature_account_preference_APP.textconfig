@@ -1,0 +1,317 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_AccountPreferenceConfirmation_Instruction_ADA" textList {
+				TextToken {
+					text "Preferred account confirmation" changeDate
+					2022-03-26T14:20:53.237+0200 language "Arabic"
+				},
+				TextToken {
+					text "Preferred account confirmation" changeDate
+					2015-06-25T15:31:20.484+0300 language "English"
+				},
+				TextToken {
+					text "Bestätigung des bevorzugten Kontos" changeDate
+					2015-06-25T15:31:20.484+0300 language "German"
+				},
+				TextToken {
+					text "Confirmación de cuenta preferida" changeDate
+					2017-11-20T14:43:19.812+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AccountPreferenceCompleteInfo_Message" textList {
+				TextToken {
+					text "Your preferred account has successfully been changed." changeDate
+					2022-03-26T14:20:53.237+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your preferred account has been successfully changed." changeDate
+					2023-06-17T12:10:24.519+0300 language "English"
+				},
+				TextToken {
+					text "Ihr bevorzugtes Konto wurde erfolgreich geändert." changeDate
+					2015-06-25T15:32:53.611+0300 language "German"
+				},
+				TextToken {
+					text "Su cuenta preferida ha sido modificada correctamente." changeDate
+					2017-11-21T13:11:47.968+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AccountPreferenceConfirmation_Message" textList {
+				TextToken {
+					text
+					"You have selected [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#Filter;&] as your preferred account. Is this correct? "
+					changeDate 2022-03-26T14:20:53.237+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have selected [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#Filter;&] as your preferred account. Is this correct? "
+					changeDate 2017-03-02T09:28:07.922+0200 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben das Konto [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#Filter;&] als bevorzugtes Konto ausgewählt. Ist das korrekt?"
+					changeDate 2017-03-02T09:28:07.922+0200 language "German"
+				},
+				TextToken {
+					text
+					"Usted ha seleccionado [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#Filter;&] como su cuenta preferida ¿Es correcto?"
+					changeDate 2017-11-20T14:44:18.801+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AccountPreferenceFailedInfo_Instruction" textList {
+				TextToken {
+					text "Preferred account not set" changeDate 2022-03-26T14:20:53.237+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Preferred account not set" changeDate 2015-06-25T15:34:40.585+0300
+					language "English"
+				},
+				TextToken {
+					text "Bevorzugtes Konto nicht gesetzt" changeDate
+					2015-06-25T15:35:37.045+0300 language "German"
+				},
+				TextToken {
+					text "Cuenta preferida no seleccionada" changeDate
+					2017-11-21T13:11:09.173+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_ACCOUNTCHG_ADA" textList {
+				TextToken {
+					text "You are in account preferences" changeDate
+					2022-03-26T14:20:53.237+0200 language "Arabic"
+				},
+				TextToken {
+					text "You are in account preferences" changeDate
+					2015-06-23T14:49:04.414+0300 language "English"
+				},
+				TextToken {
+					text "Sie befinden sich in den Kontoeinstellungen" changeDate
+					2015-06-25T15:36:11.895+0300 language "German"
+				},
+				TextToken {
+					text "Usted se encuentra en preferencias de cuenta" changeDate
+					2017-11-20T14:41:46.416+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AccountPreferenceCompleteInfo_Instruction" textList {
+				TextToken {
+					text "Preferred account set" changeDate 2022-03-26T14:20:53.237+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Preferred account set" changeDate 2015-06-25T15:32:22.520+0300
+					language "English"
+				},
+				TextToken {
+					text "Bevorzugtes Konto ausgewählt" changeDate
+					2015-06-25T15:33:31.101+0300 language "German"
+				},
+				TextToken {
+					text "Cuenta preferida establecida" changeDate
+					2017-11-20T14:42:42.464+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_ACCOUNTCHG" textList {
+				TextToken {
+					text "Account preferences" changeDate 2022-03-26T14:20:53.237+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Account preferences" changeDate 2015-06-23T14:49:38.096+0300
+					language "English"
+				},
+				TextToken {
+					text "Kontoeinstellungen" changeDate 2015-06-25T15:35:55.550+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de cuenta" changeDate 2017-11-20T14:41:50.239+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AccountPreferenceFailedInfo_Instruction_ADA" textList {
+				TextToken {
+					text "Preferred account not set" changeDate 2022-03-26T14:20:53.237+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Preferred account not set" changeDate 2015-06-25T15:34:35.929+0300
+					language "English"
+				},
+				TextToken {
+					text "Bevorzugtes Konto nicht gesetzt" changeDate
+					2015-06-25T15:35:34.189+0300 language "German"
+				},
+				TextToken {
+					text "Cuenta preferida no seleccionada" changeDate
+					2017-11-21T13:11:28.228+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AccountPreferenceCompleteInfo_Instruction_ADA" textList {
+				TextToken {
+					text "Preferred account set" changeDate 2022-03-26T14:20:53.237+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Preferred account set" changeDate 2015-06-25T15:32:19.872+0300
+					language "English"
+				},
+				TextToken {
+					text "Bevorzugtes Konto ausgewählt" changeDate
+					2015-06-25T15:33:10.828+0300 language "German"
+				},
+				TextToken {
+					text "Cuenta preferida establecida" changeDate
+					2017-11-20T14:42:49.375+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AccountPreferenceFailedInfo_Message" textList {
+				TextToken {
+					text "Your preferred account was not set." changeDate
+					2022-03-26T14:20:53.237+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your preferred account was not set." changeDate
+					2015-06-25T15:34:18.432+0300 language "English"
+				},
+				TextToken {
+					text "Ihr bevorzugtes Konto wurde nicht gespeichert." changeDate
+					2015-09-17T10:56:14.107+0300 language "German"
+				},
+				TextToken {
+					text "Su cuenta preferida no fue guardada." changeDate
+					2017-11-21T13:09:46.404+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AccountPreferenceConfirmation_Instruction" textList {
+				TextToken {
+					text "Preferred account confirmation" changeDate
+					2022-03-26T14:20:53.237+0200 language "Arabic"
+				},
+				TextToken {
+					text "Preferred account confirmation" changeDate
+					2015-06-25T15:31:07.627+0300 language "English"
+				},
+				TextToken {
+					text "Bestätigung des bevorzugten Kontos" changeDate
+					2015-06-25T15:31:07.627+0300 language "German"
+				},
+				TextToken {
+					text "Confirmación de cuenta preferida" changeDate
+					2017-11-20T14:43:12.182+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_ACCOUNTCHG_ADA_Clicked" textList {
+				TextToken {
+					text "Account preferences" changeDate 2022-03-26T14:20:53.237+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Account preferences" changeDate 2015-06-23T14:49:43.384+0300
+					language "English"
+				},
+				TextToken {
+					text "Kontoeinstellungen" changeDate 2015-06-25T15:36:01.327+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de cuenta" changeDate 2017-11-20T14:41:55.681+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_ACCOUNTCHG" textList {
+				TextToken {
+					text "Account preferences" changeDate 2022-03-26T14:20:53.237+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Account preferences" changeDate 2015-06-23T14:48:42.949+0300
+					language "English"
+				},
+				TextToken {
+					text "Kontoeinstellungen" changeDate 2015-06-25T15:36:05.823+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de cuenta" changeDate 2017-11-20T14:40:34.887+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_ACCOUNTCHG_ADA" textList {
+				TextToken {
+					text "Account preferences" changeDate 2022-03-26T14:20:53.237+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Account preferences" changeDate 2015-06-23T14:49:41.545+0300
+					language "English"
+				},
+				TextToken {
+					text "Kontoeinstellungen" changeDate 2015-06-25T15:35:58.142+0300
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de cuenta" changeDate 2017-11-20T14:41:52.614+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AccountPreferenceConfirmation_Message_ADA" textList {
+				TextToken {
+					text
+					"You have selected [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#Filter;&] as your preferred account. Is this correct?"
+					changeDate 2022-03-26T14:20:53.237+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have selected [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#Filter;&] as your preferred account. Is this correct?"
+					changeDate 2017-03-02T09:28:29.106+0200 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben das Konto [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#Filter;&] als bevorzugtes Konto ausgewählt. Ist das korrekt?"
+					changeDate 2017-03-02T09:28:29.106+0200 language "German"
+				},
+				TextToken {
+					text
+					"Usted ha seleccionado [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[31];#Filter;&] como su cuenta preferida ¿Es correcto?"
+					changeDate 2017-11-20T14:44:44.757+0200 language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.6"
+	}

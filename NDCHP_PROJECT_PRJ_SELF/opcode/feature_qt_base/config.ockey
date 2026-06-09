@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="ASCII"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:OpCodeBase="http://www.wincornixdorf.com/tools/ndc/opcode">
+  <OpCodeBase:KeywordMapping>
+    <keywords xsi:type="OpCodeBase:PropertyKeyword" name="ACCOUNTTYPE" feature="CCTAFW_PROP_ACCOUNT_TYPE"/>
+    <keywords xsi:type="OpCodeBase:PropertyKeyword" name="LANGUAGE" feature="CCTAFW_PROP_LANGUAGE_ISO"/>
+    <keywords xsi:type="OpCodeBase:PropertyKeyword" name="RECEIPT" feature="CCTAFW_PROP_RECEIPT_OPTION">
+      <conditions>
+        <operator symbol="!="/>
+        <operand value="0"/>
+        <fillword name="RCT"/>
+      </conditions>
+    </keywords>
+    <keywords xsi:type="OpCodeBase:PropertyKeyword" name="FROMACCOUNT" feature="CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[59]"/>
+    <keywords xsi:type="OpCodeBase:PropertyKeyword" name="ENVITEMS" feature="CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[36]"/>
+    <keywords xsi:type="OpCodeBase:PropertyKeyword" name="BILLPAYCAT" feature="CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[52]">
+      <conditions>
+        <operator symbol="=="/>
+        <operand value="Utility"/>
+        <fillword name="UTILITY"/>
+      </conditions>
+      <conditions>
+        <operator symbol="=="/>
+        <operand value="Shopping"/>
+        <fillword name="SHOPPING"/>
+      </conditions>
+      <conditions>
+        <operator symbol="=="/>
+        <operand value="Entertainment"/>
+        <fillword name="ENTERTAIN"/>
+      </conditions>
+      <conditions>
+        <operator symbol="!="/>
+        <operand/>
+        <fillword name="UTILITY"/>
+      </conditions>
+    </keywords>
+    <keywords xsi:type="OpCodeBase:PropertyKeyword" name="DCC" feature="CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[79]">
+      <conditions>
+        <operator symbol="=="/>
+        <operand value="1"/>
+        <fillword name="DCC"/>
+      </conditions>
+      <conditions>
+        <operator symbol="=="/>
+        <operand value="0"/>
+        <fillword name="NODCC"/>
+      </conditions>
+    </keywords>
+    <keywords xsi:type="OpCodeBase:PropertyKeyword" name="FUNCTIONSELECTCODE" feature="CCTAFW_PROP_FUNCTION_SELECTION_CODE">
+      <conditions>
+        <operator symbol="=="/>
+        <operand value="PV"/>
+        <fillword name="PV"/>
+      </conditions>
+    </keywords>
+    <keywords xsi:type="OpCodeBase:PropertyKeyword" name="HOSTTRANSACTIONPHASE" feature="QT_HOST_TRANSACTION_PHASE" Mapping="/1"/>
+    <keywords xsi:type="OpCodeBase:PropertyKeyword" name="CARDTABLEGROUP" feature="QT_DEFAULT_CARD_TABLE_CONSUMER_GROUP_LEVEL"/>
+    <toolingVersion modelVersion="1.00" toolVersion="3.2.2.3"/>
+  </OpCodeBase:KeywordMapping>
+  <OpCodeBase:MappingEntry/>
+</xmi:XMI>

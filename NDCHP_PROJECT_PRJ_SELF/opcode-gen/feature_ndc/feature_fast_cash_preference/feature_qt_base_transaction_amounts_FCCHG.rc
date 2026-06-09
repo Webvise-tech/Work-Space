@@ -1,0 +1,6 @@
+// Tool: NDC
+// File: NDCHP_PROJECT_PRJ_SELF/opcode/feature_qt_base/feature_ndc/feature_fast_cash_preference/feature_qt_base_transaction_amounts_FCCHG.rc
+
+"Transaction\FCCHG"    ""    "" "-dk"
+
+"Transaction\FCCHG"    "SUPPORTED_FASTCASH_AMOUNTS"    ""

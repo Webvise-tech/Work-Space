@@ -1,0 +1,2968 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Label_RemainingAmountHint_ADA"
+			textList {
+				TextToken {
+					text
+					"Current remaining amount for denomination is {#flexMain.remainingAmount;#M;#}"
+					changeDate 2022-03-26T14:12:57.636+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Current remaining amount for denomination is {#flexMain.remainingAmount;#M;#}"
+					changeDate 2017-04-19T11:05:30.374+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihr noch zu stückelnder Restbetrag ist {#flexMain.remainingAmount;#M;#}"
+					changeDate 2017-04-19T11:05:30.374+0300 language "German"
+				},
+				TextToken {
+					text
+					"El importe restante actual para la denominación es {#flexMain.remainingAmount;#M;#}"
+					changeDate 2017-11-20T08:58:26.246+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Label_MaxAmountHint" textList {
+				TextToken {
+					text "Max amount:" changeDate 2022-03-26T14:12:57.636+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Max amount:" changeDate 2017-04-19T10:57:50.721+0300 language
+					"English"
+				},
+				TextToken {
+					text "Maximaler Betrag:" changeDate 2017-04-19T10:57:50.721+0300 language
+					"German"
+				},
+				TextToken {
+					text "Importe máximo:" changeDate 2017-11-20T08:58:41.752+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNoAlternativeAmountsInfo_Instruction" textList {
+				TextToken {
+					text "Interner Fehler." changeDate 2015-06-29T14:38:41.921+0300 language
+					"German"
+				},
+				TextToken {
+					text "Error interno." changeDate 2017-06-27T13:57:55.969+0300 language
+					"Spanish"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:49:24.284+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:49:24.284+0300 language "English"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAlternativeAmountConfirmation_Instruction" textList {
+				TextToken {
+					text "يرجى تأكيد إختيار المبلغ \r\n" changeDate
+					2023-08-30T13:44:42.169+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please confirm your amount selection" changeDate
+					2022-09-19T11:50:41.793+0300 language "English"
+				},
+				TextToken {
+					text "Bitte bestätigen Sie Ihre Betragsauswahl." changeDate
+					2013-05-21T12:21:05.572+0300 language "German"
+				},
+				TextToken {
+					text "Por favor confirme el importe seleccionado." changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAlternativeAmountConfirmation_Message" textList {
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#aTRM0;&] لقد أدخلت     \r\n \r\n <br>هل هذا صحيح؟"
+					changeDate 2022-09-19T13:56:22.733+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have entered [&CCTAFW_PROP_DISPENSE_AMOUNT;#aTRM0;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]\r\n<br>Is this correct?"
+					changeDate 2022-09-19T13:56:22.733+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#ATRM0;&] ausgewählt. Ist das korrekt?"
+					changeDate 2013-05-21T12:21:05.572+0300 language "German"
+				},
+				TextToken {
+					text
+					"Usted ha seleccionado [&CCTAFW_PROP_CURRENCY_SYMBOL[0];;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#ATRM0;&]. Es correcto?"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalResubmitConfirmation_Message_ADA" textList {
+				TextToken {
+					text
+					"\r\n.تم رفض المبلغ المحدد، بدلاً من ذلك تم اقتراح مبلغ بديل [&CCTAFW_PROP_EXCEPTION_AMOUNT;#ATRM0;&]"
+					changeDate 2022-09-14T18:03:06.272+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"The selected amount has been declined, instead [&CCTAFW_PROP_EXCEPTION_AMOUNT;#ATRM0;&] is proposed."
+					changeDate 2022-09-14T18:03:06.272+0300 language "English"
+				},
+				TextToken {
+					text
+					"Der ausgewählte Betrag wurde abgelehnt, stattdessen werden [&CCTAFW_PROP_EXCEPTION_AMOUNT;#ATRM0;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] angeboten."
+					changeDate 2014-12-16T14:46:18.753+0200 language "German"
+				},
+				TextToken {
+					text
+					"El importe seleccionado ha sido rechazado, se propone [&CCTAFW_PROP_EXCEPTION_AMOUNT;#ATRM0;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] en su lugar."
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesErrorBeforeNotesInfo_Message" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesErrorBeforeNotesInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];حدث\r\n خطأ أثناء السحب.\r\n<BR><BR> المبلغ لن يتم سحبه.<BR><BR>.%]\r\n"
+					changeDate 2022-03-26T14:24:02.542+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesErrorBeforeNotesInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];A cash dispenser error occurred.<BR><BR>The notes are not presented.<BR><BR>Your account will not be charged.%]"
+					changeDate 2013-08-01T20:28:39.907+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesErrorBeforeNotesInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Ein Gerätefehler ist aufgetreten.<BR><BR>Die Scheine werden nicht ausgegeben.<BR><BR>Ihr Konto wird nicht belastet.%]"
+					changeDate 2013-08-01T20:28:39.907+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesErrorBeforeNotesInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Se ha producido un error en la dispensa de efectivo.<BR><BR>Los billetes no se han presentado.<BR><BR>No se realizará el cargo a su cuenta.%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_WithdrawalMultiBundleNotesPresentation_Event_10007_HALFTIMEOUT_Message"
+			textList {
+				TextToken {
+					text "\r\nإذا لم تستلم الاوراق النقدية، سيتم استرجاعها حالاً!" changeDate
+					2022-03-26T14:24:02.542+0200 language "Arabic"
+				},
+				TextToken {
+					text "If you do not take your notes, they will be retained shortly!"
+					changeDate 2013-06-13T15:56:08.385+0300 language "English"
+				},
+				TextToken {
+					text
+					"Wenn Sie Ihre Geldnoten nicht entnehmen, werden sie in Kürze eingezogen!"
+					changeDate 2013-06-13T15:56:08.385+0300 language "German"
+				},
+				TextToken {
+					text "¡Si no retira sus billetes, serán retenidos en breve!" changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalResubmitInfo_Instruction" textList {
+				TextToken {
+					text ".تم رفض العملية\r\n" changeDate 2022-03-26T14:24:02.542+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Transaction amount declined." changeDate
+					2015-06-29T14:36:35.137+0300 language "English"
+				},
+				TextToken {
+					text "Der Transaktionsbetrag wurde abgelehnt." changeDate
+					2015-06-29T14:36:35.137+0300 language "German"
+				},
+				TextToken {
+					text "El importe total de la transacción fue rechazado." changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesPreDispenseFailedInfo_Instruction" textList {
+				TextToken {
+					text "\r\nخطأ تقني، لن يتم تحميل حسابك." changeDate
+					2022-03-26T14:24:02.542+0200 language "Arabic"
+				},
+				TextToken {
+					text "Internal error, your account will not be charged." changeDate
+					2015-06-29T14:37:14.859+0300 language "English"
+				},
+				TextToken {
+					text "Interner Fehler, Ihr Konto wird nicht belastet." changeDate
+					2015-06-29T14:37:14.859+0300 language "German"
+				},
+				TextToken {
+					text "Error interno, no se realizará el cargo a su cuenta." changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_WithdrawalMultiBundleNotesPresentation_Event_10007_STARTED_Message_ADA"
+			textList {
+				TextToken {
+					text "الرجاء استلام الاوراق النقدية، والا سيتم  استرجاعها" changeDate
+					2023-03-14T15:54:34.895+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please take your notes, otherwise they will be retained."
+					changeDate 2023-03-14T16:22:10.725+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte entnehmen Sie Ihre Geldnoten, da sie sonst eingezogen werden. [%WX_TEXT[GUI_ATM_COMPONENTS_CDM];%]"
+					changeDate 2013-08-08T11:55:27.905+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor retire sus billetes, en caso contrario serán retenidos. [%WX_TEXT[GUI_ATM_COMPONENTS_CDM];%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesRetractInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesRetractInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]]; تمّ سَحبْ الاوراق النقدية إما بسبب خطأ فني أو لإنتهاء الوقت  المُحَدَد %]"
+					changeDate 2023-03-12T01:21:40.923+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesRetractInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];The presented notes were retracted due to either a timeout or a hardware error. Your account might be charged. If you didn\'t have access to presented notes please contact your bank.%]"
+					changeDate 2014-07-15T10:04:27.161+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesRetractInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Die ausgegebenen Geldnoten wurden entweder aufgrund einer Zeitüberschreitung oder eines Fehlers eingezogen. Ihr Konto wird eventuell belastet. Falls Sie keine Geldnoten angeboten bekommen haben, wenden Sie sich bitte an Ihre Bank.%]"
+					changeDate 2014-07-15T10:04:27.161+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesRetractInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Los billetes presentados fueron retirados debido a un tiempo de espera excedido o a un error de hardware. Puede producirse un cargo en su cuenta. Si no tuvo acceso a los billetes presentados por favor contacte con su banco.%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalResubmitConfirmation_Button_Yes_ADA_Clicked" textList
+			{
+				TextToken {
+					text "موافقة\r\n" changeDate 2022-03-26T14:24:02.542+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Accept" changeDate 2014-12-16T14:40:24.428+0200 language "English"
+				},
+				TextToken {
+					text "Akzeptieren" changeDate 2014-12-16T14:40:24.428+0200 language
+					"German"
+				},
+				TextToken {
+					text "Aceptar" changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalResubmitConfirmation_Button_Other_ADA_Clicked"
+			textList {
+				TextToken {
+					text "أَدْخِلْ المَبلَغْ المَطْلُوبْ" changeDate
+					2023-03-12T01:22:06.577+0300 language "Arabic"
+				},
+				TextToken {
+					text "Other amount" changeDate 2014-12-16T14:40:35.452+0200 language
+					"English"
+				},
+				TextToken {
+					text "Anderer Betrag" changeDate 2014-12-16T14:40:46.061+0200 language
+					"German"
+				},
+				TextToken {
+					text "Otro importe" changeDate 2017-06-27T13:57:55.969+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_COUTFAST_ADA_Clicked" textList {
+				TextToken {
+					text "السَحْبُ النقدي السَّريع" changeDate 2023-03-12T01:22:23.476+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Fast Cash" changeDate 2013-07-11T19:39:03.121+0300 language
+					"English"
+				},
+				TextToken {
+					text "Schnellauszahlung" changeDate 2013-07-11T19:39:03.121+0300 language
+					"German"
+				},
+				TextToken {
+					text "Dispensa Exprés" changeDate 2017-06-27T13:57:55.969+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAlternativeAmountInput_Message_ADA" textList {
+				TextToken {
+					text
+					",الرجاء إدخالْ المَبلَغْ ، إضغط على مِفتاحْ \"تصحيح\" لإعادة الإدخال. إضغط على  مِفتاحْ \"\"الموافقة\"\"  للسَّحْبْ. لإلغاء العملية  \r\n"
+					changeDate 2023-03-14T14:23:02.261+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please use the number keys to input an amount. Please press Correct to clear your input, Confirm to accept your input, or press Cancel to abort."
+					changeDate 2013-07-10T15:44:19.804+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte nutzen Sie die Nummerntasten für die Betragseingabe. Drücken Sie Korrektur, um Ihre Eingabe zu löschen, Bestätigung zum Akzeptieren des eingegebenen Betrags oder Abbruch."
+					changeDate 2013-07-10T15:44:56.465+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor use el teclado numérico para introducir un importe. Pulse Corregir para limpiar el valor introducido, Confirmar para aceptar el valor, o Cancelar para anular."
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMultiBundleContinueQuestion_Message" textList {
+				TextToken {
+					text "Do you wish to continue with the next dispense part?\r\n"
+					changeDate 2022-03-26T14:12:57.636+0200 language "Arabic"
+				},
+				TextToken {
+					text "Do you wish to continue with the next dispense part?\r\n"
+					changeDate 2014-04-01T11:46:52.933+0300 language "English"
+				},
+				TextToken {
+					text
+					"Möchten Sie jetzt mit dem nächsten Auszahlvorgang weitermachen?\r\n"
+					changeDate 2014-04-01T11:47:12.216+0300 language "German"
+				},
+				TextToken {
+					text "¿Quiere continuar con la siguiente parte de dispensación?"
+					changeDate 2017-06-28T13:08:42.631+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Button_BiggerBills" textList {
+				TextToken {
+					text "Bigger Bills" changeDate 2022-03-26T14:12:57.636+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Bigger Bills" changeDate 2014-07-10T12:41:00.638+0300 language
+					"English"
+				},
+				TextToken {
+					text "Größere Scheine" changeDate 2014-07-10T12:41:00.638+0300 language
+					"German"
+				},
+				TextToken {
+					text "Billetes grandes." changeDate 2017-06-27T13:57:55.969+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesInvalidFastCashInfo_Message" textList {
+				TextToken {
+					text ".مبلغ السحب النقدي السريع غير متوفر حالياً يرجى تحديد مبلغ بديل"
+					changeDate 2022-09-11T13:33:07.215+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your preferred fast cash amount is not available and you are asked to select an alternative amount."
+					changeDate 2014-07-15T10:01:25.575+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihr bevorzugter Schnellauszahlungsbetrag ist nicht verfügbar. Sie werden gebeten einen Alternativbetrag auszuwählen."
+					changeDate 2014-07-15T10:03:03.096+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su importe preferido para la dispensa exprés no está disponible y se le está pidiendo que seleccione un importe diferente."
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesDispenseInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesDispenseInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]]; السٌّحُوبَاتْ قَيدْ التَّجهيزْ%]"
+					changeDate 2023-03-12T01:22:59.871+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesDispenseInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Your notes are being processed%]"
+					changeDate 2022-06-07T10:33:43.237+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesDispenseInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Ihre Noten werden bearbeitet.%]"
+					changeDate 2014-03-19T10:26:22.237+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesDispenseInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Sus billetes se están procesando.%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_WithdrawalNotesAndReceiptPresentation_AnimationText_TakeReceipt"
+			textList {
+				TextToken {
+					text "الإيصال\r\n" changeDate 2022-04-25T22:25:41.375+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Receipt" changeDate 2013-09-26T18:33:57.277+0300 language "English"
+				},
+				TextToken {
+					text "Beleg" changeDate 2013-09-26T18:33:57.277+0300 language "German"
+				},
+				TextToken {
+					text "Comprobante" changeDate 2017-06-27T13:57:55.969+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesErrorBeforeNotesInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesErrorBeforeNotesInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]]; لقد حدث خطأ أثناء السَحبْ. %]"
+					changeDate 2023-03-12T01:23:24.964+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesErrorBeforeNotesInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];A cash dispenser error occurred. The notes are not presented. Your account will not be charged.%]"
+					changeDate 2014-09-22T16:14:33.590+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesErrorBeforeNotesInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Ein Gerätefehler ist aufgetreten. Die Scheine werden nicht ausgegeben. Ihr Konto wird nicht belastet.%]"
+					changeDate 2014-09-22T16:14:33.590+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesErrorBeforeNotesInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Se ha producido un error en la dispensa de efectivo. Los billetes no se han presentado. No se cargará en su cuenta.%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesDenomAlgoSelection_Instruction_ADA" textList {
+				TextToken {
+					text "" changeDate 2023-03-14T15:43:40.123+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please select the denomination of notes in [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2014-04-09T14:44:31.623+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte wählen Sie Ihre bevorzugte Stückelung in [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2014-04-09T14:44:31.623+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor seleccione el valor de los billetes en [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt1_PAPER"
+			textList {
+				TextToken {
+					text "و الإيصال الخاص بكم" changeDate 2023-08-30T14:12:21.020+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "your receipt" changeDate 2023-08-30T14:13:16.532+0300 language
+					"English"
+				},
+				TextToken {
+					text "Bitte entnehmen Sie Ihre Quittung." changeDate
+					2013-08-12T11:48:25.604+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, retire su comprobante." changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalResubmitConfirmation_Button_No_ADA" textList {
+				TextToken {
+					text "\r\nالموافقة على المبلغ" changeDate 2022-03-26T14:24:02.542+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Amount Approval" changeDate 2014-12-16T14:41:05.165+0200 language
+					"English"
+				},
+				TextToken {
+					text "Betrag genehmigen" changeDate 2014-12-16T14:41:31.863+0200 language
+					"German"
+				},
+				TextToken {
+					text "Aprobar importe" changeDate 2017-06-27T13:57:55.969+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Label_RemainingAmountHint" textList
+			{
+				TextToken {
+					text "المبلغ المتبقي \r\n" changeDate 2022-03-26T14:24:02.542+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Remaining amount" changeDate 2022-09-04T04:29:50.370+0300 language
+					"English"
+				},
+				TextToken {
+					text "Noch zu Stückeln:" changeDate 2017-04-19T10:54:45.522+0300 language
+					"German"
+				},
+				TextToken {
+					text "Importe restante:" changeDate 2017-11-20T08:57:56.574+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Button_SmallerBills" textList {
+				TextToken {
+					text "Smaller Bills" changeDate 2022-03-26T14:12:57.636+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Smaller Bills" changeDate 2014-07-10T12:50:07.641+0300 language
+					"English"
+				},
+				TextToken {
+					text "Kleinere Scheine" changeDate 2014-07-10T12:50:07.641+0300 language
+					"German"
+				},
+				TextToken {
+					text "Billetes pequeños." changeDate 2017-06-27T13:57:55.969+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalResubmitConfirmation_Button_Other" textList {
+				TextToken {
+					text "أدخل المبلغ المطلوب" changeDate 2022-03-26T14:24:02.542+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Other amount" changeDate 2014-12-15T16:36:58.074+0200 language
+					"English"
+				},
+				TextToken {
+					text "Anderer Betrag" changeDate 2014-12-16T14:40:50.698+0200 language
+					"German"
+				},
+				TextToken {
+					text "Otro importe" changeDate 2017-06-27T13:57:55.969+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesAndReceiptPresentation_Instruction_ADA" textList
+			{
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt[&CCTAFW_PROP_RECEIPT_OPTION;;0&]_ADA];يرجى استلام الأوراق النقدية %]"
+					changeDate 2022-03-26T14:24:02.542+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt[&CCTAFW_PROP_RECEIPT_OPTION;;0&]_ADA];Please take your notes.%]"
+					changeDate 2013-08-12T11:55:13.851+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt[&CCTAFW_PROP_RECEIPT_OPTION;;0&]_ADA];Bitte entnehmen Sie Ihre Geldnoten.%]"
+					changeDate 2013-08-12T11:55:13.851+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt[&CCTAFW_PROP_RECEIPT_OPTION;;0&]_ADA];Por favor, retire sus billetes.%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Button_GetMoney_ADA_Clicked"
+			textList {
+				TextToken {
+					text "أستلم النقود\r\n" changeDate 2022-03-26T14:24:02.542+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "get money. " changeDate 2013-07-15T12:34:42.529+0300 language
+					"English"
+				},
+				TextToken {
+					text "Auszahlung" changeDate 2013-07-15T12:34:42.529+0300 language
+					"German"
+				},
+				TextToken {
+					text "retirar el dinero." changeDate 2017-06-27T14:00:19.895+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt1_PAPER_ADA"
+			textList {
+				TextToken {
+					text "[%WX_TEXT[GUI_ATM_COMPONENTS_REC];%]يرجى أخذ الإيصال الخاص بكم\r\n"
+					changeDate 2022-03-26T14:24:02.542+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please take your receipt. [%WX_TEXT[GUI_ATM_COMPONENTS_REC];%]"
+					changeDate 2013-08-12T11:54:02.987+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte entnehmen Sie Ihre Quittung. [%WX_TEXT[GUI_ATM_COMPONENTS_REC];%]"
+					changeDate 2013-08-12T11:54:36.422+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, retire su comprobante. [%WX_TEXT[GUI_ATM_COMPONENTS_REC];%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAlternativeAmountSelection_Instruction_ADA" textList
+			{
+				TextToken {
+					text ".مبلغ غير صالح. يرجى تحديد مبلغ أخر" changeDate
+					2023-03-12T01:23:44.448+0300 language "Arabic"
+				},
+				TextToken {
+					text "Invalid amount, please select an alternative amount" changeDate
+					2013-05-21T12:21:05.572+0300 language "English"
+				},
+				TextToken {
+					text "Ungültiger Betrag, bitte wählen Sie einen anderen Betrag "
+					changeDate 2013-05-21T12:21:05.572+0300 language "German"
+				},
+				TextToken {
+					text "Importe no válido, por favor seleccione un importe diferente."
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalResubmitConfirmation_Button_Yes" textList {
+				TextToken {
+					text "موافقة\r\n" changeDate 2022-03-26T14:24:02.542+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Accept" changeDate 2014-12-15T16:36:08.311+0200 language "English"
+				},
+				TextToken {
+					text "Akzeptieren" changeDate 2014-12-16T14:40:17.020+0200 language
+					"German"
+				},
+				TextToken {
+					text "Aceptar" changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNoAlternativeAmountsInfo_Message" textList {
+				TextToken {
+					text ".حاليا مبلغ السحب غير متاح" changeDate 2022-09-04T02:18:08.593+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Currently the withdrawal amount is not available." changeDate
+					2022-09-04T02:18:08.593+0300 language "English"
+				},
+				TextToken {
+					text "Zur Zeit ist kein Auszahlbetrag an diesem Gerät verfügbar."
+					changeDate 2013-05-21T12:21:05.572+0300 language "German"
+				},
+				TextToken {
+					text "Actualmente no hay importe de dispensa disponible." changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesDispenseInfo_Message" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesDispenseInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]]; السحوبات قيد التجهيز%]\r\n"
+					changeDate 2022-06-07T10:33:28.974+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesDispenseInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Your notes are being processed%]"
+					changeDate 2022-06-07T10:33:28.974+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesDispenseInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Ihre Noten werden bearbeitet.%]"
+					changeDate 2014-03-19T10:26:22.237+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesDispenseInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Sus billetes se están procesando.%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Button_GetMoney_ADA" textList {
+				TextToken {
+					text "أستلم النقود\r\n" changeDate 2022-03-26T14:24:02.542+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "get money" changeDate 2013-07-15T12:34:18.815+0300 language
+					"English"
+				},
+				TextToken {
+					text "Auszahlen" changeDate 2013-07-15T12:34:18.815+0300 language
+					"German"
+				},
+				TextToken {
+					text "retirar el dinero" changeDate 2017-06-27T14:00:07.195+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Button_Reset" textList {
+				TextToken {
+					text "إعادة التعبئة" changeDate 2022-03-26T14:24:02.542+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Reset" changeDate 2014-09-25T17:39:25.570+0300 language "English"
+				},
+				TextToken {
+					text "Zurücksetzen" changeDate 2014-09-25T17:39:25.570+0300 language
+					"German"
+				},
+				TextToken {
+					text "Reiniciar" changeDate 2017-06-27T13:57:55.969+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Button_BiggerBills_ADA" textList {
+				TextToken {
+					text "bigger bills" changeDate 2022-03-26T14:12:57.636+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "bigger bills" changeDate 2014-07-10T13:24:04.855+0300 language
+					"English"
+				},
+				TextToken {
+					text "größere Scheine" changeDate 2014-07-10T14:13:12.261+0300 language
+					"German"
+				},
+				TextToken {
+					text "billetes grandes" changeDate 2017-06-27T13:57:55.969+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_COUTFAST" textList {
+				TextToken {
+					text "السحب  النقدي السريع\r\n" changeDate 2022-03-26T14:24:02.542+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Fast Cash" changeDate 2013-07-09T11:26:39.108+0300 language
+					"English"
+				},
+				TextToken {
+					text "Schnellauszahlung" changeDate 2013-07-09T11:26:39.108+0300 language
+					"German"
+				},
+				TextToken {
+					text "Dispensa Exprés" changeDate 2017-06-27T13:57:55.969+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAlternativeAmountConfirmation_Button_No_ADA_Clicked"
+			textList {
+				TextToken {
+					text "لا" changeDate 2023-02-20T01:05:06.507+0300 language "Arabic"
+				},
+				TextToken {
+					text "No" changeDate 2013-07-10T15:16:46.728+0300 language "English"
+				},
+				TextToken {
+					text "Nein" changeDate 2013-07-10T15:16:46.728+0300 language "German"
+				},
+				TextToken {
+					text "No" changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalResubmitInfo_Message" textList {
+				TextToken {
+					text
+					" لقد رفض المبلغ الذي أخترته، يرجى إختيار مبلغ أخر <BR><BR>يجب ان لا يتجاوز [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_EXCEPTION_AMOUNT;#aTRM0;&] \r\n"
+					changeDate 2022-09-19T14:02:17.473+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"The host system has declined the selected amount, you need to select a different amount.<BR><BR>The selected amount may not exceed [&CCTAFW_PROP_EXCEPTION_AMOUNT;#aTRM0;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2022-09-19T14:02:17.473+0300 language "English"
+				},
+				TextToken {
+					text
+					"Der Transaktionsbetrag wurde abgelehnt und Sie müssen einen anderen Betrag wählen.<BR><BR>Der Betrag darf [&CCTAFW_PROP_EXCEPTION_AMOUNT;#ATRM0;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] nicht überschreiten."
+					changeDate 2014-07-30T12:35:30.301+0300 language "German"
+				},
+				TextToken {
+					text
+					"El servidor ha rehazado el importe seleccionado, debe seleccionar un importe diferente.<BR><BR>El importe seleccionado no puede exceder [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_EXCEPTION_AMOUNT;#ATRM0;&]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesRejectInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesRejectInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];حدث خطأ فني عند السَحبْ أو انتهت مهلتك.<BR> <BR>  الاوراق النقدية مرفوضة. <BR> <BR> لن يتم تحديد أي رسوم.%]"
+					changeDate 2023-03-12T01:24:14.348+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesRejectInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];A cash dispenser error or customer timeout occurred. The notes were rejected and will not be presented. Your account will not be charged.%]"
+					changeDate 2014-04-02T10:12:01.097+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesRejectInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Ein Gerätefehler oder eine Zeitüberschreitung ist aufgetreten. Die Geldnoten wurden einbehalten und nicht ausgegeben. Ihr Konto wird nicht belastet.%]"
+					changeDate 2014-04-02T10:12:01.097+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesRejectInfo_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Error en el dispositivo de dispensa o tiempo de espera del cliente excedido. Los billetes fueron retenidos y no serán presentados. No se realizará el cargo a su cuenta.%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_COUT" textList {
+				TextToken {
+					text "السحب النقدي\r\n" changeDate 2022-03-26T14:24:02.542+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cash Withdrawal" changeDate 2022-04-25T21:26:53.818+0300 language
+					"English"
+				},
+				TextToken {
+					text "Notenauszahlung" changeDate 2013-07-11T19:02:23.759+0300 language
+					"German"
+				},
+				TextToken {
+					text "Dispensa Billetes" changeDate 2017-06-27T13:57:55.969+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_ADA_RepeatOnContentChange" textList
+			{
+				TextToken {
+					text
+					"فئة عملة السَّحب تغيرت على النحو التالي: (# dynamicValues ​​#) يرجى الضغط على زر تأكيد لقبول هذه الفئة والبدء بالسَّحب. (# مفاتيح #)"
+					changeDate 2023-03-12T01:24:32.038+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have changed the denomination as follows: (#dynamicValues#) Please press Confirm to accept this denomination and to start the withdrawal. (#keys#)"
+					changeDate 2014-07-16T15:01:51.093+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben die Stückelung wie folgt geändert: (#dynamicValues#) Bitte drücken Sie Bestätigung, um diese Stückelung zu akzeptieren und die Auszahlung zu starten. (#keys#)"
+					changeDate 2014-07-16T15:02:55.289+0300 language "German"
+				},
+				TextToken {
+					text
+					"Usted ha modificado la denominación de la siguiente manera: (#dynamicValues#). Por favor, pulse Confirmar para aceptar esta denominación y empezar con la dispensa. (#keys#)"
+					changeDate 2017-06-27T13:59:04.198+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Headline_ADA" textList {
+				TextToken {
+					text "أَنتَ في خدمة إختيار أوراق نقدية متعددة" changeDate
+					2023-03-12T01:25:02.562+0300 language "Arabic"
+				},
+				TextToken {
+					text "You are in mixture selection." changeDate
+					2014-07-16T15:08:02.724+0300 language "English"
+				},
+				TextToken {
+					text "Sie sind in der Stückelungsauswahl. " changeDate
+					2014-07-16T15:08:02.724+0300 language "German"
+				},
+				TextToken {
+					text "Usted está en la selección de la combinación." changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Instruction_ADA" textList {
+				TextToken {
+					text "إختر عدة أنواع اوراق النقدية " changeDate
+					2023-03-12T01:25:16.592+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"You can change or accept the given denomination. By pressing Correct you always get back to the initial denomination. Your chosen amount: {#flexMain.chosenAmount;#M;#}"
+					changeDate 2018-02-14T10:34:43.384+0200 language "English"
+				},
+				TextToken {
+					text
+					"Sie können die vorgegebene Stückelung ändern oder bestätigen. Sie können jederzeit Korrektur drücken, um zu der ursprünglichen Stückelung zurückzukehren. Ihr gewählter Betrag: {#flexMain.chosenAmount;#M;#}"
+					changeDate 2018-02-14T10:34:43.384+0200 language "German"
+				},
+				TextToken {
+					text
+					"Usted puede cambiar o aceptar el importe indicado. Siempre pouede volver a la denominación inicial pulsando Corregir. La cantidad elegida: {#flexMain.chosenAmount;#M;#}"
+					changeDate 2018-02-14T10:34:43.384+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_COUT" textList {
+				TextToken {
+					text "السحب النقدي\r\n" changeDate 2022-03-26T14:24:02.542+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cash Withdrawal" changeDate 2022-04-25T21:27:11.303+0300 language
+					"English"
+				},
+				TextToken {
+					text "Notenauszahlung" changeDate 2013-07-11T19:02:37.098+0300 language
+					"German"
+				},
+				TextToken {
+					text "Dispensa Billetes" changeDate 2017-06-27T13:57:55.969+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_COUT_ADA_Clicked" textList {
+				TextToken {
+					text "السَحْبُ النقدي" changeDate 2023-03-12T01:25:31.270+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cash Withdrawal" changeDate 2022-04-25T21:27:37.240+0300 language
+					"English"
+				},
+				TextToken {
+					text "Notenauszahlung" changeDate 2013-07-11T19:02:52.308+0300 language
+					"German"
+				},
+				TextToken {
+					text "Dispensa Billetes" changeDate 2017-06-27T13:57:55.969+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAmountSelectionFailedInfo_Instruction_ADA" textList {
+				TextToken {
+					text ".الإختيار غير صالح\r\n" changeDate 2023-08-30T13:44:21.531+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Amount selection failed" changeDate 2013-10-11T14:19:12.991+0300
+					language "English"
+				},
+				TextToken {
+					text "Betragsauswahl fehlgeschlagen" changeDate
+					2013-10-11T14:19:12.991+0300 language "German"
+				},
+				TextToken {
+					text "Error en la selección de importe." changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Label_AmountHint" textList {
+				TextToken {
+					text "المبلغ \r\n" changeDate 2022-03-26T14:24:02.542+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Your amount:" changeDate 2014-09-25T15:02:48.843+0300 language
+					"English"
+				},
+				TextToken {
+					text "Ihr Betrag:" changeDate 2014-09-25T15:02:48.843+0300 language
+					"German"
+				},
+				TextToken {
+					text "Su importe:" changeDate 2017-06-27T13:57:55.969+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAlternativeAmountSelection_Instruction" textList {
+				TextToken {
+					text ".مبلغ غير صالح. يرجى إختيار مبلغ آخر" changeDate
+					2023-08-30T13:44:38.254+0300 language "Arabic"
+				},
+				TextToken {
+					text "Invalid amount, please select an alternative amount." changeDate
+					2015-06-29T14:40:06.911+0300 language "English"
+				},
+				TextToken {
+					text "Ungültiger Betrag, bitte wählen Sie einen anderen Betrag."
+					changeDate 2015-06-29T14:40:06.911+0300 language "German"
+				},
+				TextToken {
+					text "Importe no válido, por favor seleccione un importe diferente."
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAlternativeAmountConfirmation_Message_ADA" textList {
+				TextToken {
+					text
+					"لقد أَدْخَلْتَ [&CCTAFW_PROP_DISPENSE_AMOUNT;#aTRM0;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]\r\nهَلْ هذا صحيح\r\n"
+					changeDate 2023-03-13T17:16:28.733+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have entered [&CCTAFW_PROP_DISPENSE_AMOUNT;#aTRM0;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]\r\nIs this correct?"
+					changeDate 2022-09-19T13:56:57.364+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben [&CCTAFW_PROP_DISPENSE_AMOUNT;#ATRM0;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT[0];;&] ausgewählt. Ist das korrekt?"
+					changeDate 2013-05-21T12:21:05.572+0300 language "German"
+				},
+				TextToken {
+					text
+					"Usted ha seleccionado [&CCTAFW_PROP_DISPENSE_AMOUNT;#ATRM0;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT[0];;&]. Es correcto?"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAlternativeAmountInput_Instruction" textList {
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] {#*.config.multiplier;#C;#} يرجى إدخال المبلغ المطلوب من مضاعفات"
+					changeDate 2025-11-06T10:04:35.474+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please enter the required amount in multiples of {#*.config.multiplier;#C;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2025-11-06T10:04:35.474+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte geben Sie einen Auszahlbetrag zwischen {#*.config.minAmount;#ATRM0;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] und {#*.config.maxAmount;#ATRM0;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] ein und drücken BESTÄTIGUNG."
+					changeDate 2016-11-02T15:47:36.956+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, introduzca el importe a dispensar entre [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] {#*.config.minAmount;#ATRM0;#} y [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] {#*.config.maxAmount;#ATRM0;#}, y pulse CONFIRMAR."
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Button_BiggerBills_ADA_Clicked"
+			textList {
+				TextToken {
+					text "bigger bills" changeDate 2022-03-26T14:12:57.636+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "bigger bills" changeDate 2014-07-10T13:02:11.043+0300 language
+					"English"
+				},
+				TextToken {
+					text "größere Scheine" changeDate 2014-07-10T13:02:11.043+0300 language
+					"German"
+				},
+				TextToken {
+					text "billetes grandes" changeDate 2017-06-27T13:57:55.969+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Label_TotalAmountHint_ADA" textList
+			{
+				TextToken {
+					text "{#flexMain.totalAmount;#M;#} المبلغ الاجمالي الحالي لفئة "
+					changeDate 2023-03-12T01:26:07.059+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Current total amount for denomination is {#flexMain.totalAmount;#M;#}"
+					changeDate 2017-04-19T11:05:57.822+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihr aktuell gestückelter Auszahlbetrag ist {#flexMain.totalAmount;#M;#}"
+					changeDate 2017-04-19T11:05:57.822+0300 language "German"
+				},
+				TextToken {
+					text
+					"El importe total actual para la denominación es {#flexMain.totalAmount;#M;#}"
+					changeDate 2017-11-20T08:57:34.008+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalResubmitConfirmation_Button_No_ADA_Clicked" textList
+			{
+				TextToken {
+					text "\r\nالموافقة على المبلغ\r\n" changeDate
+					2022-03-26T14:24:02.542+0200 language "Arabic"
+				},
+				TextToken {
+					text "Amount Approval" changeDate 2014-12-16T14:41:07.301+0200 language
+					"English"
+				},
+				TextToken {
+					text "Betrag genehmigen" changeDate 2014-12-16T14:41:34.015+0200 language
+					"German"
+				},
+				TextToken {
+					text "Aprobar importe" changeDate 2017-06-27T13:57:55.969+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesDenomAlgoSelection_Instruction" textList {
+				TextToken {
+					text "Please select the denomination of the notes." changeDate
+					2022-03-26T14:12:57.636+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please select the denomination of the notes." changeDate
+					2015-06-29T14:37:45.469+0300 language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie Ihre bevorzugte Stückelung." changeDate
+					2015-06-29T14:37:45.469+0300 language "German"
+				},
+				TextToken {
+					text "Por favor seleccione el valor de los billetes." changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_WithdrawalNotesAndReceiptPresentation_Event_10007_STARTED_Message"
+			textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Event_10007_STARTED_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]]; يرجى إستلام الأوراق النقدية، وإلا سيتم الإحتفاظ بها %]\r\n"
+					changeDate 2023-08-30T14:16:41.774+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Event_10007_STARTED_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Please take your notes, otherwise they will be retained%]"
+					changeDate 2023-08-30T14:16:41.774+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Event_10007_STARTED_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Bitte entnehmen Sie Ihre Geldnoten, da sie sonst eingezogen werden.%]"
+					changeDate 2013-05-21T12:21:05.915+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Event_10007_STARTED_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Por favor, retire sus billetes, en caso contrario serán retenidos.%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Button_SmallerBills_ADA_Clicked"
+			textList {
+				TextToken {
+					text "smaller bills" changeDate 2022-03-26T14:12:57.636+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "smaller bills" changeDate 2014-07-10T13:02:31.084+0300 language
+					"English"
+				},
+				TextToken {
+					text "kleinere Scheine" changeDate 2014-07-10T14:12:02.809+0300 language
+					"German"
+				},
+				TextToken {
+					text "billetes pequeños" changeDate 2017-06-27T13:57:55.969+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_WithdrawalNotesAndReceiptPresentation_Event_10007_HALFTIMEOUT_Message_ADA"
+			textList {
+				TextToken {
+					text "" changeDate 2023-03-15T10:09:24.370+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-03-15T10:09:24.370+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Event_10007_HALFTIMEOUT_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Wenn Sie Ihre Geldnoten nicht entnehmen, werden sie in Kürze eingezogen!%] [%WX_TEXT[GUI_ATM_COMPONENTS_CDM];%]"
+					changeDate 2013-06-13T15:56:19.363+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Event_10007_HALFTIMEOUT_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];¡Si no retira sus billetes, serán retenidos en breve!%] [%WX_TEXT[GUI_ATM_COMPONENTS_CDM];%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt1_ADA"
+			textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt0_ADA];%] [%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt1_[&CCTAFW_PROP_RECEIPT_PREFERENCE;;PAPER&]];تمّ إرسال الايصال%]"
+					changeDate 2022-03-26T14:24:02.542+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt0_ADA];%] [%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt1_[&CCTAFW_PROP_RECEIPT_PREFERENCE;;PAPER&]];Your receipt has been sent.%]"
+					changeDate 2013-08-12T11:54:02.987+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt0_ADA];%] [%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt1_[&CCTAFW_PROP_RECEIPT_PREFERENCE;;PAPER&]];Ihre Quittung wurde verschickt.%]"
+					changeDate 2013-08-12T11:54:36.422+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt0_ADA];%] [%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt1_[&CCTAFW_PROP_RECEIPT_PREFERENCE;;PAPER&]];Su comprobante ha sido emitido.%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesRejectInfo_Message" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesRejectInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];حدث خطأ فني عند السحب أو انتهت مهلتك.<BR> <BR>  الاوراق النقدية مرفوضة. <BR> <BR> لن يتم تحديد أي رسوم.%]"
+					changeDate 2022-03-26T14:24:02.542+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesRejectInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];A cash dispenser error or customer timeout occurred.<BR><BR>The notes were rejected and will not be presented.<BR><BR>Your account will not be charged.%]"
+					changeDate 2014-04-02T10:11:39.007+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesRejectInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Ein Gerätefehler oder eine Zeitüberschreitung ist aufgetreten.<BR><BR>Die Geldnoten wurden einbehalten und nicht ausgegeben.<BR><BR>Ihr Konto wird nicht belastet.%]"
+					changeDate 2014-04-02T10:11:39.007+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesRejectInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Error en el dispositivo de dispensa o tiempo de espera del cliente excedido.<BR><BR>Los billetes fueron retenidos y no serán presentados.<BR><BR>No se realizará el cargo a su cuenta.%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_COUT_DenomPattern_ADA" textList {
+				TextToken {
+					text "{#delimiter:and#} {#count#} مرات{#amount#}\r\n" changeDate
+					2022-03-26T14:24:02.542+0200 language "Arabic"
+				},
+				TextToken {
+					text "{#delimiter:and#} {#count#} times {#amount#}" changeDate
+					2014-04-09T14:40:09.229+0300 language "English"
+				},
+				TextToken {
+					text "{#delimiter:und#} {#count#} mal {#amount#}" changeDate
+					2014-04-09T14:45:21.045+0300 language "German"
+				},
+				TextToken {
+					text "{#delimiter:and#} {#count#} veces {#amount#}" changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalResubmitConfirmation_Message" textList {
+				TextToken {
+					text
+					"\r\nتم رفض المبلغ المحدد، بدلاً من ذلك تم اقتراح مبلغ بديل [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_EXCEPTION_AMOUNT;#aTRM0;&]  "
+					changeDate 2022-09-19T14:01:33.769+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"The selected amount has been declined, instead [&CCTAFW_PROP_EXCEPTION_AMOUNT;#aTRM0;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] is proposed"
+					changeDate 2022-09-19T14:01:33.769+0300 language "English"
+				},
+				TextToken {
+					text
+					"Der ausgewählte Betrag wurde abgelehnt, stattdessen werden [&CCTAFW_PROP_EXCEPTION_AMOUNT;#ATRM0;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] angeboten."
+					changeDate 2014-12-16T14:44:12.068+0200 language "German"
+				},
+				TextToken {
+					text
+					"El importe seleccionado ha sido rechazado, se propone [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_EXCEPTION_AMOUNT;#ATRM0;&] en su lugar."
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_COUTFAST_ADA" textList {
+				TextToken {
+					text "السَحْبُ النقدي السَّريع" changeDate 2023-03-12T01:26:26.860+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "You are in fast cash." changeDate 2013-07-29T16:54:03.195+0300
+					language "English"
+				},
+				TextToken {
+					text "Sie befinden sich in der Schnellauszahlung." changeDate
+					2013-07-29T16:54:03.195+0300 language "German"
+				},
+				TextToken {
+					text "Usted está en dispensa exprés." changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalResubmitConfirmation_Button_Other_ADA" textList {
+				TextToken {
+					text "أَدْخِلْ المَبلَغْ المَطْلُوبْ" changeDate
+					2023-03-12T01:26:47.005+0300 language "Arabic"
+				},
+				TextToken {
+					text "Other amount" changeDate 2014-12-16T14:40:33.045+0200 language
+					"English"
+				},
+				TextToken {
+					text "Anderer Betrag" changeDate 2014-12-16T14:40:49.046+0200 language
+					"German"
+				},
+				TextToken {
+					text "Otro importe" changeDate 2017-06-27T13:57:55.969+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesNoFastCashFallbackInfo_Message_ADA" textList {
+				TextToken {
+					text ".مبلغ السَحبْ النقدي السريع غير متوفر" changeDate
+					2023-03-12T01:27:14.790+0300 language "Arabic"
+				},
+				TextToken {
+					text "Your preferred fast cash amount is not available." changeDate
+					2018-10-23T14:10:30.946+0300 language "English"
+				},
+				TextToken {
+					text "Ihr bevorzugter Schnellauszahlungsbetrag ist nicht verfügbar."
+					changeDate 2018-10-23T14:10:30.946+0300 language "German"
+				},
+				TextToken {
+					text "Su importe preferido para la dispensa exprés no está disponible."
+					changeDate 2018-10-23T14:10:30.946+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNoAlternativeAmountsInfo_Message_ADA" textList {
+				TextToken {
+					text ".حاليا مبلغ السَحبْ غير متاح" changeDate
+					2023-03-12T01:27:28.011+0300 language "Arabic"
+				},
+				TextToken {
+					text "Currently the withdrawal amount is not available." changeDate
+					2022-09-04T02:18:28.537+0300 language "English"
+				},
+				TextToken {
+					text "Zur Zeit ist kein Auszahlbetrag an diesem Gerät verfügbar."
+					changeDate 2013-05-21T12:21:05.572+0300 language "German"
+				},
+				TextToken {
+					text "Actualmente no hay importe de dispensa disponible." changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAlternativeAmountConfirmation_Button_Yes_ADA_Clicked"
+			textList {
+				TextToken {
+					text "نعم\r\n" changeDate 2022-03-26T14:24:02.542+0200 language "Arabic"
+				},
+				TextToken {
+					text "Yes" changeDate 2013-07-10T15:04:13.998+0300 language "English"
+				},
+				TextToken {
+					text "Ja" changeDate 2013-07-10T15:04:13.998+0300 language "German"
+				},
+				TextToken {
+					text "Sí" changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAmountSelectionErrorInfo_Instruction" textList {
+				TextToken {
+					text ".إختيار المبلغ غير ممكن" changeDate 2023-08-30T13:44:32.610+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Amount selection not possible." changeDate
+					2015-06-29T14:39:38.037+0300 language "English"
+				},
+				TextToken {
+					text "Betragsauswahl nicht möglich." changeDate
+					2015-06-29T14:39:38.037+0300 language "German"
+				},
+				TextToken {
+					text "Importe seleccionado no válido." changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Button_Reset_ADA" textList {
+				TextToken {
+					text "إعادة التعبئة" changeDate 2022-03-26T14:24:02.542+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Reset" changeDate 2014-09-25T17:39:41.984+0300 language "English"
+				},
+				TextToken {
+					text "Zurücksetzen" changeDate 2014-09-25T17:39:41.984+0300 language
+					"German"
+				},
+				TextToken {
+					text "Reiniciar" changeDate 2017-06-27T13:57:55.969+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesRemovalInfo_Message_ADA" textList {
+				TextToken {
+					text "اسحب النقود" changeDate 2023-03-14T16:21:19.311+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Please clear the cash tray and give the money to the bank. "
+					changeDate 2023-03-14T16:21:19.311+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte leeren Sie das Geldausgabefach und geben Sie das Geld bei Ihrer Bank ab. [%WX_TEXT[GUI_ATM_COMPONENTS_CDM];%]"
+					changeDate 2013-08-08T11:49:51.287+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor limpie la bandeja de efectivo y entregue el dinero al banco. [%WX_TEXT[GUI_ATM_COMPONENTS_CDM];%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesAndReceiptPresentation_Instruction" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt[&CCTAFW_PROP_RECEIPT_OPTION;;0&]];يرجى استلام الاوراق النقدية%]"
+					changeDate 2022-03-26T14:24:02.542+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt[&CCTAFW_PROP_RECEIPT_OPTION;;0&]];Please take your notes.%]"
+					changeDate 2013-08-12T11:49:33.169+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt[&CCTAFW_PROP_RECEIPT_OPTION;;0&]];Bitte entnehmen Sie Ihre Geldnoten.%]"
+					changeDate 2013-08-12T11:49:33.169+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt[&CCTAFW_PROP_RECEIPT_OPTION;;0&]];Por favor, retire sus billetes.%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Label_TotalAmountHint" textList {
+				TextToken {
+					text "المبلغ الاجمالي\r\n" changeDate 2022-03-26T14:24:02.542+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Total amount" changeDate 2022-09-04T04:29:57.683+0300 language
+					"English"
+				},
+				TextToken {
+					text "Betrag total:" changeDate 2017-04-19T10:41:47.320+0300 language
+					"German"
+				},
+				TextToken {
+					text "Importe total:" changeDate 2017-11-20T08:56:49.340+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesInvalidFastCashInfo_Message_ADA" textList {
+				TextToken {
+					text ".مبلغ السَحبْ النقدي السريع غير متوفر حالياً يرجى تحديد مبلغ بديل"
+					changeDate 2023-03-12T01:27:41.795+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your preferred fast cash amount is not available and you are asked to select an alternative amount."
+					changeDate 2014-07-15T10:01:30.879+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihr bevorzugter Schnellauszahlungsbetrag ist nicht verfügbar. Sie werden gebeten einen Alternativbetrag auszuwählen."
+					changeDate 2014-07-15T10:02:55.497+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su importe preferido para la dispensa exprés no está disponible, por favor seleccione un importe diferente."
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesDispenseInfo_Instruction" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesDispenseInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Noten werden bearbeitet.%]"
+					changeDate 2015-06-29T14:37:24.716+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesDispenseInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Los billetes se están procesando.%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:49:45.665+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:49:45.665+0300 language "English"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAmountSelection_Instruction" textList {
+				TextToken {
+					text "إختر أو أدخل المبلغ المطلوب\r\n" changeDate
+					2022-03-26T14:24:02.542+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please select a withdrawal amount." changeDate
+					2013-08-02T10:26:01.282+0300 language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie einen Auszahlbetrag aus." changeDate
+					2013-08-02T10:26:01.282+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, seleccione el importe a dispensar." changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_COUT_ADA" textList {
+				TextToken {
+					text "السَحْبُ النقدي" changeDate 2023-03-12T01:27:55.159+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "You are in cash withdrawal" changeDate 2022-04-25T21:28:27.054+0300
+					language "English"
+				},
+				TextToken {
+					text "Sie befinden sich in der Notenauszahlung." changeDate
+					2013-07-29T16:55:36.329+0300 language "German"
+				},
+				TextToken {
+					text "Usted está en retirada de billetes." changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAlternativeAmountInput_InputField_AMOUNT_INPUT_ADA"
+			textList {
+				TextToken {
+					text "قيمة السَّحْبْ" changeDate 2023-03-12T01:28:09.037+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "withdrawal amount" changeDate 2013-07-10T15:45:40.957+0300 language
+					"English"
+				},
+				TextToken {
+					text "Auszahlungsbetrag" changeDate 2013-07-10T15:45:46.496+0300 language
+					"German"
+				},
+				TextToken {
+					text "Importe a dispensar" changeDate 2017-06-27T13:57:55.969+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Message_ADA" textList {
+				TextToken {
+					text
+					"(#dynamicValues#) الفئة المبدئية هي يمكنك الضغط على زر الموافقة والبدء بالسحب "
+					changeDate 2023-03-12T01:28:25.143+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"The initial denomination is as follows: (#dynamicValues#) You can press Confirm to accept this denomination and to start the withdrawal."
+					changeDate 2014-07-16T14:03:31.357+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die vorgegebene Stückelung ist wie folgt: (#dynamicValues#) Bitte drücken Sie Bestätigung, um diese Stückelung zu akzeptieren und die Auszahlung zu starten. "
+					changeDate 2014-07-16T14:03:31.357+0300 language "German"
+				},
+				TextToken {
+					text
+					"La denominación inicial es la siguiente: (#dynamicValues#) usted puede pulsar Confirmar para aceptar esta denominación y empezar con la dispensa."
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Button_Autofill_ADA" textList {
+				TextToken {
+					text "التعبئة التلقائية\r\n" changeDate 2022-03-26T14:24:02.542+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "autofill" changeDate 2017-04-19T10:37:14.892+0300 language
+					"English"
+				},
+				TextToken {
+					text "Auffüllen" changeDate 2017-04-19T10:37:14.892+0300 language
+					"German"
+				},
+				TextToken {
+					text "autocompletar" changeDate 2017-11-20T08:56:18.348+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_Mixture" textList {
+				TextToken {
+					text "تحديد فئات الأوراق النقدية\r\n" changeDate
+					2022-03-26T14:24:02.542+0200 language "Arabic"
+				},
+				TextToken {
+					text "Mixture selection" changeDate 2013-10-25T15:42:42.268+0300 language
+					"English"
+				},
+				TextToken {
+					text "Stückelungs-auswahl" changeDate 2013-10-25T15:42:42.268+0300
+					language "German"
+				},
+				TextToken {
+					text "Selección de la combinación" changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Button_Autofill_ADA_Clicked"
+			textList {
+				TextToken {
+					text "التعبئة التلقائية\r\n" changeDate 2022-03-26T14:24:02.542+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "autofilled" changeDate 2017-04-19T10:37:58.707+0300 language
+					"English"
+				},
+				TextToken {
+					text "Auffüllen" changeDate 2017-04-19T10:37:58.707+0300 language
+					"German"
+				},
+				TextToken {
+					text "autocompletado" changeDate 2017-11-20T08:56:27.471+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAmountSelectionFailedInfo_Instruction" textList {
+				TextToken {
+					text ".الإختيار غير صالح\r\n" changeDate 2023-08-30T13:44:25.094+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Amount selection failed." changeDate 2015-06-29T14:39:28.884+0300
+					language "English"
+				},
+				TextToken {
+					text "Betragsauswahl fehlgeschlagen." changeDate
+					2015-06-29T14:39:28.884+0300 language "German"
+				},
+				TextToken {
+					text "Error en la selección de importe." changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Label_MaxAmountHint_ADA" textList {
+				TextToken {
+					text
+					"Your max amount for denomination is [&CCTAFW_PROP_MAX_AMOUNT_ACT;#aTRM0;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2022-09-19T13:58:37.851+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your max amount for denomination is [&CCTAFW_PROP_MAX_AMOUNT_ACT;#aTRM0;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2022-09-19T13:58:37.851+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihr maximal zu stückelnder Auszahlbetrag ist [&CCTAFW_PROP_MAX_AMOUNT_ACT;#ATRM0;&]"
+					changeDate 2017-04-19T11:13:34.798+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su importe máximo para la denominación es [&CCTAFW_PROP_MAX_AMOUNT_ACT;#ATRM0;&]"
+					changeDate 2017-11-20T08:59:13.970+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Label_Denomination_Row_ADA" textList
+			{
+				TextToken {
+					text " " changeDate 2023-03-15T12:17:47.653+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-03-15T11:46:34.830+0300 language "English"
+				},
+				TextToken {
+					text " {#count#} mal {#val#} [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+					changeDate 2014-07-16T14:00:54.593+0300 language "German"
+				},
+				TextToken {
+					text "{#count#} veces {#val#} [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalResubmitFailedInfo_Message_ADA" textList {
+				TextToken {
+					text ".نعتذر، تمّ إلغاء العملية. يرجى التواصل مع فرعك" changeDate
+					2023-02-14T02:06:35.054+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"We apologize, your transaction has been canceled. Please contact your branch."
+					changeDate 2023-02-14T02:05:59.039+0300 language "English"
+				},
+				TextToken {
+					text "Die Transaktion wurde abgelehnt." changeDate
+					2013-05-21T12:21:05.572+0300 language "German"
+				},
+				TextToken {
+					text "La transacción fué reclazada por el servidor." changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMultiBundleNotesPresentation_Instruction" textList {
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#aTRM0;&] الرجاء استلام الاوراق النقدية\r\n"
+					changeDate 2022-09-19T13:59:04.446+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please take your notes [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#aTRM0;&]"
+					changeDate 2022-09-19T13:59:04.446+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte entnehmen Sie Ihre Geldnoten ([&CCTAFW_PROP_DISPENSE_AMOUNT;#ATRM0;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&])."
+					changeDate 2015-02-26T11:33:09.038+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor retire sus billetes ([&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#ATRM0;&])."
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMultiBundleContinueQuestion_Instruction" textList {
+				TextToken {
+					text "الرجاء الإختيار\r\n" changeDate 2023-08-30T13:44:03.904+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Please select." changeDate 2015-02-26T11:32:18.943+0200 language
+					"English"
+				},
+				TextToken {
+					text "Bitte wählen Sie." changeDate 2015-02-26T11:32:18.943+0200 language
+					"German"
+				},
+				TextToken {
+					text "Por favor seleccione." changeDate 2017-06-27T13:57:55.969+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Button_GetMoney" textList {
+				TextToken {
+					text "أستلم النقود\r\n" changeDate 2022-03-26T14:24:02.542+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Get money" changeDate 2013-07-15T12:33:36.823+0300 language
+					"English"
+				},
+				TextToken {
+					text "Auszahlen" changeDate 2013-07-15T12:33:36.823+0300 language
+					"German"
+				},
+				TextToken {
+					text "Retirar el dinero." changeDate 2017-06-27T14:00:12.811+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAlternativeAmountConfirmation_Button_Yes" textList {
+				TextToken {
+					text "نعم\r\n" changeDate 2022-03-26T14:24:02.542+0200 language "Arabic"
+				},
+				TextToken {
+					text "Yes" changeDate 2013-05-21T12:21:05.572+0300 language "English"
+				},
+				TextToken {
+					text "Ja" changeDate 2013-05-21T12:21:05.572+0300 language "German"
+				},
+				TextToken {
+					text "Sí" changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAmountSelectionFailedInfo_Message" textList {
+				TextToken {
+					text ".الإختيار غير صالح. تم إلغاء العملية\r\n" changeDate
+					2023-08-30T13:44:16.648+0300 language "Arabic"
+				},
+				TextToken {
+					text "The amount selection failed. The transaction is canceled."
+					changeDate 2013-10-11T14:19:51.835+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die Betragsauswahl ist fehlgeschlagen. Die Transaktion wird abgebrochen."
+					changeDate 2013-10-11T14:20:20.524+0300 language "German"
+				},
+				TextToken {
+					text
+					"Se produjo un error en la selección de importe. La transacción será cancelada."
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesRemovalInfo_Message" textList {
+				TextToken {
+					text "إسحب النقود\r\n" changeDate 2022-03-26T14:24:02.542+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Please clear the cash tray and give the money to the bank."
+					changeDate 2013-05-21T12:21:05.572+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte leeren Sie das Geldausgabefach und geben Sie das Geld bei Ihrer Bank ab."
+					changeDate 2013-05-21T12:21:05.572+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor limpie la bandeja de efectivo y entregue el dinero al banco."
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesPreDispenseFailedInfo_Message" textList {
+				TextToken {
+					text ".حدث خطأ فني والغيت العملية" changeDate
+					2023-02-14T02:20:44.795+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"An internal error occurred and the transaction is canceled. The transaction amount will not be charged at your account."
+					changeDate 2013-05-21T12:21:05.572+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ein interner Fehler ist aufgetreten und die Transaktion wird abgebrochen. Der Transaktionsbetrag wird nicht auf Ihrem Konto belastet."
+					changeDate 2013-05-21T12:21:05.572+0300 language "German"
+				},
+				TextToken {
+					text
+					"Se ha producido un error interno y la transacción ha sido cancelada. El total de la transacción no será cargado a su cuenta."
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Label_AmountHint_ADA" textList {
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_NOTE_DISPENSE_AMOUNT;#aTRM0;&] المبلغ المطلوب تقسيمه هو\r\n"
+					changeDate 2022-09-19T13:58:17.036+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your amount to split is [&CCTAFW_PROP_NOTE_DISPENSE_AMOUNT;#aTRM0;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2022-09-19T13:58:17.036+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihr zu stückelnder Auszahlbetrag ist [&CCTAFW_PROP_NOTE_DISPENSE_AMOUNT;#ATRM0;&]"
+					changeDate 2014-09-25T17:37:42.124+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su importe se va a fraccionar como [&CCTAFW_PROP_NOTE_DISPENSE_AMOUNT;#ATRM0;&]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_COUT_ADA" textList {
+				TextToken {
+					text "السَحْبُ النقدي" changeDate 2023-03-12T01:29:20.404+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cash Withdrawal" changeDate 2022-04-25T21:27:24.364+0300 language
+					"English"
+				},
+				TextToken {
+					text "Notenauszahlung" changeDate 2013-07-11T19:02:44.835+0300 language
+					"German"
+				},
+				TextToken {
+					text "Dispensa Billetes" changeDate 2017-06-27T13:57:55.969+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalResubmitFailedInfo_Message" textList {
+				TextToken {
+					text ".نعتذر، تمّ إلغاء العملية. يرجى التواصل مع فرعك" changeDate
+					2023-02-14T02:06:31.353+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"We apologize, your transaction has been canceled. Please contact your branch."
+					changeDate 2023-02-14T02:05:54.815+0300 language "English"
+				},
+				TextToken {
+					text "Die Transaktion wurde abgelehnt." changeDate
+					2013-05-21T12:21:05.572+0300 language "German"
+				},
+				TextToken {
+					text "La transacción fué reclazada por el servidor." changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Button_SmallerBills_ADA" textList {
+				TextToken {
+					text "smaller bills" changeDate 2022-03-26T14:12:57.636+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "smaller bills" changeDate 2014-07-10T13:24:24.535+0300 language
+					"English"
+				},
+				TextToken {
+					text "kleinere Scheine" changeDate 2014-07-10T14:11:45.840+0300 language
+					"German"
+				},
+				TextToken {
+					text "billetes pequeños" changeDate 2017-06-27T13:57:55.969+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAlternativeAmountConfirmation_Button_No" textList {
+				TextToken {
+					text "لا، أعد الإدخال" changeDate 2023-02-20T01:04:30.610+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "No, reenter" changeDate 2013-05-21T12:21:05.572+0300 language
+					"English"
+				},
+				TextToken {
+					text "Nein" changeDate 2013-05-21T12:21:05.572+0300 language "German"
+				},
+				TextToken {
+					text "No" changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalResubmitConfirmation_Instruction" textList {
+				TextToken {
+					text "رفض مبلغ السحب\r\n" changeDate 2022-03-26T14:24:02.542+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Withdrawal amount declined." changeDate
+					2015-06-29T14:36:45.489+0300 language "English"
+				},
+				TextToken {
+					text "Auszahlbetrag abgelehnt." changeDate 2015-06-29T14:36:45.489+0300
+					language "German"
+				},
+				TextToken {
+					text "El importe a dispensar se rechazó." changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalResubmitConfirmation_Button_Yes_ADA" textList {
+				TextToken {
+					text "موافقة\r\n" changeDate 2022-03-26T14:24:02.542+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Accept" changeDate 2014-12-16T14:40:12.236+0200 language "English"
+				},
+				TextToken {
+					text "Akzeptieren" changeDate 2014-12-16T14:40:12.236+0200 language
+					"German"
+				},
+				TextToken {
+					text "Aceptar" changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesNoFastCashFallbackInfo_Message" textList {
+				TextToken {
+					text ".مبلغ السحب النقدي السريع غير متوفر" changeDate
+					2022-03-26T14:24:02.542+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your preferred fast cash amount is not available." changeDate
+					2018-10-23T14:08:08.337+0300 language "English"
+				},
+				TextToken {
+					text "Ihr bevorzugter Schnellauszahlungsbetrag ist nicht verfügbar."
+					changeDate 2018-10-23T14:08:08.337+0300 language "German"
+				},
+				TextToken {
+					text "Su importe preferido para la dispensa exprés no está disponible."
+					changeDate 2018-10-23T14:08:08.337+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt0"
+			textList {
+				TextToken {
+					text
+					"\r\n[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt0_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]]; يرجى إستلام الأوراق النقدية%] \r\n"
+					changeDate 2023-08-30T14:10:52.641+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt0_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Please take your notes %]"
+					changeDate 2023-04-05T15:28:13.938+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt0_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Bitte entnehmen Sie Ihre Geldnoten ([&CCTAFW_PROP_NOTE_DISPENSE_AMOUNT;#ATRM0;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]).%]"
+					changeDate 2013-08-12T11:48:16.899+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt0_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Por favor, retire sus billetes ([&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_NOTE_DISPENSE_AMOUNT;#ATRM0;&]).%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_WithdrawalNotesAndReceiptPresentation_Event_10007_STARTED_Message_ADA"
+			textList {
+				TextToken {
+					text "" changeDate 2023-03-15T10:08:55.527+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-03-15T10:08:55.527+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Event_10007_STARTED_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Bitte entnehmen Sie Ihre Geldnoten, da sie sonst eingezogen werden.%] [%WX_TEXT[GUI_ATM_COMPONENTS_CDM];%]"
+					changeDate 2013-08-08T11:55:27.905+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Event_10007_STARTED_Message_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Por favor retire sus billetes, en caso contrario serán retenidos.%] [%WX_TEXT[GUI_ATM_COMPONENTS_CDM];%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalCurrencySelection_Instruction" textList {
+				TextToken {
+					text "إختر نوع العملة\r\n" changeDate 2022-03-26T14:24:02.542+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Please select a withdrawal currency." changeDate
+					2013-08-05T20:06:51.454+0300 language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie eine Auszahlwährung aus." changeDate
+					2013-08-05T20:06:51.454+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, seleccione una moneda para la dispensa." changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAmountSelectionErrorInfo_Message_ADA" textList {
+				TextToken {
+					text ".بسبب خطأ داخلي، المبلغ المختار غير متوفر. تم إلغاء المعاملة\r\n"
+					changeDate 2022-03-26T14:24:02.542+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Due to an internal error the amount selection is not available. The transaction is canceled."
+					changeDate 2013-10-11T14:17:04.163+0300 language "English"
+				},
+				TextToken {
+					text
+					"Aufgrund eines Fehlers ist die Betragsauswahl nicht möglich. Die Transaktion wird abgebrochen."
+					changeDate 2013-10-11T14:17:10.700+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por culpa de un error interno el importe seleccionado no está disponible. La transacción será cancelada."
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt1"
+			textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt0];%] [%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt1_[&CCTAFW_PROP_RECEIPT_PREFERENCE;;PAPER&]];تمّ إرسال الايصال%]"
+					changeDate 2022-03-26T14:24:02.542+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt0];%] [%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt1_[&CCTAFW_PROP_RECEIPT_PREFERENCE;;PAPER&]];Your receipt has been sent.%]"
+					changeDate 2013-08-12T11:54:02.987+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt0];%] [%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt1_[&CCTAFW_PROP_RECEIPT_PREFERENCE;;PAPER&]];Ihre Quittung wurde verschickt.%]"
+					changeDate 2013-08-12T11:54:36.422+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt0];%] [%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt1_[&CCTAFW_PROP_RECEIPT_PREFERENCE;;PAPER&]];Su comprobante ha sido emitido.%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesRetractInfo_Instruction" textList {
+				TextToken {
+					text "" changeDate 2023-08-30T14:07:32.245+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-08-30T14:07:32.245+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesRetractInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Die ausgegebenen Geldnoten wurden eingezogen.%]"
+					changeDate 2015-06-29T14:36:50.818+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesRetractInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Los billetes presentados fueron retirados.%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesPreDispenseFailedInfo_Message_ADA" textList {
+				TextToken {
+					text ".حدث خطأ تقني والغيت العملية" changeDate
+					2023-03-12T01:29:54.821+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"An internal error occurred and the transaction is canceled. The transaction amount will not be charged at your account."
+					changeDate 2013-05-21T12:21:05.572+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ein interner Fehler ist aufgetreten und die Transaktion wird abgebrochen. Der Transaktionsbetrag wird nicht auf Ihrem Konto belastet."
+					changeDate 2013-05-21T12:21:05.572+0300 language "German"
+				},
+				TextToken {
+					text
+					"Se ha producido un error interno y la transacción ha sido cancelada. El total de la transacción no será cargado a su cuenta."
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_WithdrawalMultiBundleNotesPresentation_Event_10007_HALFTIMEOUT_Message_ADA"
+			textList {
+				TextToken {
+					text "إذا لم تستلم الاوراق النقدية، سيتم استرجاعها حالاً" changeDate
+					2023-03-14T15:54:24.360+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"If you do not take your notes, they will be retained shortly! [%WX_TEXT[GUI_ATM_COMPONENTS_CDM];%]"
+					changeDate 2013-06-13T15:56:19.363+0300 language "English"
+				},
+				TextToken {
+					text
+					"Wenn Sie Ihre Geldnoten nicht entnehmen, werden sie in Kürze eingezogen! [%WX_TEXT[GUI_ATM_COMPONENTS_CDM];%]"
+					changeDate 2013-06-13T15:56:19.363+0300 language "German"
+				},
+				TextToken {
+					text
+					"¡Si no retira sus billetes, serán retenidos en breve! [%WX_TEXT[GUI_ATM_COMPONENTS_CDM];%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Button_Autofill" textList {
+				TextToken {
+					text "التعبئة التلقائية\r\n" changeDate 2022-03-26T14:24:02.542+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Autofill" changeDate 2017-04-19T10:35:18.199+0300 language
+					"English"
+				},
+				TextToken {
+					text "Auffüllen" changeDate 2017-04-19T10:35:18.199+0300 language
+					"German"
+				},
+				TextToken {
+					text "Autocompletar" changeDate 2017-11-20T08:56:09.350+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_Mixture_ADA_Clicked" textList {
+				TextToken {
+					text "تحديد فئات الأوراق النقدية\r\n" changeDate
+					2022-03-26T14:24:02.542+0200 language "Arabic"
+				},
+				TextToken {
+					text "Mixture selection" changeDate 2013-10-25T15:41:39.160+0300 language
+					"English"
+				},
+				TextToken {
+					text "Stückelungs-auswahl" changeDate 2013-10-25T15:41:39.160+0300
+					language "German"
+				},
+				TextToken {
+					text "Selección de la combinación" changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Instruction" textList {
+				TextToken {
+					text
+					".الرجاء إختيار فئات الأوراق النقدية\r\n<br>\r\n{#flexMain.chosenAmount;#M;#} \r\n:المبلغ المختار"
+					changeDate 2022-09-04T04:29:00.917+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"Kindly change or accept the given denomination.<br>Your chosen amount: {#flexMain.chosenAmount;#M;#}"
+					changeDate 2022-09-04T04:29:00.917+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie können die vorgegebene Stückelung ändern oder bestätigen.<br>Ihr gewählter Betrag: {#flexMain.chosenAmount;#M;#}"
+					changeDate 2018-02-14T13:00:55.210+0200 language "German"
+				},
+				TextToken {
+					text
+					"Usted puede cambiar o aceptarel importe indicado.<br>La cantidad elegida: {#flexMain.chosenAmount;#M;#}"
+					changeDate 2018-02-14T13:00:55.210+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAlternativeAmountConfirmation_Button_Yes_ADA"
+			textList {
+				TextToken {
+					text "نعم ، إسْتَلِمْ المبلغْ" changeDate 2023-03-12T01:30:14.774+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Yes, accept amount" changeDate 2013-05-21T12:21:05.572+0300
+					language "English"
+				},
+				TextToken {
+					text "Ja, Betrag akzeptieren" changeDate 2013-05-21T12:21:05.572+0300
+					language "German"
+				},
+				TextToken {
+					text "Sí, aceptar el importe" changeDate 2017-06-27T13:57:55.969+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_Mixture_ADA" textList {
+				TextToken {
+					text "تحديد فئات الأوراق النقدية\r\n" changeDate
+					2022-03-26T14:24:02.542+0200 language "Arabic"
+				},
+				TextToken {
+					text "Mixture selection" changeDate 2013-10-25T15:42:08.402+0300 language
+					"English"
+				},
+				TextToken {
+					text "Stückelungs-auswahl" changeDate 2013-10-25T15:42:08.402+0300
+					language "German"
+				},
+				TextToken {
+					text "Selección de la combinación" changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesErrorBeforeNotesInfo_Instruction" textList {
+				TextToken {
+					text "\r\nخطأ تقني." changeDate 2022-03-26T14:24:02.542+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Hardware error." changeDate 2015-06-29T14:37:19.052+0300 language
+					"English"
+				},
+				TextToken {
+					text "Gerätefehler." changeDate 2015-06-29T14:37:19.052+0300 language
+					"German"
+				},
+				TextToken {
+					text "Error de hardware." changeDate 2017-06-27T13:57:55.969+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesRejectInfo_Instruction" textList {
+				TextToken {
+					text "خطأ فني أو إنتهت مهلتك" changeDate 2022-04-25T22:19:57.098+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Hardware error or customer timeout" changeDate
+					2022-04-25T22:19:57.098+0300 language "English"
+				},
+				TextToken {
+					text "Gerätefehler oder Zeitüberschreitung." changeDate
+					2015-06-29T14:37:00.922+0300 language "German"
+				},
+				TextToken {
+					text "Error de hardware o tiempo de espera del cliente excedido"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesAndReceiptPresentation_AnimationText_TakeNotes"
+			textList {
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_NOTE_DISPENSE_AMOUNT;#aTRM0;&]"
+					changeDate 2022-09-19T13:59:32.568+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_NOTE_DISPENSE_AMOUNT;#aTRM0;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2022-09-19T13:59:32.568+0300 language "English"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_NOTE_DISPENSE_AMOUNT;#ATRM0;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]"
+					changeDate 2013-09-26T18:33:57.277+0300 language "German"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_NOTE_DISPENSE_AMOUNT;#ATRM0;&]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAmountSelectionFailedInfo_Message_ADA" textList {
+				TextToken {
+					text ".الإختيار غير صالح. تم إلغاء العملية\r\n" changeDate
+					2023-08-30T13:44:12.205+0300 language "Arabic"
+				},
+				TextToken {
+					text "The amount selection failed. The transaction is canceled."
+					changeDate 2013-10-11T14:19:55.345+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die Betragsauswahl ist fehlgeschlagen. Die Transaktion wird abgebrochen."
+					changeDate 2013-10-11T14:20:22.989+0300 language "German"
+				},
+				TextToken {
+					text
+					"Se produjo un error en la selección de importe. La transacción será cancelada."
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_WithdrawalNotesAndReceiptPresentation_Event_10007_HALFTIMEOUT_Message"
+			textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Event_10007_HALFTIMEOUT_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];  إذا لم تستلم أوراقك النقدية، فسيتم استرجاعها حالاً %]"
+					changeDate 2022-03-26T14:24:02.542+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Event_10007_HALFTIMEOUT_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];If you do not take your notes, they will be retained shortly!%]"
+					changeDate 2013-06-13T15:56:08.385+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Event_10007_HALFTIMEOUT_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Wenn Sie Ihre Geldnoten nicht entnehmen, werden sie in Kürze eingezogen!%]"
+					changeDate 2013-06-13T15:56:08.385+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Event_10007_HALFTIMEOUT_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];¡Si no retira sus billetes, serán retenidos en breve!%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt0_ADA"
+			textList {
+				TextToken {
+					text "يرجى إستلام الأوراق النقدية" changeDate
+					2023-08-30T14:10:57.021+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt0_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Please take your notes of value [&CCTAFW_PROP_NOTE_DISPENSE_AMOUNT;#aTRM0;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&].%] [%WX_TEXT[GUI_ATM_COMPONENTS_CDM];%]"
+					changeDate 2022-09-19T14:00:37.696+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt0_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Bitte entnehmen Sie Ihre Geldnoten im Wert von [&CCTAFW_PROP_NOTE_DISPENSE_AMOUNT;#ATRM0;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&].%] [%WX_TEXT[GUI_ATM_COMPONENTS_CDM];%]"
+					changeDate 2013-08-12T11:54:28.262+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesAndReceiptPresentation_Instruction_Receipt0_ADA_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Por favor, retire sus billetes con valor [&CCTAFW_PROP_NOTE_DISPENSE_AMOUNT;#ATRM0;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&].%] [%WX_TEXT[GUI_ATM_COMPONENTS_CDM];%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMixtureSelection_Button_Reset_ADA_Clicked" textList {
+				TextToken {
+					text "إعادة التعبئة" changeDate 2022-03-26T14:24:02.542+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Reset" changeDate 2014-09-25T17:40:00.799+0300 language "English"
+				},
+				TextToken {
+					text "Zurücksetzen" changeDate 2014-09-25T17:40:00.799+0300 language
+					"German"
+				},
+				TextToken {
+					text "Reiniciar" changeDate 2017-06-27T13:57:55.969+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalResubmitInfo_Message_ADA" textList {
+				TextToken {
+					text
+					" لقد رفض المبلغ الذي أخترته، يرجى إختيار مبلغ أخر. <BR><BR> يجب ان لا يتجاوز [&CCTAFW_PROP_EXCEPTION_AMOUNT;#ATRM0;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]\r\n"
+					changeDate 2022-09-03T14:43:17.121+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"The host system has declined the selected amount, you need to select a different amount. The selected amount may not exceed [&CCTAFW_PROP_EXCEPTION_AMOUNT;#ATRM0;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+					changeDate 2022-09-03T14:43:17.121+0300 language "English"
+				},
+				TextToken {
+					text
+					"Der Transaktionsbetrag wurde abgelehnt und Sie müssen einen anderen Betrag wählen. Der Betrag darf [&CCTAFW_PROP_EXCEPTION_AMOUNT;#ATRM0;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] nicht überschreiten."
+					changeDate 2014-07-30T12:35:05.884+0300 language "German"
+				},
+				TextToken {
+					text
+					"El servidor ha rehazado el importe seleccionado, debe seleccionar un importe diferente. El importe seleccionado no puede exceder [&CCTAFW_PROP_EXCEPTION_AMOUNT;#ATRM0;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalMultiBundleContinueQuestion_Message_ADA" textList {
+				TextToken {
+					text "Do you wish to continue with the next dispense part?" changeDate
+					2022-03-26T14:12:57.636+0200 language "Arabic"
+				},
+				TextToken {
+					text "Do you wish to continue with the next dispense part?" changeDate
+					2014-04-01T11:47:23.105+0300 language "English"
+				},
+				TextToken {
+					text
+					"Möchten Sie jetzt mit dem nächsten Auszahlvorgang weitermachen?\r\n"
+					changeDate 2014-04-01T11:47:23.105+0300 language "German"
+				},
+				TextToken {
+					text "¿Quiere continuar con la siguiente parte de dispensación?"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_WithdrawalMultiBundleNotesPresentation_Event_10007_STARTED_Message"
+			textList {
+				TextToken {
+					text "الرجاء إستلام الاوراق النقدية، وإلا سيتم  استرجاعها" changeDate
+					2022-03-26T14:24:02.542+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please take your notes, otherwise they will be retained."
+					changeDate 2013-05-21T12:21:05.915+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte entnehmen Sie Ihre Geldnoten, da sie sonst eingezogen werden."
+					changeDate 2013-05-21T12:21:05.915+0300 language "German"
+				},
+				TextToken {
+					text "Por favor retire sus billetes, en caso contrario serán retenidos."
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAmountSelectionErrorInfo_Message" textList {
+				TextToken {
+					text
+					".بسبب خطأ داخلي، المبلغ المختار غير متوفر\r\n<BR> <BR> \r\n.تم إلغاء المعاملة\r\n\r\n"
+					changeDate 2022-03-26T14:24:02.542+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Due to an internal error the amount selection is not available.<BR><BR>The transaction is canceled."
+					changeDate 2013-10-11T14:16:25.896+0300 language "English"
+				},
+				TextToken {
+					text
+					"Aufgrund eines Fehlers ist die Betragsauswahl nicht möglich.<BR><BR>Die Transaktion wird abgebrochen."
+					changeDate 2013-10-11T14:16:25.896+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por culpa de un error interno el importe seleccionado no está disponible.<BR><BR>La transacción será cancelada."
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAmountSelectionErrorInfo_Instruction_ADA" textList {
+				TextToken {
+					text ".إختيار المبلغ غير ممكن" changeDate 2023-08-30T13:44:29.361+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Amount selection not possible" changeDate
+					2013-10-11T14:14:24.962+0300 language "English"
+				},
+				TextToken {
+					text "Betragsauswahl nicht möglich" changeDate
+					2013-10-11T14:14:24.962+0300 language "German"
+				},
+				TextToken {
+					text "Importe seleccionado no válido." changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesRetractInfo_Message" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesRetractInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];تم مصادرة الأوراق النقدية%]\r\n"
+					changeDate 2023-08-30T14:07:22.841+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesRetractInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Your notes have been retracted%]"
+					changeDate 2023-08-30T14:07:22.841+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesRetractInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Die ausgegebenen Geldnoten wurden entweder aufgrund einer Zeitüberschreitung oder eines Fehlers eingezogen.<BR><BR>Ihr Konto wird eventuell belastet.<BR><BR>Falls Sie keine Geldnoten angeboten bekommen haben, wenden Sie sich bitte an Ihre Bank.%]"
+					changeDate 2014-07-15T10:04:36.224+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesRetractInfo_Message_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Los billetes presentados fueron retirados debido a un tiempo de espera excedido o a un error de hardware.<BR><BR>Puede producirse un cargo en su cuenta.<BR><BR>Si no tuvo acceso a los billetes presentados por favor contacte con su banco.%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalResubmitFailedInfo_Instruction" textList {
+				TextToken {
+					text ".خطأ في العملية\r\n" changeDate 2023-02-14T02:20:33.785+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Transaction error." changeDate 2015-06-29T14:36:39.609+0300
+					language "English"
+				},
+				TextToken {
+					text "Transaktionsfehler." changeDate 2015-06-29T14:36:39.609+0300
+					language "German"
+				},
+				TextToken {
+					text "Error en la transacción." changeDate 2017-06-27T13:57:55.969+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAmountSelection_Instruction_ADA" textList {
+				TextToken {
+					text "إخْتَرْ أو أدْخِلْ المَبْلغْ المَطلوبْ" changeDate
+					2023-03-12T01:31:15.499+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please select a withdrawal amount." changeDate
+					2013-08-02T10:26:01.282+0300 language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie einen Auszahlbetrag aus." changeDate
+					2013-08-02T10:26:01.282+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, seleccione el importe a dispensar." changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAlternativeAmountConfirmation_Button_No_ADA" textList
+			{
+				TextToken {
+					text "لا، أَعِدْ إدْخالْ المبلغْ" changeDate 2023-03-12T01:31:40.672+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "No, reenter an amount" changeDate 2013-05-21T12:21:05.572+0300
+					language "English"
+				},
+				TextToken {
+					text "Nein, Betrag neu eingeben" changeDate 2013-05-21T12:21:05.572+0300
+					language "German"
+				},
+				TextToken {
+					text "No, introducir nuevo importe" changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalResubmitConfirmation_Button_No" textList {
+				TextToken {
+					text "\r\nالموافقة على المبلغ\r\n" changeDate
+					2022-03-26T14:24:02.542+0200 language "Arabic"
+				},
+				TextToken {
+					text "Amount Approval" changeDate 2014-12-15T17:08:23.815+0200 language
+					"English"
+				},
+				TextToken {
+					text "Betrag genehmigen" changeDate 2014-12-16T14:41:30.103+0200 language
+					"German"
+				},
+				TextToken {
+					text "Aprobar importe" changeDate 2017-06-27T13:57:55.969+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_COUTFAST" textList {
+				TextToken {
+					text
+					"[&CCTAFW_PROP_COUTFAST_CURRENCY[1];;&] [&CCTAFW_PROP_COUTFAST_AMOUNT[1];;&]"
+					changeDate 2024-10-14T10:58:46.236+0300 language "English"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_COUTFAST_CURRENCY[1];;&] [&CCTAFW_PROP_COUTFAST_AMOUNT[1];;&]"
+					changeDate 2024-10-14T10:58:46.236+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"<span class=\'color03 font05\'>[&CCTAFW_PROP_COUTFAST_AMOUNT[1];;&] [&CCTAFW_PROP_COUTFAST_CURRENCY[1];;&]</span>"
+					changeDate 2014-10-09T11:33:09.970+0300 language "German"
+				},
+				TextToken {
+					text
+					"<span class=\'color03 font05\'>[&CCTAFW_PROP_COUTFAST_CURRENCY[1];;&] [&CCTAFW_PROP_COUTFAST_AMOUNT[1];;&]</span>"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		GeneralText {
+			textID "GUI_*_Button_COUTFAST_Icon1" text "fast_cash.svg" changeDate
+			2024-10-15T15:59:38.916+0300
+		},
+		LanguageText {
+			textID "GUI_WithdrawalAlternativeAmountInput_Instruction_ADA" textList {
+				TextToken {
+					text
+					"Please choose a multiple of {#*.config.multiplier;#aTRM0;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&]."
+					changeDate 2023-03-14T13:07:43.470+0300 language "English"
+				},
+				TextToken {
+					text
+					"يرجى إدخالْ المَبلَغْ المَطلوب مِنْ مُضاعَفاتْ .  {#*.config.multiplier;#aTRM0;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] "
+					changeDate 2023-04-10T11:18:47.717+0300 language "Arabic"
+				}
+			}
+		},
+		GeneralText {
+			textID "GUI_*_Button_COUTFAST_ADA" text
+			"[&CCTAFW_PROP_COUTFAST_AMOUNT[1];;&] [%WX_TEXT[GUI_*_Label_CurrencySymbol_JOD_ADA];%]"
+			changeDate 2024-04-01T00:14:45.502-0900
+		},
+		LanguageText {
+			textID "GUI_WithdrawalResubmitConfirmation_Instruction_ADA" textList {
+				TextToken {
+					text "تمَّ رَفضُ مَبلغْ السّحْب\r\n" changeDate
+					2023-03-15T10:17:33.415+0300 language "Arabic"
+				},
+				TextToken {
+					text "Withdrawal amount declined." changeDate
+					2015-06-29T14:36:45.489+0300 language "English"
+				},
+				TextToken {
+					text "Auszahlbetrag abgelehnt." changeDate 2015-06-29T14:36:45.489+0300
+					language "German"
+				},
+				TextToken {
+					text "El importe a dispensar se rechazó." changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_WithdrawalNotesRetractInfo_Instruction_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesRetractInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];تم سحب الاوراق النقدية %]\r\n"
+					changeDate 2023-03-15T10:18:21.670+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesRetractInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];The presented notes were retracted.%]"
+					changeDate 2015-06-29T14:36:50.818+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesRetractInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Die ausgegebenen Geldnoten wurden eingezogen.%]"
+					changeDate 2015-06-29T14:36:50.818+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_WithdrawalNotesRetractInfo_Instruction_[&CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE;;&]];Los billetes presentados fueron retirados.%]"
+					changeDate 2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		GeneralText {
+			textID "GUI_WithdrawalAlternativeAmountSelection_Button_Higher_Amount" text
+			"[&CCTAFW_PROP_HIGH_AMOUNT_MINOR;#ATRM0;&]" changeDate
+			2023-10-25T12:01:58.404+0300
+		},
+		GeneralText {
+			textID "GUI_WithdrawalAlternativeAmountSelection_Button_Higher_Amount_ADA"
+			text
+			"[&CCTAFW_PROP_HIGH_AMOUNT_MINOR;#ATRM0;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+			changeDate 2023-10-25T12:02:06.888+0300
+		},
+		GeneralText {
+			textID
+			"GUI_WithdrawalAlternativeAmountSelection_Button_Higher_Amount_ADA_Clicked"
+			text
+			"[&CCTAFW_PROP_HIGH_AMOUNT_MINOR;#ATRM0;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+			changeDate 2023-10-25T12:02:11.558+0300
+		},
+		GeneralText {
+			textID "GUI_WithdrawalAlternativeAmountSelection_Button_Lower_Amount" text
+			"[&CCTAFW_PROP_LOW_AMOUNT_MINOR;#ATRM0;&]" changeDate
+			2023-10-25T12:01:54.044+0300
+		},
+		GeneralText {
+			textID "GUI_WithdrawalAlternativeAmountSelection_Button_Lower_Amount_ADA"
+			text
+			"[&CCTAFW_PROP_LOW_AMOUNT_MINOR;#ATRM0;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+			changeDate 2023-10-25T12:02:22.566+0300
+		},
+		GeneralText {
+			textID
+			"GUI_WithdrawalAlternativeAmountSelection_Button_Lower_Amount_ADA_Clicked"
+			text
+			"[&CCTAFW_PROP_LOW_AMOUNT_MINOR;#ATRM0;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+			changeDate 2023-10-25T12:02:25.771+0300
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.24.0"
+	}

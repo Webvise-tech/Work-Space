@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="ASCII"?>
+<parameter:Definition xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:parameter="http://www.wincornixdorf.com/parameter" feature="feature_qt_base_rich_client_connector">
+  <uiareas name="RCM" alias="RCM">
+    <parameters xsi:type="parameter:ParameterOverride" group="rcm" value="WebServiceCore:V02,WebServiceEReceipt:V02,WebServicePreferences:V02,WebServiceDeposit:V02">
+      <realparameter xsi:type="parameter:MultiMapParameter" href="feature_rich_client_connector.parameter#CCOPEN\RcConnectorHpFW\CCProtFW3.SERVICES"/>
+    </parameters>
+    <parameters xsi:type="parameter:ParameterOverride" group="rcm" value="0">
+      <realparameter xsi:type="parameter:StringParameter" href="feature_rich_client_connector.parameter#CCOPEN\RcConnectorHpFW\CCProtFW3.LOAD_LOCATE_ATM"/>
+    </parameters>
+    <parameters xsi:type="parameter:ParameterOverride" group="rcm" value="">
+      <realparameter xsi:type="parameter:MultiMapParameter" href="feature_rich_client_connector.parameter#CCOPEN\RcConnectorHpFW\CCProtFW3.SOAP_API_EXTENSION"/>
+    </parameters>
+  </uiareas>
+  <uiareas name="RKLFW" alias="RKLFW">
+    <parameters xsi:type="parameter:ParameterOverride" group="rklfw" value="false">
+      <realparameter xsi:type="parameter:BooleanParameter" href="feature_rich_client_connector.parameter#CCOPEN\RKLFW.RKL_ENABLED"/>
+    </parameters>
+  </uiareas>
+  <uiareas name="SDMFW" alias="SDMFW">
+    <parameters xsi:type="parameter:ParameterOverride" group="sdmfw" value="false">
+      <realparameter xsi:type="parameter:BooleanParameter" href="feature_rich_client_connector.parameter#CCOPEN\SDMFW.SDM_ENABLED"/>
+    </parameters>
+  </uiareas>
+  <groups>
+    <group name="rcm" file="rcm.rc"/>
+    <group name="rklfw" file="rkl.rc"/>
+    <group name="sdmfw" file="sdm.rc"/>
+  </groups>
+  <toolingVersion modelVersion="1.0" toolVersion="3.2.2.3"/>
+</parameter:Definition>

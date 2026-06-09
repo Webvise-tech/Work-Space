@@ -1,0 +1,283 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_*_Button_LANGCHG" textList {
+				TextToken {
+					text "تفضيلات اللغة\r\n" changeDate 2022-03-26T14:23:57.299+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Language preferences" changeDate 2014-03-11T10:16:35.876+0200
+					language "English"
+				},
+				TextToken {
+					text "Spracheinstellungen" changeDate 2014-03-11T10:16:35.876+0200
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de idioma" changeDate 2017-11-20T15:57:44.655+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_LanguagePreferenceCompleteInfo_Message_ADA" textList {
+				TextToken {
+					text ".لقد تمّ تغيير لغتكم المفضلة بنجاح\r\n" changeDate
+					2023-06-17T12:04:42.777+0300 language "Arabic"
+				},
+				TextToken {
+					text "Your preferred language has been successfully changed." changeDate
+					2023-06-17T12:11:56.730+0300 language "English"
+				},
+				TextToken {
+					text "Ihre bevorzugte Sprache wurde erfolgreich geändert." changeDate
+					2014-09-22T16:32:12.126+0300 language "German"
+				},
+				TextToken {
+					text "Su idioma preferido ha sido cambiado correctamente." changeDate
+					2017-11-20T16:00:01.726+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_LanguagePreferenceCompleteInfo_Instruction" textList {
+				TextToken {
+					text "" changeDate 2023-03-30T02:24:21.378+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-03-30T02:24:21.378+0300 language "English"
+				},
+				TextToken {
+					text "Bevorzugte Sprache geändert." changeDate
+					2014-03-11T09:47:12.315+0200 language "German"
+				},
+				TextToken {
+					text "Idioma preferido cambiado." changeDate 2017-11-20T15:58:24.610+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_LanguagePreferenceCompleteInfo_Instruction_ADA" textList {
+				TextToken {
+					text "تغيرت اللغة المفضلة\r\n" changeDate 2022-03-26T14:23:57.299+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Preferred language changed." changeDate
+					2014-09-22T16:31:32.985+0300 language "English"
+				},
+				TextToken {
+					text "Bevorzugte Sprache geändert." changeDate
+					2014-09-22T16:31:32.985+0300 language "German"
+				},
+				TextToken {
+					text "Idioma preferido cambiado." changeDate 2017-11-20T15:58:29.680+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_LanguagePreferenceFailedInfo_Message_ADA" textList {
+				TextToken {
+					text " لم تتغير لغتكم المفضلة\r\n" changeDate
+					2022-03-26T14:23:57.299+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your preferred language has not been changed." changeDate
+					2014-09-22T16:32:22.422+0300 language "English"
+				},
+				TextToken {
+					text "Ihre bevorzugte Sprache wurde nicht geändert." changeDate
+					2014-09-22T16:32:22.422+0300 language "German"
+				},
+				TextToken {
+					text "Su idioma preferido no ha sido cambiado." changeDate
+					2017-11-20T16:01:13.143+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_LANGCHG_ADA_Clicked" textList {
+				TextToken {
+					text "تفضيلات اللغة\r\n" changeDate 2022-03-26T14:23:57.299+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Language preferences" changeDate 2014-03-11T10:17:17.242+0200
+					language "English"
+				},
+				TextToken {
+					text "Spracheinstellungen" changeDate 2014-03-11T10:17:17.242+0200
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de idioma" changeDate 2017-11-20T15:57:58.170+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_LanguagePreferenceCompleteInfo_Message" textList {
+				TextToken {
+					text ".لقد تمّ تغيير لغتكم المفضلة بنجاح\r\n" changeDate
+					2023-06-17T12:03:25.427+0300 language "Arabic"
+				},
+				TextToken {
+					text "Your preferred language has been successfully changed." changeDate
+					2023-06-17T12:11:48.198+0300 language "English"
+				},
+				TextToken {
+					text "Ihre bevorzugte Sprache wurde erfolgreich geändert." changeDate
+					2014-09-22T16:32:03.343+0300 language "German"
+				},
+				TextToken {
+					text "Su idioma preferido ha sido cambiado correctamente." changeDate
+					2017-11-20T15:59:56.946+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_LanguagePreferenceFailedInfo_Message" textList {
+				TextToken {
+					text " لم تتغير لغتكم المفضلة\r\n" changeDate
+					2022-03-26T14:23:57.299+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your preferred language has not been changed." changeDate
+					2014-03-11T09:54:33.379+0200 language "English"
+				},
+				TextToken {
+					text "Ihre bevorzugte Sprache wurde nicht geändert." changeDate
+					2014-03-11T09:54:33.379+0200 language "German"
+				},
+				TextToken {
+					text "Su idioma preferido no ha sido cambiado." changeDate
+					2017-11-20T16:01:09.078+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_LANGCHG" textList {
+				TextToken {
+					text "تفضيلات اللغة\r\n" changeDate 2022-03-26T14:23:57.299+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Language preferences" changeDate 2014-03-11T09:58:06.620+0200
+					language "English"
+				},
+				TextToken {
+					text "Spracheinstellungen" changeDate 2014-03-11T09:58:06.620+0200
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de idioma" changeDate 2017-11-20T15:57:08.920+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_LanguagePreferenceFailedInfo_Instruction" textList {
+				TextToken {
+					text "" changeDate 2023-03-30T02:25:21.642+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-03-30T02:25:21.642+0300 language "English"
+				},
+				TextToken {
+					text "Bevorzugte Sprache nicht geändert." changeDate
+					2014-03-11T09:53:52.746+0200 language "German"
+				},
+				TextToken {
+					text "Idioma preferido no cambiado." changeDate
+					2017-11-20T16:00:43.157+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_LANGCHG_ADA" textList {
+				TextToken {
+					text "تفضيلات اللغة\r\n" changeDate 2022-03-26T14:23:57.299+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "You are in Language preferences." changeDate
+					2014-03-11T10:00:18.784+0200 language "English"
+				},
+				TextToken {
+					text "Sie befinden sich in den Spracheinstellungen." changeDate
+					2014-03-11T10:00:18.784+0200 language "German"
+				},
+				TextToken {
+					text "Usted está en Preferencias de idioma" changeDate
+					2017-11-20T15:57:36.727+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_LANGCHG_ADA" textList {
+				TextToken {
+					text "تفضيلات اللغة\r\n" changeDate 2022-03-26T14:23:57.299+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Language preferences" changeDate 2014-03-11T10:17:17.242+0200
+					language "English"
+				},
+				TextToken {
+					text "Spracheinstellungen" changeDate 2014-03-11T10:17:17.242+0200
+					language "German"
+				},
+				TextToken {
+					text "Preferencias de idioma" changeDate 2017-11-20T15:57:50.923+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_LanguagePreferenceFailedInfo_Instruction_ADA" textList {
+				TextToken {
+					text "اللغة المفضلة لم تتغير\r\n" changeDate 2022-03-26T14:23:57.299+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Preferred language not changed." changeDate
+					2014-03-11T09:54:02.570+0200 language "English"
+				},
+				TextToken {
+					text "Bevorzugte Sprache nicht geändert." changeDate
+					2014-03-11T09:54:02.570+0200 language "German"
+				},
+				TextToken {
+					text "Idioma preferido no cambiado." changeDate
+					2017-11-20T16:00:48.275+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_LanguagePreferenceCompleteInfo_Headline" textList {
+				TextToken {
+					text "" changeDate 2023-02-14T13:40:10.522+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-02-14T13:40:10.522+0300 language "English"
+				},
+				TextToken {
+					text "Bevorzugte Sprache geändert." changeDate
+					2014-03-11T10:47:12.315+0300 language "German"
+				},
+				TextToken {
+					text "Idioma preferido cambiado." changeDate 2017-11-20T16:58:24.610+0300
+					language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.6"
+	}

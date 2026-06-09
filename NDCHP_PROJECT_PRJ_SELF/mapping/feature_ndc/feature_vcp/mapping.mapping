@@ -1,0 +1,1212 @@
+deleteSection { true } transaction interactive "ITR FROM" alias "ITR - From Account Selection" {
+	mainTransactionName "D AA  AA"
+	selectionCode "<any>"
+	next "<any>" {
+		functionIds "<any>" {
+		screen {
+			key "BEFROM" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCHPFW_PROP_DISPLAY_DIALOG_NAME=HostItemSelection;CCHPFW_PROP_DISPLAY_VARIABLE[0]=FromAccount"
+						description "Mapping for an ITR for a FROM account selection. Supports currently up to 15 accounts!"
+						mappingName "Vynamic Connection Point - ITR - From Account Selection - <any> - <any>"
+						listItem 1 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[1]"
+						}
+						listItem 2 trim mandatory {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[2];CCHPFW_PROP_DISPLAY_VARIABLE[3];CCHPFW_PROP_DISPLAY_VARIABLE[4];"
+							selectionResult "1C"
+						}
+						listItem 3 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[5];CCHPFW_PROP_DISPLAY_VARIABLE[6];CCHPFW_PROP_DISPLAY_VARIABLE[7];"
+							selectionResult "2C"
+						}
+						listItem 4 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[8];CCHPFW_PROP_DISPLAY_VARIABLE[9];CCHPFW_PROP_DISPLAY_VARIABLE[10]"
+							selectionResult "3C"
+						}
+						listItem 5 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[11];CCHPFW_PROP_DISPLAY_VARIABLE[12];CCHPFW_PROP_DISPLAY_VARIABLE[13]"
+							selectionResult "4C"
+						}
+						listItem 6 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[14];CCHPFW_PROP_DISPLAY_VARIABLE[15];CCHPFW_PROP_DISPLAY_VARIABLE[16]"
+							selectionResult "5C"
+						}
+						listItem 7 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[17];CCHPFW_PROP_DISPLAY_VARIABLE[18];CCHPFW_PROP_DISPLAY_VARIABLE[19]"
+							selectionResult "6C"
+						}
+						listItem 8 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[20];CCHPFW_PROP_DISPLAY_VARIABLE[21];CCHPFW_PROP_DISPLAY_VARIABLE[22]"
+							selectionResult "7C"
+						}
+						listItem 9 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[23];CCHPFW_PROP_DISPLAY_VARIABLE[24];CCHPFW_PROP_DISPLAY_VARIABLE[25]"
+							selectionResult "8C"
+						}
+						listItem 10 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[26];CCHPFW_PROP_DISPLAY_VARIABLE[27];CCHPFW_PROP_DISPLAY_VARIABLE[28]"
+							selectionResult "9C"
+						}
+						listItem 11 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[29];CCHPFW_PROP_DISPLAY_VARIABLE[30];CCHPFW_PROP_DISPLAY_VARIABLE[31]"
+							selectionResult "10C"
+						}
+						listItem 12 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[32];CCHPFW_PROP_DISPLAY_VARIABLE[33];CCHPFW_PROP_DISPLAY_VARIABLE[34]"
+							selectionResult "11C"
+						}
+						listItem 13 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[35];CCHPFW_PROP_DISPLAY_VARIABLE[36];CCHPFW_PROP_DISPLAY_VARIABLE[37]"
+							selectionResult "12C"
+						}
+						listItem 14 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[38];CCHPFW_PROP_DISPLAY_VARIABLE[39];CCHPFW_PROP_DISPLAY_VARIABLE[40]"
+							selectionResult "13C"
+						}
+						listItem 15 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[41];CCHPFW_PROP_DISPLAY_VARIABLE[42];CCHPFW_PROP_DISPLAY_VARIABLE[43]"
+							selectionResult "14C"
+						}
+						listItem 16 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[44];CCHPFW_PROP_DISPLAY_VARIABLE[45];CCHPFW_PROP_DISPLAY_VARIABLE[46]"
+							selectionResult "15C"
+						}
+						trace default {
+							request ""
+							response "3\\1c\\1c000<\\1c220011111000\\1c074\\1c\\0c\\0e186\\0fBEFROM\\0fBJCH\\0fD@******3616\\0fD@******9126\\0fD@******0470\\0fD@******2558\\0fD@******3705\\0fD@******2706\\0fD@******2707\\0fD@******2708\\0fD@******2709\\0fD@******2715\\0fAA"
+							timestamp 2023-03-22T17:13:24.240+0100 serialNumber "0000"
+							screenData "\\0c\\0e186\\0fBEFROM\\0fBJCH\\0fD@******3616\\0fD@******9126\\0fD@******0470\\0fD@******2558\\0fD@******3705\\0fD@******2706\\0fD@******2707\\0fD@******2708\\0fD@******2709\\0fD@******2715\\0fAA"
+						}
+					}
+				}
+				generated true
+			}
+		}
+		}
+	}
+}
+
+transaction interactive "ITR TO" alias "ITR - To Account Selection" {
+	mainTransactionName "D BB  AA"
+	selectionCode "<any>"
+	next "<any>" {
+		functionIds "<any>" {
+		screen {
+			key "BETO" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCHPFW_PROP_DISPLAY_DIALOG_NAME=HostItemSelection;CCHPFW_PROP_DISPLAY_VARIABLE[0]=ToAccount"
+						description "Mapping for an ITR for a TO account selection. Supports currently up to 15 accounts!"
+						mappingName "Vynamic Connection Point - ITR - To Account Selection - <any> - <any>"
+						listItem 1 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[1]"
+						}
+						listItem 2 trim mandatory {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[2];CCHPFW_PROP_DISPLAY_VARIABLE[3];CCHPFW_PROP_DISPLAY_VARIABLE[4];"
+							selectionResult "1C"
+						}
+						listItem 3 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[5];CCHPFW_PROP_DISPLAY_VARIABLE[6];CCHPFW_PROP_DISPLAY_VARIABLE[7];"
+							selectionResult "2C"
+						}
+						listItem 4 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[8];CCHPFW_PROP_DISPLAY_VARIABLE[9];CCHPFW_PROP_DISPLAY_VARIABLE[10]"
+							selectionResult "3C"
+						}
+						listItem 5 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[11];CCHPFW_PROP_DISPLAY_VARIABLE[12];CCHPFW_PROP_DISPLAY_VARIABLE[13]"
+							selectionResult "4C"
+						}
+						listItem 6 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[14];CCHPFW_PROP_DISPLAY_VARIABLE[15];CCHPFW_PROP_DISPLAY_VARIABLE[16]"
+							selectionResult "5C"
+						}
+						listItem 7 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[17];CCHPFW_PROP_DISPLAY_VARIABLE[18];CCHPFW_PROP_DISPLAY_VARIABLE[19]"
+							selectionResult "6C"
+						}
+						listItem 8 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[20];CCHPFW_PROP_DISPLAY_VARIABLE[21];CCHPFW_PROP_DISPLAY_VARIABLE[22]"
+							selectionResult "7C"
+						}
+						listItem 9 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[23];CCHPFW_PROP_DISPLAY_VARIABLE[24];CCHPFW_PROP_DISPLAY_VARIABLE[25]"
+							selectionResult "8C"
+						}
+						listItem 10 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[26];CCHPFW_PROP_DISPLAY_VARIABLE[27];CCHPFW_PROP_DISPLAY_VARIABLE[28]"
+							selectionResult "9C"
+						}
+						listItem 11 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[29];CCHPFW_PROP_DISPLAY_VARIABLE[30];CCHPFW_PROP_DISPLAY_VARIABLE[31]"
+							selectionResult "10C"
+						}
+						listItem 12 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[32];CCHPFW_PROP_DISPLAY_VARIABLE[33];CCHPFW_PROP_DISPLAY_VARIABLE[34]"
+							selectionResult "11C"
+						}
+						listItem 13 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[35];CCHPFW_PROP_DISPLAY_VARIABLE[36];CCHPFW_PROP_DISPLAY_VARIABLE[37]"
+							selectionResult "12C"
+						}
+						listItem 14 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[38];CCHPFW_PROP_DISPLAY_VARIABLE[39];CCHPFW_PROP_DISPLAY_VARIABLE[40]"
+							selectionResult "13C"
+						}
+						listItem 15 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[41];CCHPFW_PROP_DISPLAY_VARIABLE[42];CCHPFW_PROP_DISPLAY_VARIABLE[43]"
+							selectionResult "14C"
+						}
+						listItem 16 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[44];CCHPFW_PROP_DISPLAY_VARIABLE[45];CCHPFW_PROP_DISPLAY_VARIABLE[46]"
+							selectionResult "15C"
+						}
+						trace default {
+							request ""
+							response "3\\1c\\1c000>\\1c220011111000\\1c074\\1c\\0c\\0e186\\0fBETO\\0fBJSV\\0fD@******3616\\0fD@******9126\\0fD@******0470\\0fD@******2558\\0fD@******3705\\0fD@******2706\\0fD@******2707\\0fD@******2708\\0fD@******2709\\0fD@******2715\\0f"
+							timestamp 2023-03-22T17:13:49.750+0100 serialNumber "0000"
+							screenData "\\0c\\0e186\\0fBETO\\0fBJSV\\0fD@******3616\\0fD@******9126\\0fD@******0470\\0fD@******2558\\0fD@******3705\\0fD@******2706\\0fD@******2707\\0fD@******2708\\0fD@******2709\\0fD@******2715\\0f"
+						}
+					}
+				}
+				generated true
+			}
+		}
+		}
+	}
+}
+
+transaction "NEXTSTATE043" alias "Error Mapping Next State 043" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "043" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCTAFW_PROP_HOST_DECLINE_NEXT_STATE=043;VAR_CHANGE_AMOUNT_VIEWSTATE_S=0;VAR_CHANGE_ACCOUNT_VIEWSTATE_S=3;CCTAFW_PROP_CHAINING_ON_HOST_DECLINE=1;CCTAFW_PROP_FEE_AMOUNT=;CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[78]=;"
+						description "Error mapping of host next state 043 to show corresponding error message."
+						mappingName "Vynamic Connection Point - Error Mapping Next State 043 - <any> - 043"
+						trace default {
+							request "11\\1c000\\1c\\1c\\1c15\\1c;672151XXXXXXXXX0926=XXXXX010000010000?\\1c\\1cD AC  AA\\1c00002000\\1c5<=326581355:<60\\1c\\1c\\1c"
+							response "4\\1c\\1c\\1c043\\1c\\1c00145000075\\0f@@\\1c501\\0e710/31/03 13:37  S1A^PHX1\\0a\\0a\\0e;5519880200000568-000\\0a\\0a\\0e710260 S ROBERTS RD\\0a\\0a\\0e7RECORD NO.\\0e9    174\\0a\\0e7WITHDRAWAL\\0e1         $60.00\\0a\\0e7FROM\\0e3CHECKING   \\0a\\0e>02222222222\\0a\\0a\\0e7ACCOUNT BAL       $0.00\\0a\\0e7AVAIL BAL         $0.00\\0a\\0c\\1d2Machine # 2593\\0a\\0aCard Number:   *******0387\\0aDate: Apr. 20/08\\0aTime:14:47\\0a\\0aTran: Withdrawal\\0aAmt:                USD $20.00\\0aExchange Rate Sample\\1d2************9697\\0d\\0aYOUR BANK\\0d\\0a\\0e>01172\\0d\\0a300 WELLINGTON ST\\0d\\0aLONDON ON\\0d\\0a072215 12:46PM 1935\\0d\\0a\\0aBALANCE INQUIRY\\0d\\0aFROM-\\0d\\0aCK1:******3616\\0d\\0a\\0a$35,213.22 ACCT BAL\\0d\\0a$3,492.60 AVL BAL\\0d\\0a$3,492.60 CSH BAL\\0d\\0a"
+							timestamp 2023-03-30T08:26:12.950+0530 serialNumber "0014"
+							screenData "\\0f@@"
+						}
+					}
+				}
+				generated true
+			}
+		}
+		}
+	}
+}
+
+transaction "NEXTSTATE129" alias "Error Mapping Next State 129" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "129" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCTAFW_PROP_HOST_DECLINE_NEXT_STATE=129;CCTAFW_PROP_RETURN_CARD_OPTION=1;VAR_CHANGE_AMOUNT_VIEWSTATE_S=3;VAR_CHANGE_ACCOUNT_VIEWSTATE_S=3;CCTAFW_PROP_CHAINING_ON_HOST_DECLINE=1;"
+						description "Error mapping of host next state 129 to show corresponding error message."
+						mappingName "Vynamic Connection Point - Error Mapping Next State 129 - <any> - 129"
+						trace default {
+							request "11\\1c000\\1c\\1c\\1c17\\1c;672151XXXXXXXXX0926=XXXXX010000010000?\\1c\\1cD AC  AA\\1c00002000\\1c4>9;?:2<6?36300>\\1c\\1c\\1c"
+							response "4\\1c\\1c\\1c129\\1c\\1c00015000075\\0f@@\\1c701\\0e710/31/03 13:37  S1A^PHX1\\0a\\0a\\0e;5519880200000568-000\\0a\\0a\\0e710260 S ROBERTS RD\\0a\\0a\\0e7RECORD NO.\\0e9    174\\0a\\0e7WITHDRAWAL\\0e1         $60.00\\0a\\0e7FROM\\0e3CHECKING   \\0a\\0e>02222222222\\0a\\0a\\0e7ACCOUNT BAL       $0.00\\0a\\0e7AVAIL BAL         $0.00\\0a\\0c\\1d2Machine # 2593\\0a\\0aCard Number:   *******0387\\0aDate: Apr. 20/08\\0aTime:14:47\\0a\\0aTran: Withdrawal\\0aAmt:                USD $20.00\\0aExchange Rate Sample\\1d2************9697\\0d\\0aYOUR BANK\\0d\\0a\\0e>01172\\0d\\0a300 WELLINGTON ST\\0d\\0aLONDON ON\\0d\\0a072215 12:46PM 1935\\0d\\0a\\0aBALANCE INQUIRY\\0d\\0aFROM-\\0d\\0aCK1:******3616\\0d\\0a\\0a$35,213.22 ACCT BAL\\0d\\0a$3,492.60 AVL BAL\\0d\\0a$3,492.60 CSH BAL\\0d\\0a"
+							timestamp 2023-03-30T08:16:13.510+0530 serialNumber "0001"
+							screenData "\\0f@@"
+						}
+					}
+				}
+				generated true
+			}
+		}
+		}
+	}
+}
+
+transaction "NEXTSTATE132" alias "Error Mapping Next State 132" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "132" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCTAFW_PROP_HOST_DECLINE_NEXT_STATE=132;VAR_CHANGE_AMOUNT_VIEWSTATE_S=3;VAR_CHANGE_ACCOUNT_VIEWSTATE_S=3;"
+						description "Error mapping of host next state 132 to show corresponding error message."
+						mappingName "Vynamic Connection Point - Error Mapping Next State 132 - <any> - 132"
+						trace default {
+							request "11\\1c000\\1c\\1c\\1c18\\1c;672151XXXXXXXXX0926=XXXXX010000010000?\\1c\\1cD AC  AA\\1c00002000\\1c=2:<48;0?871719:\\1c\\1c\\1c"
+							response "4\\1c\\1c\\1c132\\1c\\1c00025000075\\0f@@\\1c801\\0e710/31/03 13:37  S1A^PHX1\\0a\\0a\\0e;5519880200000568-000\\0a\\0a\\0e710260 S ROBERTS RD\\0a\\0a\\0e7RECORD NO.\\0e9    174\\0a\\0e7WITHDRAWAL\\0e1         $60.00\\0a\\0e7FROM\\0e3CHECKING   \\0a\\0e>02222222222\\0a\\0a\\0e7ACCOUNT BAL       $0.00\\0a\\0e7AVAIL BAL         $0.00\\0a\\0c\\1d2Machine # 2593\\0a\\0aCard Number:   *******0387\\0aDate: Apr. 20/08\\0aTime:14:47\\0a\\0aTran: Withdrawal\\0aAmt:                USD $20.00\\0aExchange Rate Sample\\1d2************9697\\0d\\0aYOUR BANK\\0d\\0a\\0e>01172\\0d\\0a300 WELLINGTON ST\\0d\\0aLONDON ON\\0d\\0a072215 12:46PM 1935\\0d\\0a\\0aBALANCE INQUIRY\\0d\\0aFROM-\\0d\\0aCK1:******3616\\0d\\0a\\0a$35,213.22 ACCT BAL\\0d\\0a$3,492.60 AVL BAL\\0d\\0a$3,492.60 CSH BAL\\0d\\0a"
+							timestamp 2023-03-30T08:17:08.790+0530 serialNumber "0002"
+							screenData "\\0f@@"
+						}
+					}
+				}
+				generated true
+			}
+		}
+		}
+	}
+}
+
+transaction "NEXTSTATE133" alias "Error Mapping Next State 133" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "133" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCTAFW_PROP_HOST_DECLINE_NEXT_STATE=133;CCTAFW_PROP_RETURN_CARD_OPTION=1;VAR_CHANGE_AMOUNT_VIEWSTATE_S=3;VAR_CHANGE_ACCOUNT_VIEWSTATE_S=3;CCTAFW_PROP_CHAINING_ON_HOST_DECLINE=1;"
+						description "Error mapping of host next state 133 to show corresponding error message."
+						mappingName "Vynamic Connection Point - Error Mapping Next State 133 - <any> - 133"
+						trace default {
+							request "11\\1c000\\1c\\1c\\1c19\\1c;672151XXXXXXXXX0926=XXXXX010000010000?\\1c\\1cD AC  AA\\1c00002000\\1c<1662?<==566;2:7\\1c\\1c\\1c"
+							response "4\\1c\\1c\\1c133\\1c\\1c00035000075\\0f@@\\1c901\\0e710/31/03 13:37  S1A^PHX1\\0a\\0a\\0e;5519880200000568-000\\0a\\0a\\0e710260 S ROBERTS RD\\0a\\0a\\0e7RECORD NO.\\0e9    174\\0a\\0e7WITHDRAWAL\\0e1         $60.00\\0a\\0e7FROM\\0e3CHECKING   \\0a\\0e>02222222222\\0a\\0a\\0e7ACCOUNT BAL       $0.00\\0a\\0e7AVAIL BAL         $0.00\\0a\\0c\\1d2Machine # 2593\\0a\\0aCard Number:   *******0387\\0aDate: Apr. 20/08\\0aTime:14:47\\0a\\0aTran: Withdrawal\\0aAmt:                USD $20.00\\0aExchange Rate Sample\\1d2************9697\\0d\\0aYOUR BANK\\0d\\0a\\0e>01172\\0d\\0a300 WELLINGTON ST\\0d\\0aLONDON ON\\0d\\0a072215 12:46PM 1935\\0d\\0a\\0aBALANCE INQUIRY\\0d\\0aFROM-\\0d\\0aCK1:******3616\\0d\\0a\\0a$35,213.22 ACCT BAL\\0d\\0a$3,492.60 AVL BAL\\0d\\0a$3,492.60 CSH BAL\\0d\\0a"
+							timestamp 2023-03-30T08:18:20.230+0530 serialNumber "0003"
+							screenData "\\0f@@"
+						}
+					}
+				}
+				generated true
+			}
+		}
+		}
+	}
+}
+
+transaction "NEXTSTATE135" alias "Error Mapping Next State 135" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "135" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCTAFW_PROP_HOST_DECLINE_NEXT_STATE=135;VAR_CHANGE_ACCOUNT_VIEWSTATE_S=3;VAR_CHANGE_AMOUNT_VIEWSTATE_S=3;CCTAFW_PROP_CHAINING_ON_HOST_DECLINE=1;"
+						description "Error mapping of host next state 135 to show corresponding error message."
+					mappingName "Vynamic Connection Point - Error Mapping Next State 135- <any> - 135"
+					}
+				}
+			}
+		}
+		}
+	}
+}
+
+transaction "NEXTSTATE144" alias "Error Mapping Next State 144" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "144" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCTAFW_PROP_HOST_DECLINE_NEXT_STATE=144;CCTAFW_PROP_RETURN_CARD_OPTION=1;VAR_CHANGE_AMOUNT_VIEWSTATE_S=3;VAR_CHANGE_ACCOUNT_VIEWSTATE_S=3;CCTAFW_PROP_CHAINING_ON_HOST_DECLINE=1;"
+						description "Error mapping of host next state 144 to show corresponding error message."
+						mappingName "Vynamic Connection Point - Error Mapping Next State 144- <any> - 144"
+						trace default {
+							request "11\\1c000\\1c\\1c\\1c1:\\1c;672151XXXXXXXXX0926=XXXXX010000010000?\\1c\\1cD AC  AA\\1c00002000\\1c456:=3=4><>4<>4<\\1c\\1c\\1c"
+							response "4\\1c\\1c\\1c144\\1c\\1c00045000075\\0f@@\\1c:01\\0e710/31/03 13:37  S1A^PHX1\\0a\\0a\\0e;5519880200000568-000\\0a\\0a\\0e710260 S ROBERTS RD\\0a\\0a\\0e7RECORD NO.\\0e9    174\\0a\\0e7WITHDRAWAL\\0e1         $60.00\\0a\\0e7FROM\\0e3CHECKING   \\0a\\0e>02222222222\\0a\\0a\\0e7ACCOUNT BAL       $0.00\\0a\\0e7AVAIL BAL         $0.00\\0a\\0c\\1d2Machine # 2593\\0a\\0aCard Number:   *******0387\\0aDate: Apr. 20/08\\0aTime:14:47\\0a\\0aTran: Withdrawal\\0aAmt:                USD $20.00\\0aExchange Rate Sample\\1d2************9697\\0d\\0aYOUR BANK\\0d\\0a\\0e>01172\\0d\\0a300 WELLINGTON ST\\0d\\0aLONDON ON\\0d\\0a072215 12:46PM 1935\\0d\\0a\\0aBALANCE INQUIRY\\0d\\0aFROM-\\0d\\0aCK1:******3616\\0d\\0a\\0a$35,213.22 ACCT BAL\\0d\\0a$3,492.60 AVL BAL\\0d\\0a$3,492.60 CSH BAL\\0d\\0a"
+							timestamp 2023-03-30T08:19:03.820+0530 serialNumber "0004"
+							screenData "\\0f@@"
+						}
+					}
+				}
+				generated true
+			}
+		}
+		}
+	}
+}
+
+transaction "NEXTSTATE146" alias "Error Mapping Next State 146" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "146" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCTAFW_PROP_HOST_DECLINE_NEXT_STATE=146;CCTAFW_PROP_RETURN_CARD_OPTION=1;VAR_CHANGE_AMOUNT_VIEWSTATE_S=3;VAR_CHANGE_ACCOUNT_VIEWSTATE_S=3;CCTAFW_PROP_CHAINING_ON_HOST_DECLINE=1;"
+						description "Error mapping of host next state 146 to show corresponding error message."
+						mappingName "Vynamic Connection Point - Error Mapping Next State 146- <any> - 146"
+						trace default {
+							request "11\\1c000\\1c\\1c\\1c1;\\1c;672151XXXXXXXXX0926=XXXXX010000010000?\\1c\\1cD AC  AA\\1c00002000\\1c>??;:58437>4>:7=\\1c\\1c\\1c"
+							response "4\\1c\\1c\\1c146\\1c\\1c00055000075\\0f@@\\1c;01\\0e710/31/03 13:37  S1A^PHX1\\0a\\0a\\0e;5519880200000568-000\\0a\\0a\\0e710260 S ROBERTS RD\\0a\\0a\\0e7RECORD NO.\\0e9    174\\0a\\0e7WITHDRAWAL\\0e1         $60.00\\0a\\0e7FROM\\0e3CHECKING   \\0a\\0e>02222222222\\0a\\0a\\0e7ACCOUNT BAL       $0.00\\0a\\0e7AVAIL BAL         $0.00\\0a\\0c\\1d2Machine # 2593\\0a\\0aCard Number:   *******0387\\0aDate: Apr. 20/08\\0aTime:14:47\\0a\\0aTran: Withdrawal\\0aAmt:                USD $20.00\\0aExchange Rate Sample\\1d2************9697\\0d\\0aYOUR BANK\\0d\\0a\\0e>01172\\0d\\0a300 WELLINGTON ST\\0d\\0aLONDON ON\\0d\\0a072215 12:46PM 1935\\0d\\0a\\0aBALANCE INQUIRY\\0d\\0aFROM-\\0d\\0aCK1:******3616\\0d\\0a\\0a$35,213.22 ACCT BAL\\0d\\0a$3,492.60 AVL BAL\\0d\\0a$3,492.60 CSH BAL\\0d\\0a"
+							timestamp 2023-03-30T08:19:35.060+0530 serialNumber "0005"
+							screenData "\\0f@@"
+						}
+					}
+				}
+				generated true
+			}
+		}
+		}
+	}
+}
+
+transaction "NEXTSTATE148" alias "Error Mapping Next State 148" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "148" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCTAFW_PROP_HOST_DECLINE_NEXT_STATE=148;CCTAFW_PROP_RETURN_CARD_OPTION=1;VAR_CHANGE_AMOUNT_VIEWSTATE_S=3;VAR_CHANGE_ACCOUNT_VIEWSTATE_S=3;CCTAFW_PROP_CHAINING_ON_HOST_DECLINE=1;"
+						description "Error mapping of host next state 148 to show corresponding error message."
+						mappingName "Vynamic Connection Point - Error Mapping Next State 148 - <any> - 148"
+						trace default {
+							request "11\\1c000\\1c\\1c\\1c1<\\1c;672151XXXXXXXXX0926=XXXXX010000010000?\\1c\\1cD AC  AA\\1c00002000\\1c73<;4??9314?3911\\1c\\1c\\1c"
+							response "4\\1c\\1c\\1c148\\1c\\1c00065000075\\0f@@\\1c<01\\0e710/31/03 13:37  S1A^PHX1\\0a\\0a\\0e;5519880200000568-000\\0a\\0a\\0e710260 S ROBERTS RD\\0a\\0a\\0e7RECORD NO.\\0e9    174\\0a\\0e7WITHDRAWAL\\0e1         $60.00\\0a\\0e7FROM\\0e3CHECKING   \\0a\\0e>02222222222\\0a\\0a\\0e7ACCOUNT BAL       $0.00\\0a\\0e7AVAIL BAL         $0.00\\0a\\0c\\1d2Machine # 2593\\0a\\0aCard Number:   *******0387\\0aDate: Apr. 20/08\\0aTime:14:47\\0a\\0aTran: Withdrawal\\0aAmt:                USD $20.00\\0aExchange Rate Sample\\1d2************9697\\0d\\0aYOUR BANK\\0d\\0a\\0e>01172\\0d\\0a300 WELLINGTON ST\\0d\\0aLONDON ON\\0d\\0a072215 12:46PM 1935\\0d\\0a\\0aBALANCE INQUIRY\\0d\\0aFROM-\\0d\\0aCK1:******3616\\0d\\0a\\0a$35,213.22 ACCT BAL\\0d\\0a$3,492.60 AVL BAL\\0d\\0a$3,492.60 CSH BAL\\0d\\0a"
+							timestamp 2023-03-30T08:20:16.710+0530 serialNumber "0006"
+							screenData "\\0f@@"
+						}
+					}
+				}
+				generated true
+			}
+		}
+		}
+	}
+}
+
+transaction "NEXTSTATE150" alias "Error Mapping Next State 150" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "150" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCTAFW_PROP_HOST_DECLINE_NEXT_STATE=150;VAR_CHANGE_ACCOUNT_VIEWSTATE_S=3;VAR_CHANGE_AMOUNT_VIEWSTATE_S=3;CCTAFW_PROP_CHAINING_ON_HOST_DECLINE=1;"
+						description "Error mapping of host next state 150 to show corresponding error message."
+						mappingName "Vynamic Connection Point - Error Mapping Next State 150 - <any> - 150"
+						trace default {
+							request "11\\1c000\\1c\\1c\\1c1=\\1c;672151XXXXXXXXX0926=XXXXX010000010000?\\1c\\1cD AC  AA\\1c00002000\\1c;<4=906>><;916?9\\1c\\1c\\1c"
+							response "4\\1c\\1c\\1c150\\1c\\1c00075000075\\0f@@\\1c=01\\0e710/31/03 13:37  S1A^PHX1\\0a\\0a\\0e;5519880200000568-000\\0a\\0a\\0e710260 S ROBERTS RD\\0a\\0a\\0e7RECORD NO.\\0e9    174\\0a\\0e7WITHDRAWAL\\0e1         $60.00\\0a\\0e7FROM\\0e3CHECKING   \\0a\\0e>02222222222\\0a\\0a\\0e7ACCOUNT BAL       $0.00\\0a\\0e7AVAIL BAL         $0.00\\0a\\0c\\1d2Machine # 2593\\0a\\0aCard Number:   *******0387\\0aDate: Apr. 20/08\\0aTime:14:47\\0a\\0aTran: Withdrawal\\0aAmt:                USD $20.00\\0aExchange Rate Sample\\1d2************9697\\0d\\0aYOUR BANK\\0d\\0a\\0e>01172\\0d\\0a300 WELLINGTON ST\\0d\\0aLONDON ON\\0d\\0a072215 12:46PM 1935\\0d\\0a\\0aBALANCE INQUIRY\\0d\\0aFROM-\\0d\\0aCK1:******3616\\0d\\0a\\0a$35,213.22 ACCT BAL\\0d\\0a$3,492.60 AVL BAL\\0d\\0a$3,492.60 CSH BAL\\0d\\0a"
+							timestamp 2023-03-30T08:20:59.390+0530 serialNumber "0007"
+							screenData "\\0f@@"
+						}
+					}
+				}
+				generated true
+			}
+		}
+		}
+	}
+}
+
+transaction "NEXTSTATE151" alias "Error Mapping Next State 151" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "151" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCTAFW_PROP_HOST_DECLINE_NEXT_STATE=151;VAR_CHANGE_ACCOUNT_VIEWSTATE_S=0;VAR_CHANGE_AMOUNT_VIEWSTATE_S=3;CCTAFW_PROP_CHAINING_ON_HOST_DECLINE=1;"
+						description "Error mapping of host next state 151 to show corresponding error message."
+						mappingName "Vynamic Connection Point - Error Mapping Next State 151 - <any> - 151"
+						trace default {
+							request "11\\1c000\\1c\\1c\\1c1>\\1c;672151XXXXXXXXX0926=XXXXX010000010000?\\1c\\1cD AC  AA\\1c00002000\\1c288:7::178?5991?\\1c\\1c\\1c"
+							response "4\\1c\\1c\\1c151\\1c\\1c00085000075\\0f@@\\1c>01\\0e710/31/03 13:37  S1A^PHX1\\0a\\0a\\0e;5519880200000568-000\\0a\\0a\\0e710260 S ROBERTS RD\\0a\\0a\\0e7RECORD NO.\\0e9    174\\0a\\0e7WITHDRAWAL\\0e1         $60.00\\0a\\0e7FROM\\0e3CHECKING   \\0a\\0e>02222222222\\0a\\0a\\0e7ACCOUNT BAL       $0.00\\0a\\0e7AVAIL BAL         $0.00\\0a\\0c\\1d2Machine # 2593\\0a\\0aCard Number:   *******0387\\0aDate: Apr. 20/08\\0aTime:14:47\\0a\\0aTran: Withdrawal\\0aAmt:                USD $20.00\\0aExchange Rate Sample\\1d2************9697\\0d\\0aYOUR BANK\\0d\\0a\\0e>01172\\0d\\0a300 WELLINGTON ST\\0d\\0aLONDON ON\\0d\\0a072215 12:46PM 1935\\0d\\0a\\0aBALANCE INQUIRY\\0d\\0aFROM-\\0d\\0aCK1:******3616\\0d\\0a\\0a$35,213.22 ACCT BAL\\0d\\0a$3,492.60 AVL BAL\\0d\\0a$3,492.60 CSH BAL\\0d\\0a"
+							timestamp 2023-03-30T08:21:31.410+0530 serialNumber "0008"
+							screenData "\\0f@@"
+						}
+					}
+				}
+				generated true
+			}
+		}
+		}
+	}
+}
+
+transaction "NEXTSTATE152" alias "Error Mapping Next State 152" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "152" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCTAFW_PROP_HOST_DECLINE_NEXT_STATE=152;VAR_CHANGE_ACCOUNT_VIEWSTATE_S=3;VAR_CHANGE_AMOUNT_VIEWSTATE_S=3;CCTAFW_PROP_CHAINING_ON_HOST_DECLINE=1;"
+						description "Error mapping of host next state 152 to show corresponding error message."
+						mappingName "Vynamic Connection Point - Error Mapping Next State 152 - <any> - 152"
+						trace default {
+							request "11\\1c000\\1c\\1c\\1c1?\\1c;672151XXXXXXXXX0926=XXXXX010000010000?\\1c\\1cD AC  AA\\1c00002000\\1c508=?;=>3?7=438?\\1c\\1c\\1c"
+							response "4\\1c\\1c\\1c152\\1c\\1c00095000075\\0f@@\\1c?01\\0e710/31/03 13:37  S1A^PHX1\\0a\\0a\\0e;5519880200000568-000\\0a\\0a\\0e710260 S ROBERTS RD\\0a\\0a\\0e7RECORD NO.\\0e9    174\\0a\\0e7WITHDRAWAL\\0e1         $60.00\\0a\\0e7FROM\\0e3CHECKING   \\0a\\0e>02222222222\\0a\\0a\\0e7ACCOUNT BAL       $0.00\\0a\\0e7AVAIL BAL         $0.00\\0a\\0c\\1d2Machine # 2593\\0a\\0aCard Number:   *******0387\\0aDate: Apr. 20/08\\0aTime:14:47\\0a\\0aTran: Withdrawal\\0aAmt:                USD $20.00\\0aExchange Rate Sample\\1d2************9697\\0d\\0aYOUR BANK\\0d\\0a\\0e>01172\\0d\\0a300 WELLINGTON ST\\0d\\0aLONDON ON\\0d\\0a072215 12:46PM 1935\\0d\\0a\\0aBALANCE INQUIRY\\0d\\0aFROM-\\0d\\0aCK1:******3616\\0d\\0a\\0a$35,213.22 ACCT BAL\\0d\\0a$3,492.60 AVL BAL\\0d\\0a$3,492.60 CSH BAL\\0d\\0a"
+							timestamp 2023-03-30T08:22:28.640+0530 serialNumber "0009"
+							screenData "\\0f@@"
+						}
+					}
+				}
+				generated true
+			}
+		}
+		}
+	}
+}
+
+transaction "NEXTSTATE153" alias "Error Mapping Next State 153" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "153" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCTAFW_PROP_HOST_DECLINE_NEXT_STATE=153;VAR_CHANGE_ACCOUNT_VIEWSTATE_S=0;VAR_CHANGE_AMOUNT_VIEWSTATE_S=0;CCTAFW_PROP_CHAINING_ON_HOST_DECLINE=1;CCTAFW_PROP_FEE_AMOUNT=;CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[78]=;"
+						description "Error mapping of host next state 153 to show corresponding error message."
+						mappingName "Vynamic Connection Point - Error Mapping Next State 153 - <any> - 153"
+						trace default {
+							request "11\\1c000\\1c\\1c\\1c11\\1c;672151XXXXXXXXX0926=XXXXX010000010000?\\1c\\1cD AC  AA\\1c00002000\\1c536666==7=389>59\\1c\\1c\\1c"
+							response "4\\1c\\1c\\1c153\\1c\\1c00105000075\\0f@@\\1c101\\0e710/31/03 13:37  S1A^PHX1\\0a\\0a\\0e;5519880200000568-000\\0a\\0a\\0e710260 S ROBERTS RD\\0a\\0a\\0e7RECORD NO.\\0e9    174\\0a\\0e7WITHDRAWAL\\0e1         $60.00\\0a\\0e7FROM\\0e3CHECKING   \\0a\\0e>02222222222\\0a\\0a\\0e7ACCOUNT BAL       $0.00\\0a\\0e7AVAIL BAL         $0.00\\0a\\0c\\1d2Machine # 2593\\0a\\0aCard Number:   *******0387\\0aDate: Apr. 20/08\\0aTime:14:47\\0a\\0aTran: Withdrawal\\0aAmt:                USD $20.00\\0aExchange Rate Sample\\1d2************9697\\0d\\0aYOUR BANK\\0d\\0a\\0e>01172\\0d\\0a300 WELLINGTON ST\\0d\\0aLONDON ON\\0d\\0a072215 12:46PM 1935\\0d\\0a\\0aBALANCE INQUIRY\\0d\\0aFROM-\\0d\\0aCK1:******3616\\0d\\0a\\0a$35,213.22 ACCT BAL\\0d\\0a$3,492.60 AVL BAL\\0d\\0a$3,492.60 CSH BAL\\0d\\0a"
+							timestamp 2023-03-30T08:23:07.300+0530 serialNumber "0010"
+							screenData "\\0f@@"
+						}
+					}
+				}
+				generated true
+			}
+		}
+		}
+	}
+}
+
+transaction "NEXTSTATE154" alias "Error Mapping Next State 154" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "154" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCTAFW_PROP_HOST_DECLINE_NEXT_STATE=154;VAR_CHANGE_AMOUNT_VIEWSTATE_S=0;VAR_CHANGE_ACCOUNT_VIEWSTATE_S=3;CCTAFW_PROP_CHAINING_ON_HOST_DECLINE=1;CCTAFW_PROP_FEE_AMOUNT=;CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[78]=;"
+						description "Error mapping of host next state 154 to show corresponding error message."
+						mappingName "Vynamic Connection Point - Error Mapping Next State 154 - <any> - 154"
+						trace default {
+							request "11\\1c000\\1c\\1c\\1c12\\1c;672151XXXXXXXXX0926=XXXXX010000010000?\\1c\\1cD AC  AA\\1c00002000\\1c5:0803?>593<8235\\1c\\1c\\1c"
+							response "4\\1c\\1c\\1c154\\1c\\1c00115000075\\0f@@\\1c201\\0e710/31/03 13:37  S1A^PHX1\\0a\\0a\\0e;5519880200000568-000\\0a\\0a\\0e710260 S ROBERTS RD\\0a\\0a\\0e7RECORD NO.\\0e9    174\\0a\\0e7WITHDRAWAL\\0e1         $60.00\\0a\\0e7FROM\\0e3CHECKING   \\0a\\0e>02222222222\\0a\\0a\\0e7ACCOUNT BAL       $0.00\\0a\\0e7AVAIL BAL         $0.00\\0a\\0c\\1d2Machine # 2593\\0a\\0aCard Number:   *******0387\\0aDate: Apr. 20/08\\0aTime:14:47\\0a\\0aTran: Withdrawal\\0aAmt:                USD $20.00\\0aExchange Rate Sample\\1d2************9697\\0d\\0aYOUR BANK\\0d\\0a\\0e>01172\\0d\\0a300 WELLINGTON ST\\0d\\0aLONDON ON\\0d\\0a072215 12:46PM 1935\\0d\\0a\\0aBALANCE INQUIRY\\0d\\0aFROM-\\0d\\0aCK1:******3616\\0d\\0a\\0a$35,213.22 ACCT BAL\\0d\\0a$3,492.60 AVL BAL\\0d\\0a$3,492.60 CSH BAL\\0d\\0a"
+							timestamp 2023-03-30T08:23:45.560+0530 serialNumber "0011"
+							screenData "\\0f@@"
+						}
+					}
+				}
+				generated true
+			}
+		}
+		}
+	}
+}
+
+transaction "NEXTSTATE155" alias "Error Mapping Next State 155" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "155" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCTAFW_PROP_HOST_DECLINE_NEXT_STATE=155;CCTAFW_PROP_RETURN_CARD_OPTION=1;VAR_CHANGE_AMOUNT_VIEWSTATE_S=3;VAR_CHANGE_ACCOUNT_VIEWSTATE_S=3;CCTAFW_PROP_CHAINING_ON_HOST_DECLINE=1;"
+						description "Error mapping of host next state 155 to show corresponding error message."
+						mappingName "Vynamic Connection Point - Error Mapping Next State 155 - <any> - 155"
+						trace default {
+							request "11\\1c000\\1c\\1c\\1c13\\1c;672151XXXXXXXXX0926=XXXXX010000010000?\\1c\\1cD AC  AA\\1c00002000\\1c7??6>?7?>=<5?;43\\1c\\1c\\1c"
+							response "4\\1c\\1c\\1c155\\1c\\1c00125000075\\0f@@\\1c301\\0e710/31/03 13:37  S1A^PHX1\\0a\\0a\\0e;5519880200000568-000\\0a\\0a\\0e710260 S ROBERTS RD\\0a\\0a\\0e7RECORD NO.\\0e9    174\\0a\\0e7WITHDRAWAL\\0e1         $60.00\\0a\\0e7FROM\\0e3CHECKING   \\0a\\0e>02222222222\\0a\\0a\\0e7ACCOUNT BAL       $0.00\\0a\\0e7AVAIL BAL         $0.00\\0a\\0c\\1d2Machine # 2593\\0a\\0aCard Number:   *******0387\\0aDate: Apr. 20/08\\0aTime:14:47\\0a\\0aTran: Withdrawal\\0aAmt:                USD $20.00\\0aExchange Rate Sample\\1d2************9697\\0d\\0aYOUR BANK\\0d\\0a\\0e>01172\\0d\\0a300 WELLINGTON ST\\0d\\0aLONDON ON\\0d\\0a072215 12:46PM 1935\\0d\\0a\\0aBALANCE INQUIRY\\0d\\0aFROM-\\0d\\0aCK1:******3616\\0d\\0a\\0a$35,213.22 ACCT BAL\\0d\\0a$3,492.60 AVL BAL\\0d\\0a$3,492.60 CSH BAL\\0d\\0a"
+							timestamp 2023-03-30T08:24:33.820+0530 serialNumber "0012"
+							screenData "\\0f@@"
+						}
+					}
+				}
+				generated true
+			}
+		}
+		}
+	}
+}
+
+transaction "ERROR190" alias "Error Mapping Next State 190" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "190" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCTAFW_PROP_HOST_DECLINE_NEXT_STATE=190;CCTAFW_PROP_RETURN_CARD_OPTION=1;VAR_CHANGE_AMOUNT_VIEWSTATE_S=3;VAR_CHANGE_ACCOUNT_VIEWSTATE_S=3;CCTAFW_PROP_CHAINING_ON_HOST_DECLINE=1;"
+						description "Error mapping of host next state 190 to show corresponding error message."
+						mappingName "Vynamic Connection Point - Error Mapping Next State 190 - <any> - 190"
+						trace default {
+							request "11\\1c000\\1c\\1c\\1c14\\1c;672151XXXXXXXXX0926=XXXXX010000010000?\\1c\\1cD AC  AA\\1c00002000\\1c391?<78:851816<<\\1c\\1c\\1c"
+							response "4\\1c\\1c\\1c190\\1c\\1c00135000075\\0f@@\\1c401\\0e710/31/03 13:37  S1A^PHX1\\0a\\0a\\0e;5519880200000568-000\\0a\\0a\\0e710260 S ROBERTS RD\\0a\\0a\\0e7RECORD NO.\\0e9    174\\0a\\0e7WITHDRAWAL\\0e1         $60.00\\0a\\0e7FROM\\0e3CHECKING   \\0a\\0e>02222222222\\0a\\0a\\0e7ACCOUNT BAL       $0.00\\0a\\0e7AVAIL BAL         $0.00\\0a\\0c\\1d2Machine # 2593\\0a\\0aCard Number:   *******0387\\0aDate: Apr. 20/08\\0aTime:14:47\\0a\\0aTran: Withdrawal\\0aAmt:                USD $20.00\\0aExchange Rate Sample\\1d2************9697\\0d\\0aYOUR BANK\\0d\\0a\\0e>01172\\0d\\0a300 WELLINGTON ST\\0d\\0aLONDON ON\\0d\\0a072215 12:46PM 1935\\0d\\0a\\0aBALANCE INQUIRY\\0d\\0aFROM-\\0d\\0aCK1:******3616\\0d\\0a\\0a$35,213.22 ACCT BAL\\0d\\0a$3,492.60 AVL BAL\\0d\\0a$3,492.60 CSH BAL\\0d\\0a"
+							timestamp 2023-03-30T08:25:09.540+0530 serialNumber "0013"
+							screenData "\\0f@@"
+						}
+					}
+				}
+				generated true
+			}
+		}
+		}
+	}
+}
+
+transaction "DCC295" alias "DCC Mapping Next State 295" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "295" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCHPFW_PROP_HOSTACTIVATED_DATA[44]=CCTAFW_PROP_CURRENCY;CCHPFW_PROP_USE_ICM_MESSAGING=true;CCHPFW_PROP_SUPPRESS_EMV_MSG=true;"
+						mappingName "Vynamic Connection Point - Error Mapping Next State 295 - <any> - 295"
+						listItem 1 trim numerics {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[45]"
+						}
+						listItem 2 trim {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[42]"
+						}
+						listItem 3 trim {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[46]"
+						}
+						listItem 4 trim numerics {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[51]"
+						}
+						listItem 5 trim numerics {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[43]"
+						}
+						listItem 6 trim {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[50]"
+						}
+						trace {
+							request "11\\1c000\\1c\\1c\\1c12\\1c;4761739001010010=1249201114387808989?\\1c\\1cA A  AAA\\1c00005000\\1c=<65062=878:421<\\1c02020100000000\\1c\\1c\\1c2000410000000000000000000000000000000000000000000000"
+							response "4\\1c\\1c\\1c295\\1c00000001\\1c0005B940075\\0fCF  60.00\\0fGF 75.43\\0fIF  1.26\\0fJF  CAD\\0fFF 1.50\\0fPF 61.50\\1c200"
+							timestamp 2024-11-22T14:36:31.830+0200 serialNumber "0005"
+							screenData "\\0fCF  60.00\\0fGF 75.43\\0fIF  1.26\\0fJF  CAD\\0fFF 1.50\\0fPF 61.50\\0fKF 1.50"
+						}
+						trace {
+							request "11\\1c000\\1c\\1c\\1c16\\1c;4761739001010010=1249201114387808989?\\1c\\1cA A  AAA\\1c00005000\\1c152967;3917;5119\\1c02020100000000\\1c\\1c\\1c2000210000000000000000000000000000000000000000000000"
+							response "4\\1c\\1c\\1c295\\1c00000001\\1c0003B940075\\0fCF  60.00\\0fGF 75.43\\0fIF  1.26\\0fJF  CAD\\0fFF 1.50\\0fPF 61.50\\1c600"
+							timestamp 2024-11-22T14:46:04.510+0200 serialNumber "0003"
+							screenData "\\0fCF  60.00\\0fGF 75.43\\0fIF  1.26\\0fJF  CAD\\0fFF 1.50\\0fPF 61.50\\0fKF 1.50"
+						}
+						trace {
+							request "11\\1c000\\1c\\1c\\1c1:\\1c;4761739001010010=1249201114387808989?\\1c\\1cA A  AAA\\1c00007000\\1c5:5673<8<1<:4=5>\\1c02020200000000\\1c\\1c\\1c2000210000000000000000000000000000000000000000000000"
+							response "4\\1c\\1c\\1c295\\1c00000101\\1c0003B940075\\0fCF  60.00\\0fGF 75.43\\0fIF  1.26\\0fJF  CAD\\0fFF 1.50\\0fPF 61.50\\1c:00"
+							timestamp 2024-11-22T14:56:37.490+0200 serialNumber "0003"
+							screenData "\\0fCF  60.00\\0fGF 75.43\\0fIF  1.26\\0fJF  CAD\\0fFF 1.50\\0fPF 61.50\\0fKF 1.50"
+						}
+					}
+				}
+			}
+		}
+		}
+	}
+}
+
+transaction "DCC296" alias "DCC Mapping Next State 296 AutoDecline" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "296" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[79]=0;CCHPFW_PROP_USE_ICM_MESSAGING=true;CCHPFW_PROP_SUPPRESS_EMV_MSG=true;"
+						description "Set DCC to be declined. This is a scenario where the host failed to receive DCC details and wants to not present the option"
+					mappingName "Vynamic Connection Point - DCC Mapping Next State 296 AutoDecline - <any> - 296"
+					}
+				}
+			}
+		}
+		}
+	}
+}
+
+transaction "DCC297" alias "DCC Mapping Next State 297" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "297" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCHPFW_PROP_HOSTACTIVATED_DATA[44]=CCTAFW_PROP_CURRENCY;CCHPFW_PROP_SUPPRESS_EMV_MSG=true;"
+						mappingName "Vynamic Connection Point - Error Mapping Next State 297 - <any> - 287"
+						
+						listItem  1 trim numerics {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[45]"
+						}
+						listItem  2 trim {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[42]"
+						}
+						listItem  3 trim {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[46]"
+						}
+						
+						listItem  4 trim numerics {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[51]"
+						}
+						listItem  5 trim numerics {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[43]"
+						}
+						listItem  6 trim {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[50]"
+						}
+						trace {
+							request "11\\1c000\\1c\\1c\\1c12\\1c;4761739001010010=1249201114387808989?\\1c\\1cA A  AAA\\1c00005000\\1c=<65062=878:421<\\1c02020100000000\\1c\\1c\\1c2000410000000000000000000000000000000000000000000000"
+							response "4\\1c\\1c\\1c297\\1c00000001\\1c0005B940075\\0fCF  60.00\\0fGF 75.43\\0fIF  1.26\\0fJF  CAD\\0fFF 1.50\\0fPF 61.50\\1c200"
+							timestamp 2024-10-22T14:36:31.830+0200 serialNumber "0005"
+							screenData "\\0fCF  60.00\\0fGF 75.43\\0fIF  1.26\\0fJF  CAD\\0fFF 1.50\\0fPF 61.50\\0fKF 1.50"
+						}
+						trace {
+							request "11\\1c000\\1c\\1c\\1c16\\1c;4761739001010010=1249201114387808989?\\1c\\1cA A  AAA\\1c00005000\\1c152967;3917;5119\\1c02020100000000\\1c\\1c\\1c2000210000000000000000000000000000000000000000000000"
+							response "4\\1c\\1c\\1c297\\1c00000001\\1c0003B940075\\0fCF  60.00\\0fGF 75.43\\0fIF  1.26\\0fJF  CAD\\0fFF 1.50\\0fPF 61.50\\1c600"
+							timestamp 2024-10-22T14:46:04.510+0200 serialNumber "0003"
+							screenData "\\0fCF  60.00\\0fGF 75.43\\0fIF  1.26\\0fJF  CAD\\0fFF 1.50\\0fPF 61.50\\0fKF 1.50"
+						}
+						trace {
+							request "11\\1c000\\1c\\1c\\1c1:\\1c;4761739001010010=1249201114387808989?\\1c\\1cA A  AAA\\1c00007000\\1c5:5673<8<1<:4=5>\\1c02020200000000\\1c\\1c\\1c2000210000000000000000000000000000000000000000000000"
+							response "4\\1c\\1c\\1c297\\1c00000101\\1c0003B940075\\0fCF  60.00\\0fGF 75.43\\0fIF  1.26\\0fJF  CAD\\0fFF 1.50\\0fPF 61.50\\1c:00"
+							timestamp 2024-10-22T14:56:37.490+0200 serialNumber "0003"
+							screenData "\\0fCF  60.00\\0fGF 75.43\\0fIF  1.26\\0fJF  CAD\\0fFF 1.50\\0fPF 61.50\\0fKF 1.50"
+						}
+					}
+				}
+			}
+		}
+		}
+	}
+}
+
+transaction "DCC298" alias "DCC Mapping Next State 298 AutoDecline" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "298" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[79]=0;CCHPFW_PROP_SUPPRESS_EMV_MSG=true;"
+						description "Set DCC to be declined. This is a scenario where the host failed to receive DCC details and wants to not present the option"
+					mappingName "Vynamic Connection Point - DCC Mapping Next State 298 AutoDecline - <any> - 298"
+					}
+				}
+			}
+		}
+		}
+	}
+}
+
+
+
+transaction "FEE400" alias "Surcharge Mapping Next State 400" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "400" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCHPFW_PROP_USE_ICM_MESSAGING=true;CCHPFW_PROP_SUPPRESS_EMV_MSG=true;CCTAFW_PROP_SURCHARGE_RESPONSE_RECEIVED=1;"
+						mappingName "Vynamic Connection Point - Surcharge Mapping Next State 400 - <any> - 400"
+						listItem 0 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[0]"
+						}
+						listItem 1 trim numerics {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[59]"
+						}
+					}
+				}
+			}
+		}
+		}
+	}
+}
+
+transaction "FEE401" alias "Surcharge Mapping Next State 401" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "401" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCHPFW_PROP_SUPPRESS_EMV_MSG=true;CCTAFW_PROP_SURCHARGE_RESPONSE_RECEIVED=1;"
+						mappingName "Vynamic Connection Point - Surcharge Mapping Next State 401 - <any> - 401"
+						listItem 0 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[0]"
+						}
+						listItem 1 trim numerics {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[59]"
+						}
+					}
+				}
+			}
+		}
+		}
+	}
+}
+
+
+
+transaction "NEXTSTATE172" alias "Error Mapping Next State 172" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "172" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCTAFW_PROP_HOST_DECLINE_NEXT_STATE=172;VAR_CHANGE_AMOUNT_VIEWSTATE_S=0;VAR_CHANGE_ACCOUNT_VIEWSTATE_S=3;CCTAFW_PROP_CHAINING_ON_HOST_DECLINE=1;"
+						description "Error mapping of host next state 172 to show corresponding error message."
+						mappingName "Vynamic Connection Point - Error Mapping Next State 172 - <any> - 172"
+						trace default {
+							request "11\\1c000\\1c\\1c\\1c12\\1c;672151XXXXXXXXX0926=XXXXX010000010000?\\1c\\1cA B    A\\1c00007500\\1c391;8986344?=32:\\1c\\1c\\1c\\1c20002100001000000000100001"
+							response "4\\1c\\1c\\1c172\\1c01000101\\1c0003B040075\\0f@@\\1c200"
+							timestamp 2023-07-03T13:31:47.850+0530 serialNumber "0003"
+							screenData "\\0f@@"
+						}
+					}
+				}
+				generated true
+			}
+		}
+		}
+	}
+}
+
+transaction "BALANCE_DISPLAY" alias "Balance - Display" {
+	mainTransactionName ""
+	selectionCode "BI"
+	next "074" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "249" {
+					mapping {
+						status true
+						propertyset "CCHPFW_PROP_DISPLAY_DIALOG_NAME=balshowdata.htm;CCHPFW_PROP_DISPLAY_VARIABLE[3]=2"
+						description "Standard Balance Inquiry"
+						mappingName "Vynamic Connection Point - Balance - Display - BI - 074"
+						listItem 0 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[0]"
+						}
+						listItem 1 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[2]"
+						}
+						listItem 2 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[4]"
+						}
+					}
+				}
+				page "250" {
+					mapping {
+						status true
+						propertyset "CCHPFW_PROP_DISPLAY_DIALOG_NAME=balshowdataenhanced.htm;CCHPFW_PROP_DISPLAY_VARIABLE[3]=3"
+						description "Enhanced Balance Inquiry"
+						mappingName "Vynamic Connection Point - Balance - Display - BI - 074 - 2"
+						listItem 0 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[0]"
+						}
+						listItem 1 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[2]"
+						}
+						listItem 2 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[4]"
+						}
+						listItem 3 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[5]"
+						}
+						listItem 4 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[6]"
+						}
+						listItem 5 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[7]"
+						}
+						listItem 6 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[8]"
+						}
+						listItem 7 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[9]"
+						}
+					}
+				}
+			}
+		}
+		}
+	}
+	next "119" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "249" {
+					mapping {
+						status true
+						propertyset "CCHPFW_PROP_DISPLAY_DIALOG_NAME=balshowdata.htm;CCHPFW_PROP_DISPLAY_VARIABLE[3]=2"
+						description "Standard Balance Inquiry"
+						mappingName "Vynamic Connection Point - Balance - Display - BI - 119"
+						listItem 0 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[0]"
+						}
+						listItem 1 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[2]"
+						}
+						listItem 2 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[4]"
+						}
+					}
+				}
+				page "250" {
+					mapping {
+						status true
+						propertyset "CCHPFW_PROP_DISPLAY_DIALOG_NAME=balshowdataenhanced.htm;CCHPFW_PROP_DISPLAY_VARIABLE[3]=3"
+						description "Enhanced Balance Inquiry"
+						mappingName "Vynamic Connection Point - Balance - Display - BI - 119 - 2"
+						listItem 0 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[0]"
+						}
+						listItem 1 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[2]"
+						}
+						listItem 2 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[4]"
+						}
+						listItem 3 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[5]"
+						}
+						listItem 4 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[6]"
+						}
+						listItem 5 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[7]"
+						}
+						listItem 6 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[8]"
+						}
+						listItem 7 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[9]"
+						}
+					}
+				}
+			}
+		}
+		}
+	}
+	next "120" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "249" {
+					mapping {
+						status true
+						propertyset "CCHPFW_PROP_DISPLAY_DIALOG_NAME=balshowdata.htm;CCHPFW_PROP_DISPLAY_VARIABLE[3]=2"
+						description "Standard Balance Inquiry"
+						mappingName "Vynamic Connection Point - Balance - Display - BI - 120"
+						listItem 0 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[0]"
+						}
+						listItem 1 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[2]"
+						}
+						listItem 2 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[4]"
+						}
+					}
+				}
+				page "250" {
+					mapping {
+						status true
+						propertyset "CCHPFW_PROP_DISPLAY_DIALOG_NAME=balshowdataenhanced.htm;CCHPFW_PROP_DISPLAY_VARIABLE[3]=3"
+						description "Enhanced Balance Inquiry"
+						mappingName "Vynamic Connection Point - Balance - Display - BI - 120 - 2"
+						listItem 0 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[0]"
+						}
+						listItem 1 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[2]"
+						}
+						listItem 2 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[4]"
+						}
+						listItem 3 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[5]"
+						}
+						listItem 4 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[6]"
+						}
+						listItem 5 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[7]"
+						}
+						listItem 6 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[8]"
+						}
+						listItem 7 trim {
+							property "CCHPFW_PROP_DISPLAY_VARIABLE[9]"
+						}
+					}
+				}
+			}
+		}
+		}
+	}
+}
+
+transaction "NEXTSTATE114" alias "More Items Mapping Next State 114" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "114" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCHPFW_PROP_SUPPRESS_EMV_MSG=true;CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[70]="
+						description "Prevent EMV data creation on request following the 114 [More Items] notification."
+					mappingName "Vynamic Connection Point - More Items Mapping Next State 114 - <any> - 114"
+					}
+				}
+			}
+		}
+		}
+	}
+	
+}
+
+transaction "OVERDRAFT167" alias "Overdraft Mapping Next State 167 ICM" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "167" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCHPFW_PROP_HOSTACTIVATED_DATA[101]=true;CCHPFW_PROP_USE_ICM_MESSAGING=true;CCHPFW_PROP_SUPPRESS_EMV_MSG=true;"
+						mappingName "Vynamic Connection Point - Overdraft Mapping Next State 167 ICM - <any> - 167"
+						listItem 0 trim numerics {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[99]"
+						}
+						listItem 1 trim numerics {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[100]"
+						}
+					}
+				}
+			}
+		}
+		}
+	}
+}
+
+transaction "OVERDRAFT168" alias "Overdraft Mapping Next State 168" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "168" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCHPFW_PROP_HOSTACTIVATED_DATA[101]=true;CCHPFW_PROP_SUPPRESS_EMV_MSG=true;"
+						mappingName "Vynamic Connection Point - Overdraft Mapping Next State 168 - <any> - 168"
+						listItem 0 trim numerics {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[99]"
+						}
+						listItem 1 trim numerics {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[100]"
+						}
+					}
+				}
+			}
+		}
+		}
+	}
+}
+
+transaction "OVERDRAFT169" alias "Overdraft Mapping Next State 169" {
+	mainTransactionName ""
+	selectionCode "<any>"
+next "169" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCHPFW_PROP_HOSTACTIVATED_DATA[101]=true;CCHPFW_PROP_SUPPRESS_EMV_MSG=false;"
+						mappingName "Vynamic Connection Point - Overdraft Mapping Next State 169 - <any> - 169"
+						listItem 0 trim numerics {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[99]"
+						}
+						listItem 1 trim numerics {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[100]"
+						}
+					}
+				}
+			}
+		}
+		}
+	}
+}
+
+transaction "Exchange Rate 300" alias "Exchange Rate Mapping Next State 300" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "300" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCHPFW_PROP_USE_ICM_MESSAGING=true;CCHPFW_PROP_SUPPRESS_EMV_MSG=true;" mappingName "Vynamic Connection Point - Exchange Rate Mapping Next State 300 - <any> - 300"
+						
+						segment ( 6 , 7 ) trim numerics {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[55]"
+						}
+						segment ( 6 , 9 ) trim {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[52]"
+						}
+						segment ( 6 , 10 ) trim {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[56]"
+						}
+						segment ( 6 , 11 ) trim {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[104]"
+						}
+						segment ( 6 , 6 ) trim numerics {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[105]"
+						}
+						segment ( 6 , 0 ) trim numerics {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[53]"
+						}
+						trace {
+							request "11\\1c000\\1c\\1c\\1c12\\1c;672151XXXXXXXXX0926=XXXXX010000010000?\\1c\\1cA A   AA\\1c00005000\\1c65><16:2<31=2;;:\\1c02020100000000\\1c\\1c\\1c2000200000000000000000000000000000000000000000000000"
+							response "4\\1c\\1c\\1c300\\1c00000001\\1c0001B940075\\0fCF  60.00\\0fGF 75.43\\0fIF  1.26\\0fJF  CAD\\0fFF 1.50\\0fPF 61.50\\0fKF 1.50\\1c200"
+							timestamp 2024-10-07T15:47:22.610+0200 serialNumber "0001"
+							screenData "\\0fCF  60.00\\0fGF 75.43\\0fIF  1.26\\0fJF  CAD\\0fFF 1.50\\0fPF 61.50\\0fKF 1.50"
+						}
+					}
+				}
+				generated true
+			}
+		}
+		}
+	}
+}
+
+transaction "Exchange Rate 301" alias "Exchange Rate Mapping Next State 301" {
+	mainTransactionName ""
+	selectionCode "<any>"
+	next "301" {
+		functionIds "<any>" {
+		screen {
+			key "*" {
+				page "<any>" {
+					mapping {
+						status true
+						propertyset "CCHPFW_PROP_SUPPRESS_EMV_MSG=true;"
+						mappingName "Vynamic Connection Point - Exchange Rate Mapping Next State 301 - <any> - 301"
+						
+						segment ( 6 , 7 ) trim numerics {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[55]"
+						}
+						segment ( 6 , 9 ) trim {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[52]"
+						}
+						segment ( 6 , 10 ) trim {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[56]"
+						}
+						segment ( 6 , 11 ) trim {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[104]"
+						}
+						segment ( 6 , 6 ) trim numerics {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[105]"
+						}
+						
+						segment ( 6 , 0 ) trim numerics {
+							property "CCHPFW_PROP_HOSTACTIVATED_DATA[53]"
+						}
+						trace {
+							request "11\\1c000\\1c\\1c\\1c12\\1c;672151XXXXXXXXX0926=XXXXX010000010000?\\1c\\1cA A   AA\\1c00005000\\1c65><16:2<31=2;;:\\1c02020100000000\\1c\\1c\\1c2000200000000000000000000000000000000000000000000000"
+							response "4\\1c\\1c\\1c301\\1c00000001\\1c0001B940075\\0fCF  60.00\\0fGF 75.43\\0fIF  1.26\\0fJF  CAD\\0fFF 1.50\\0fPF 61.50\\0fKF 1.50\\1c200"
+							timestamp 2024-10-07T15:49:22.610+0200 serialNumber "0001"
+							screenData "\\0fCF  60.00\\0fGF 75.43\\0fIF  1.26\\0fJF  CAD\\0fFF 1.50\\0fPF 61.50\\0fKF 1.50"
+						}
+					}
+				}
+			}
+		}
+		}
+	}
+}
+
+transaction "<any>ASD" {
+	mainTransactionName ""
+	selectionCode "BI"
+	next "122" {
+	}
+}
+
+ToolingVersion {
+modelVersion "1.20"
+toolVersion "3.2.2.3" }

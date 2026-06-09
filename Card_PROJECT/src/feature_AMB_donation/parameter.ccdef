@@ -1,0 +1,17 @@
+
+package "VCP-Pro" {
+
+	PARAMETERS
+
+	parameters {
+		name "ENABLE_HOST_PIN_CHECK" {
+			description "Specifies whether the PIN is checked by the host or not.\r\n\t\t\t\t\t\t\toptional"
+			values { "0" , "1" }
+			extended
+		}
+	}
+}
+ToolingVersion {
+	modelVersion "1.00"
+	toolVersion "3.2.2.3"
+}

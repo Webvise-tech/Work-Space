@@ -1,0 +1,529 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_BillPaymentFormInput_Input_CustomerNo_HelpText" textList {
+				TextToken {
+					text "Please enter the customer number and press Confirm." changeDate
+					2022-03-26T14:12:50.371+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please enter the customer number and press Confirm." changeDate
+					2017-05-12T14:47:47.190+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie die Kundennummer ein und drücken Sie Bestätigung."
+					changeDate 2017-05-12T14:47:47.190+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca el número de cliente y pulse Confirmar."
+					changeDate 2017-05-12T14:47:47.190+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BillPaymentFormInput_Input_CustomerNo_Label_ADA" textList {
+				TextToken {
+					text
+					"For [%WX_TEXT[GUI_BillPaymentFormInput_Input_CustomerNo_Label];%] you have entered <spell>(#value#)</spell>."
+					changeDate 2022-03-26T14:12:50.371+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"For [%WX_TEXT[GUI_BillPaymentFormInput_Input_CustomerNo_Label];%] you have entered <spell>(#value#)</spell>."
+					changeDate 2015-01-30T15:52:38.091+0200 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben den Wert <spell>(#value#)</spell> für [%WX_TEXT[GUI_BillPaymentFormInput_Input_CustomerNo_Label];%] eingegeben."
+					changeDate 2015-01-30T18:03:57.872+0200 language "German"
+				},
+				TextToken {
+					text
+					"En [%WX_TEXT[GUI_BillPaymentFormInput_Input_CustomerNo_Label];%] usted a introducido <spell>(#value#)</spell>."
+					changeDate 2017-11-16T10:43:48.871+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BillPaymentFormInput_Input_InvoiceNo_HelpText" textList {
+				TextToken {
+					text "Please enter the invoice number and press Confirm." changeDate
+					2022-03-26T14:12:50.371+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please enter the invoice number and press Confirm." changeDate
+					2017-05-12T14:47:47.190+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte geben Sie die Rechnungsnummer ein und drücken Sie Bestätigung."
+					changeDate 2017-05-12T14:47:47.190+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca el número de factura y pulse Confirmar."
+					changeDate 2017-05-12T14:47:47.190+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BillPaymentFormInput_Input_CustomerNo_ErrorText" textList {
+				TextToken {
+					text "Please enter a valid customer number." changeDate
+					2022-03-26T14:12:50.371+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please enter a valid customer number." changeDate
+					2017-05-12T15:13:20.617+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie eine gültige Kundennummer ein." changeDate
+					2017-05-12T15:13:20.617+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca un número de cliente válido." changeDate
+					2017-11-16T10:43:25.236+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BillPaymentFormInput_Input_Month_Label_ADA" textList {
+				TextToken {
+					text
+					"For [%WX_TEXT[GUI_BillPaymentFormInput_Input_Month_Label];%] you have entered <spell>(#value#)</spell>."
+					changeDate 2022-03-26T14:12:50.371+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"For [%WX_TEXT[GUI_BillPaymentFormInput_Input_Month_Label];%] you have entered <spell>(#value#)</spell>."
+					changeDate 2015-01-30T15:52:38.091+0200 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben den Wert <spell>(#value#)</spell> für [%WX_TEXT[GUI_BillPaymentFormInput_Input_Month_Label];%] eingegeben."
+					changeDate 2015-01-30T18:03:57.872+0200 language "German"
+				},
+				TextToken {
+					text
+					"En [%WX_TEXT[GUI_BillPaymentFormInput_Input_Month_Label];%] usted ha introducido <spell>(#value#)</spell>."
+					changeDate 2017-11-16T10:47:43.364+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BillPaymentDataConfirmation_Message_ADA" textList {
+				TextToken {
+					text
+					"Receiver name: [&CCHPFW_PROP_DISPLAY_VARIABLE[0];;&]. Source account: <spell>[&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]</spell>. Order id: <spell>[&CCHPFW_PROP_DISPLAY_VARIABLE[2];;&]</spell>. Reference number: <spell>[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;&]</spell>. Requested amount: [&CCHPFW_PROP_DISPLAY_VARIABLE[4];#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]. Sender name: [&CCHPFW_PROP_DISPLAY_VARIABLE[5];;&]. Change id: <spell>[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;&]</spell>. Creation date: <context id=\'date_dmy\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[7];;&]</context>. Scheduled date: <context id=\'date_dmy\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[8];;&]</context>. Target account: <spell>[&CCHPFW_PROP_DISPLAY_VARIABLE[9];;&]</spell>."
+					changeDate 2022-03-26T14:12:50.371+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Receiver name: [&CCHPFW_PROP_DISPLAY_VARIABLE[0];;&]. Source account: <spell>[&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]</spell>. Order id: <spell>[&CCHPFW_PROP_DISPLAY_VARIABLE[2];;&]</spell>. Reference number: <spell>[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;&]</spell>. Requested amount: [&CCHPFW_PROP_DISPLAY_VARIABLE[4];#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]. Sender name: [&CCHPFW_PROP_DISPLAY_VARIABLE[5];;&]. Change id: <spell>[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;&]</spell>. Creation date: <context id=\'date_dmy\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[7];;&]</context>. Scheduled date: <context id=\'date_dmy\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[8];;&]</context>. Target account: <spell>[&CCHPFW_PROP_DISPLAY_VARIABLE[9];;&]</spell>."
+					changeDate 2017-05-04T17:46:00.621+0300 language "English"
+				},
+				TextToken {
+					text
+					"Empfängername: [&CCHPFW_PROP_DISPLAY_VARIABLE[0];;&]. Rechnungskonto: <spell>[&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]</spell>. Auftragsnummer: <spell>[&CCHPFW_PROP_DISPLAY_VARIABLE[2];;&]</spell>. Rechnungsnummer: <spell>[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;&]</spell>. Betrag: [&CCHPFW_PROP_DISPLAY_VARIABLE[4];#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]. Kundenname: [&CCHPFW_PROP_DISPLAY_VARIABLE[5];;&]. Vorgangsnummer: <spell>[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;&]</spell>. Rechnungsdatum: <context id=\'date_dmy\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[7];;&]</context>. Buchungsdatum: <context id=\'date_dmy\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[8];;&]</context>. Zielkonto: <spell>[&CCHPFW_PROP_DISPLAY_VARIABLE[9];;&]</spell>."
+					changeDate 2017-05-04T17:46:00.621+0300 language "German"
+				},
+				TextToken {
+					text
+					"Nombre del destinatario: [&CCHPFW_PROP_DISPLAY_VARIABLE[0];;&]. Cuenta origen: <spell>[&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]</spell>. Id pedido: <spell>[&CCHPFW_PROP_DISPLAY_VARIABLE[2];;&]</spell>. Número de referencia: <spell>[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;&]</spell>. Cantidad requerida: [&CCHPFW_PROP_DISPLAY_VARIABLE[4];#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]. Nombre de emisor: [&CCHPFW_PROP_DISPLAY_VARIABLE[5];;&]. Id cambio: <spell>[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;&]</spell>. Fecha de creación: <context id=\'date_dmy\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[7];;&]</context>. Fecha programada: <context id=\'date_dmy\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[8];;&]</context>. Cuenta destino: <spell>[&CCHPFW_PROP_DISPLAY_VARIABLE[9];;&]</spell>."
+					changeDate 2017-11-16T10:38:13.129+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BillPaymentFormInput_Input_PhoneNumber_Label" textList {
+				TextToken {
+					text "Phone number" changeDate 2022-03-26T14:12:50.371+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Phone number" changeDate 2015-01-30T15:52:38.091+0200 language
+					"English"
+				},
+				TextToken {
+					text "Telefonnummer" changeDate 2015-01-30T18:03:57.872+0200 language
+					"German"
+				},
+				TextToken {
+					text "Número de teléfono" changeDate 2017-11-16T10:39:02.446+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BillPaymentFormInput_Input_PhoneNumber_HelpText" textList {
+				TextToken {
+					text "Please enter the phone number and press Confirm." changeDate
+					2022-03-26T14:12:50.371+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please enter the phone number and press Confirm." changeDate
+					2017-05-12T14:47:47.190+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie die Telefonnummer ein und drücken Sie Bestätigung."
+					changeDate 2017-05-12T14:47:47.190+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca el número de teléfono y pulse Confirmar."
+					changeDate 2017-05-12T14:47:47.190+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BillPaymentFormInput_Button_BTN_CustomerNo_ADA_Clicked"
+			textList {
+				TextToken {
+					text
+					"You have selected [%WX_TEXT[GUI_BillPaymentFormInput_Button_BTN_CustomerNo_ADA];%] [%WX_TEXT[GUI_BillPaymentFormInput_Input_CustomerNo_HelpText_ADA];%] {#flexMain.speakErrorText;#conditional{\"true\":\"[%WX_TEXT[GUI_BillPaymentFormInput_Input_CustomerNo_ErrorText_ADA];%]\", \"false\":\"\"};#}"
+					changeDate 2022-03-26T14:12:50.371+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have selected [%WX_TEXT[GUI_BillPaymentFormInput_Button_BTN_CustomerNo_ADA];%] [%WX_TEXT[GUI_BillPaymentFormInput_Input_CustomerNo_HelpText_ADA];%] {#flexMain.speakErrorText;#conditional{\"true\":\"[%WX_TEXT[GUI_BillPaymentFormInput_Input_CustomerNo_ErrorText_ADA];%]\", \"false\":\"\"};#}"
+					changeDate 2015-01-30T15:52:38.091+0200 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben [%WX_TEXT[GUI_BillPaymentFormInput_Button_BTN_CustomerNo_ADA];%] ausgewählt. [%WX_TEXT[GUI_BillPaymentFormInput_Input_CustomerNo_HelpText_ADA];%] {#flexMain.speakErrorText;#conditional{\"true\":\"[%WX_TEXT[GUI_BillPaymentFormInput_Input_CustomerNo_ErrorText_ADA];%]\", \"false\":\"\"};#}"
+					changeDate 2015-01-30T18:03:57.872+0200 language "German"
+				},
+				TextToken {
+					text
+					"Usted ha seleccionado [%WX_TEXT[GUI_BillPaymentFormInput_Button_BTN_CustomerNo_ADA];%] [%WX_TEXT[GUI_BillPaymentFormInput_Input_CustomerNo_HelpText_ADA];%] {#flexMain.speakErrorText;#conditional{\"true\":\"[%WX_TEXT[GUI_BillPaymentFormInput_Input_CustomerNo_ErrorText_ADA];%]\", \"false\":\"\"};#}"
+					changeDate 2017-11-16T10:44:14.847+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BillPaymentDataConfirmation_Instruction" textList {
+				TextToken {
+					text "Please confirm your payment order data." changeDate
+					2022-03-26T14:12:50.371+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please confirm your payment order data." changeDate
+					2018-11-28T17:43:31.111+0200 language "English"
+				},
+				TextToken {
+					text "Bitte bestätigen Sie Ihre Rechnungsdaten." changeDate
+					2018-11-28T17:43:31.111+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, confirme los datos de la orden de pago." changeDate
+					2018-11-28T17:43:31.111+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BillPaymentFormInput_Input_Month_ErrorText" textList {
+				TextToken {
+					text "Please enter a valid month." changeDate
+					2022-03-26T14:12:50.371+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please enter a valid month." changeDate
+					2017-05-12T15:13:20.617+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie einen gültigen Monat ein." changeDate
+					2017-05-12T15:13:20.617+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca un mes válido." changeDate
+					2017-11-16T10:47:24.314+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BillPaymentDataConfirmation_Instruction_ADA" textList {
+				TextToken {
+					text "Please confirm your payment order data." changeDate
+					2022-03-26T14:12:50.371+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please confirm your payment order data." changeDate
+					2018-11-28T17:43:36.602+0200 language "English"
+				},
+				TextToken {
+					text "Bitte bestätigen Sie Ihre Rechnungsdaten." changeDate
+					2018-11-28T17:43:36.602+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, confirme los datos de la orden de pago." changeDate
+					2018-11-28T17:43:36.602+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BillPaymentFormInput_Input_CustomerNo_Label" textList {
+				TextToken {
+					text "Customer Number" changeDate 2022-03-26T14:12:50.371+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Customer Number" changeDate 2015-01-30T15:52:38.091+0200 language
+					"English"
+				},
+				TextToken {
+					text "Kundennummer" changeDate 2015-01-30T18:03:57.872+0200 language
+					"German"
+				},
+				TextToken {
+					text "Número de cliente" changeDate 2017-11-16T10:42:59.246+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BillPaymentFormInput_Input_Month_Label" textList {
+				TextToken {
+					text "Month" changeDate 2022-03-26T14:12:50.371+0200 language "Arabic"
+				},
+				TextToken {
+					text "Month" changeDate 2015-01-30T15:52:38.091+0200 language "English"
+				},
+				TextToken {
+					text "Monat" changeDate 2015-01-30T18:03:57.872+0200 language "German"
+				},
+				TextToken {
+					text "Mes" changeDate 2017-11-16T10:47:06.519+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BillPaymentFormInput_Input_InvoiceNo_Label_ADA" textList {
+				TextToken {
+					text
+					"For [%WX_TEXT[GUI_BillPaymentFormInput_Input_InvoiceNo_Label];%] you have entered <spell>(#value#)</spell>."
+					changeDate 2022-03-26T14:12:50.371+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"For [%WX_TEXT[GUI_BillPaymentFormInput_Input_InvoiceNo_Label];%] you have entered <spell>(#value#)</spell>."
+					changeDate 2015-01-30T15:52:38.091+0200 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben den Wert <spell>(#value#)</spell> für [%WX_TEXT[GUI_BillPaymentFormInput_Input_InvoiceNo_Label];%] eingegeben."
+					changeDate 2015-01-30T18:03:57.872+0200 language "German"
+				},
+				TextToken {
+					text
+					"En [%WX_TEXT[GUI_BillPaymentFormInput_Input_InvoiceNo_Label];%] usted ha introducido <spell>(#value#)</spell>."
+					changeDate 2017-11-16T10:46:36.981+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BillPaymentDataConfirmation_Message" textList {
+				TextToken {
+					text
+					"<div style=\'display: grid; grid-template-columns: min-content min-content; grid-column-gap: 30px; white-space: nowrap;\'><div style=\'display: grid; grid-row-gap: 2px; grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;; justify-items: end;\'><span>Receiver name:</span><span>Source account:</span><span>Order id:</span><span>Reference number:</span><span>Requested amount:</span><span>Sender name:</span><span>Change id:</span><span>Creation date:</span><span>Scheduled date:</span><span>Target account:</span></div><div style=\'display: grid; grid-row-gap: 2px; grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;;\'><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[1];#Filter;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[2];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;&]</span><span class=\'color03\'>[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[4];#C;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[5];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[7];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[8];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[9];#Filter;&]</span></div></div>"
+					changeDate 2022-03-26T14:12:50.371+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"<div style=\'display: grid; grid-template-columns: min-content min-content; grid-column-gap: 30px; white-space: nowrap;\'><div style=\'display: grid; grid-row-gap: 2px; grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;; justify-items: end;\'><span>Receiver name:</span><span>Source account:</span><span>Order id:</span><span>Reference number:</span><span>Requested amount:</span><span>Sender name:</span><span>Change id:</span><span>Creation date:</span><span>Scheduled date:</span><span>Target account:</span></div><div style=\'display: grid; grid-row-gap: 2px; grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;;\'><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[1];#Filter;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[2];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;&]</span><span class=\'color03\'>[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[4];#C;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[5];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[7];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[8];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[9];#Filter;&]</span></div></div>"
+					changeDate 2017-05-23T15:46:01.268+0300 language "English"
+				},
+				TextToken {
+					text
+					"<div style=\'display: grid; grid-template-columns: min-content min-content; grid-column-gap: 30px; white-space: nowrap;\'><div style=\'display: grid; grid-row-gap: 2px; grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;; justify-items: end;\'><span>Empfängername:</span><span>Rechnungskonto:</span><span>Auftragsnummer:</span><span>Rechnungsnummer:</span><span>Betrag:</span><span>Kundenname:</span><span>Vorgangsnummer:</span><span>Rechnungsdatum:</span><span>Buchungsdatum:</span><span>Zielkonto:</span></div><div style=\'display: grid; grid-row-gap: 2px; grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;;\'><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[1];#Filter;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[2];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;&]</span><span class=\'color03\'>[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[4];#C;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[5];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[7];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[8];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[9];#Filter;&]</span></div></div>"
+					changeDate 2017-05-23T15:46:01.268+0300 language "German"
+				},
+				TextToken {
+					text
+					"<div style=\'display: grid; grid-template-columns: min-content min-content; grid-column-gap: 30px; white-space: nowrap;\'><div style=\'display: grid; grid-row-gap: 2px; grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;; justify-items: end;\'><span>Nombre del destinatario:</span><span>Cuenta origen:</span><span>ID pedido:</span><span>Número de referencia:</span><span>Cantidad requerida:</span><span>Nombre del emisor:</span><span>Id cambio:</span><span>Fecha de creación:</span><span>Fecha programada:</span><span>Cuenta destino:</span></div><div style=\'display: grid; grid-row-gap: 2px; grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr 1fr;;\'><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[1];#Filter;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[2];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;&]</span><span class=\'color03\'>[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[4];#C;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[5];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[7];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[8];;&]</span><span class=\'color03\'>[&CCHPFW_PROP_DISPLAY_VARIABLE[9];#Filter;&]</span></div></div>"
+					changeDate 2017-05-23T15:46:01.268+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BillPaymentFormInput_Input_PhoneNumber_ErrorText" textList {
+				TextToken {
+					text "Please enter a valid phone number." changeDate
+					2022-03-26T14:12:50.371+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please enter a valid phone number." changeDate
+					2017-05-12T15:13:20.617+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie eine gültige Telefonnummer ein." changeDate
+					2017-05-12T15:13:20.617+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca un número de teléfono válido." changeDate
+					2017-11-16T10:40:47.589+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BillPaymentFormInput_Input_InvoiceNo_ErrorText" textList {
+				TextToken {
+					text "Please enter a valid invoice number." changeDate
+					2022-03-26T14:12:50.371+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please enter a valid invoice number." changeDate
+					2017-05-12T15:13:20.617+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie eine gültige Rechnungsnummer ein." changeDate
+					2017-05-12T15:13:20.617+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca un número de factura válido." changeDate
+					2017-11-16T10:46:18.863+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BillPaymentFormInput_Button_BTN_PhoneNumber_ADA_Clicked"
+			textList {
+				TextToken {
+					text
+					"You have selected [%WX_TEXT[GUI_BillPaymentFormInput_Button_BTN_PhoneNumber_ADA];%] [%WX_TEXT[GUI_BillPaymentFormInput_Input_PhoneNumber_HelpText_ADA];%] {#flexMain.speakErrorText;#conditional{\"true\":\"[%WX_TEXT[GUI_BillPaymentFormInput_Input_PhoneNumber_ErrorText_ADA];%]\", \"false\":\"\"};#}"
+					changeDate 2022-03-26T14:12:50.371+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have selected [%WX_TEXT[GUI_BillPaymentFormInput_Button_BTN_PhoneNumber_ADA];%] [%WX_TEXT[GUI_BillPaymentFormInput_Input_PhoneNumber_HelpText_ADA];%] {#flexMain.speakErrorText;#conditional{\"true\":\"[%WX_TEXT[GUI_BillPaymentFormInput_Input_PhoneNumber_ErrorText_ADA];%]\", \"false\":\"\"};#}"
+					changeDate 2015-01-30T15:52:38.091+0200 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben [%WX_TEXT[GUI_BillPaymentFormInput_Button_BTN_PhoneNumber_ADA];%] ausgewählt. [%WX_TEXT[GUI_BillPaymentFormInput_Input_PhoneNumber_HelpText_ADA];%] {#flexMain.speakErrorText;#conditional{\"true\":\"[%WX_TEXT[GUI_BillPaymentFormInput_Input_PhoneNumber_ErrorText_ADA];%]\", \"false\":\"\"};#}"
+					changeDate 2015-01-30T18:03:57.872+0200 language "German"
+				},
+				TextToken {
+					text
+					"Usted ha seleccionado [%WX_TEXT[GUI_BillPaymentFormInput_Button_BTN_PhoneNumber_ADA];%] [%WX_TEXT[GUI_BillPaymentFormInput_Input_PhoneNumber_HelpText_ADA];%] {#flexMain.speakErrorText;#conditional{\"true\":\"[%WX_TEXT[GUI_BillPaymentFormInput_Input_PhoneNumber_ErrorText_ADA];%]\", \"false\":\"\"};#}"
+					changeDate 2017-11-16T10:42:48.726+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BillPaymentFormInput_Input_InvoiceNo_Label" textList {
+				TextToken {
+					text "Invoice number" changeDate 2022-03-26T14:12:50.371+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Invoice number" changeDate 2015-01-30T15:52:38.091+0200 language
+					"English"
+				},
+				TextToken {
+					text "Rechnungsnummer" changeDate 2015-01-30T18:03:57.872+0200 language
+					"German"
+				},
+				TextToken {
+					text "Número de factura" changeDate 2017-11-16T10:44:37.497+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BillPaymentFormInput_Button_BTN_InvoiceNo_ADA_Clicked" textList
+			{
+				TextToken {
+					text
+					"You have selected [%WX_TEXT[GUI_BillPaymentFormInput_Button_BTN_InvoiceNo_ADA];%] [%WX_TEXT[GUI_BillPaymentFormInput_Input_InvoiceNo_HelpText_ADA];%] {#flexMain.speakErrorText;#conditional{\"true\":\"[%WX_TEXT[GUI_BillPaymentFormInput_Input_InvoiceNo_ErrorText_ADA];%]\", \"false\":\"\"};#}"
+					changeDate 2022-03-26T14:12:50.371+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have selected [%WX_TEXT[GUI_BillPaymentFormInput_Button_BTN_InvoiceNo_ADA];%] [%WX_TEXT[GUI_BillPaymentFormInput_Input_InvoiceNo_HelpText_ADA];%] {#flexMain.speakErrorText;#conditional{\"true\":\"[%WX_TEXT[GUI_BillPaymentFormInput_Input_InvoiceNo_ErrorText_ADA];%]\", \"false\":\"\"};#}"
+					changeDate 2015-01-30T15:52:38.091+0200 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben [%WX_TEXT[GUI_BillPaymentFormInput_Button_BTN_InvoiceNo_ADA];%] ausgewählt. [%WX_TEXT[GUI_BillPaymentFormInput_Input_InvoiceNo_HelpText_ADA];%] {#flexMain.speakErrorText;#conditional{\"true\":\"[%WX_TEXT[GUI_BillPaymentFormInput_Input_InvoiceNo_ErrorText_ADA];%]\", \"false\":\"\"};#}"
+					changeDate 2015-01-30T18:03:57.872+0200 language "German"
+				},
+				TextToken {
+					text
+					"Usted ha seleccionado [%WX_TEXT[GUI_BillPaymentFormInput_Button_BTN_InvoiceNo_ADA];%] [%WX_TEXT[GUI_BillPaymentFormInput_Input_InvoiceNo_HelpText_ADA];%] {#flexMain.speakErrorText;#conditional{\"true\":\"[%WX_TEXT[GUI_BillPaymentFormInput_Input_InvoiceNo_ErrorText_ADA];%]\", \"false\":\"\"};#}"
+					changeDate 2017-11-16T10:47:03.064+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BillPaymentFormInput_Input_Month_HelpText" textList {
+				TextToken {
+					text "Please enter the month and press Confirm." changeDate
+					2022-03-26T14:12:50.371+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please enter the month and press Confirm." changeDate
+					2017-05-12T14:47:47.190+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie den Monat ein und drücken Sie Bestätigung."
+					changeDate 2017-05-12T14:47:47.190+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca el mes y pulse Confirmar." changeDate
+					2017-05-12T14:47:47.190+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BillPaymentFormInput_Button_BTN_Month_ADA_Clicked" textList {
+				TextToken {
+					text
+					"You have selected [%WX_TEXT[GUI_BillPaymentFormInput_Button_BTN_Month_ADA];%] [%WX_TEXT[GUI_BillPaymentFormInput_Input_Month_HelpText_ADA];%] {#flexMain.speakErrorText;#conditional{\"true\":\"[%WX_TEXT[GUI_BillPaymentFormInput_Input_Month_ErrorText_ADA];%]\", \"false\":\"\"};#}"
+					changeDate 2022-03-26T14:12:50.371+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You have selected [%WX_TEXT[GUI_BillPaymentFormInput_Button_BTN_Month_ADA];%] [%WX_TEXT[GUI_BillPaymentFormInput_Input_Month_HelpText_ADA];%] {#flexMain.speakErrorText;#conditional{\"true\":\"[%WX_TEXT[GUI_BillPaymentFormInput_Input_Month_ErrorText_ADA];%]\", \"false\":\"\"};#}"
+					changeDate 2015-01-30T15:52:38.091+0200 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben [%WX_TEXT[GUI_BillPaymentFormInput_Button_BTN_Month_ADA];%] ausgewählt. [%WX_TEXT[GUI_BillPaymentFormInput_Input_Month_HelpText_ADA];%] {#flexMain.speakErrorText;#conditional{\"true\":\"[%WX_TEXT[GUI_BillPaymentFormInput_Input_Month_ErrorText_ADA];%]\", \"false\":\"\"};#}"
+					changeDate 2015-01-30T18:03:57.872+0200 language "German"
+				},
+				TextToken {
+					text
+					"Usted ha seleccionado [%WX_TEXT[GUI_BillPaymentFormInput_Button_BTN_Month_ADA];%] [%WX_TEXT[GUI_BillPaymentFormInput_Input_Month_HelpText_ADA];%] {#flexMain.speakErrorText;#conditional{\"true\":\"[%WX_TEXT[GUI_BillPaymentFormInput_Input_Month_ErrorText_ADA];%]\", \"false\":\"\"};#}"
+					changeDate 2017-11-16T10:48:06.359+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BillPaymentFormInput_Input_PhoneNumber_Label_ADA" textList {
+				TextToken {
+					text
+					"For [%WX_TEXT[GUI_BillPaymentFormInput_Input_PhoneNumber_Label];%] you have entered <spell>(#value#)</spell>."
+					changeDate 2022-03-26T14:12:50.371+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"For [%WX_TEXT[GUI_BillPaymentFormInput_Input_PhoneNumber_Label];%] you have entered <spell>(#value#)</spell>."
+					changeDate 2015-01-30T15:52:38.091+0200 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben den Wert <spell>(#value#)</spell> für [%WX_TEXT[GUI_BillPaymentFormInput_Input_PhoneNumber_Label];%] eingegeben."
+					changeDate 2015-01-30T18:03:57.872+0200 language "German"
+				},
+				TextToken {
+					text
+					"En [%WX_TEXT[GUI_BillPaymentFormInput_Input_PhoneNumber_Label];%] usted ha introducido <spell>(#value#)</spell>."
+					changeDate 2017-11-16T10:41:22.810+0200 language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.4"
+	}

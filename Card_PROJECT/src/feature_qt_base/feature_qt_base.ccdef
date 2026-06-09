@@ -1,0 +1,36 @@
+
+package "VCP-Pro" {
+
+	FEATURE
+
+	settings {
+		configuration_section "CARDTAB"
+		base_section "CARD"
+	} card classes {
+		default class "DEFAULT CARD TABLE 1" {
+			description "ON US"
+			UNDEFINED classification {
+			}
+			parameters { parameter "VCP-Pro.PIN_FLAG" = "3"
+			parameter "VCP-Pro.DYNAMIC_FIT_BLACK_LIST" = "MENU_ITEM"
+			parameter "VCP-Pro.ENABLE_HOST_PIN_CHECK" = "1"
+			parameter "VCP-Pro.MENU_ITEM" = "ACCOUNTCHG;TRA;BAL;BILLPAY;BILLPAYCASH;BILLPAYCHEQUE;COININ;CINMIXED;CIN;COINOUT;COUTMIXED;COUT;CHQCASH;CHCCDM;VOUCHER;ENV;COUTFAST;FCCHG;ORDCHQ;ORDCURR;ORDCASH;ORDPOST;LANGCHG;MENUCHG;STPM;MIXEDMEDIA;PARALLELMEDIA;ENVPAY;PINCHG;PINUNLOCK;VCPPREFS;PREPAID;CIN_PRESTAGED;COUT_PRESTAGED;RECCHG;CLEARPREFCHG;STP"
+			subsection ""
+			}
+		}
+
+		default class "DEFAULT CARD TABLE 2" {
+			description "OFF US"
+			parameters { parameter "VCP-Pro.PIN_FLAG" = "3"
+			parameter "VCP-Pro.DYNAMIC_FIT_BLACK_LIST" = "MENU_ITEM"
+			parameter "VCP-Pro.MENU_ITEM" = "BAL;CIN;COINOUT"
+			parameter "VCP-Pro.ENABLE_HOST_PIN_CHECK" = "0"
+			}
+		}
+
+	}
+}
+ToolingVersion {
+	modelVersion "1.00"
+	toolVersion "3.2.2.3"
+}

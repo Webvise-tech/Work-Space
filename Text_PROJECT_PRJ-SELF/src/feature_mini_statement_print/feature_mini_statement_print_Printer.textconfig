@@ -1,0 +1,118 @@
+Feature {
+	context "Printer" textDescriptions {
+		LanguageText {
+			textID "PRINT_STPM_FOOT_BALTYPE" textList {
+				TextToken {
+					text "BAL TYPE:" changeDate 2022-03-26T14:12:54.650+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "BAL TYPE:" changeDate 2015-01-29T14:24:46.250+0200 language
+					"English"
+				},
+				TextToken {
+					text "KONTO TYP:" changeDate 2015-01-29T14:24:46.250+0200 language
+					"German"
+				},
+				TextToken {
+					text "TIPO CUENTA:" changeDate 2017-11-22T12:16:12.320+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_STPM_BODY_TYPE" textList {
+				TextToken {
+					text "TYPE: " changeDate 2022-03-26T14:12:54.650+0200 language "Arabic"
+				},
+				TextToken {
+					text "TYPE: " changeDate 2015-01-29T14:17:55.801+0200 language "English"
+				},
+				TextToken {
+					text "TYP: " changeDate 2015-01-29T14:17:55.801+0200 language "German"
+				},
+				TextToken {
+					text "TIPO:" changeDate 2017-11-22T12:15:17.339+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_STPM_FOOT_CURBAL" textList {
+				TextToken {
+					text "CURRENT BALANCE:" changeDate 2022-03-26T14:12:54.650+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "CURRENT BALANCE:" changeDate 2015-01-29T14:26:52.427+0200 language
+					"English"
+				},
+				TextToken {
+					text "KONTOSTAND:" changeDate 2015-01-29T14:26:52.427+0200 language
+					"German"
+				},
+				TextToken {
+					text "SALDO ACTUAL:" changeDate 2017-11-22T12:16:48.851+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_STPM_BODY_AMOUNT" textList {
+				TextToken {
+					text "AMT:" changeDate 2022-03-26T14:12:54.650+0200 language "Arabic"
+				},
+				TextToken {
+					text "AMT:" changeDate 2015-01-29T14:19:56.440+0200 language "English"
+				},
+				TextToken {
+					text "BETRAG" changeDate 2015-01-29T14:19:56.440+0200 language "German"
+				},
+				TextToken {
+					text "CANTIDAD:" changeDate 2017-11-22T12:15:29.725+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_STPM_FOOT_BALTIME" textList {
+				TextToken {
+					text "BALANCE TIME:" changeDate 2022-03-26T14:12:54.650+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "BALANCE TIME:" changeDate 2018-06-28T11:27:51.476+0300 language
+					"English"
+				},
+				TextToken {
+					text "ZEITRAUM:" changeDate 2018-06-28T11:27:51.476+0300 language
+					"German"
+				},
+				TextToken {
+					text "PERIODO:" changeDate 2018-06-28T11:27:51.476+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_STPM_BODY_DATE" textList {
+				TextToken {
+					text "DATE:" changeDate 2022-03-26T14:12:54.650+0200 language "Arabic"
+				},
+				TextToken {
+					text "DATE:" changeDate 2015-01-29T14:19:00.278+0200 language "English"
+				},
+				TextToken {
+					text "DATUM:" changeDate 2015-01-29T14:19:00.278+0200 language "German"
+				},
+				TextToken {
+					text "FECHA:" changeDate 2017-11-22T12:15:23.454+0200 language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.4"
+	}

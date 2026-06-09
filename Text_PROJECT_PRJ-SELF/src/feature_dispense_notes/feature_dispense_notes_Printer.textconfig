@@ -1,0 +1,67 @@
+Feature {
+	context "Printer" textDescriptions {
+		LanguageText {
+			textID "PRINT_COUT_DESCRIPTION_DESCRIPTION" textList {
+				TextToken {
+					text "CASH WITHDRAWAL RECEIPT" changeDate 2022-03-26T14:12:57.558+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "CASH WITHDRAWAL RECEIPT" changeDate 2015-01-29T12:36:01.918+0200
+					language "English"
+				},
+				TextToken {
+					text "AUSZAHLUNG" changeDate 2015-01-29T12:36:01.918+0200 language
+					"German"
+				},
+				TextToken {
+					text "COMPROBANTE DE RETIRO DE EFECTIVO" changeDate
+					2017-06-27T13:57:55.969+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_COUT_PARTIAL_BODY_DISPENSED" textList {
+				TextToken {
+					text "DISPENSED:" changeDate 2022-03-26T14:12:57.558+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "DISPENSED:" changeDate 2018-06-28T11:14:24.814+0300 language
+					"English"
+				},
+				TextToken {
+					text "AUSGABE:" changeDate 2018-06-28T11:14:24.814+0300 language "German"
+				},
+				TextToken {
+					text "DISPENSADO:" changeDate 2018-06-28T11:14:24.814+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_COUT_PARTIAL_BODY_REQUESTED" textList {
+				TextToken {
+					text "REQUESTED:" changeDate 2022-03-26T14:12:57.558+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "REQUESTED:" changeDate 2018-06-28T11:17:44.775+0300 language
+					"English"
+				},
+				TextToken {
+					text "ANFRAGE:" changeDate 2018-06-28T11:17:44.775+0300 language "German"
+				},
+				TextToken {
+					text "SOLICITADO:" changeDate 2018-06-28T11:17:44.775+0300 language
+					"Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.4"
+	}

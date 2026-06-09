@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="ASCII"?>
+<genericForm:DynamicForm xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:genericForm="http://www.wincornixdorf.com/tools/forms/generic/GenericForm" name="SESSION_FOOT" date="2018-10-31T22:49:28.946+0530">
+  <docImageHash hash="7afb843066f4362c215268f5c4a46dd7"/>
+  <toolingVersion modelVersion="1.00" toolVersion="2.0.10.1"/>
+  <dynamicSubForms name="BRANCH" posIndex="1">
+    <loop/>
+    <conditions/>
+  </dynamicSubForms>
+  <dynamicSubForms name="FOOT" posIndex="2">
+    <loop/>
+    <conditions/>
+  </dynamicSubForms>
+</genericForm:DynamicForm>

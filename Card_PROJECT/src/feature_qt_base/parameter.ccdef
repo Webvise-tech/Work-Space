@@ -1,0 +1,17 @@
+
+package "VCP-Pro" {
+
+	PARAMETERS
+
+	parameters {
+		name "ENABLE_HOST_PIN_CHECK" {
+			description ""
+			values { "0" , "1" }
+			extended
+		}
+	}
+}
+ToolingVersion {
+	modelVersion "1.00"
+	toolVersion "3.2.2.3"
+}

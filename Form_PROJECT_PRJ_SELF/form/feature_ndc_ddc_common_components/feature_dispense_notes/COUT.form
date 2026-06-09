@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="ASCII"?>
+<genericForm:DynamicForm xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:genericForm="http://www.wincornixdorf.com/tools/forms/generic/GenericForm" name="COUT">
+  <docImageHash hash="2a88705b7c66479edd358d096ee14760"/>
+  <toolingVersion modelVersion="1.00" toolVersion="3.2.2.3"/>
+</genericForm:DynamicForm>

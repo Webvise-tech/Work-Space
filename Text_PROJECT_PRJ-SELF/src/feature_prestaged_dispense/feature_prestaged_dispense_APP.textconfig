@@ -1,0 +1,582 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_*_Button_COUT_PRESTAGED_ADA" textList {
+				TextToken {
+					text "سحب نقدي" changeDate 2022-09-04T04:33:38.439+0300 language "Arabic"
+				},
+				TextToken {
+					text "Cash Withdrawal" changeDate 2022-09-04T04:33:03.591+0300 language
+					"English"
+				},
+				TextToken {
+					text "Vorbereitete Notenauszahlung " changeDate
+					2014-10-10T12:20:39.162+0300 language "German"
+				},
+				TextToken {
+					text "Retiradas de efectivo preparadas" changeDate
+					2017-11-20T16:26:04.467+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedWithdrawalFailedInfo_Message" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_PrestagedWithdrawalFailedInfo_Message_[&RCC_RSP_WS_TRAN_RSP_CODE_EXT;;DEFAULT&]];.نعتذر، تمّ إلغاء العملية. يرجى التواصل مع فرعك%]"
+					changeDate 2023-02-14T02:05:20.548+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_PrestagedWithdrawalFailedInfo_Message_[&RCC_RSP_WS_TRAN_RSP_CODE_EXT;;DEFAULT&]];We apologize, your transaction has been canceled. Please contact your branch.%]"
+					changeDate 2023-02-14T02:05:20.548+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_PrestagedWithdrawalFailedInfo_Message_[&RCC_RSP_WS_TRAN_RSP_CODE_EXT;;DEFAULT&]];Die vorbereitete Auszahlung ist fehlgeschlagen.%]"
+					changeDate 2015-07-29T11:14:00.402+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_PrestagedWithdrawalFailedInfo_Message_[&RCC_RSP_WS_TRAN_RSP_CODE_EXT;;DEFAULT&]];La retirada de efectivo preparada ha fallado.%]"
+					changeDate 2017-11-20T16:38:05.351+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedWithdrawalConfirmation_Message_" textList {
+				TextToken {
+					text
+					"Do you want to continue the prestaged withdrawal transaction?<br><br>\r\nAmount: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#ATRM0;&]"
+					changeDate 2022-03-26T14:12:53.230+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Do you want to continue the prestaged withdrawal transaction?<br><br>\r\nAmount: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#ATRM0;&]"
+					changeDate 2019-07-01T16:04:45.806+0300 language "English"
+				},
+				TextToken {
+					text
+					"Möchten Sie die vorbereitete Auszahlung durchführen?<br><br>\r\nBetrag: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#ATRM0;&]"
+					changeDate 2019-07-01T16:05:00.898+0300 language "German"
+				},
+				TextToken {
+					text
+					"¿Desea continuar con la transacción de retirada adelantada de efectivo?<br><br>\r\nCantidad: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#ATRM0;&]"
+					changeDate 2019-07-01T16:05:23.807+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedWithdrawalFailedInfo_Message_ADA" textList {
+				TextToken {
+					text "" changeDate 2023-03-14T15:42:04.274+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-03-14T15:42:11.193+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_PrestagedWithdrawalFailedInfo_Message_ADA_[&RCC_RSP_WS_TRAN_RSP_CODE_EXT;;DEFAULT&]];Die vorbereitete Auszahlung ist fehlgeschlagen..%]"
+					changeDate 2015-07-29T11:15:42.187+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_PrestagedWithdrawalFailedInfo_Message_ADA_[&RCC_RSP_WS_TRAN_RSP_CODE_EXT;;DEFAULT&]];La retirada de efectivo ha fallado.%]"
+					changeDate 2017-11-20T16:38:50.717+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_COUT_PRESTAGED_ADA_Clicked" textList {
+				TextToken {
+					text "سحب نقدي" changeDate 2022-09-04T04:33:45.411+0300 language "Arabic"
+				},
+				TextToken {
+					text "Cash Withdrawal" changeDate 2022-09-04T04:33:10.816+0300 language
+					"English"
+				},
+				TextToken {
+					text "Vorbereitete Notenauszahlung " changeDate
+					2014-10-10T12:20:47.739+0300 language "German"
+				},
+				TextToken {
+					text "Retiradas de efectivo preparadas" changeDate
+					2017-11-20T16:25:57.341+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedWithdrawalFailedInfo_Message_ADA_DEFAULT" textList {
+				TextToken {
+					text "Error during dispensing the prestaged amount." changeDate
+					2022-03-26T14:12:53.230+0200 language "Arabic"
+				},
+				TextToken {
+					text "Error during dispensing the prestaged amount." changeDate
+					2015-06-16T15:16:43.451+0300 language "English"
+				},
+				TextToken {
+					text "Fehler bei der Auszahlung des vorbereiteten Betrags." changeDate
+					2015-11-03T17:17:53.567+0200 language "German"
+				},
+				TextToken {
+					text "Error realizando la retirada de efectivo de la cantidad preparada."
+					changeDate 2017-11-20T16:27:01.703+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedWithdrawalFailedInfo_Instruction" textList {
+				TextToken {
+					text "Bitte beachten Sie." changeDate 2015-06-16T15:16:36.450+0300
+					language "German"
+				},
+				TextToken {
+					text "Por favor, tenga en cuenta." changeDate
+					2017-11-20T16:21:06.270+0200 language "Spanish"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:30:32.812+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:30:32.812+0300 language "English"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedWithdrawalFailedInfo_Message_ADA_TRANSACTION_EXPIRED"
+			textList {
+				TextToken {
+					text
+					"The requested prestaged transaction has expired. Please contact your bank."
+					changeDate 2022-03-26T14:12:53.230+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The requested prestaged transaction has expired. Please contact your bank."
+					changeDate 2015-06-16T15:18:25.186+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die angefragte vorbereitete Transaktion ist abgelaufen. Bitte kontaktieren Sie Ihre Bank."
+					changeDate 2015-06-16T15:19:02.828+0300 language "German"
+				},
+				TextToken {
+					text
+					"La transacción preparada solicitada ha expirado. Por favor, contacte con su banco."
+					changeDate 2017-11-20T16:35:00.440+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_PrestagedWithdrawalFailedInfo_Message_TRANSACTION_SECURE_CODE_MISSING"
+			textList {
+				TextToken {
+					text "Secure code is missing. Please contact your bank." changeDate
+					2022-03-26T14:12:53.230+0200 language "Arabic"
+				},
+				TextToken {
+					text "Secure code is missing. Please contact your bank." changeDate
+					2015-06-16T15:18:45.155+0300 language "English"
+				},
+				TextToken {
+					text
+					"Der Sicherheitscode wurde nicht eingegeben. Bitte kontaktieren Sie Ihre Bank."
+					changeDate 2015-06-16T15:19:37.950+0300 language "German"
+				},
+				TextToken {
+					text "Falta el código de seguridad. Por favor, contacte con su banco."
+					changeDate 2017-11-20T16:35:32.890+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_PrestagedWithdrawalFailedInfo_Message_ADA_TRANSACTION_SECURE_CODE_INVALID"
+			textList {
+				TextToken {
+					text "Secure code is invalid. Please contact your bank." changeDate
+					2022-03-26T14:12:53.230+0200 language "Arabic"
+				},
+				TextToken {
+					text "Secure code is invalid. Please contact your bank." changeDate
+					2015-06-16T15:18:26.937+0300 language "English"
+				},
+				TextToken {
+					text
+					"Der Sicherheitscode ist ungültig. Bitte kontaktieren Sie Ihre Bank."
+					changeDate 2015-06-16T15:19:01.212+0300 language "German"
+				},
+				TextToken {
+					text
+					"El código de seguridad no es válido. Por favor, contacte con su banco."
+					changeDate 2017-11-20T16:36:07.018+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedWithdrawalConfirmation_Message" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_PrestagedWithdrawalConfirmation_Message_[&CCHPFW_PROP_PRESTAGED_WITHDRAWAL_ACCOUNT.number;;&]];\r\nDo you want to continue the prestaged withdrawal transaction?<br><br>\r\nAccount: [&CCHPFW_PROP_PRESTAGED_WITHDRAWAL_ACCOUNT.number;#Filter;&]<br>\r\nAmount: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#ATRM0;&]\r\n%]"
+					changeDate 2022-03-26T14:12:53.230+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_PrestagedWithdrawalConfirmation_Message_[&CCHPFW_PROP_PRESTAGED_WITHDRAWAL_ACCOUNT.number;;&]];\r\nDo you want to continue the prestaged withdrawal transaction?<br><br>\r\nAccount: [&CCHPFW_PROP_PRESTAGED_WITHDRAWAL_ACCOUNT.number;#Filter;&]<br>\r\nAmount: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#ATRM0;&]\r\n%]"
+					changeDate 2019-07-01T16:08:06.937+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_PrestagedWithdrawalConfirmation_Message_[&CCHPFW_PROP_PRESTAGED_WITHDRAWAL_ACCOUNT.number;;&]];\r\nMöchten Sie die vorbereitete Auszahlung durchführen?<br><br>\r\nKonto: [&CCHPFW_PROP_PRESTAGED_WITHDRAWAL_ACCOUNT.number;#Filter;&]<br>\r\nBetrag: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#ATRM0;&]\r\n%]"
+					changeDate 2019-07-01T16:08:06.937+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_PrestagedWithdrawalConfirmation_Message_[&CCHPFW_PROP_PRESTAGED_WITHDRAWAL_ACCOUNT.number;;&]];\r\n¿Desea continuar con la transacción de retirada adelantada de efectivo?<br><br>\r\nCuenta: [&CCHPFW_PROP_PRESTAGED_WITHDRAWAL_ACCOUNT.number;#Filter;&]<br>\r\nCantidad: [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_DISPENSE_AMOUNT;#ATRM0;&]\r\n%]"
+					changeDate 2019-07-01T16:08:06.937+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_COUT_PRESTAGED" textList {
+				TextToken {
+					text "سحب نقدي" changeDate 2022-09-04T04:33:30.020+0300 language "Arabic"
+				},
+				TextToken {
+					text "Cash Withdrawal" changeDate 2022-09-04T04:32:53.008+0300 language
+					"English"
+				},
+				TextToken {
+					text "Vorbereitete Notenauszahlung" changeDate
+					2014-10-10T12:20:31.553+0300 language "German"
+				},
+				TextToken {
+					text "Retiradas de efectivo preparadas" changeDate
+					2017-11-20T16:26:10.388+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedWithdrawalConfirmation_Message_ADA" textList {
+				TextToken {
+					text "" changeDate 2023-03-14T15:41:49.714+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-03-14T15:42:17.201+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_PrestagedWithdrawalConfirmation_Message_ADA_[&CCHPFW_PROP_PRESTAGED_WITHDRAWAL_ACCOUNT.number;;&]];\r\nMöchten Sie die vorbereitete Auszahlung durchführen?\r\nDas Konto ist [&CCHPFW_PROP_PRESTAGED_WITHDRAWAL_ACCOUNT.number;#Filter;&].\r\nDer Betrag ist [&CCTAFW_PROP_DISPENSE_AMOUNT;#ATRM0;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&].\r\n%]"
+					changeDate 2019-07-01T16:11:24.940+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_PrestagedWithdrawalConfirmation_Message_ADA_[&CCHPFW_PROP_PRESTAGED_WITHDRAWAL_ACCOUNT.number;;&]];\r\n¿Desea continuar con la transacción de retirada adelantada de efectivo?\r\nCuenta: [&CCHPFW_PROP_PRESTAGED_WITHDRAWAL_ACCOUNT.number;#Filter;&]\r\nCantidad: [&CCTAFW_PROP_DISPENSE_AMOUNT;#ATRM0;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]\r\n%]"
+					changeDate 2019-07-01T16:11:24.940+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedWithdrawalFailedInfo_Message_DEFAULT" textList {
+				TextToken {
+					text "Error during dispensing the prestaged amount." changeDate
+					2022-03-26T14:12:53.230+0200 language "Arabic"
+				},
+				TextToken {
+					text "Error during dispensing the prestaged amount." changeDate
+					2015-06-16T15:16:50.235+0300 language "English"
+				},
+				TextToken {
+					text "Fehler bei der Auszahlung des vorbereiteten Betrags." changeDate
+					2015-11-03T17:18:03.103+0200 language "German"
+				},
+				TextToken {
+					text "Error realizando la retirada de efectivo de la cantidad preparada."
+					changeDate 2017-11-20T16:25:33.974+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedWithdrawalConfirmation_Message_ADA_" textList {
+				TextToken {
+					text "" changeDate 2023-03-14T15:41:56.525+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-03-14T15:42:22.336+0300 language "English"
+				},
+				TextToken {
+					text
+					"Möchten Sie die vorbereitete Auszahlung durchführen?\r\nDer Betrag ist [&CCTAFW_PROP_DISPENSE_AMOUNT;#ATRM0;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]."
+					changeDate 2019-07-01T16:09:28.178+0300 language "German"
+				},
+				TextToken {
+					text
+					"¿Desea continuar con la transacción de retirada adelantada de efectivo?\r\nCantidad: [&CCTAFW_PROP_DISPENSE_AMOUNT;#ATRM0;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]"
+					changeDate 2019-07-01T16:09:40.878+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_PrestagedWithdrawalFailedInfo_Message_TRANSACTION_SECURE_CODE_INVALID"
+			textList {
+				TextToken {
+					text "Secure code is invalid. Please contact your bank." changeDate
+					2022-03-26T14:12:53.230+0200 language "Arabic"
+				},
+				TextToken {
+					text "Secure code is invalid. Please contact your bank." changeDate
+					2015-06-16T15:18:42.867+0300 language "English"
+				},
+				TextToken {
+					text
+					"Der Sicherheitscode ist ungültig. Bitte kontaktieren Sie Ihre Bank."
+					changeDate 2015-06-16T15:19:35.622+0300 language "German"
+				},
+				TextToken {
+					text
+					"El código de seguridad no es válido. Por favor, contacte con su banco."
+					changeDate 2017-11-20T16:36:00.866+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_COUT_PRESTAGED_ADA" textList {
+				TextToken {
+					text "سحب نقدي" changeDate 2022-09-04T04:34:30.130+0300 language "Arabic"
+				},
+				TextToken {
+					text "Cash Withdrawal" changeDate 2022-09-04T04:34:30.130+0300 language
+					"English"
+				},
+				TextToken {
+					text "Sie befinden sich in der vorbereiteten Notenauszahlung." changeDate
+					2014-10-10T12:21:15.684+0300 language "German"
+				},
+				TextToken {
+					text "Usted esta en retiradas de efectivo preparadas" changeDate
+					2017-11-20T16:26:34.874+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_COUT_PRESTAGED" textList {
+				TextToken {
+					text "سحب نقدي" changeDate 2022-09-04T04:34:08.645+0300 language "Arabic"
+				},
+				TextToken {
+					text "Cash Withdrawal" changeDate 2022-09-04T04:34:08.645+0300 language
+					"English"
+				},
+				TextToken {
+					text "Vorbereitete Notenauszahlung" changeDate
+					2014-10-10T12:20:24.882+0300 language "German"
+				},
+				TextToken {
+					text "Retiradas de efectivo preparadas" changeDate
+					2017-11-20T16:26:27.102+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_PrestagedWithdrawalFailedInfo_Message_TRANSACTION_ALREADY_CLAIMED"
+			textList {
+				TextToken {
+					text
+					"The requested prestaged transaction has already been claimed. Please contact your bank."
+					changeDate 2022-03-26T14:12:53.230+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The requested prestaged transaction has already been claimed. Please contact your bank."
+					changeDate 2015-06-16T15:18:39.594+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die angefragte vorbereitete Transaktion wird bereits ausgeführt. Bitte kontaktieren Sie Ihre Bank."
+					changeDate 2015-06-16T15:19:31.038+0300 language "German"
+				},
+				TextToken {
+					text
+					"La transacción preparada solicitada ya se está procesando. Por favor, contacte con su banco."
+					changeDate 2017-11-20T16:33:53.510+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_PrestagedWithdrawalFailedInfo_Message_ADA_TRANSACTION_ALREADY_CLAIMED"
+			textList {
+				TextToken {
+					text
+					"The requested prestaged transaction has already been claimed. Please contact your bank."
+					changeDate 2022-03-26T14:12:53.230+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The requested prestaged transaction has already been claimed. Please contact your bank."
+					changeDate 2015-06-16T15:17:58.232+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die angefragte vorbereitete Transaktion wird bereits ausgeführt. Bitte kontaktieren Sie Ihre Bank."
+					changeDate 2015-06-16T15:19:04.348+0300 language "German"
+				},
+				TextToken {
+					text
+					"La transacción preparada solicitada ya se está procesando. Por favor, contacte con su banco."
+					changeDate 2017-11-20T16:33:58.608+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedWithdrawalConfirmation_Instruction" textList {
+				TextToken {
+					text "Prestaged withdrawal confirmation" changeDate
+					2022-03-26T14:12:53.230+0200 language "Arabic"
+				},
+				TextToken {
+					text "Prestaged withdrawal confirmation" changeDate
+					2018-07-16T15:01:33.162+0300 language "English"
+				},
+				TextToken {
+					text "Bestätigung der vorbereiteten Auszahlung" changeDate
+					2018-07-16T15:01:33.162+0300 language "German"
+				},
+				TextToken {
+					text "Confirmación de retirada adelantada de efectivo" changeDate
+					2018-07-26T13:25:50.574+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID
+			"GUI_PrestagedWithdrawalFailedInfo_Message_ADA_TRANSACTION_SECURE_CODE_MISSING"
+			textList {
+				TextToken {
+					text "Secure code is missing. Please contact your bank." changeDate
+					2022-03-26T14:12:53.230+0200 language "Arabic"
+				},
+				TextToken {
+					text "Secure code is missing. Please contact your bank." changeDate
+					2015-06-16T15:18:30.050+0300 language "English"
+				},
+				TextToken {
+					text
+					"Der Sicherheitscode wurde nicht eingegeben. Bitte kontaktieren Sie Ihre Bank."
+					changeDate 2015-06-16T15:18:58.644+0300 language "German"
+				},
+				TextToken {
+					text "Falta el código de seguridad. Por favor, contacte con su banco."
+					changeDate 2017-11-20T16:35:41.843+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedWithdrawalFailedInfo_Message_TRANSACTION_EXPIRED"
+			textList {
+				TextToken {
+					text
+					"The requested prestaged transaction has expired. Please contact your bank."
+					changeDate 2022-03-26T14:12:53.230+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The requested prestaged transaction has expired. Please contact your bank."
+					changeDate 2015-06-16T15:18:41.234+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die angefragte vorbereitete Transaktion ist abgelaufen. Bitte kontaktieren Sie Ihre Bank."
+					changeDate 2015-06-16T15:19:34.062+0300 language "German"
+				},
+				TextToken {
+					text
+					"La transacción preparada solicitada ha expirado. Por favor, contacte con su banco."
+					changeDate 2017-11-20T16:34:56.004+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedWithdrawalFailedInfo_Message_TRANSACTION_DECLINED"
+			textList {
+				TextToken {
+					text ".نعتذر، تمّ إلغاء العملية. يرجى التواصل مع فرعك" changeDate
+					2023-02-14T02:06:23.510+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"We apologize, your transaction has been canceled. Please contact your branch."
+					changeDate 2023-02-14T02:05:45.170+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die angefragte vorbereitete Transaktion ist abgelaufen. Bitte kontaktieren Sie Ihre Bank."
+					changeDate 2015-06-16T15:19:34.062+0300 language "German"
+				},
+				TextToken {
+					text
+					"La transacción preparada solicitada ha expirado. Por favor, contacte con su banco."
+					changeDate 2017-11-20T16:34:56.004+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedWithdrawalFailedInfo_Message_TRANSACTION_DECLINED_ADA"
+			textList {
+				TextToken {
+					text ".نعتذر، تمّ إلغاء العملية. يرجى التواصل مع فرعك" changeDate
+					2023-02-14T02:06:27.543+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"We apologize, your transaction has been canceled. Please contact your branch."
+					changeDate 2023-02-14T02:05:49.427+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die angefragte vorbereitete Transaktion ist abgelaufen. Bitte kontaktieren Sie Ihre Bank."
+					changeDate 2015-06-16T15:19:34.062+0300 language "German"
+				},
+				TextToken {
+					text
+					"La transacción preparada solicitada ha expirado. Por favor, contacte con su banco."
+					changeDate 2017-11-20T16:34:56.004+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PrestagedWithdrawalFailedInfo_Message_ADA_TRANSACTION_DECLINED"
+			textList {
+				TextToken {
+					text ".نعتذر، تمّ إلغاء العملية. يرجى التواصل مع فرعك" changeDate
+					2023-02-14T02:06:19.354+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"We apologize, your transaction has been canceled. Please contact your branch."
+					changeDate 2023-02-14T02:05:40.659+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die angefragte vorbereitete Transaktion ist abgelaufen. Bitte kontaktieren Sie Ihre Bank."
+					changeDate 2015-06-16T15:19:34.062+0300 language "German"
+				},
+				TextToken {
+					text
+					"La transacción preparada solicitada ha expirado. Por favor, contacte con su banco."
+					changeDate 2017-11-20T16:34:56.004+0200 language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.6"
+	}

@@ -1,0 +1,23 @@
+/* ----------------------------------------------------------------------------------------------- \
+|  VCP-Pro Tooling Configuration File
+| Tool: Parameter
+| File: Parameter_PROJECT_PRJ_SELF/src-gen/feature_qt_base/feature_rich_client_connector/rcm.rc
+\- ---------------------------------------------------------------------------------------------- */
+
+/* Real Parameter --------------------------------------------------------------------------------*/
+
+
+/* Virtual Parameter -----------------------------------------------------------------------------*/
+
+
+/* Overrides of Real Parameters -----------------------------------------------------------------*/
+
+"CCOPEN\RcConnectorHpFW\CCProtFW3"    "SERVICES"    "WebServiceCore:V02,WebServiceEReceipt:V02,WebServicePreferences:V02,WebServiceDeposit:V02"
+"CCOPEN\RcConnectorHpFW\CCProtFW3"    "LOAD_LOCATE_ATM"    "0"
+"CCOPEN\RcConnectorHpFW\CCProtFW3"    "SOAP_API_EXTENSION"    ""
+
+/* Overrides of Virtual Parameters ---------------------------------------------------------------*/
+
+
+/* Dynamic Set -----------------------------------------------------------------------------------*/
+

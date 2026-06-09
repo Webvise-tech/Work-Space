@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="ASCII"?>
+<configuration:Configuration xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:configuration="http://www.wincor-nixdorf.com/configuration" name="Customization" extension="true">
+  <featureList>
+    <features name="feature_qt_base" alias="AMB"/>
+    <features name="feature_AMB_donation" alias="AMBDONATION"/>
+  </featureList>
+  <toolingVersion modelVersion="2.2" toolVersion="3.2.2.3"/>
+</configuration:Configuration>

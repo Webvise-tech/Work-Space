@@ -1,0 +1,4 @@
+// Tool: NDC
+// File: NDCHP_PRODUCT_NDC/opcode/feature_ndc/feature_ndc/feature_fast_cash_preference/feature_ndc_transaction_amounts_FCCHG.rc
+
+"Transaction\FCCHG"    "SUPPORTED_FASTCASH_AMOUNTS"    "2000,4000,10000"

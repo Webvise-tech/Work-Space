@@ -1,0 +1,337 @@
+Feature {
+	context "Printer" textDescriptions {
+		GeneralText {
+			textID "PRINT_HOST_DATA_PRINTER_DATA_UNICODE_14" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[14];;&]" changeDate
+			2022-06-26T23:27:06.510+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_PRINTER_DATA_UNICODE_15" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[15];;&]" changeDate
+			2022-06-26T23:37:05.767+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_PRINTER_DATA_UNICODE_16" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[16];;&]" changeDate
+			2022-06-26T23:37:16.576+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_PRINTER_DATA_UNICODE_17" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[17];;&]" changeDate
+			2022-06-26T23:37:27.628+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_PRINTER_DATA_UNICODE_18" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[18];;&]" changeDate
+			2022-06-26T23:37:41.345+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_PRINTER_DATA_UNICODE_19" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[19];;&]" changeDate
+			2022-06-26T23:37:52.941+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_PRINTER_DATA_UNICODE_20" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[20];;&]" changeDate
+			2022-06-26T23:38:06.252+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_PRINTER_DATA_UNICODE_21" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[21];;&]" changeDate
+			2022-06-26T23:38:16.991+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_PRINTER_DATA_UNICODE_22" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[22];;&]" changeDate
+			2022-06-26T23:38:31.822+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_PRINTER_DATA_UNICODE_23" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[23];;&]" changeDate
+			2022-06-26T23:38:45.345+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_PRINTER_DATA_UNICODE_24" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[24];;&]" changeDate
+			2022-06-26T23:38:57.049+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_PRINTER_DATA_UNICODE_25" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[25];;&]" changeDate
+			2022-06-26T23:39:08.491+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_PRINTER_DATA_UNICODE_26" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[26];;&]" changeDate
+			2022-06-26T23:39:21.948+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_PRINTER_DATA_UNICODE_27" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[27];;&]" changeDate
+			2022-06-26T23:39:31.734+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_PRINTER_DATA_UNICODE_28" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[28];;&]" changeDate
+			2022-06-26T23:39:46.122+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_PRINTER_DATA_UNICODE_29" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[29];;&]" changeDate
+			2022-06-26T23:39:57.669+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_PRINTER_DATA_UNICODE_30" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[30];;&]" changeDate
+			2022-06-26T23:40:10.004+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_14" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[14];;&]" changeDate
+			2022-06-26T23:27:06.510+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_15" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[15];;&]" changeDate
+			2022-06-26T23:37:05.767+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_16" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[16];;&]" changeDate
+			2022-06-26T23:37:16.576+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_17" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[17];;&]" changeDate
+			2022-06-26T23:37:27.628+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_18" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[18];;&]" changeDate
+			2022-06-26T23:37:41.345+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_19" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[19];;&]" changeDate
+			2022-06-26T23:37:52.941+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_20" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[20];;&]" changeDate
+			2022-06-26T23:38:06.252+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_21" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[21];;&]" changeDate
+			2022-06-26T23:38:16.991+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_22" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[22];;&]" changeDate
+			2022-06-26T23:38:31.822+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_23" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[23];;&]" changeDate
+			2022-06-26T23:38:45.345+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_24" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[24];;&]" changeDate
+			2022-06-26T23:38:57.049+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_25" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[25];;&]" changeDate
+			2022-06-26T23:39:08.491+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_26" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[26];;&]" changeDate
+			2022-06-26T23:39:21.948+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_27" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[27];;&]" changeDate
+			2022-06-26T23:39:31.734+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_28" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[28];;&]" changeDate
+			2022-06-26T23:39:46.122+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_29" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[29];;&]" changeDate
+			2022-06-26T23:39:57.669+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_30" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[30];;&]" changeDate
+			2022-06-26T23:40:10.004+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_1" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[1];;&]" changeDate
+			2022-09-03T21:10:35.011+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_0" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[0];;&]" changeDate
+			2022-09-03T21:10:48.748+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_2" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[2];;&]" changeDate
+			2022-09-03T21:10:58.136+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_3" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[3];;&]" changeDate
+			2022-09-03T21:11:11.386+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_4" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[4];;&]" changeDate
+			2022-09-03T21:11:21.170+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_5" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[5];;&]" changeDate
+			2022-09-03T21:11:29.120+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_6" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[6];;&]" changeDate
+			2022-09-03T21:11:36.294+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_7" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[7];;&]" changeDate
+			2022-09-03T21:11:44.075+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_8" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[8];;&]" changeDate
+			2022-09-03T21:11:52.386+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_9" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[9];;&]" changeDate
+			2022-09-03T21:12:00.855+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_10" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[10];;&]" changeDate
+			2022-09-03T21:12:17.327+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_11" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[11];;&]" changeDate
+			2022-09-03T21:12:25.935+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_12" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[12];;&]" changeDate
+			2022-09-03T21:12:34.386+0300
+		},
+		GeneralText {
+			textID "PRINT_HOST_DATA_CURR_PRINTER_DATA_UNICODE_13" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[13];;&]" changeDate
+			2022-09-03T21:12:43.264+0300
+		},
+		GeneralText {
+			textID "PRINT_*_DISPLAY_Message_HOST_DATA" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[0];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[1];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[2];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[3];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[4];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[5];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[6];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[7];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[8];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[9];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[10];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[11];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[12];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[13];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[14];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[15];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[16];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[17];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[18];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[19];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[20];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[21];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[22];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[23];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[24];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[25];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[26];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[27];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[28];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[29];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[30];;&]"
+			changeDate 2022-09-03T21:13:34.792+0300
+		},
+		GeneralText {
+			textID "PRINT_*_DISPLAY_Message_HOST_DATA_CURR" text
+			"[&CCHPFW_PROP_PRINTER_VARIABLE[0];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[1];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[2];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[3];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[4];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[5];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[6];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[7];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[8];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[9];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[10];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[11];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[12];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[13];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[14];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[15];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[16];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[17];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[18];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[19];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[20];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[21];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[22];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[23];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[24];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[25];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[26];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[27];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[28];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[29];;&]<br>[&CCHPFW_PROP_PRINTER_VARIABLE[30];;&]"
+			changeDate 2022-09-03T21:13:54.046+0300
+		},
+		LanguageText {
+			textID "PRINT_ACCOUNT_DATA_ACCOUNTNUMBER" textList {
+				TextToken {
+					text "ACC NO.: [&QT_ACCOUNT_DATA_SELECTED[0];;&]" changeDate
+					2024-04-28T05:33:13.650+0300 language "English"
+				},
+				TextToken {
+					text "[&QT_ACCOUNT_DATA_SELECTED[0];;&] :بﺎﺴﺣﻟا مﻗر" changeDate
+					2024-04-28T05:29:16.686+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CARD_DATA_CARDNUMBER" textList {
+				TextToken {
+					text "CARD NO.: [&CCTAFW_PROP_EMV_PAN;#Filter;&]" changeDate
+					2024-04-28T05:33:27.088+0300 language "English"
+				},
+				TextToken {
+					text "[&CCTAFW_PROP_EMV_PAN;#Filter;&] :ﺔﻗﺎﻃﺑﻟا مﻗر" changeDate
+					2024-04-28T05:29:32.689+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_HEAD_ReceiptHeader3" textList {
+				TextToken {
+					text "DATE  " changeDate 2024-04-28T05:34:55.643+0300 language "English"
+				},
+				TextToken {
+					text "خﯾرﺎﺗﻟا" changeDate 2024-04-28T05:32:04.895+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_HEAD_ReceiptHeader4" textList {
+				TextToken {
+					text "TIME" changeDate 2024-04-23T14:56:07.096+0300 language "English"
+				},
+				TextToken {
+					text "ﺖﻗﻮﻟا" changeDate 2024-04-28T05:32:12.480+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_HEAD_ReceiptHeader5" textList {
+				TextToken {
+					text "MACH.NO" changeDate 2024-04-23T14:59:02.785+0300 language "English"
+				},
+				TextToken {
+					text "زﺎﻬﺟﻟا مﻗر" changeDate 2024-04-28T05:32:20.712+0300 language
+					"Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_FOOT_ReceiptFooter3" textList {
+				TextToken {
+					text "THANK YOU FOR USING" changeDate 2024-04-23T18:54:40.979+0300
+					language "English"
+				},
+				TextToken {
+					text "ﻊﻣ ﻡﻛﻟﻣﺎﻌﺗﻟ اﺭﻛﺷ" changeDate 2024-04-28T05:31:34.708+0300 language
+					"Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_FOOT_ReceiptFooter4" textList {
+				TextToken {
+					text "NIB" changeDate 2024-06-07T16:56:16.805+0300 language "English"
+				},
+				TextToken {
+					text "المصرف الوطني الاسلامي" changeDate 2024-06-07T16:56:16.805+0300
+					language "Arabic"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.24.0"
+	}

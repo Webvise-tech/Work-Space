@@ -1,0 +1,301 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_*_Button_PINUNLOCK_ADA_Clicked" textList {
+				TextToken {
+					text "تفعيل الرقم السّري" changeDate 2022-04-25T21:52:42.073+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "PIN Unlock" changeDate 2015-07-20T19:16:44.063+0300 language
+					"English"
+				},
+				TextToken {
+					text "PIN Freigabe" changeDate 2015-07-20T19:19:00.066+0300 language
+					"German"
+				},
+				TextToken {
+					text "Desbloqueo de PIN" changeDate 2017-11-20T17:12:45.991+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_PINUNLOCK" textList {
+				TextToken {
+					text "تفعيل الرقم السّري\r\n" changeDate 2022-04-25T21:52:09.416+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "PIN Unlock" changeDate 2015-07-20T19:09:53.638+0300 language
+					"English"
+				},
+				TextToken {
+					text "PIN Freigabe" changeDate 2015-07-20T19:18:06.152+0300 language
+					"German"
+				},
+				TextToken {
+					text "Desbloqueo de PIN" changeDate 2017-11-20T17:12:39.228+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinUnlockProcessedInfo_Instruction" textList {
+				TextToken {
+					text "PIN Unlock is running ..." changeDate 2022-03-26T14:12:53.823+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "PIN Unlock is running ..." changeDate 2015-07-21T12:09:22.575+0300
+					language "English"
+				},
+				TextToken {
+					text "PIN Freigabe läuft ..." changeDate 2015-07-21T12:09:22.575+0300
+					language "German"
+				},
+				TextToken {
+					text "El desbloqueo de PIN se esta procesando..." changeDate
+					2017-11-20T17:13:14.863+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_PINUNLOCK_ADA" textList {
+				TextToken {
+					text "تفعيل الرقم السّري" changeDate 2022-04-25T21:52:31.635+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "PIN Unlock" changeDate 2015-07-20T19:11:40.685+0300 language
+					"English"
+				},
+				TextToken {
+					text "PIN Freigabe" changeDate 2015-07-20T19:18:21.050+0300 language
+					"German"
+				},
+				TextToken {
+					text "Desbloqueo de PIN" changeDate 2017-11-20T17:12:42.555+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_PINUNLOCK_ADA" textList {
+				TextToken {
+					text "تفعيل الرقم السّريْ" changeDate 2023-03-12T01:37:16.193+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "You are in Pin Unlock" changeDate 2022-04-25T21:53:12.088+0300
+					language "English"
+				},
+				TextToken {
+					text "Sie sind in der Pin Freigabe." changeDate
+					2015-07-20T19:18:42.641+0300 language "German"
+				},
+				TextToken {
+					text "Usted está en desbloqueo de PIN." changeDate
+					2017-11-20T17:12:27.256+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinUnlockProcessedInfo_Message_ADA" textList {
+				TextToken {
+					text "Your PIN is currently unlocked. Please wait a moment." changeDate
+					2022-03-26T14:12:53.823+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your PIN is currently unlocked. Please wait a moment." changeDate
+					2015-07-21T15:05:39.144+0300 language "English"
+				},
+				TextToken {
+					text "Ihre Pin Freigabe wird verarbeitet. Bitte warten Sie einen Moment."
+					changeDate 2015-07-21T15:06:33.215+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su desbloqueo de PIN se está procesando. Por favor, espere un momento."
+					changeDate 2017-11-21T10:38:35.058+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinUnlockCompleteInfo_Message" textList {
+				TextToken {
+					text ".لقد تمّ تفعيل الرقم السري بنجاح" changeDate
+					2023-06-17T12:10:08.421+0300 language "Arabic"
+				},
+				TextToken {
+					text "Your PIN has successfully been unlocked." changeDate
+					2023-06-17T12:09:59.221+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihre Pin Freigabe war erfolgreich. Sie können Ihre PIN wieder verwenden."
+					changeDate 2015-07-21T15:12:05.974+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su PIN se ha desbloqueado correctamente. Ya puede volver a utilizar su PIN."
+					changeDate 2017-11-21T10:41:05.882+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinUnlockFailedInfo_Message" textList {
+				TextToken {
+					text
+					"Your PIN has not been unlocked. The PIN is still blocked.<BR><BR>If you want to activate your PIN, either retry at this machine again or contact your bank."
+					changeDate 2022-03-26T14:12:53.823+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your PIN has not been unlocked. The PIN is still blocked.<BR><BR>If you want to activate your PIN, either retry at this machine again or contact your bank."
+					changeDate 2015-07-21T15:14:24.156+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die Pin Freigabe war nicht erfolgreich. Ihre PIN ist weiterhin geblockt.<BR><BR>Bitte versuchen Sie den Vorgang hier nochmal oder kontaktieren Sie Ihre Bank."
+					changeDate 2015-07-21T15:16:11.145+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su PIN no ha sido desbloqueado. El PIN está aún bloqueado.<BR><BR>Si quiere activar su PIN, inténtelo de nuevo en esta máquina o contacte con su banco."
+					changeDate 2017-11-20T17:18:44.212+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinUnlockFailedInfo_Instruction" textList {
+				TextToken {
+					text "لم يتم تفعيل الرقم السري" changeDate 2022-04-25T22:14:13.088+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "PIN Unlock failed" changeDate 2015-07-21T15:13:05.384+0300 language
+					"English"
+				},
+				TextToken {
+					text "PIN Freigabe ist fehlgeschlagen." changeDate
+					2015-07-21T15:13:05.384+0300 language "German"
+				},
+				TextToken {
+					text "El desbloqueo del PIN ha fallado." changeDate
+					2017-11-20T17:17:13.574+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_PINUNLOCK" textList {
+				TextToken {
+					text "تفعيل الرقم السّري" changeDate 2022-04-25T21:52:56.432+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Pin Unlock" changeDate 2015-07-20T19:04:31.149+0300 language
+					"English"
+				},
+				TextToken {
+					text "Pin Freigabe" changeDate 2015-07-20T19:17:40.224+0300 language
+					"German"
+				},
+				TextToken {
+					text "Desbloqueo de PIN" changeDate 2017-11-20T17:12:05.384+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinUnlockCompleteInfo_Message_ADA" textList {
+				TextToken {
+					text ".لقد تمّ تفعيل الرقم السري بنجاح" changeDate
+					2023-06-17T12:09:52.535+0300 language "Arabic"
+				},
+				TextToken {
+					text "Your PIN has successfully been unlocked." changeDate
+					2023-06-17T12:09:52.535+0300 language "English"
+				},
+				TextToken {
+					text
+					"Ihre Pin Freigabe war erfolgreich. Sie können Ihre PIN wieder verwenden."
+					changeDate 2015-07-21T15:12:14.961+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su PIN se ha desbloqueado correctamente. Ya puede volver a utilizar su PIN."
+					changeDate 2017-11-21T10:41:11.842+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinUnlockFailedInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"Your PIN has not been unlocked. The PIN is still blocked. If you want to activate your PIN, either retry at this machine again or contact your bank."
+					changeDate 2022-03-26T14:12:53.823+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Your PIN has not been unlocked. The PIN is still blocked. If you want to activate your PIN, either retry at this machine again or contact your bank."
+					changeDate 2015-07-21T15:16:39.175+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die Pin Freigabe war nicht erfolgreich. Ihre PIN ist weiterhin geblockt. Bitte versuchen Sie den Vorgang hier nochmal oder kontaktieren Sie Ihre Bank."
+					changeDate 2015-07-21T15:16:59.643+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su PIN no ha sido desbloqueado. El PIN está aún bloqueado. Si quiere activar su PIN, inténtelo de nuevo en esta máquina o contacte con su banco."
+					changeDate 2017-11-20T17:19:10.327+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinUnlockCompleteInfo_Instruction" textList {
+				TextToken {
+					text "" changeDate 2023-06-17T12:14:31.457+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-06-17T12:14:31.457+0300 language "English"
+				},
+				TextToken {
+					text "Pin Freigabe war erfolgreich." changeDate
+					2015-07-21T15:06:56.958+0300 language "German"
+				},
+				TextToken {
+					text "El desbloquedo de PIN se ha realizado correctamente." changeDate
+					2017-11-21T10:39:33.378+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinUnlockProcessedInfo_Message" textList {
+				TextToken {
+					text "Your PIN is currently unlocked. Please wait a moment." changeDate
+					2022-03-26T14:12:53.823+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your PIN is currently unlocked. Please wait a moment." changeDate
+					2015-07-21T12:10:03.152+0300 language "English"
+				},
+				TextToken {
+					text "Ihre Pin Freigabe wird verarbeitet. Bitte warten Sie einen Moment."
+					changeDate 2015-07-21T15:05:08.645+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su desbloqueo de PIN se está procesando. Por favor, espere un momento."
+					changeDate 2017-11-21T10:38:15.585+0200 language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.6"
+	}

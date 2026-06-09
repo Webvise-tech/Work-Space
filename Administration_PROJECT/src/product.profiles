@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="ASCII"?>
+<profiles:ProfileModel xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:profiles="http://www.wincornixdorf.com/tools/profile/Profiles">
+  <profiles name="PRJ_SELF" description="PRJ DN Self-Services" alias="PRJ SELF" referenceType="REFERENCES">
+    <referenceTo href="product.profiles#NDC"/>
+    <selectedVendor href="vcp-pro.configuration#WN"/>
+    <selectedFeatures>
+      <selectedFeatures href="vcp-pro.configuration#feature_marketing"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_base"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_deposit_cheques"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_bill_payment_cheque"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_bill_payment"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_vcpui"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_ndc"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_payment_enclosed"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_deposit_notes_common_components"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_balance_inquiry"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_dispense_notes_and_coins"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_ndc_ddc_common_components"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_mini_statement_print"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_account_transfer"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_video_teller_webrtc"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_deposit_parallel_media"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_prestaged_deposit"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_prepaid_topup"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_deposit_envelopes"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_payment"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_ada"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_dispense_notes"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_vcp_preferences"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_cheque_cashing"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_pin_unlock"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_dispense_from_cassette"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_deposit_coins"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_menu_preference"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_account_preference"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_pin_change"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_clear_preferences"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_notetracking"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_prestaged_dispense"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_deposit_notes_and_coins"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_bill_payment_cash"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_dispense_coins"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_receipt_preference"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_video_teller"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_rich_client_connector"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_camera"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_emv"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_mux"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_account_information"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_generic_orders"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_statistics"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_statement_print"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_deposit_mixed_media"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_language_preference"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_fast_cash_preference"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_sop"/>
+      <selectedFeatures href="customization.configuration#feature_qt_base"/>
+      <selectedFeatures href="customization.configuration#feature_AMB_donation"/>
+      <selectedFeatures href="vcp-pro.configuration#feature_vcp"/>
+    </selectedFeatures>
+  </profiles>
+  <toolingVersion modelVersion="2.0" toolVersion="3.2.2.3"/>
+</profiles:ProfileModel>

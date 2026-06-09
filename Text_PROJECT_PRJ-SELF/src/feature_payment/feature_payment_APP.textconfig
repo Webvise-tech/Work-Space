@@ -1,0 +1,754 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_PaymentAccountingQuestion_Button_Yes" textList {
+				TextToken {
+					text "Accounting" changeDate 2022-03-26T14:12:53.980+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Accounting" changeDate 2017-01-26T14:41:57.456+0200 language
+					"English"
+				},
+				TextToken {
+					text "Kontobelastung" changeDate 2017-01-26T14:41:57.456+0200 language
+					"German"
+				},
+				TextToken {
+					text "Cuenta de débito" changeDate 2017-11-20T17:30:54.587+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentChangeIncompleteQuestion_Button_No_ADA" textList {
+				TextToken {
+					text "No, credit whole change amount to account" changeDate
+					2022-03-26T14:12:53.980+0200 language "Arabic"
+				},
+				TextToken {
+					text "No, credit whole change amount to account" changeDate
+					2019-12-02T11:55:35.009+0200 language "English"
+				},
+				TextToken {
+					text "Nein, Wechselgeld komplett dem Konto gutschreiben" changeDate
+					2019-12-02T11:55:35.009+0200 language "German"
+				},
+				TextToken {
+					text "No, acreditar a cuenta cantidad total" changeDate
+					2019-12-02T11:55:35.009+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentAccountingQuestion_Message_ADA" textList {
+				TextToken {
+					text
+					"Do you want the payment amount to be credited from your account or pay by cash?"
+					changeDate 2022-03-26T14:12:53.980+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Do you want the payment amount to be credited from your account or pay by cash?"
+					changeDate 2017-05-04T16:58:18.005+0300 language "English"
+				},
+				TextToken {
+					text
+					"Möchten Sie, dass der Rechnungsbetrag von Ihrem Konto abgebucht wird oder bar bezahlen?"
+					changeDate 2017-05-04T16:58:18.005+0300 language "German"
+				},
+				TextToken {
+					text
+					"¿Quiere que el abono se realice desde su cuenta or desea abonarlo con efectivo?"
+					changeDate 2017-11-20T17:34:09.795+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PayoutFallbackInfo_Instruction" textList {
+				TextToken {
+					text "Change amount not dispensable" changeDate
+					2022-03-26T14:12:53.980+0200 language "Arabic"
+				},
+				TextToken {
+					text "Change amount not dispensable" changeDate
+					2018-12-05T11:35:31.775+0200 language "English"
+				},
+				TextToken {
+					text "Wechselgeld kann nicht ausbezahlt werden" changeDate
+					2018-12-05T11:35:42.192+0200 language "German"
+				},
+				TextToken {
+					text "No se puede abonar el cambio" changeDate
+					2018-12-05T11:35:49.673+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentChangeNotPossibleQuestion_Message" textList {
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_PAYMENT_CHANGE_AMOUNT;#C;&] cannot be dispensed. The amount is credited to your account.<br><br>Do you want to continue the payment?"
+					changeDate 2022-03-26T14:12:53.980+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_PAYMENT_CHANGE_AMOUNT;#C;&] cannot be dispensed. The amount is credited to your account.<br><br>Do you want to continue the payment?"
+					changeDate 2017-03-02T11:12:52.770+0200 language "English"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_PAYMENT_CHANGE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] kann nicht ausbezahlt werden. Der Betrag wird Ihrem Konto gutgeschrieben.<br><br>Wollen Sie mit der Bezahlung fortfahren?"
+					changeDate 2017-03-02T11:12:52.770+0200 language "German"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_PAYMENT_CHANGE_AMOUNT;#C;&] no se puede abonar en efectivo. La cantidad será abonada en su cuenta.<br><br>¿Desea continuar con el abono?"
+					changeDate 2017-11-20T17:40:37.900+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentErrorInfo_Message" textList {
+				TextToken {
+					text "Payment failed." changeDate 2022-03-26T14:12:53.980+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Payment failed" changeDate 2023-04-10T10:22:21.197+0300 language
+					"English"
+				},
+				TextToken {
+					text "Bezahlvorgang fehlgeschlagen." changeDate
+					2017-03-02T09:54:10.441+0200 language "German"
+				},
+				TextToken {
+					text "Abono fallido." changeDate 2018-11-26T17:53:49.190+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentAccountingQuestion_Instruction" textList {
+				TextToken {
+					text "Please select." changeDate 2022-03-26T14:12:53.980+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Please select." changeDate 2017-03-02T10:06:38.504+0200 language
+					"English"
+				},
+				TextToken {
+					text "Bitte wählen Sie." changeDate 2017-03-02T10:06:38.504+0200 language
+					"German"
+				},
+				TextToken {
+					text "Seleccione por favor." changeDate 2017-11-20T17:31:49.525+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentChangeNotPossibleQuestion_Message_ADA" textList {
+				TextToken {
+					text
+					"[&CCTAFW_PROP_PAYMENT_CHANGE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] cannot be dispensed. The amount is credited to your account. Do you want to continue the payment?"
+					changeDate 2022-03-26T14:12:53.980+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_PAYMENT_CHANGE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] cannot be dispensed. The amount is credited to your account. Do you want to continue the payment?"
+					changeDate 2017-03-02T11:12:52.770+0200 language "English"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_PAYMENT_CHANGE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] kann nicht ausbezahlt werden. Der Betrag wird Ihrem Konto gutgeschrieben. Wollen Sie mit der Bezahlung fortfahren?"
+					changeDate 2017-03-02T11:12:52.770+0200 language "German"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_PAYMENT_CHANGE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] no se peude abonar en efectivo. La cantidad será abonada en su cuenta. ¿Desea  continuar con el abono?"
+					changeDate 2017-11-20T17:40:06.807+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentErrorInfo_Message_ADA" textList {
+				TextToken {
+					text "Payment failed." changeDate 2022-03-26T14:12:53.980+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Payment failed." changeDate 2017-03-02T09:54:10.441+0200 language
+					"English"
+				},
+				TextToken {
+					text "Bezahlvorgang fehlgeschlagen." changeDate
+					2017-03-02T09:54:10.441+0200 language "German"
+				},
+				TextToken {
+					text "Abono fallido." changeDate 2018-11-26T17:53:55.047+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PayoutFallbackInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"[&CCTAFW_PROP_EXCEPTION_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] could be dispensed.\r\nThe amount is credited to your account."
+					changeDate 2022-03-26T14:12:53.980+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_EXCEPTION_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] could be dispensed.\r\nThe amount is credited to your account."
+					changeDate 2018-12-05T11:33:59.347+0200 language "English"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_EXCEPTION_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] konnte nicht ausbezahlt werden.\r\nDer Betrag wird Ihrem Konto gutgeschrieben."
+					changeDate 2018-12-05T11:33:59.347+0200 language "German"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_EXCEPTION_AMOUNT;#C;&] no se puede abonar en efectivo.\r\nLa cantidad será abonada en su cuenta."
+					changeDate 2018-12-05T11:33:59.347+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentChangeIncompleteQuestion_Message" textList {
+				TextToken {
+					text
+					"Do you want [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&] to be dispensed? The rest amount is credited to your account."
+					changeDate 2022-03-26T14:12:53.980+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Do you want [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&] to be dispensed? The rest amount is credited to your account."
+					changeDate 2017-03-02T10:51:23.280+0200 language "English"
+				},
+				TextToken {
+					text
+					"Soll der Betrag von [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] ausbezahlt werden? Der Restbetrag wird Ihrem Konto gutgeschrieben."
+					changeDate 2017-05-04T16:58:57.303+0300 language "German"
+				},
+				TextToken {
+					text
+					"¿Desea que le abone [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&] en efectivo? El resto de la cantidad será abonado en su cuenta."
+					changeDate 2017-11-20T17:37:27.385+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentUnderpaidInfo_Instruction" textList {
+				TextToken {
+					text "Payment incomplete" changeDate 2022-03-26T14:12:53.980+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Payment incomplete" changeDate 2018-12-05T11:45:20.019+0200
+					language "English"
+				},
+				TextToken {
+					text "Bezahlung unvollständig" changeDate 2018-12-05T11:45:20.019+0200
+					language "German"
+				},
+				TextToken {
+					text "" changeDate 2018-12-05T11:44:34.584+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentChangeIncompleteQuestion_Button_Yes_ADA" textList {
+				TextToken {
+					text "Yes, pay out and credit rest amount to account" changeDate
+					2022-03-26T14:12:53.980+0200 language "Arabic"
+				},
+				TextToken {
+					text "Yes, pay out and credit rest amount to account" changeDate
+					2019-12-02T11:58:21.532+0200 language "English"
+				},
+				TextToken {
+					text "Ja, auszahlen und Rest dem Konto gutschreiben" changeDate
+					2019-12-02T11:58:21.532+0200 language "German"
+				},
+				TextToken {
+					text "Sí, la cantidad de pago et resto en su cuenta" changeDate
+					2019-12-02T11:58:21.532+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentAccountingQuestion_Button_No" textList {
+				TextToken {
+					text "Cash payment" changeDate 2022-03-26T14:12:53.980+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cash payment" changeDate 2017-01-26T14:41:28.110+0200 language
+					"English"
+				},
+				TextToken {
+					text "Barbezahlung" changeDate 2017-01-26T14:41:28.110+0200 language
+					"German"
+				},
+				TextToken {
+					text "Abono en efectivo" changeDate 2017-11-20T17:34:27.758+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentChangeNotPossibleInfo_Instruction" textList {
+				TextToken {
+					text "Change amount not dispensable" changeDate
+					2022-03-26T14:12:53.980+0200 language "Arabic"
+				},
+				TextToken {
+					text "Change amount not dispensable" changeDate
+					2017-03-02T10:52:31.809+0200 language "English"
+				},
+				TextToken {
+					text "Wechselgeld kann nicht ausbezahlt werden" changeDate
+					2017-03-02T10:52:31.809+0200 language "German"
+				},
+				TextToken {
+					text "El cambio no se puede abonar" changeDate
+					2017-11-20T17:40:29.620+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentPayOutAccountingQuestion_Button_Yes_ADA" textList {
+				TextToken {
+					text "Credit account" changeDate 2022-03-26T14:12:53.980+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Credit account" changeDate 2018-06-01T10:25:57.625+0300 language
+					"English"
+				},
+				TextToken {
+					text "Kontogutschrift" changeDate 2018-06-01T10:25:57.625+0300 language
+					"German"
+				},
+				TextToken {
+					text "Acreditar a cuenta" changeDate 2018-06-01T10:25:57.625+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentPayOutAccountingQuestion_Button_No" textList {
+				TextToken {
+					text "Pay out change amount" changeDate 2022-03-26T14:12:53.980+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Pay out change amount" changeDate 2018-06-01T10:23:48.882+0300
+					language "English"
+				},
+				TextToken {
+					text "Wechselgeld auszahlen" changeDate 2018-06-01T10:23:48.882+0300
+					language "German"
+				},
+				TextToken {
+					text "Devolver la cantidad de cambio" changeDate
+					2018-06-01T10:23:48.882+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentUnderpaidInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"The payable amount of [&CCTAFW_PROP_PAYMENT_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]was not paid completely.\r\n An amount of [&CCCAINTAFW_PROP_TRANSACTION_DATA_SUM_MINOR[0];#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] has been paid."
+					changeDate 2022-03-26T14:12:53.980+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The payable amount of [&CCTAFW_PROP_PAYMENT_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]was not paid completely.\r\n An amount of [&CCCAINTAFW_PROP_TRANSACTION_DATA_SUM_MINOR[0];#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] has been paid."
+					changeDate 2018-12-05T12:07:05.238+0200 language "English"
+				},
+				TextToken {
+					text
+					"Der zu zahlende Betrag von [&CCTAFW_PROP_PAYMENT_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] wurde nicht vollständig bezahlt.\r\n Ein Betrag von [&CCCAINTAFW_PROP_TRANSACTION_DATA_SUM_MINOR[0];#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] wurde bezahlt."
+					changeDate 2018-12-05T12:07:36.479+0200 language "German"
+				},
+				TextToken {
+					text "" changeDate 2018-12-05T11:44:44.571+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentChangeNotPossibleInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"[&CCTAFW_PROP_PAYMENT_CHANGE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] cannot be dispensed."
+					changeDate 2022-03-26T14:12:53.980+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_PAYMENT_CHANGE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] cannot be dispensed."
+					changeDate 2017-03-02T11:12:52.770+0200 language "English"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_PAYMENT_CHANGE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] kann nicht ausbezahlt werden."
+					changeDate 2017-03-02T11:12:52.770+0200 language "German"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_PAYMENT_CHANGE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] no se puede abonar."
+					changeDate 2017-11-20T17:41:06.520+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentChangeIncompleteQuestion_Instruction" textList {
+				TextToken {
+					text "Change not dispensable completely" changeDate
+					2022-03-26T14:12:53.980+0200 language "Arabic"
+				},
+				TextToken {
+					text "Change not dispensable completely" changeDate
+					2017-03-02T10:08:55.784+0200 language "English"
+				},
+				TextToken {
+					text "Wechselgeld nicht komplett auszahlbar" changeDate
+					2017-11-20T17:33:18.348+0200 language "German"
+				},
+				TextToken {
+					text "No se puede abonar todo el cambio." changeDate
+					2017-11-20T17:34:53.187+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentUnderpaidInfo_Message" textList {
+				TextToken {
+					text
+					"The payable amount of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_PAYMENT_AMOUNT;#C;&] was not paid completely.\r\n An amount of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCAINTAFW_PROP_TRANSACTION_DATA_SUM_MINOR[0];#C;&] has been paid."
+					changeDate 2022-03-26T14:12:53.980+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The payable amount of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_PAYMENT_AMOUNT;#C;&] was not paid completely.\r\n An amount of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCCAINTAFW_PROP_TRANSACTION_DATA_SUM_MINOR[0];#C;&] has been paid."
+					changeDate 2018-12-05T12:06:05.027+0200 language "English"
+				},
+				TextToken {
+					text
+					"Der zu zahlende Betrag von [&CCTAFW_PROP_PAYMENT_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] wurde nicht vollständig bezahlt.\r\n Ein Betrag von [&CCCAINTAFW_PROP_TRANSACTION_DATA_SUM_MINOR[0];#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] wurde bezahlt."
+					changeDate 2018-12-05T12:06:05.027+0200 language "German"
+				},
+				TextToken {
+					text "" changeDate 2018-12-05T11:43:57.935+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentChangeIncompleteQuestion_Button_No" textList {
+				TextToken {
+					text "No, credit whole change <BR>amount to account" changeDate
+					2022-03-26T14:12:53.980+0200 language "Arabic"
+				},
+				TextToken {
+					text "No, credit whole change <BR>amount to account" changeDate
+					2019-12-02T11:52:50.343+0200 language "English"
+				},
+				TextToken {
+					text "Nein, Wechselgeld komplett<BR>dem Konto gutschreiben" changeDate
+					2019-12-02T11:55:49.319+0200 language "German"
+				},
+				TextToken {
+					text "No, acreditar a cuenta<BR>cantidad total" changeDate
+					2019-12-02T11:54:33.751+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentChangeIncompleteQuestion_Message_ADA" textList {
+				TextToken {
+					text
+					"Do you want [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] to be dispensed? The rest amount is credited to your account."
+					changeDate 2022-03-26T14:12:53.980+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Do you want [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] to be dispensed? The rest amount is credited to your account."
+					changeDate 2017-03-02T10:51:23.280+0200 language "English"
+				},
+				TextToken {
+					text
+					"Soll der Betrag von [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] ausbezahlt werden? Der Restbetrag wird Ihrem Konto gutgeschrieben."
+					changeDate 2017-05-04T16:58:57.303+0300 language "German"
+				},
+				TextToken {
+					text
+					"¿Desea que le abone [&CCTAFW_PROP_LOW_AMOUNT_MINOR;#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&] en efectivo? El resto de la cantidad será abonado en su cuenta."
+					changeDate 2017-11-20T17:37:06.949+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentAccountingQuestion_Button_Yes_ADA" textList {
+				TextToken {
+					text "Accounting" changeDate 2022-03-26T14:12:53.980+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Accounting" changeDate 2017-01-26T14:41:57.456+0200 language
+					"English"
+				},
+				TextToken {
+					text "Kontobelastung" changeDate 2017-01-26T14:41:57.456+0200 language
+					"German"
+				},
+				TextToken {
+					text "Cuenta de débito" changeDate 2017-11-20T17:31:02.375+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentPayOutAccountingQuestion_Button_Yes" textList {
+				TextToken {
+					text "Credit account" changeDate 2022-03-26T14:12:53.980+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Credit account" changeDate 2018-06-01T10:25:38.908+0300 language
+					"English"
+				},
+				TextToken {
+					text "Kontogutschrift" changeDate 2018-06-01T10:25:38.908+0300 language
+					"German"
+				},
+				TextToken {
+					text "Acreditar a cuenta" changeDate 2018-06-01T10:25:38.908+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentPayOutAccountingQuestion_Button_No_ADA" textList {
+				TextToken {
+					text "Pay out change amount" changeDate 2022-03-26T14:12:53.980+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Pay out change amount" changeDate 2018-06-01T10:24:18.533+0300
+					language "English"
+				},
+				TextToken {
+					text "Wechselgeld auszahlen" changeDate 2018-06-01T10:24:18.533+0300
+					language "German"
+				},
+				TextToken {
+					text "Devolver la cantidad de cambio" changeDate
+					2018-06-01T10:24:18.533+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentPayOutAccountingQuestion_Instruction" textList {
+				TextToken {
+					text "Please select." changeDate 2022-03-26T14:12:53.980+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Please select." changeDate 2018-08-22T15:04:11.978+0300 language
+					"English"
+				},
+				TextToken {
+					text "Bitte wählen Sie." changeDate 2018-08-22T15:04:11.978+0300 language
+					"German"
+				},
+				TextToken {
+					text "Seleccione por favor." changeDate 2018-08-22T15:04:11.978+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentAccountingQuestion_Message" textList {
+				TextToken {
+					text
+					"Do you want the payment amount to be credited from your account or pay by cash?"
+					changeDate 2022-03-26T14:12:53.980+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Do you want the payment amount to be credited from your account or pay by cash?"
+					changeDate 2017-05-04T16:58:18.005+0300 language "English"
+				},
+				TextToken {
+					text
+					"Möchten Sie, dass der Rechnungsbetrag von Ihrem Konto abgebucht wird oder bar bezahlen?"
+					changeDate 2017-05-04T16:58:18.005+0300 language "German"
+				},
+				TextToken {
+					text
+					"¿Quiere que el abono se realice desde su cuenta or desea abonarlo con efectivo?"
+					changeDate 2017-11-20T17:33:57.386+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentAccountingQuestion_Button_No_ADA" textList {
+				TextToken {
+					text "Cash payment" changeDate 2022-03-26T14:12:53.980+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cash payment" changeDate 2017-01-26T14:41:28.110+0200 language
+					"English"
+				},
+				TextToken {
+					text "Barbezahlung" changeDate 2017-01-26T14:41:28.110+0200 language
+					"German"
+				},
+				TextToken {
+					text "Abono en efectivo" changeDate 2017-11-20T17:34:35.300+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentPayOutAccountingQuestion_Message_ADA" textList {
+				TextToken {
+					text "Should the change amount be paid out or credited to your account?"
+					changeDate 2022-03-26T14:12:53.980+0200 language "Arabic"
+				},
+				TextToken {
+					text "Should the change amount be paid out or credited to your account?"
+					changeDate 2018-08-22T15:02:34.275+0300 language "English"
+				},
+				TextToken {
+					text
+					"Soll der Wechselgeldbetrag ausbezahlt oder ihrem Konto gutgeschrieben werden?"
+					changeDate 2018-08-22T15:02:34.275+0300 language "German"
+				},
+				TextToken {
+					text "¿Debería el cambio ser devuelto o acreditado a su cuenta?"
+					changeDate 2018-08-22T15:02:34.275+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentChangeNotPossibleQuestion_Instruction" textList {
+				TextToken {
+					text "Change amount not dispensable" changeDate
+					2022-03-26T14:12:53.980+0200 language "Arabic"
+				},
+				TextToken {
+					text "Change amount not dispensable" changeDate
+					2017-03-02T10:52:31.809+0200 language "English"
+				},
+				TextToken {
+					text "Wechselgeld kann nicht ausbezahlt werden" changeDate
+					2017-03-02T10:52:31.809+0200 language "German"
+				},
+				TextToken {
+					text "No se puede abonar el cambio" changeDate
+					2017-11-20T17:37:48.289+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PayoutFallbackInfo_Message" textList {
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_EXCEPTION_AMOUNT;#C;&] could not be dispensed.\r\nThe amount is credited to your account."
+					changeDate 2022-03-26T14:12:53.980+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_EXCEPTION_AMOUNT;#C;&] could not be dispensed.\r\nThe amount is credited to your account."
+					changeDate 2018-12-05T11:30:09.596+0200 language "English"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_EXCEPTION_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] konnte nicht ausbezahlt werden.\r\nDer Betrag wird Ihrem Konto gutgeschrieben."
+					changeDate 2018-12-05T11:30:52.950+0200 language "German"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_EXCEPTION_AMOUNT;#C;&] no se puede abonar en efectivo.\r\nLa cantidad será abonada en su cuenta."
+					changeDate 2018-12-05T11:31:33.855+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentChangeNotPossibleInfo_Message" textList {
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_PAYMENT_CHANGE_AMOUNT;#C;&] cannot be dispensed."
+					changeDate 2022-03-26T14:12:53.980+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_PAYMENT_CHANGE_AMOUNT;#C;&] cannot be dispensed."
+					changeDate 2017-03-02T11:12:52.770+0200 language "English"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_PAYMENT_CHANGE_AMOUNT;#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] kann nicht ausbezahlt werden."
+					changeDate 2017-03-02T11:12:52.770+0200 language "German"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_PAYMENT_CHANGE_AMOUNT;#C;&] no se puede abonar."
+					changeDate 2017-11-20T17:40:54.751+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentPayOutAccountingQuestion_Message" textList {
+				TextToken {
+					text "Should the change amount be paid out or credited to your account?"
+					changeDate 2022-03-26T14:12:53.980+0200 language "Arabic"
+				},
+				TextToken {
+					text "Should the change amount be paid out or credited to your account?"
+					changeDate 2018-08-22T15:02:34.275+0300 language "English"
+				},
+				TextToken {
+					text
+					"Soll der Wechselgeldbetrag ausbezahlt oder ihrem Konto gutgeschrieben werden?"
+					changeDate 2018-08-22T15:02:34.275+0300 language "German"
+				},
+				TextToken {
+					text "¿Debería el cambio ser devuelto o acreditado a su cuenta?"
+					changeDate 2018-08-22T15:02:34.275+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PaymentChangeIncompleteQuestion_Button_Yes" textList {
+				TextToken {
+					text "Yes, pay out and credit<BR>rest amount to account" changeDate
+					2022-03-26T14:12:53.980+0200 language "Arabic"
+				},
+				TextToken {
+					text "Yes, pay out and credit<BR>rest amount to account" changeDate
+					2019-12-02T11:38:00.042+0200 language "English"
+				},
+				TextToken {
+					text "Ja, auszahlen und Rest<BR>dem Konto gutschreiben" changeDate
+					2019-12-02T11:38:00.042+0200 language "German"
+				},
+				TextToken {
+					text "Sí, la cantidad de pago<BR>resto en su cuenta" changeDate
+					2019-12-02T11:49:57.274+0200 language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.6"
+	}

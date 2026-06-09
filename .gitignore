@@ -1,0 +1,71 @@
+# Ignore everything
+*
+
+# But keep directories so we can un-ignore specific ones
+!*/
+
+
+
+
+# ===== Allowed folders only =====
+
+# Administration: src
+!Administration_PROJECT/src/**
+
+# Card project: src
+!Card_PROJECT/src/**
+
+# DDCHP project: mapping / nextstate / opcode
+!DDCHP_PROJECT_PRJ-SELF/mapping/**
+!DDCHP_PROJECT_PRJ-SELF/nextstate/**
+!DDCHP_PROJECT_PRJ-SELF/opcode/**
+!DDCMetaDataHP_PROJECT/src/**
+
+# Flow metadata + flow project: src + docImages
+!FlowMetaData_PROJECT/src/**
+!Flow_PROJECT_PRJ-SELF/src/**
+!Flow_PROJECT_PRJ-SELF/docImages/**
+
+# Form project: form
+!Form_PROJECT_PRJ_SELF/form/**
+
+# Journal project: src
+!Journal_PROJECT_PRJ-SELF/src/**
+
+# Parameter metadata + Properties: src
+!ParameterMetadata_PROJECT/src/**
+!Parameter_PROJECT_PRJ_SELF/src/**
+!Properties_PROJECT_PRJ_SELF/src/**
+!Parameter_PROJECT_PRJ_SELF/src/**
+!Parameter_PROJECT_PRJ_SELF/src-gen/**
+
+# Screen projects
+!Screen_PROJECT_PRJ_SELF/dialog/**
+!ScreenMetaData_PROJECT_PRJ-SELF/commondef/**
+!ScreenMetaData_PROJECT_PRJ-SELF/htmldef/**
+
+
+#Runtime Data project: src
+!RuntimeData_PROJECT_PRJ_SELF/src/**
+
+# Text project: src
+!Text_PROJECT_PRJ-SELF/src/**
+
+# Additional files for project (CONF / WSDL / XML)
+!/additional files for project/
+!/additional files for project/**
+
+#NDC : Src
+!NDCHP_PROJECT_PRJ_SELF/mapping/**
+!NDCHP_PROJECT_PRJ_SELF/mapping-gen/**
+!NDCHP_PROJECT_PRJ_SELF/nextstate/**
+!NDCHP_PROJECT_PRJ_SELF/nextstate-gen/**
+!NDCHP_PROJECT_PRJ_SELF/opcode/**
+!NDCHP_PROJECT_PRJ_SELF/opcode-gen/**
+
+
+
+# Track this file
+!.gitignore
+
+!.gitattributes

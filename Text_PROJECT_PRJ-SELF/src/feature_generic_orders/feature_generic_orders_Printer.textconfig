@@ -1,0 +1,152 @@
+Feature {
+	context "Printer" textDescriptions {
+		LanguageText {
+			textID "PRINT_GENORD_BODY_ITEMVALUE_ORDCASH" textList {
+				TextToken {
+					text "Currency" changeDate 2022-03-26T14:12:55.417+0200 language "Arabic"
+				},
+				TextToken {
+					text "Currency" changeDate 2018-09-06T15:28:12.716+0300 language
+					"English"
+				},
+				TextToken {
+					text "Währung" changeDate 2018-09-06T15:28:12.716+0300 language "German"
+				},
+				TextToken {
+					text "Moneda" changeDate 2018-09-06T15:28:12.716+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_GENORD_BODY_ITEMVALUE_ORDCURR" textList {
+				TextToken {
+					text "Foreign currency" changeDate 2022-03-26T14:12:55.417+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Foreign currency" changeDate 2018-09-06T15:30:02.952+0300 language
+					"English"
+				},
+				TextToken {
+					text "Fremdwährung" changeDate 2018-09-06T15:30:02.952+0300 language
+					"German"
+				},
+				TextToken {
+					text "Moneda extranjera" changeDate 2018-09-06T15:30:02.952+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_GENORD_BODY_AMOUNT" textList {
+				TextToken {
+					text "AMOUNT: " changeDate 2022-03-26T14:12:55.417+0200 language "Arabic"
+				},
+				TextToken {
+					text "AMOUNT: " changeDate 2015-01-29T19:01:14.370+0200 language
+					"English"
+				},
+				TextToken {
+					text "MENGE: " changeDate 2015-01-29T19:01:14.370+0200 language "German"
+				},
+				TextToken {
+					text "IMPORTE:" changeDate 2018-11-27T11:36:13.180+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_GENORD_BODY_ITEMVALUE_ORDPOST" textList {
+				TextToken {
+					text "Statement" changeDate 2022-03-26T14:12:55.417+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Statement" changeDate 2018-09-06T15:31:00.741+0300 language
+					"English"
+				},
+				TextToken {
+					text "Erklärung" changeDate 2018-09-06T15:31:00.741+0300 language
+					"German"
+				},
+				TextToken {
+					text "Declaración" changeDate 2018-09-06T15:31:00.741+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_GENORD_BODY_UNIT" textList {
+				TextToken {
+					text "UNIT:  " changeDate 2022-03-26T14:12:55.417+0200 language "Arabic"
+				},
+				TextToken {
+					text "UNIT:  " changeDate 2015-01-29T19:00:31.391+0200 language "English"
+				},
+				TextToken {
+					text "EINHEIT:" changeDate 2015-01-29T19:00:31.391+0200 language "German"
+				},
+				TextToken {
+					text "UNIDAD:" changeDate 2017-11-20T12:48:06.250+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_GENORD_BODY_ITEMVALUE_ORDCHQ" textList {
+				TextToken {
+					text "Checks" changeDate 2022-03-26T14:12:55.417+0200 language "Arabic"
+				},
+				TextToken {
+					text "Checks" changeDate 2018-09-06T15:26:03.718+0300 language "English"
+				},
+				TextToken {
+					text "Schecks" changeDate 2018-09-06T15:26:03.718+0300 language "German"
+				},
+				TextToken {
+					text "Cheques" changeDate 2018-09-06T15:26:03.718+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_GENORD_BODY_ITEM" textList {
+				TextToken {
+					text "ITEM: " changeDate 2022-03-26T14:12:55.417+0200 language "Arabic"
+				},
+				TextToken {
+					text "ITEM: " changeDate 2018-06-28T11:21:35.311+0300 language "English"
+				},
+				TextToken {
+					text "ART.: " changeDate 2018-06-28T11:21:35.311+0300 language "German"
+				},
+				TextToken {
+					text "ART.:" changeDate 2018-06-28T11:21:35.311+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_GENORD_DESCRIPTION_DESCRIPTION" textList {
+				TextToken {
+					text "ORDER RECEIPT" changeDate 2022-03-26T14:12:55.417+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "ORDER RECEIPT" changeDate 2015-01-29T19:02:57.724+0200 language
+					"English"
+				},
+				TextToken {
+					text "BESTELLUNGS-BELEG" changeDate 2015-01-29T19:02:57.724+0200 language
+					"German"
+				},
+				TextToken {
+					text "RECIBO DE PEDIDO" changeDate 2017-11-20T12:47:50.380+0200 language
+					"Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.4"
+	}

@@ -1,0 +1,389 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_AccountSelection_Button_TDR_C1_CDT" textList {
+				TextToken {
+					text "حساب البطاقة الإئتمانية " changeDate 2022-10-24T14:53:40.650+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Credit Card Account" changeDate 2022-10-24T14:53:40.650+0300
+					language "English"
+				},
+				TextToken {
+					text "Kreditkarte" changeDate 2015-02-20T11:34:06.574+0200 language
+					"German"
+				},
+				TextToken {
+					text "Tarjeta de crédito" changeDate 2017-11-21T09:22:13.492+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_1000" textList {
+				TextToken {
+					text "!نعتذر. حدث خطأ في الإعدادات" changeDate
+					2022-03-26T14:23:53.236+0200 language "Arabic"
+				},
+				TextToken {
+					text "We apologize. A configuration error has occurred." changeDate
+					2014-09-22T16:26:16.265+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte entschuldigen Sie. Es ist ein Fehler in der Konfiguration aufgetreten."
+					changeDate 2014-09-22T16:26:16.265+0300 language "German"
+				},
+				TextToken {
+					text
+					"Discúlpe las molestias. Se ha producido un error en la configuración."
+					changeDate 2017-11-21T09:11:24.526+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AccountSelection_Button_TDR_C1_CHK" textList {
+				TextToken {
+					text "الحساب الجاري" changeDate 2022-10-24T14:52:27.590+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Current Account" changeDate 2022-10-24T14:52:27.590+0300 language
+					"English"
+				},
+				TextToken {
+					text "Girokonto" changeDate 2015-02-20T11:28:22.261+0200 language
+					"German"
+				},
+				TextToken {
+					text "Cuenta corriente" changeDate 2017-11-21T09:18:27.819+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AccountSelection_Button_TDR_C1_SAV" textList {
+				TextToken {
+					text "حساب التوفير" changeDate 2022-10-24T14:51:41.226+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Saving Account" changeDate 2022-10-24T14:51:58.131+0300 language
+					"English"
+				},
+				TextToken {
+					text "Sparbuch" changeDate 2015-02-20T11:33:44.996+0200 language "German"
+				},
+				TextToken {
+					text "Libreta de ahorros" changeDate 2017-11-21T09:22:01.458+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AccountSelection_Button_TDR_C2_SAV" textList {
+				TextToken {
+					text "Savings" changeDate 2022-03-26T14:12:54.575+0200 language "Arabic"
+				},
+				TextToken {
+					text "Savings" changeDate 2015-02-20T11:35:08.577+0200 language "English"
+				},
+				TextToken {
+					text "Sparbuch" changeDate 2015-02-20T11:35:08.577+0200 language "German"
+				},
+				TextToken {
+					text "Libreta de ahorros" changeDate 2017-11-21T09:22:26.256+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_1000_ADA" textList {
+				TextToken {
+					text "نعتذر. حدث خطأ في الإعدادات" changeDate
+					2023-04-10T13:21:26.569+0300 language "Arabic"
+				},
+				TextToken {
+					text "We apologize. A configuration error has occurred." changeDate
+					2014-09-15T15:09:04.534+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte entschuldigen Sie. Es ist ein Fehler in der Konfiguration aufgetreten."
+					changeDate 2014-09-15T15:10:21.699+0300 language "German"
+				},
+				TextToken {
+					text
+					"Discúlpe las molestias. Se ha producido un error en la configuración."
+					changeDate 2017-11-21T09:11:30.186+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AccountSelection_Button_TDR_C2_CHK" textList {
+				TextToken {
+					text "Checking" changeDate 2022-03-26T14:12:54.575+0200 language "Arabic"
+				},
+				TextToken {
+					text "Checking" changeDate 2015-02-20T11:34:45.000+0200 language
+					"English"
+				},
+				TextToken {
+					text "Girokonto" changeDate 2015-02-20T11:34:45.000+0200 language
+					"German"
+				},
+				TextToken {
+					text "Cuenta corriente" changeDate 2017-11-21T09:22:20.616+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AccountSelection_Button_TDR_C2_CDT" textList {
+				TextToken {
+					text "Credit card" changeDate 2022-03-26T14:12:54.575+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Credit card" changeDate 2015-02-20T11:35:30.386+0200 language
+					"English"
+				},
+				TextToken {
+					text "Kreditkarte" changeDate 2015-02-20T11:35:30.386+0200 language
+					"German"
+				},
+				TextToken {
+					text "Tarjeta de crédito" changeDate 2017-11-21T09:22:31.831+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_000" textList {
+				TextToken {
+					text "!نعتذر. حدث خطأ في الإعدادات" changeDate
+					2022-03-26T14:23:53.236+0200 language "Arabic"
+				},
+				TextToken {
+					text "We apologize. A configuration error has occurred." changeDate
+					2014-09-22T16:26:16.265+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte entschuldigen Sie. Es ist ein Fehler in der Konfiguration aufgetreten."
+					changeDate 2014-09-22T16:26:16.265+0300 language "German"
+				},
+				TextToken {
+					text
+					"Discúlpe las molestias. Se ha producido un error en la configuración."
+					changeDate 2017-11-21T09:11:24.526+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_000_ADA" textList {
+				TextToken {
+					text "نعتذر. حدث خطأ في الإعدادات" changeDate
+					2023-04-10T13:21:11.916+0300 language "Arabic"
+				},
+				TextToken {
+					text "We apologize. A configuration error has occurred." changeDate
+					2014-09-22T16:26:16.265+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte entschuldigen Sie. Es ist ein Fehler in der Konfiguration aufgetreten."
+					changeDate 2014-09-22T16:26:16.265+0300 language "German"
+				},
+				TextToken {
+					text
+					"Discúlpe las molestias. Se ha producido un error en la configuración."
+					changeDate 2017-11-21T09:11:24.526+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AccountSelection_Button_TDR_C1_CDT_ADA" textList {
+				TextToken {
+					text "حساب البطاقة الإئتمانية " changeDate 2022-10-24T14:53:15.077+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Credit Card Account" changeDate 2022-10-24T14:53:15.077+0300
+					language "English"
+				},
+				TextToken {
+					text "Kreditkarte" changeDate 2015-02-20T11:34:06.574+0200 language
+					"German"
+				},
+				TextToken {
+					text "Tarjeta de crédito" changeDate 2017-11-21T09:22:13.492+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AccountSelection_Button_TDR_C1_CHK_ADA" textList {
+				TextToken {
+					text "الحساب الجاري" changeDate 2022-10-24T14:52:14.210+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Current Account" changeDate 2022-10-24T14:52:14.210+0300 language
+					"English"
+				},
+				TextToken {
+					text "Girokonto" changeDate 2015-02-20T11:28:22.261+0200 language
+					"German"
+				},
+				TextToken {
+					text "Cuenta corriente" changeDate 2017-11-21T09:18:27.819+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_AccountSelection_Button_TDR_C1_SAV_ADA" textList {
+				TextToken {
+					text "حساب التوفير" changeDate 2022-10-24T14:51:36.734+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Saving Account" changeDate 2022-10-24T14:51:26.130+0300 language
+					"English"
+				},
+				TextToken {
+					text "Sparbuch" changeDate 2015-02-20T11:33:44.996+0200 language "German"
+				},
+				TextToken {
+					text "Libreta de ahorros" changeDate 2017-11-21T09:22:01.458+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_TDR_C1_CDT" textList {
+				TextToken {
+					text "حساب البطاقة الإئتمانية " changeDate 2022-10-24T14:53:40.650+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Credit Card Account" changeDate 2022-10-24T14:53:40.650+0300
+					language "English"
+				},
+				TextToken {
+					text "Kreditkarte" changeDate 2015-02-20T12:34:06.574+0300 language
+					"German"
+				},
+				TextToken {
+					text "Tarjeta de crédito" changeDate 2017-11-21T10:22:13.492+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_TDR_C1_SAV" textList {
+				TextToken {
+					text "حساب التوفير" changeDate 2022-10-24T14:51:41.226+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Saving Account" changeDate 2022-10-24T14:51:58.131+0300 language
+					"English"
+				},
+				TextToken {
+					text "Sparbuch" changeDate 2015-02-20T12:33:44.996+0300 language "German"
+				},
+				TextToken {
+					text "Libreta de ahorros" changeDate 2017-11-21T10:22:01.458+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_TDR_C1_SAV_ADA" textList {
+				TextToken {
+					text "حساب التوفير" changeDate 2022-10-24T14:51:36.734+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Saving Account" changeDate 2022-10-24T14:51:26.130+0300 language
+					"English"
+				},
+				TextToken {
+					text "Sparbuch" changeDate 2015-02-20T12:33:44.996+0300 language "German"
+				},
+				TextToken {
+					text "Libreta de ahorros" changeDate 2017-11-21T10:22:01.458+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_TDR_C1_CDT_ADA" textList {
+				TextToken {
+					text "حساب البطاقة الإئتمانية " changeDate 2022-10-24T14:53:15.077+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Credit Card Account" changeDate 2022-10-24T14:53:15.077+0300
+					language "English"
+				},
+				TextToken {
+					text "Kreditkarte" changeDate 2015-02-20T12:34:06.574+0300 language
+					"German"
+				},
+				TextToken {
+					text "Tarjeta de crédito" changeDate 2017-11-21T10:22:13.492+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_TDR_C1_CHK" textList {
+				TextToken {
+					text "الحساب الجاري" changeDate 2022-10-24T14:52:27.590+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Current Account" changeDate 2022-10-24T14:52:27.590+0300 language
+					"English"
+				},
+				TextToken {
+					text "Girokonto" changeDate 2015-02-20T12:28:22.261+0300 language
+					"German"
+				},
+				TextToken {
+					text "Cuenta corriente" changeDate 2017-11-21T10:18:27.819+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_TDR_C1_CHK_ADA" textList {
+				TextToken {
+					text "الحساب الجاري" changeDate 2022-10-24T14:52:14.210+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "Current Account" changeDate 2022-10-24T14:52:14.210+0300 language
+					"English"
+				},
+				TextToken {
+					text "Girokonto" changeDate 2015-02-20T12:28:22.261+0300 language
+					"German"
+				},
+				TextToken {
+					text "Cuenta corriente" changeDate 2017-11-21T10:18:27.819+0300 language
+					"Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.6"
+	}

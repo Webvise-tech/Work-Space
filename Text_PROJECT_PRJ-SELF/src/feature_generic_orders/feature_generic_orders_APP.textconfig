@@ -1,0 +1,1764 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_*_Button_ORDPOST" textList {
+				TextToken {
+					text "Postal statements order" changeDate 2022-03-26T14:12:55.685+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Postal statements order" changeDate 2014-03-12T15:44:46.530+0200
+					language "English"
+				},
+				TextToken {
+					text "Kontoauszug-Zustellung" changeDate 2014-03-12T15:44:58.936+0200
+					language "German"
+				},
+				TextToken {
+					text "Pedido de extractos por correo" changeDate
+					2017-11-20T13:10:09.967+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderUnitSelection_Button_10_ADA" textList {
+				TextToken {
+					text "10 items" changeDate 2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "10 items" changeDate 2015-03-12T13:59:33.770+0200 language
+					"English"
+				},
+				TextToken {
+					text "10 Stück" changeDate 2015-03-12T13:59:33.770+0200 language "German"
+				},
+				TextToken {
+					text "10 artículos" changeDate 2017-11-20T13:31:28.559+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderCurrenciesConfirmation_Instruction" textList {
+				TextToken {
+					text "Foreign currencies order confirmation." changeDate
+					2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "Foreign currencies order confirmation." changeDate
+					2015-06-29T14:55:28.315+0300 language "English"
+				},
+				TextToken {
+					text "Bestätigung der Auslandswährung-Bestellung." changeDate
+					2015-06-29T14:55:28.315+0300 language "German"
+				},
+				TextToken {
+					text "Confirmación de pedido de monedas extranjeras." changeDate
+					2017-11-20T13:05:31.623+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_ORDCHQ_ADA" textList {
+				TextToken {
+					text "طلب دفتر شيكات\r\n" changeDate 2022-03-26T14:23:58.483+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Cheques order" changeDate 2014-03-12T15:44:49.768+0200 language
+					"English"
+				},
+				TextToken {
+					text "Scheck-Bestellung" changeDate 2014-03-12T15:45:00.408+0200 language
+					"German"
+				},
+				TextToken {
+					text "Pedido de cheques" changeDate 2017-11-20T13:10:50.701+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderCashConfirmation_Message" textList {
+				TextToken {
+					text
+					"Please confirm your cash amount order of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];#C;&].<BR><BR>[%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please confirm your cash amount order of [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];#C;&].<BR><BR>[%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2014-03-18T15:02:45.634+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte bestätigen Sie Ihre Bargeld-Bestellung über  [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&].<BR><BR>[%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2014-03-18T15:02:45.634+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, confirme su pedido de importe de efectivo de [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];#C;&] [&CCTAFW_PROP_CURRENCY_SYMBOL;;&].<BR><BR>[%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]\r\n"
+					changeDate 2017-11-20T13:17:50.957+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderAmountSelection_Instruction" textList {
+				TextToken {
+					text "Select your order amount." changeDate 2022-03-26T14:12:55.685+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Select your order amount." changeDate 2014-03-12T16:23:28.894+0200
+					language "English"
+				},
+				TextToken {
+					text "Wählen Sie Ihren Bestellbetrag." changeDate
+					2014-03-12T16:23:28.894+0200 language "German"
+				},
+				TextToken {
+					text "Seleccione el importe de su pedido." changeDate
+					2017-11-20T13:04:43.369+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderChequesConfirmation_Message" textList {
+				TextToken {
+					text
+					"Please confirm your cheques order of [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];;&] cheques. The cheques will be of the same type and contain the same address and name as at your last order. If you want to change the address and/or name, please contact your bank.<BR><BR>[%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please confirm your cheques order of [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];;&] cheques. The cheques will be of the same type and contain the same address and name as at your last order. If you want to change the address and/or name, please contact your bank.<BR><BR>[%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2014-03-18T15:02:45.634+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte bestätigen Sie Ihre Scheck-Bestellung über [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];;&] Schecks. Die Schecks sind vom gleichen Typ und enthalten die gleiche Adresse wie bei Ihrer letzten Bestellung. Falls Sie Namen oder Adresse ändern möchten, wenden Sie sich bitte an Ihre Bank.<BR><BR>[%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2014-03-18T15:02:45.634+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, confirme su pedido de cheques de [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];;&] cheques. Los cheques serán del mismo tipo y contendrán la misma dirección y nombre que en su último pedido. Si desea cambiar la dirección y/o el nombre, por favor, comuníquese con su banco.<BR><BR>[%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2017-11-20T13:25:45.819+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderAmountSelection_Instruction_ADA" textList {
+				TextToken {
+					text "Select your order amount." changeDate 2022-03-26T14:12:55.685+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Select your order amount." changeDate 2014-03-12T16:23:51.238+0200
+					language "English"
+				},
+				TextToken {
+					text "Wählen Sie Ihren Bestellbetrag." changeDate
+					2014-03-12T16:23:56.294+0200 language "German"
+				},
+				TextToken {
+					text "Seleccione el importe de su pedido." changeDate
+					2017-11-20T13:04:47.313+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_ORDCASH_ADA" textList {
+				TextToken {
+					text "You are in cash amount order" changeDate
+					2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "You are in cash amount order" changeDate
+					2014-03-12T17:01:17.816+0200 language "English"
+				},
+				TextToken {
+					text "Sie befinden sich in der Bargeld-Bestellung" changeDate
+					2014-03-12T17:01:17.816+0200 language "German"
+				},
+				TextToken {
+					text "Usted está en pedido de importe de efectivo" changeDate
+					2017-11-20T13:08:04.190+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderCompleteInfo_Message_ADA" textList {
+				TextToken {
+					text ".تمّت معالجة طلبكم بنجاح و هو قيد التنفيذ" changeDate
+					2023-06-17T12:16:48.105+0300 language "Arabic"
+				},
+				TextToken {
+					text "Your order has been successfully processed." changeDate
+					2023-06-17T12:12:51.496+0300 language "English"
+				},
+				TextToken {
+					text "Ihre Bestellung wurde erfolgreich bearbeitet." changeDate
+					2014-03-12T17:16:47.705+0200 language "German"
+				},
+				TextToken {
+					text "Su pedido ha sido procesado correctamente." changeDate
+					2017-11-20T12:43:14.103+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderCashFailedInfo_Instruction_ADA" textList {
+				TextToken {
+					text "Order incomplete." changeDate 2022-03-26T14:12:55.685+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Order incomplete." changeDate 2015-06-29T14:55:42.236+0300 language
+					"English"
+				},
+				TextToken {
+					text "Bestellung unvollständig." changeDate 2015-06-29T14:55:42.236+0300
+					language "German"
+				},
+				TextToken {
+					text "Pedido incompleto." changeDate 2017-11-20T12:44:57.050+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_ORDPOST_ADA" textList {
+				TextToken {
+					text "You are in postal statements order" changeDate
+					2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "You are in postal statements order" changeDate
+					2014-03-12T17:00:54.366+0200 language "English"
+				},
+				TextToken {
+					text "Sie befinden sich in der Kontoauszug-Zustellung" changeDate
+					2014-03-12T17:00:54.366+0200 language "German"
+				},
+				TextToken {
+					text "Usted está en pedido de extractos por correo" changeDate
+					2017-11-20T13:10:05.799+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderCurrenciesFailedInfo_Instruction_ADA" textList {
+				TextToken {
+					text "Order incomplete." changeDate 2022-03-26T14:12:55.685+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Order incomplete." changeDate 2015-06-29T14:55:03.074+0300 language
+					"English"
+				},
+				TextToken {
+					text "Bestellung unvollständig." changeDate 2015-06-29T14:55:03.074+0300
+					language "German"
+				},
+				TextToken {
+					text "Pedido incompleto." changeDate 2017-11-20T12:45:09.282+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderCurrenciesCurrencySelection_Instruction" textList {
+				TextToken {
+					text "Please select your currency." changeDate
+					2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please select your currency." changeDate
+					2014-03-10T10:23:24.194+0200 language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie Ihre Währung." changeDate
+					2014-03-10T10:23:24.194+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, seleccione su moneda." changeDate
+					2017-11-20T12:46:11.437+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderChequesFailedInfo_Instruction_ADA" textList {
+				TextToken {
+					text "طلب دفتر الشيكات غير صالح" changeDate 2022-03-26T14:23:58.483+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Order incomplete." changeDate 2015-06-29T14:55:42.236+0300 language
+					"English"
+				},
+				TextToken {
+					text "Bestellung unvollständig." changeDate 2015-06-29T14:55:42.236+0300
+					language "German"
+				},
+				TextToken {
+					text "Pedido incompleto." changeDate 2017-11-20T12:45:36.185+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderUnitSelection_Button_20_ADA" textList {
+				TextToken {
+					text "20 items" changeDate 2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "20 items" changeDate 2015-03-12T14:00:12.556+0200 language
+					"English"
+				},
+				TextToken {
+					text "20 Stück" changeDate 2015-03-12T14:08:05.694+0200 language "German"
+				},
+				TextToken {
+					text "20 artículos" changeDate 2017-11-20T13:31:33.574+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderCurrenciesFailedInfo_Instruction" textList {
+				TextToken {
+					text "Order incomplete." changeDate 2022-03-26T14:12:55.685+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Order incomplete." changeDate 2015-06-29T14:55:08.674+0300 language
+					"English"
+				},
+				TextToken {
+					text "Bestellung unvollständig." changeDate 2015-06-29T14:55:08.674+0300
+					language "German"
+				},
+				TextToken {
+					text "Pedido incompleto." changeDate 2017-11-20T12:45:06.256+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderShippingQuestion_Instruction" textList {
+				TextToken {
+					text "Select your shipping option." changeDate
+					2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "Select your shipping option." changeDate
+					2014-03-12T16:41:04.899+0200 language "English"
+				},
+				TextToken {
+					text "Wählen Sie Ihre Lieferoption aus." changeDate
+					2014-03-12T16:41:04.899+0200 language "German"
+				},
+				TextToken {
+					text "Seleccione su opción de envío." changeDate
+					2017-11-20T12:36:58.048+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderShippingQuestion_Button_NO_ADA" textList {
+				TextToken {
+					text "Pick up at counter" changeDate 2022-03-26T14:12:55.685+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Pick up at counter" changeDate 2014-03-12T17:03:40.134+0200
+					language "English"
+				},
+				TextToken {
+					text "Abholung am Schalter" changeDate 2014-03-12T17:03:53.395+0200
+					language "German"
+				},
+				TextToken {
+					text "Recoger en el mostrador" changeDate 2017-11-20T12:37:54.997+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderCashFailedInfo_Message" textList {
+				TextToken {
+					text "لم يتم معالجة طلبكم بالكامل\r\n" changeDate
+					2022-03-26T14:23:58.483+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your order was not completely processed." changeDate
+					2014-03-13T09:58:42.544+0200 language "English"
+				},
+				TextToken {
+					text "Ihre Bestellung wurde nicht vollständig durchgeführt." changeDate
+					2014-03-13T10:01:02.679+0200 language "German"
+				},
+				TextToken {
+					text "Su pedido no fue procesado completamente." changeDate
+					2017-11-20T13:27:03.350+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderShippingQuestion_Button_YES" textList {
+				TextToken {
+					text "Ship to my address" changeDate 2022-03-26T14:12:55.685+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Ship to my address" changeDate 2014-03-12T16:59:30.004+0200
+					language "English"
+				},
+				TextToken {
+					text "Nach Hause senden" changeDate 2014-03-12T16:59:30.004+0200 language
+					"German"
+				},
+				TextToken {
+					text "Enviar a mi dirección" changeDate 2017-11-20T12:37:23.739+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderUnitSelection_Button_10" textList {
+				TextToken {
+					text "10 items" changeDate 2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "10 items" changeDate 2015-03-12T13:59:33.770+0200 language
+					"English"
+				},
+				TextToken {
+					text "10 Stück" changeDate 2015-03-12T13:59:33.770+0200 language "German"
+				},
+				TextToken {
+					text "10 artículos" changeDate 2017-11-20T13:31:19.200+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_ORDCHQ" textList {
+				TextToken {
+					text "طلب دفتر شيكات\r\n" changeDate 2022-03-26T14:23:58.483+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Cheques order" changeDate 2014-03-12T15:42:53.644+0200 language
+					"English"
+				},
+				TextToken {
+					text "Scheck-Bestellung" changeDate 2014-03-12T15:42:53.644+0200 language
+					"German"
+				},
+				TextToken {
+					text "Pedido de cheques" changeDate 2017-11-20T13:10:44.589+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_ORDCHQ_ADA" textList {
+				TextToken {
+					text "طلب دفتر شيكات\r\n" changeDate 2022-03-26T14:23:58.483+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "You are in cheques order" changeDate 2014-03-12T17:00:54.366+0200
+					language "English"
+				},
+				TextToken {
+					text "Sie befinden sich in der Scheck-Bestellung" changeDate
+					2014-03-12T17:00:54.366+0200 language "German"
+				},
+				TextToken {
+					text "Usted está en pedido de cheques" changeDate
+					2017-11-20T13:11:02.708+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderChequesConfirmation_Instruction" textList {
+				TextToken {
+					text "Cheques order confirmation." changeDate
+					2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "Cheques order confirmation." changeDate
+					2015-06-29T14:56:10.734+0300 language "English"
+				},
+				TextToken {
+					text "Bestätigung der Scheck-Bestellung." changeDate
+					2015-06-29T14:56:10.734+0300 language "German"
+				},
+				TextToken {
+					text "Confirmación de pedido de cheques." changeDate
+					2017-11-20T13:14:56.375+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderPostalStatementsFailedInfo_Message" textList {
+				TextToken {
+					text "لم يتم معالجة طلبكم بالكامل\r\n" changeDate
+					2022-03-26T14:23:58.483+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your order was not completely processed." changeDate
+					2014-03-13T09:58:57.505+0200 language "English"
+				},
+				TextToken {
+					text "Ihre Bestellung wurde nicht vollständig durchgeführt." changeDate
+					2014-03-13T10:01:24.473+0200 language "German"
+				},
+				TextToken {
+					text "Su pedido no fue procesado completamente." changeDate
+					2017-11-20T13:27:23.981+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_ORDPOST_ADA" textList {
+				TextToken {
+					text "Postal statements order" changeDate 2022-03-26T14:12:55.685+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Postal statements order" changeDate 2014-03-12T15:44:49.768+0200
+					language "English"
+				},
+				TextToken {
+					text "Kontoauszug-Zustellung" changeDate 2014-03-12T15:45:00.408+0200
+					language "German"
+				},
+				TextToken {
+					text "Pedido de extractos por correo" changeDate
+					2017-11-20T13:10:13.303+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderCompleteInfo_Instruction" textList {
+				TextToken {
+					text "" changeDate 2023-06-17T12:15:35.648+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-06-17T12:15:35.648+0300 language "English"
+				},
+				TextToken {
+					text "Bestellung erfolgreich durchgeführt." changeDate
+					2014-09-22T16:34:13.825+0300 language "German"
+				},
+				TextToken {
+					text "Pedido procesado correctamente." changeDate
+					2017-11-20T12:42:49.485+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderAmountInput_Message_ADA" textList {
+				TextToken {
+					text
+					"Please use the number keys to input an amount. Please press Correct to clear your input, Confirm to accept your input, or press Cancel to abort."
+					changeDate 2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please use the number keys to input an amount. Please press Correct to clear your input, Confirm to accept your input, or press Cancel to abort."
+					changeDate 2014-07-28T20:28:56.426+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte nutzen Sie die Nummerntasten für die Betragseingabe. Drücken Sie Korrektur, um Ihre Eingabe zu löschen, Bestätigung zum Akzeptieren des eingegebenen Betrags oder Abbruch."
+					changeDate 2014-07-28T20:28:56.426+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, utilice las teclas numéricas para ingresar un importe. Por favor, presione Corregir para borrar su entrada, Confirmar para aceptar su entrada, o presione Cancelar para anular.\r\n"
+					changeDate 2017-11-20T13:49:02.381+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderUnitSelection_Button_20" textList {
+				TextToken {
+					text "20 items" changeDate 2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "20 items" changeDate 2015-03-12T14:00:12.556+0200 language
+					"English"
+				},
+				TextToken {
+					text "20 Stück" changeDate 2015-03-12T14:08:05.694+0200 language "German"
+				},
+				TextToken {
+					text "20 artículos" changeDate 2017-11-20T13:31:25.039+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderCashConfirmation_Instruction_ADA" textList {
+				TextToken {
+					text "Cash order confirmation." changeDate 2022-03-26T14:12:55.685+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Cash order confirmation." changeDate 2015-06-29T14:56:02.918+0300
+					language "English"
+				},
+				TextToken {
+					text "Bestätigung der Bargeld-Bestellung." changeDate
+					2015-06-29T14:56:02.918+0300 language "German"
+				},
+				TextToken {
+					text "Confirmación de pedido de efectivo." changeDate
+					2017-11-20T13:15:16.550+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderAmountInput_InputField_AMOUNT_INPUT_ADA" textList {
+				TextToken {
+					text "order amount" changeDate 2022-03-26T14:12:55.685+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "order amount" changeDate 2014-07-28T20:29:34.803+0300 language
+					"English"
+				},
+				TextToken {
+					text "Bestellbetrag" changeDate 2014-07-28T20:29:34.803+0300 language
+					"German"
+				},
+				TextToken {
+					text "importe de pedido" changeDate 2017-11-20T13:06:19.124+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderCompleteInfo_Instruction_ADA" textList {
+				TextToken {
+					text "" changeDate 2023-06-17T12:15:44.177+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-06-17T12:15:44.177+0300 language "English"
+				},
+				TextToken {
+					text "Bestellung erfolgreich durchgeführt." changeDate
+					2014-09-22T16:34:21.953+0300 language "German"
+				},
+				TextToken {
+					text "Pedido procesado correctamente." changeDate
+					2017-11-20T12:42:53.852+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_ORDCASH_ADA_Clicked" textList {
+				TextToken {
+					text "Cash amount order" changeDate 2022-03-26T14:12:55.685+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cash amount order" changeDate 2014-03-12T15:44:49.768+0200 language
+					"English"
+				},
+				TextToken {
+					text "Bargeld-Bestellung" changeDate 2014-03-12T15:45:00.408+0200
+					language "German"
+				},
+				TextToken {
+					text "Pedido de importe de efectivo" changeDate
+					2017-11-20T13:07:46.743+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_ORDPOST" textList {
+				TextToken {
+					text "Postal statements order" changeDate 2022-03-26T14:12:55.685+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Postal statements order" changeDate 2014-03-12T15:42:53.644+0200
+					language "English"
+				},
+				TextToken {
+					text "Kontoauszug-Zustellung" changeDate 2014-03-12T15:42:53.644+0200
+					language "German"
+				},
+				TextToken {
+					text "Pedido de extractos por correo" changeDate
+					2017-11-20T13:09:59.264+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_Order_Shipping_Information_2" textList {
+				TextToken {
+					text "Your order will be shipped to your home address." changeDate
+					2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your order will be shipped to your home address." changeDate
+					2014-03-13T09:54:22.726+0200 language "English"
+				},
+				TextToken {
+					text "Ihre Bestellung wird an Ihre hinterlegte Postadresse geschickt."
+					changeDate 2014-03-13T09:55:49.915+0200 language "German"
+				},
+				TextToken {
+					text "Su pedido será enviado a su domicilio." changeDate
+					2017-11-20T13:28:30.785+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_Order_Shipping_Information_1" textList {
+				TextToken {
+					text "You need to pick up your order at your bank." changeDate
+					2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "You need to pick up your order at your bank." changeDate
+					2014-03-13T09:54:50.525+0200 language "English"
+				},
+				TextToken {
+					text "Bitte holen Sie Ihre Bestellung am Schalter Ihrer Bank ab.\r\n"
+					changeDate 2014-03-13T09:55:18.449+0200 language "German"
+				},
+				TextToken {
+					text "Debe retirar su pedido en su banco." changeDate
+					2017-11-20T13:28:10.018+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_ORDCURR_ADA" textList {
+				TextToken {
+					text "You are in foreign currency order" changeDate
+					2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "You are in foreign currency order" changeDate
+					2014-03-12T17:02:26.207+0200 language "English"
+				},
+				TextToken {
+					text "Sie befinden sich in der Auslandswährung-Bestellung" changeDate
+					2014-03-12T17:02:26.207+0200 language "German"
+				},
+				TextToken {
+					text "Usted está en pedido de moneda extranjera" changeDate
+					2017-11-20T13:07:20.185+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderChequesConfirmation_Instruction_ADA" textList {
+				TextToken {
+					text "Cheques order confirmation." changeDate
+					2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "Cheques order confirmation." changeDate
+					2015-06-29T14:56:02.918+0300 language "English"
+				},
+				TextToken {
+					text "Bestätigung der Scheck-Bestellung." changeDate
+					2015-06-29T14:56:02.918+0300 language "German"
+				},
+				TextToken {
+					text "Confirmación de pedido de cheques." changeDate
+					2017-11-20T13:15:00.199+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderUnitSelection_Button_20_ADA_Clicked" textList {
+				TextToken {
+					text "20 items" changeDate 2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "20 items" changeDate 2015-03-12T14:00:12.556+0200 language
+					"English"
+				},
+				TextToken {
+					text "20 Stück" changeDate 2015-03-12T14:08:05.694+0200 language "German"
+				},
+				TextToken {
+					text "20 artículos" changeDate 2017-11-20T13:31:41.374+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_ORDCURR_ADA_Clicked" textList {
+				TextToken {
+					text "Foreign currency order" changeDate 2022-03-26T14:12:55.685+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Foreign currency order" changeDate 2014-03-12T15:44:49.768+0200
+					language "English"
+				},
+				TextToken {
+					text "Auslandswährung-Bestellung" changeDate 2014-03-12T15:50:18.741+0200
+					language "German"
+				},
+				TextToken {
+					text "Pedido de moneda extranjera" changeDate
+					2017-11-20T13:07:09.625+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderAmountInput_Instruction" textList {
+				TextToken {
+					text
+					"Please enter your order amount between [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] {#*.config.minAmount;#C;#} and [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] {#*.config.maxAmount;#C;#}, then press CONFIRM."
+					changeDate 2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please enter your order amount between [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] {#*.config.minAmount;#C;#} and [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] {#*.config.maxAmount;#C;#}, then press CONFIRM."
+					changeDate 2016-11-02T15:36:15.094+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte geben Sie Ihren Bestellbetrag zwischen {#*.config.minAmount;#C;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] und {#*.config.maxAmount;#C;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] ein und drücken BESTÄTIGUNG."
+					changeDate 2016-11-02T15:36:15.094+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, introduzca el importe de su pedido entre {#*.config.minAmount;#C;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&] y {#*.config.maxAmount;#C;#} [&CCTAFW_PROP_CURRENCY_SYMBOL;;&], luego presione CONFIRMAR."
+					changeDate 2017-11-20T13:30:13.731+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderShippingQuestion_Button_NO" textList {
+				TextToken {
+					text "Pick up at counter" changeDate 2022-03-26T14:12:55.685+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Pick up at counter" changeDate 2014-03-12T17:00:04.096+0200
+					language "English"
+				},
+				TextToken {
+					text "Abholung am Schalter" changeDate 2014-03-12T17:00:04.096+0200
+					language "German"
+				},
+				TextToken {
+					text "Recoger en el mostrador" changeDate 2017-11-20T12:37:50.986+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderCashFailedInfo_Message_ADA" textList {
+				TextToken {
+					text "لم يتم معالجة طلبكم بالكامل\r\n" changeDate
+					2022-03-26T14:23:58.483+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your order was not completely processed." changeDate
+					2014-03-13T09:58:47.349+0200 language "English"
+				},
+				TextToken {
+					text "Ihre Bestellung wurde nicht vollständig durchgeführt." changeDate
+					2014-03-13T10:01:06.751+0200 language "German"
+				},
+				TextToken {
+					text "Su pedido no fue procesado completamente." changeDate
+					2017-11-20T13:27:06.974+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderChequesConfirmation_Message_ADA" textList {
+				TextToken {
+					text
+					"Please confirm your cheques order of [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];;&] cheques. The cheques will be of the same type and contain the same address and name as at your last order. If you want to change the address and/or name, please contact your bank. [%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please confirm your cheques order of [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];;&] cheques. The cheques will be of the same type and contain the same address and name as at your last order. If you want to change the address and/or name, please contact your bank. [%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2014-03-18T15:02:45.634+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte bestätigen Sie Ihre Scheck-Bestellung über [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];;&] Schecks. Die Schecks sind vom gleichen Typ und enthalten die gleiche Adresse wie bei Ihrer letzten Bestellung. Falls Sie Namen oder Adresse ändern möchten, wenden Sie sich bitte an Ihre Bank. [%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2014-03-18T15:02:45.634+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, confirme su pedido de cheques de [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];;&] cheques. Los cheques serán del mismo tipo y contendrán la misma dirección y nombre que en su último pedido. Si desea cambiar la dirección y/o el nombre, por favor, comuníquese con su banco. [%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2017-11-20T13:26:12.217+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderCashConfirmation_Instruction" textList {
+				TextToken {
+					text "Cash order confirmation." changeDate 2022-03-26T14:12:55.685+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Cash order confirmation." changeDate 2015-06-29T14:56:10.734+0300
+					language "English"
+				},
+				TextToken {
+					text "Bestätigung der Bargeld-Bestellung." changeDate
+					2015-06-29T14:56:10.734+0300 language "German"
+				},
+				TextToken {
+					text "Confirmación de pedido de efectivo." changeDate
+					2017-11-20T13:15:13.326+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_ORDCURR" textList {
+				TextToken {
+					text "Foreign currency order" changeDate 2022-03-26T14:12:55.685+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Foreign currency order" changeDate 2014-03-12T15:44:46.530+0200
+					language "English"
+				},
+				TextToken {
+					text "Auslandswährung-Bestellung" changeDate 2014-03-12T15:50:13.230+0200
+					language "German"
+				},
+				TextToken {
+					text "Pedido de moneda extranjera" changeDate
+					2017-11-20T13:07:04.730+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderPostalStatementsFailedInfo_Instruction_ADA" textList {
+				TextToken {
+					text "Order incomplete." changeDate 2022-03-26T14:12:55.685+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Order incomplete." changeDate 2015-06-29T14:54:38.520+0300 language
+					"English"
+				},
+				TextToken {
+					text "Bestellung unvollständig." changeDate 2015-06-29T14:54:38.520+0300
+					language "German"
+				},
+				TextToken {
+					text "Pedido incompleto." changeDate 2017-11-20T12:45:15.663+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_ORDCHQ_ADA_Clicked" textList {
+				TextToken {
+					text "طلب دفتر شيكات\r\n" changeDate 2022-03-26T14:23:58.483+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Cheques order" changeDate 2014-03-12T15:44:49.768+0200 language
+					"English"
+				},
+				TextToken {
+					text "Scheck-Bestellung" changeDate 2014-03-12T15:45:00.408+0200 language
+					"German"
+				},
+				TextToken {
+					text "Pedido de cheques" changeDate 2017-11-20T13:10:53.581+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderCurrenciesConfirmation_Instruction_ADA" textList {
+				TextToken {
+					text "Foreign currencies order confirmation." changeDate
+					2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "Foreign currencies order confirmation." changeDate
+					2015-06-29T14:55:24.579+0300 language "English"
+				},
+				TextToken {
+					text "Bestätigung der Auslandswährung-Bestellung." changeDate
+					2015-06-29T14:55:24.579+0300 language "German"
+				},
+				TextToken {
+					text "Confirmación de pedido de monedas extranjeras." changeDate
+					2017-11-20T13:05:35.887+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderShippingQuestion_Instruction_ADA" textList {
+				TextToken {
+					text "Select your shipping option." changeDate
+					2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "Select your shipping option." changeDate
+					2014-03-12T16:56:34.111+0200 language "English"
+				},
+				TextToken {
+					text "Wählen Sie Ihre Lieferoption aus." changeDate
+					2014-03-12T16:56:40.955+0200 language "German"
+				},
+				TextToken {
+					text "Seleccione su opción de envío." changeDate
+					2017-11-20T12:37:06.276+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderShippingQuestion_Message" textList {
+				TextToken {
+					text
+					"Please select if your order is shipped to your home address, or if you pick it up at your bank counter."
+					changeDate 2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please select if your order is shipped to your home address, or if you pick it up at your bank counter."
+					changeDate 2014-03-12T17:09:12.187+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte wählen Sie, ob Ihre Bestellung zu Ihnen nach Hause geliefert werden soll oder ob Sie sie am Schalter Ihrer Bank abholen."
+					changeDate 2014-03-12T17:10:00.136+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, seleccione si su pedido se envía a su domicilio, o si lo recoge en el mostrador de su banco."
+					changeDate 2017-11-20T13:13:00.605+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_ORDCASH" textList {
+				TextToken {
+					text "Cash amount order" changeDate 2022-03-26T14:12:55.685+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cash amount order" changeDate 2014-03-12T15:44:46.530+0200 language
+					"English"
+				},
+				TextToken {
+					text "Bargeld-Bestellung" changeDate 2014-03-12T15:44:58.936+0200
+					language "German"
+				},
+				TextToken {
+					text "Pedido de importe de efectivo" changeDate
+					2017-11-20T13:07:53.007+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderCurrenciesFailedInfo_Message" textList {
+				TextToken {
+					text "لم يتم معالجة طلبكم بالكامل\r\n" changeDate
+					2022-03-26T14:23:58.483+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your order was not completely processed." changeDate
+					2014-09-22T16:34:38.193+0300 language "English"
+				},
+				TextToken {
+					text "Ihre Bestellung wurde nicht vollständig durchgeführt." changeDate
+					2014-09-22T16:34:38.193+0300 language "German"
+				},
+				TextToken {
+					text "Su pedido no fue procesado completamente." changeDate
+					2017-11-20T13:27:16.181+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderChequesFailedInfo_Message" textList {
+				TextToken {
+					text "تم الغاء طلب دفتر الشيكات" changeDate 2023-03-21T13:15:46.854+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "The Cheque book request has been canceled." changeDate
+					2023-03-21T13:15:46.854+0300 language "English"
+				},
+				TextToken {
+					text "Ihre Bestellung wurde nicht vollständig durchgeführt." changeDate
+					2014-03-13T10:01:02.679+0200 language "German"
+				},
+				TextToken {
+					text "Su pedido no fue procesado completamente." changeDate
+					2017-11-20T13:27:32.292+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderChequesFailedInfo_Instruction" textList {
+				TextToken {
+					text "" changeDate 2023-03-21T13:13:59.864+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2023-03-21T13:13:59.864+0300 language "English"
+				},
+				TextToken {
+					text "Bestellung unvollständig." changeDate 2015-06-29T14:55:57.573+0300
+					language "German"
+				},
+				TextToken {
+					text "Pedido incompleto." changeDate 2017-11-20T12:45:33.408+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderUnitInput_Instruction" textList {
+				TextToken {
+					text "Enter the number of items to order and press Confirm." changeDate
+					2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "Enter the number of items to order and press Confirm." changeDate
+					2014-03-12T16:21:57.342+0200 language "English"
+				},
+				TextToken {
+					text
+					"Geben Sie die gewünschte Stückanzahl ein und drücken Sie Bestätigung."
+					changeDate 2014-03-12T16:21:57.342+0200 language "German"
+				},
+				TextToken {
+					text "Introduzca el número de artículos a pedir y presione Confirmar."
+					changeDate 2017-11-20T13:49:37.450+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_ORDCASH_ADA" textList {
+				TextToken {
+					text "Cash amount order" changeDate 2022-03-26T14:12:55.685+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cash amount order" changeDate 2014-03-12T15:44:49.768+0200 language
+					"English"
+				},
+				TextToken {
+					text "Bargeld-Bestellung" changeDate 2014-03-12T15:45:00.408+0200
+					language "German"
+				},
+				TextToken {
+					text "Pedido de importe de efectivo" changeDate
+					2017-11-20T13:07:50.447+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderPostalStatementConfirmation_Instruction" textList {
+				TextToken {
+					text "Postal statements order confirmation." changeDate
+					2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "Postal statements order confirmation." changeDate
+					2015-06-29T14:54:58.577+0300 language "English"
+				},
+				TextToken {
+					text "Bestätigung der Kontoauszug-Bestellung." changeDate
+					2015-06-29T14:54:58.577+0300 language "German"
+				},
+				TextToken {
+					text "Confirmación de pedido de extractos por correo." changeDate
+					2017-11-20T13:15:05.166+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderPostalStatementsFailedInfo_Message_ADA" textList {
+				TextToken {
+					text "لم يتم معالجة طلبكم بالكامل\r\n" changeDate
+					2022-03-26T14:23:58.483+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your order was not completely processed." changeDate
+					2014-03-13T09:59:03.636+0200 language "English"
+				},
+				TextToken {
+					text "Ihre Bestellung wurde nicht vollständig durchgeführt." changeDate
+					2014-03-13T10:01:29.980+0200 language "German"
+				},
+				TextToken {
+					text "Su pedido no fue procesado completamente." changeDate
+					2017-11-20T13:27:26.885+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderShippingQuestion_Button_NO_ADA_Clicked" textList {
+				TextToken {
+					text "Pick up at counter" changeDate 2022-03-26T14:12:55.685+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Pick up at counter" changeDate 2014-03-12T17:06:09.974+0200
+					language "English"
+				},
+				TextToken {
+					text "Abholung am Schalter" changeDate 2014-03-12T17:06:24.101+0200
+					language "German"
+				},
+				TextToken {
+					text "Recoger en el mostrador" changeDate 2017-11-20T12:38:12.538+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderCurrenciesCurrencySelection_Instruction_ADA" textList {
+				TextToken {
+					text "Please select your currency." changeDate
+					2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please select your currency." changeDate
+					2014-09-22T16:34:29.909+0300 language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie Ihre Währung." changeDate
+					2014-09-22T16:34:29.909+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, seleccione su moneda." changeDate
+					2017-11-20T12:46:07.550+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderUnitSelection_Instruction" textList {
+				TextToken {
+					text "Please select the number of items." changeDate
+					2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please select the number of items." changeDate
+					2015-06-29T14:43:57.446+0300 language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie die Stückanzahl." changeDate
+					2015-06-29T14:43:57.446+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, seleccione el número de artículos." changeDate
+					2017-11-20T13:32:14.180+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderUnitInput_Message_ADA" textList {
+				TextToken {
+					text
+					"Please use the number keys to input the number of items requested. Please press Correct to clear your input, Confirm to accept your input, or press Cancel to abort."
+					changeDate 2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please use the number keys to input the number of items requested. Please press Correct to clear your input, Confirm to accept your input, or press Cancel to abort."
+					changeDate 2014-07-28T20:28:56.426+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte nutzen Sie die Nummerntasten für die Eingabe der Stückanzahl. Drücken Sie Korrektur, um Ihre Eingabe zu löschen, Bestätigung zum Akzeptieren der eingegebenen Nummer oder Abbruch."
+					changeDate 2014-07-28T20:28:56.426+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, utilice las teclas numéricas para ingresar la cantidad de artículos solicitados. Por favor, presione Corregir para borrar su entrada, Confirmar para aceptar su entrada, o presione Cancelar para anular."
+					changeDate 2017-11-20T13:47:50.336+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderShippingQuestion_Button_YES_ADA_Clicked" textList {
+				TextToken {
+					text "Ship to my address" changeDate 2022-03-26T14:12:55.685+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Ship to my address" changeDate 2014-03-12T17:06:02.295+0200
+					language "English"
+				},
+				TextToken {
+					text "Nach Hause senden" changeDate 2014-03-12T17:06:16.397+0200 language
+					"German"
+				},
+				TextToken {
+					text "Enviar a mi dirección" changeDate 2017-11-20T12:38:04.424+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderPostalStatementConfirmation_Instruction_ADA" textList {
+				TextToken {
+					text "Postal statements order confirmation." changeDate
+					2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "Postal statements order confirmation." changeDate
+					2015-06-29T14:54:49.169+0300 language "English"
+				},
+				TextToken {
+					text "Bestätigung der Kontoauszug-Bestellung." changeDate
+					2015-06-29T14:54:49.169+0300 language "German"
+				},
+				TextToken {
+					text "Confirmación de pedido de extractos por correo." changeDate
+					2017-11-20T13:15:08.518+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderChequesFailedInfo_Message_ADA" textList {
+				TextToken {
+					text "لم يتم معالجة طلبكم بالكامل\r\n" changeDate
+					2022-03-26T14:23:58.483+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your order was not completely processed." changeDate
+					2014-03-13T09:58:47.349+0200 language "English"
+				},
+				TextToken {
+					text "Ihre Bestellung wurde nicht vollständig durchgeführt." changeDate
+					2014-03-13T10:01:06.751+0200 language "German"
+				},
+				TextToken {
+					text "Su pedido no fue procesado completamente." changeDate
+					2017-11-20T13:27:36.424+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderCurrenciesConfirmation_Message_ADA" textList {
+				TextToken {
+					text
+					"Please confirm your cash amount order of  [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];#C;&] [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[48];;&]. [%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please confirm your cash amount order of  [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];#C;&] [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[48];;&]. [%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2014-03-18T15:02:05.695+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte bestätigen Sie Ihre Bestellung von Auslandswährung über [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];#C;&] [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[48];;&]. [%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2014-03-18T15:02:05.695+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, confirme su pedido de importe de efectivo de [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];#C;&] [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[48];;&]. [%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2017-11-20T13:20:36.901+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderCurrenciesConfirmation_Message" textList {
+				TextToken {
+					text
+					"Please confirm your cash amount order of [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[48];;&] [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];#C;&].<BR><BR>[%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please confirm your cash amount order of [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[48];;&] [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];#C;&].<BR><BR>[%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2014-03-18T15:02:17.320+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte bestätigen Sie Ihre Bestellung von Auslandswährung über [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];#C;&] [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[48];;&].<BR><BR>[%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2014-03-18T15:02:17.320+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, confirme su pedido de importe de efectivo de [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];#C;&] [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[48];;&].<BR><BR>[%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]\r\n"
+					changeDate 2017-11-20T13:19:59.302+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_ORDPOST_ADA_Clicked" textList {
+				TextToken {
+					text "Postal statements order" changeDate 2022-03-26T14:12:55.685+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Postal statements order" changeDate 2014-03-12T15:44:49.768+0200
+					language "English"
+				},
+				TextToken {
+					text "Kontoauszug-Zustellung" changeDate 2014-03-12T15:45:00.408+0200
+					language "German"
+				},
+				TextToken {
+					text "Pedido de extractos por correo" changeDate
+					2017-11-20T13:10:16.607+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderCashFailedInfo_Instruction" textList {
+				TextToken {
+					text "Order incomplete." changeDate 2022-03-26T14:12:55.685+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Order incomplete." changeDate 2015-06-29T14:55:57.573+0300 language
+					"English"
+				},
+				TextToken {
+					text "Bestellung unvollständig." changeDate 2015-06-29T14:55:57.573+0300
+					language "German"
+				},
+				TextToken {
+					text "Pedido incompleto." changeDate 2017-11-20T12:44:53.922+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_ORDCURR_ADA" textList {
+				TextToken {
+					text "Foreign currency order" changeDate 2022-03-26T14:12:55.685+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Foreign currency order" changeDate 2014-03-12T15:44:49.768+0200
+					language "English"
+				},
+				TextToken {
+					text "Auslandswährung-Bestellung" changeDate 2014-03-12T15:50:18.741+0200
+					language "German"
+				},
+				TextToken {
+					text "Pedido de moneda extranjera" changeDate
+					2017-11-20T13:07:07.233+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderUnitInput_InputField_AMOUNT_INPUT_ADA" textList {
+				TextToken {
+					text "number of items" changeDate 2022-03-26T14:12:55.685+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "number of items" changeDate 2014-07-28T20:29:34.803+0300 language
+					"English"
+				},
+				TextToken {
+					text "Stückanzahl" changeDate 2014-07-28T20:29:34.803+0300 language
+					"German"
+				},
+				TextToken {
+					text "número de artículos" changeDate 2017-11-20T13:32:24.396+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderShippingQuestion_Message_ADA" textList {
+				TextToken {
+					text
+					"Please select if your order is shipped to your home address, or if you pick it up at your bank counter."
+					changeDate 2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please select if your order is shipped to your home address, or if you pick it up at your bank counter."
+					changeDate 2014-03-12T17:09:44.024+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte wählen Sie, ob Ihre Bestellung zu Ihnen nach Hause geliefert werden soll oder ob Sie sie am Schalter Ihrer Bank abholen."
+					changeDate 2014-03-12T17:10:03.343+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, seleccione si su pedido se envía a su domicilio, o si lo recoge en el mostrador de su banco."
+					changeDate 2017-11-20T13:13:09.029+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderShippingQuestion_Button_YES_ADA" textList {
+				TextToken {
+					text "Ship to my address" changeDate 2022-03-26T14:12:55.685+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Ship to my address" changeDate 2014-03-12T17:02:45.084+0200
+					language "English"
+				},
+				TextToken {
+					text "Nach Hause senden" changeDate 2014-03-12T17:02:51.499+0200 language
+					"German"
+				},
+				TextToken {
+					text "Enviar a mi dirección" changeDate 2017-11-20T12:37:33.337+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderCompleteInfo_Message" textList {
+				TextToken {
+					text ".تمّت معالجة طلبكم بنجاح و هو قيد التنفيذ\r\n" changeDate
+					2023-06-17T12:16:42.846+0300 language "Arabic"
+				},
+				TextToken {
+					text "Your order has been successfully processed." changeDate
+					2023-06-17T12:12:47.635+0300 language "English"
+				},
+				TextToken {
+					text "Ihre Bestellung wurde erfolgreich bearbeitet." changeDate
+					2014-03-12T17:16:31.953+0200 language "German"
+				},
+				TextToken {
+					text "Su pedido ha sido procesado correctamente." changeDate
+					2017-11-20T12:43:10.468+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderUnitSelection_Instruction_ADA" textList {
+				TextToken {
+					text "Please select the number of items." changeDate
+					2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please select the number of items." changeDate
+					2015-06-29T14:44:43.353+0300 language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie die Stückanzahl." changeDate
+					2015-06-29T14:46:38.440+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, seleccione el número de artículos." changeDate
+					2017-11-20T13:32:10.596+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderPostalStatementsFailedInfo_Instruction" textList {
+				TextToken {
+					text "Order incomplete." changeDate 2022-03-26T14:12:55.685+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Order incomplete." changeDate 2015-06-29T14:54:42.552+0300 language
+					"English"
+				},
+				TextToken {
+					text "Bestellung unvollständig." changeDate 2015-06-29T14:54:42.552+0300
+					language "German"
+				},
+				TextToken {
+					text "Pedido incompleto." changeDate 2017-11-20T12:45:12.840+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderCashConfirmation_Message_ADA" textList {
+				TextToken {
+					text
+					"Please confirm your cash amount order of  [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]. [%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please confirm your cash amount order of  [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]. [%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2014-07-28T20:26:00.157+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte bestätigen Sie Ihre Bargeld-Bestellung über [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]. [%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2014-08-19T19:54:08.751+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, confirme su pedido de importe de efectivo de [&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[47];#C;&] [&CCTAFW_PROP_CURRENCY_ADA_TEXT;;&]. [%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2017-11-20T13:18:29.307+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderCurrenciesFailedInfo_Message_ADA" textList {
+				TextToken {
+					text "لم يتم معالجة طلبكم بالكامل\r\n" changeDate
+					2022-03-26T14:23:58.483+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your order was not completely processed." changeDate
+					2014-03-13T09:58:53.184+0200 language "English"
+				},
+				TextToken {
+					text "Ihre Bestellung wurde nicht vollständig durchgeführt." changeDate
+					2014-03-13T10:01:18.014+0200 language "German"
+				},
+				TextToken {
+					text "Su pedido no fue procesado completamente." changeDate
+					2017-11-20T13:27:19.629+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderPostalStatementConfirmation_Message" textList {
+				TextToken {
+					text
+					"Please confirm your post statements order.<BR><BR>[%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please confirm your post statements order.<BR><BR>[%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2014-03-18T15:01:17.188+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte bestätigen Sie die Bestellung über die Zustellung Ihrer Kontoauszüge.<BR><BR>[%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2014-03-18T15:01:17.188+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, confirme su pedido de extractos por correo.<BR><BR>[%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2017-11-20T13:22:39.045+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_ORDCURR" textList {
+				TextToken {
+					text "Foreign currency order" changeDate 2022-03-26T14:12:55.685+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Foreign currency order" changeDate 2014-03-12T15:42:53.644+0200
+					language "English"
+				},
+				TextToken {
+					text "Auslandswährung-Bestellung" changeDate 2014-03-12T15:50:06.439+0200
+					language "German"
+				},
+				TextToken {
+					text "Pedido de moneda extranjera" changeDate
+					2017-11-20T13:07:01.026+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderUnitSelection_Button_10_ADA_Clicked" textList {
+				TextToken {
+					text "10 items" changeDate 2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text "10 items" changeDate 2015-03-12T13:59:33.770+0200 language
+					"English"
+				},
+				TextToken {
+					text "10 Stück" changeDate 2015-03-12T13:59:33.770+0200 language "German"
+				},
+				TextToken {
+					text "10 artículos" changeDate 2017-11-20T13:31:36.782+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_ORDCASH" textList {
+				TextToken {
+					text "Cash amount order" changeDate 2022-03-26T14:12:55.685+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Cash amount order" changeDate 2014-03-12T15:42:53.644+0200 language
+					"English"
+				},
+				TextToken {
+					text "Bargeld-Bestellung" changeDate 2014-03-12T15:42:53.644+0200
+					language "German"
+				},
+				TextToken {
+					text "Pedido de importe de efectivo" changeDate
+					2017-11-20T13:07:56.311+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_ORDCHQ" textList {
+				TextToken {
+					text "طلب دفتر شيكات\r\n" changeDate 2022-03-26T14:23:58.483+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Cheques order" changeDate 2014-03-12T15:44:46.530+0200 language
+					"English"
+				},
+				TextToken {
+					text "Scheck-Bestellung" changeDate 2014-03-12T15:44:58.936+0200 language
+					"German"
+				},
+				TextToken {
+					text "Pedido de cheques" changeDate 2017-11-20T13:10:47.861+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_OrderPostalStatementConfirmation_Message_ADA" textList {
+				TextToken {
+					text
+					"Please confirm your post statements order. [%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2022-03-26T14:12:55.685+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please confirm your post statements order. [%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2014-03-18T15:01:08.383+0200 language "English"
+				},
+				TextToken {
+					text
+					"Bitte bestätigen Sie die Bestellung über die Zustellung Ihrer Kontoauszüge. [%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2014-03-18T15:01:08.383+0200 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, confirme su pedido de extractos por correo. [%WX_TEXT[GUI_Order_Shipping_Information_[&CCTAFW_PROP_CUSTOMER_INPUT_VARIABLE[49];;0&]];%]"
+					changeDate 2017-11-20T13:23:10.059+0200 language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.6"
+	}

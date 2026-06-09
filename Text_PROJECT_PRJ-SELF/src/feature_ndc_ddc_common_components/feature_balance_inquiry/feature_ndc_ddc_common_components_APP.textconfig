@@ -1,0 +1,295 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Message_1_1" textList {
+				TextToken {
+					text
+					"For account [&CCTAFW_PROP_EMV_PAN;#Filter;&]<br>Your account balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]\r\n"
+					changeDate 2022-03-26T14:12:54.386+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"For account [&CCTAFW_PROP_EMV_PAN;#Filter;&]<br>Your account balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]\r\n"
+					changeDate 2017-01-31T16:22:57.522+0200 language "English"
+				},
+				TextToken {
+					text
+					"Für Konto [&CCTAFW_PROP_EMV_PAN;#Filter;&]<br>Ihr Kontostand beträgt [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]"
+					changeDate 2017-01-31T16:22:57.522+0200 language "German"
+				},
+				TextToken {
+					text
+					"Para la cuenta [&CCTAFW_PROP_EMV_PAN;#Filter;&]<br>Su saldo es [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]"
+					changeDate 2017-11-21T09:34:18.945+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Message_0_2" textList {
+				TextToken {
+					text
+					"For account [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]<br>Your account balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]<br>Your available balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[2];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]"
+					changeDate 2022-03-26T14:12:54.386+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"For account [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]<br>Your account balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]<br>Your available balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[2];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]"
+					changeDate 2017-01-31T16:23:13.726+0200 language "English"
+				},
+				TextToken {
+					text
+					"Für Konto [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]<br>Ihr Kontostand beträgt [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]<br>Das verfügbare Guthaben beträgt [&CCHPFW_PROP_DISPLAY_VARIABLE[2];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]"
+					changeDate 2017-01-31T16:23:13.726+0200 language "German"
+				},
+				TextToken {
+					text
+					"Para la cuenta [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]<br>Su saldo es [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]<br>El saldo disponible es [&CCHPFW_PROP_DISPLAY_VARIABLE[2];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]"
+					changeDate 2017-11-21T09:35:01.153+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Message_1_0" textList {
+				TextToken {
+					text
+					"For account [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]<br>Your account balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]"
+					changeDate 2022-03-26T14:12:54.386+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"For account [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]<br>Your account balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]"
+					changeDate 2017-01-31T16:22:35.085+0200 language "English"
+				},
+				TextToken {
+					text
+					"Für Konto [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]<br>Ihr Kontostand beträgt [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]"
+					changeDate 2017-01-31T16:22:35.085+0200 language "German"
+				},
+				TextToken {
+					text
+					"Para la cuenta [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]<br>Su saldo es [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]"
+					changeDate 2017-11-21T09:29:42.818+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Message_0_1" textList {
+				TextToken {
+					text
+					"For account [&CCTAFW_PROP_EMV_PAN;#Filter;&]<br>Your account balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]<br>Your available balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[2];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]"
+					changeDate 2022-03-26T14:12:54.386+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"For account [&CCTAFW_PROP_EMV_PAN;#Filter;&]<br>Your account balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]<br>Your available balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[2];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]"
+					changeDate 2017-01-31T16:22:46.282+0200 language "English"
+				},
+				TextToken {
+					text
+					"Für Konto [&CCTAFW_PROP_EMV_PAN;#Filter;&]<br>Ihr Kontostand beträgt [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]<br>Das verfügbare Guthaben beträgt [&CCHPFW_PROP_DISPLAY_VARIABLE[2];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]"
+					changeDate 2017-01-31T16:22:46.282+0200 language "German"
+				},
+				TextToken {
+					text
+					"Para la cuenta [&CCTAFW_PROP_EMV_PAN;#Filter;&]<br>Su saldo es [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]<br>El saldo disponible es [&CCHPFW_PROP_DISPLAY_VARIABLE[2];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]"
+					changeDate 2017-11-21T09:33:52.105+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Message_1_2" textList {
+				TextToken {
+					text
+					"For account [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]<br>Your account balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]"
+					changeDate 2022-03-26T14:12:54.386+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"For account [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]<br>Your account balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]"
+					changeDate 2017-01-31T16:23:30.603+0200 language "English"
+				},
+				TextToken {
+					text
+					"Für Konto [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]<br>Ihr Kontostand beträgt [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]"
+					changeDate 2017-01-31T16:23:30.603+0200 language "German"
+				},
+				TextToken {
+					text
+					"Para la cuenta [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]<br>Su saldo es [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]"
+					changeDate 2017-11-21T09:35:25.312+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Message" textList {
+				TextToken {
+					text " :الرصيد [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]" changeDate
+					2025-10-08T08:40:55.506+0300 language "Arabic"
+				},
+				TextToken {
+					text "Balance: [&CCHPFW_PROP_DISPLAY_VARIABLE[0];;&]" changeDate
+					2024-06-07T17:01:06.647+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;0&]];Fehler%]"
+					changeDate 2014-10-13T12:00:08.723+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;0&]];Error%]"
+					changeDate 2017-11-21T08:30:52.677+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Message_0_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_ADA_PRIVACY_START];WX_ADA_SPEAK_PRIVATE%] رقم الحساب [&CCHPFW_PROP_DISPLAY_VARIABLE[5];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[5];;&]. الرصيد المتوفر [&CCHPFW_PROP_DISPLAY_VARIABLE[5];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&][%WX_TEXT[GUI_ADA_PRIVACY_STOP];WX_ADA_SPEAK_ALL%]"
+					changeDate 2023-03-12T01:33:44.630+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_ADA_PRIVACY_START];WX_ADA_SPEAK_PRIVATE%]Your account balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]. Your available balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[2];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&][%WX_TEXT[GUI_ADA_PRIVACY_STOP];WX_ADA_SPEAK_ALL%]"
+					changeDate 2014-10-13T12:00:32.015+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_ADA_PRIVACY_START];WX_ADA_SPEAK_PRIVATE%]Ihr Kontostand beträgt [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]. Das verfügbare Guthaben beträgt [&CCHPFW_PROP_DISPLAY_VARIABLE[2];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&][%WX_TEXT[GUI_ADA_PRIVACY_STOP];WX_ADA_SPEAK_ALL%]"
+					changeDate 2017-11-21T11:01:24.578+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_ADA_PRIVACY_START];WX_ADA_SPEAK_PRIVATE%]Su saldo es [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]. El saldo disponible es [&CCHPFW_PROP_DISPLAY_VARIABLE[2];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&][%WX_TEXT[GUI_ADA_PRIVACY_STOP];WX_ADA_SPEAK_ALL%]"
+					changeDate 2017-11-21T10:49:48.010+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Message_1" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_1_[&CCTAFW_PROP_TRANSACTION_TECHNOLOGY;;0&]];Error%]"
+					changeDate 2022-03-26T14:12:54.386+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_1_[&CCTAFW_PROP_TRANSACTION_TECHNOLOGY;;0&]];Error%]"
+					changeDate 2016-11-24T14:04:15.471+0200 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_1_[&CCTAFW_PROP_TRANSACTION_TECHNOLOGY;;0&]];Fehler%]"
+					changeDate 2016-11-24T14:04:15.471+0200 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_1_[&CCTAFW_PROP_TRANSACTION_TECHNOLOGY;;0&]];Error%]"
+					changeDate 2016-11-24T14:04:15.471+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Message_0" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_0_[&CCTAFW_PROP_TRANSACTION_TECHNOLOGY;;0&]];Error%]"
+					changeDate 2022-03-26T14:12:54.386+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_0_[&CCTAFW_PROP_TRANSACTION_TECHNOLOGY;;0&]];Error%]"
+					changeDate 2016-06-03T13:45:31.352+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_0_[&CCTAFW_PROP_TRANSACTION_TECHNOLOGY;;0&]];Fehler%]"
+					changeDate 2016-06-03T13:45:31.352+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_0_[&CCTAFW_PROP_TRANSACTION_TECHNOLOGY;;0&]];Error%]"
+					changeDate 2017-11-21T08:32:42.750+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Message_1_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_ADA_PRIVACY_START];WX_ADA_SPEAK_PRIVATE%] رقم الحساب [&CCHPFW_PROP_DISPLAY_VARIABLE[5];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[5];;&]. الرصيد المتوفر [&CCHPFW_PROP_DISPLAY_VARIABLE[5];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&][%WX_TEXT[GUI_ADA_PRIVACY_STOP];WX_ADA_SPEAK_ALL%]"
+					changeDate 2023-03-12T01:34:13.266+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_ADA_PRIVACY_START];WX_ADA_SPEAK_PRIVATE%]Your account balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&][%WX_TEXT[GUI_ADA_PRIVACY_STOP];WX_ADA_SPEAK_ALL%]"
+					changeDate 2014-10-13T12:02:37.067+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_ADA_PRIVACY_START];WX_ADA_SPEAK_PRIVATE%]Ihr Kontostand beträgt [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&][%WX_TEXT[GUI_ADA_PRIVACY_STOP];WX_ADA_SPEAK_ALL%]"
+					changeDate 2014-10-13T12:02:37.067+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_ADA_PRIVACY_START];WX_ADA_SPEAK_PRIVATE%]Su saldo es [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&][%WX_TEXT[GUI_ADA_PRIVACY_STOP];WX_ADA_SPEAK_ALL%]"
+					changeDate 2017-11-21T09:37:11.671+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"[%IF_TEXT[P,CCTAFW_PROP_CARD_CLASS_DEFAULT[0],DEFAULT CARD TABLE 0]; رقم الحساب: [&QT_ACCOUNT_DATA_SELECTED[0];;&]%]<br>\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[0],EX:!EMPTY];الرصيد الحالي: %] \r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[0],EX:!EMPTY]; [&QT_BALANCE_INQUIRY_HOST_RESULT[1];;&]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],JOD]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_JOD_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],USD]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_USD_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],GBP]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_GBP_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],EUR]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_EUR_ADA];%]%]\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[0],EX:!EMPTY]; and %]\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[0],EX:!EMPTY]; [&QT_BALANCE_INQUIRY_HOST_RESULT[2];;&]%]\r\n<br>\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[3],EX:!EMPTY];الرصيد الحُر: %] \r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[3],EX:!EMPTY]; [&QT_BALANCE_INQUIRY_HOST_RESULT[4];;&]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],JOD]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_JOD_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],USD]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_USD_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],GBP]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_GBP_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],EUR]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_EUR_ADA];%]%]\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[3],EX:!EMPTY]; and %]\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[3],EX:!EMPTY]; [&QT_BALANCE_INQUIRY_HOST_RESULT[5];;&]%]"
+					changeDate 2024-04-01T00:16:40.937-0900 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%IF_TEXT[P,CCTAFW_PROP_CARD_CLASS_DEFAULT[0],DEFAULT CARD TABLE 0]; Account Number: [&QT_ACCOUNT_DATA_SELECTED[0];;&]%]<br>\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[0],EX:!EMPTY];Available Balance: %] \r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[0],EX:!EMPTY]; [&QT_BALANCE_INQUIRY_HOST_RESULT[1];;&]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],JOD]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_JOD_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],USD]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_USD_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],GBP]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_GBP_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],EUR]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_EUR_ADA];%]%]\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[0],EX:!EMPTY]; and %]\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[0],EX:!EMPTY]; [&QT_BALANCE_INQUIRY_HOST_RESULT[2];;&]%]\r\n<br>\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[3],EX:!EMPTY];Current Balance: %] \r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[3],EX:!EMPTY]; [&QT_BALANCE_INQUIRY_HOST_RESULT[4];;&]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],JOD]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_JOD_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],USD]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_USD_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],GBP]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_GBP_ADA];%]%]\r\n[%IF_TEXT[P,QT_ACCOUNT_DATA_SELECTED[2],EUR]; [%WX_TEXT[GUI_*_Label_CurrencySymbol_EUR_ADA];%]%]\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[3],EX:!EMPTY]; and %]\r\n[%IF_TEXT[P,QT_BALANCE_INQUIRY_HOST_RESULT[3],EX:!EMPTY]; [&QT_BALANCE_INQUIRY_HOST_RESULT[5];;&]%]"
+					changeDate 2023-09-05T11:04:49.192+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;0&]_ADA];Fehler%]"
+					changeDate 2014-10-13T12:00:08.723+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_BalanceInquiryInfo_Message_[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;0&]_ADA];Error%]"
+					changeDate 2017-11-21T08:31:03.923+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_BalanceInquiryInfo_Message_0_0" textList {
+				TextToken {
+					text
+					"For account [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]<br>Your account balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]<br>Your available balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[2];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]"
+					changeDate 2022-03-26T14:12:54.386+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"For account [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]<br>Your account balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]<br>Your available balance amounts to [&CCHPFW_PROP_DISPLAY_VARIABLE[2];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]"
+					changeDate 2017-01-31T16:22:03.371+0200 language "English"
+				},
+				TextToken {
+					text
+					"Für Konto [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]<br>Ihr Kontostand beträgt [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]<br>Das verfügbare Guthaben beträgt [&CCHPFW_PROP_DISPLAY_VARIABLE[2];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]"
+					changeDate 2017-01-31T16:22:03.371+0200 language "German"
+				},
+				TextToken {
+					text
+					"Para la cuenta [&CCTAFW_PROP_CARDHOLDER_ACCOUNT;#Filter;&]<br>Su saldo es [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]<br>El saldo disponible es [&CCHPFW_PROP_DISPLAY_VARIABLE[2];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]"
+					changeDate 2017-11-21T09:29:47.756+0200 language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.24.0"
+	}

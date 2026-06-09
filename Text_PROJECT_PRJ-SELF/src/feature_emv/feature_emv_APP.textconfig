@@ -1,0 +1,888 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_EmvTransLogECash_Label_Number" textList {
+				TextToken {
+					text "Number" changeDate 2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Number" changeDate 2019-09-27T13:58:55.251+0300 language "English"
+				},
+				TextToken {
+					text "Nummer" changeDate 2019-09-27T13:58:55.251+0300 language "German"
+				},
+				TextToken {
+					text "Number" changeDate 2019-09-27T13:58:55.251+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_GeneralErrorInfo_Message_ERR133000" textList {
+				TextToken {
+					text ".نعتذر، لقد تّم رفض طلبك" changeDate 2022-03-26T14:24:00.228+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "We apologize. Your request has been declined." changeDate
+					2016-05-09T16:29:45.084+0300 language "English"
+				},
+				TextToken {
+					text "Wir entschuldigen uns. Ihre Anfrage wurde abgelehnt." changeDate
+					2016-05-09T16:29:45.084+0300 language "German"
+				},
+				TextToken {
+					text "Lo sentimos. Su solicitud ha sido rechazada." changeDate
+					2017-11-20T10:29:25.035+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Event_10008_EMVCL_INSERT_CARD_Instruction_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_IdleLoopPresentation_Instruction_IDCU_[&CCTAFW_PROP_IDCU_INSTALLED;;1&]_0_ADA];الرجاء إدخَالْ بِطَاقَتٌكَ%]"
+					changeDate 2023-03-12T01:32:01.330+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_IdleLoopPresentation_Instruction_IDCU_[&CCTAFW_PROP_IDCU_INSTALLED;;1&]_0_ADA];Please insert your card%]"
+					changeDate 2022-04-25T21:25:07.126+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_IdleLoopPresentation_Instruction_IDCU_[&CCTAFW_PROP_IDCU_INSTALLED;;1&]_0_ADA];Bitte geben Sie Ihre Karte ein.%]"
+					changeDate 2017-08-02T13:28:34.055+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_IdleLoopPresentation_Instruction_IDCU_[&CCTAFW_PROP_IDCU_INSTALLED;;1&]_0_ADA];Por favor, introduzca su tarjeta.%]"
+					changeDate 2017-11-20T10:45:43.607+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Event_10007_EMVCL_INSERT_OR_SWIPE_CARD_Message" textList {
+				TextToken {
+					text "Please insert or swipe your card." changeDate
+					2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please insert or swipe your card." changeDate
+					2017-07-03T11:30:42.017+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie Ihre Karte ein oder ziehen Ihre Karte durch."
+					changeDate 2017-07-03T11:30:42.017+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca o deslize su tarjeta." changeDate
+					2017-11-20T10:44:56.922+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvApplicationSelection_Instruction_ADA" textList {
+				TextToken {
+					text "Please choose a payment system." changeDate
+					2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please choose a payment system." changeDate
+					2013-05-21T12:21:05.806+0300 language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie ein Zahlungssystem." changeDate
+					2013-05-21T12:21:05.806+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, elija un sistema de pago." changeDate
+					2017-11-20T10:48:48.805+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvApplicationReselectionInfo_Message" textList {
+				TextToken {
+					text
+					"The selected payment system cannot process this transaction.<br><br>Please choose a different payment system in the next step."
+					changeDate 2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The selected payment system cannot process this transaction.<br><br>Please choose a different payment system in the next step."
+					changeDate 2013-05-21T12:21:05.806+0300 language "English"
+				},
+				TextToken {
+					text
+					"Das gewählte Zahlungssystem kann diese Transaktion nicht bearbeiten.<br><br>Bitte wählen Sie im nächsten Schritt ein anderes Zahlungssystem."
+					changeDate 2013-05-21T12:21:05.806+0300 language "German"
+				},
+				TextToken {
+					text
+					"El sistema de pago seleccionado no puede procesar esta transacción.<br><br>Por favor, elija un sistema de pago diferente en el siguiente paso."
+					changeDate 2017-11-20T10:48:37.893+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Event_10007_EMVCL_PRESENT_CARD_AGAIN_Message" textList {
+				TextToken {
+					text "الرجاء إعادة تمرير البطاقة" changeDate 2023-03-14T14:15:20.804+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Please present your card again." changeDate
+					2017-07-03T11:44:17.289+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte halten Sie ihre Karte erneut vor den kontaktlosen Kartenleser."
+					changeDate 2017-07-03T11:44:17.289+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, presente su tarjeta de nuevo." changeDate
+					2017-11-20T10:45:13.305+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLogECash_Label_Country" textList {
+				TextToken {
+					text "Country" changeDate 2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Country" changeDate 2019-09-27T13:57:48.100+0300 language "English"
+				},
+				TextToken {
+					text "Land" changeDate 2019-09-27T13:57:48.100+0300 language "German"
+				},
+				TextToken {
+					text "Lugar" changeDate 2019-09-27T13:53:10.002+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Event_10008_EMVCL_INSERT_CARD_Message_ADA" textList {
+				TextToken {
+					text "الرجاء أدخِلْ بطاقتك" changeDate 2024-03-19T00:01:51.108-0900
+					language "Arabic"
+				},
+				TextToken {
+					text "Please insert your card" changeDate 2022-04-25T21:24:04.126+0300
+					language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie Ihre Karte ein." changeDate
+					2017-08-02T16:53:27.830+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca su tarjeta." changeDate
+					2017-11-20T10:45:24.241+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Event_10007_EMVCL_ONE_CARD_ONLY_Message" textList {
+				TextToken {
+					text "الرجاء إعادة تمرير البطاقة" changeDate 2023-03-14T14:15:32.820+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Please present one card only." changeDate
+					2017-07-03T11:39:15.739+0300 language "English"
+				},
+				TextToken {
+					text "Bitte nur eine Karte vor den kontaktlosen Kartenleser halten."
+					changeDate 2017-07-03T11:39:15.739+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, presente solo una tarjeta." changeDate
+					2017-11-20T10:45:59.694+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLogECash_Label_Place_ADA" textList {
+				TextToken {
+					text "Place" changeDate 2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Place" changeDate 2019-09-27T13:53:10.002+0300 language "English"
+				},
+				TextToken {
+					text "Ort" changeDate 2019-09-27T13:53:10.002+0300 language "German"
+				},
+				TextToken {
+					text "Lugar" changeDate 2019-09-27T13:53:10.002+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLog_Label_Amount" textList {
+				TextToken {
+					text "Amount" changeDate 2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Amount" changeDate 2019-09-27T13:47:06.435+0300 language "English"
+				},
+				TextToken {
+					text "Betrag" changeDate 2019-09-27T13:47:06.435+0300 language "German"
+				},
+				TextToken {
+					text "Importe" changeDate 2019-09-27T13:49:02.422+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLogECash_Label_Place" textList {
+				TextToken {
+					text "Place" changeDate 2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Place" changeDate 2019-09-27T13:53:10.002+0300 language "English"
+				},
+				TextToken {
+					text "Ort" changeDate 2019-09-27T13:53:10.002+0300 language "German"
+				},
+				TextToken {
+					text "Lugar" changeDate 2019-09-27T13:53:10.002+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLog_Button_Confirm" textList {
+				TextToken {
+					text "End" changeDate 2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "End" changeDate 2019-09-27T14:03:00.989+0300 language "English"
+				},
+				TextToken {
+					text "Ende" changeDate 2019-09-27T13:54:10.758+0300 language "German"
+				},
+				TextToken {
+					text "Fin" changeDate 2019-09-27T13:54:10.758+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Event_10008_EMVCL_INSERT_CARD_Message" textList {
+				TextToken {
+					text "الرجاء إدخال بطاقتك" changeDate 2022-04-25T21:24:19.235+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Please insert your card" changeDate 2022-04-25T21:24:19.235+0300
+					language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie Ihre Karte ein." changeDate
+					2017-08-02T16:50:45.904+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca su tarjeta." changeDate
+					2017-11-20T10:45:20.329+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLogECash_Button_Confirm" textList {
+				TextToken {
+					text "End" changeDate 2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "End" changeDate 2019-09-27T13:54:10.758+0300 language "English"
+				},
+				TextToken {
+					text "Ende" changeDate 2019-09-27T13:54:10.758+0300 language "German"
+				},
+				TextToken {
+					text "Fin" changeDate 2019-09-27T13:54:10.758+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLogECash_Label_Country_ADA" textList {
+				TextToken {
+					text "Country" changeDate 2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Country" changeDate 2019-09-27T13:57:48.100+0300 language "English"
+				},
+				TextToken {
+					text "Land" changeDate 2019-09-27T13:57:48.100+0300 language "German"
+				},
+				TextToken {
+					text "Lugar" changeDate 2019-09-27T13:53:10.002+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLog_Label_Place_ADA" textList {
+				TextToken {
+					text "Place" changeDate 2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Place" changeDate 2019-09-27T13:53:10.002+0300 language "English"
+				},
+				TextToken {
+					text "Ort" changeDate 2019-09-27T13:53:10.002+0300 language "German"
+				},
+				TextToken {
+					text "Lugar" changeDate 2019-09-27T13:53:10.002+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLogECash_Button_Confirm_ADA" textList {
+				TextToken {
+					text "End" changeDate 2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "End" changeDate 2019-09-27T13:54:10.758+0300 language "English"
+				},
+				TextToken {
+					text "Ende" changeDate 2019-09-27T13:54:10.758+0300 language "German"
+				},
+				TextToken {
+					text "Fin" changeDate 2019-09-27T13:54:10.758+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLog_Button_Confirm_ADA" textList {
+				TextToken {
+					text "End" changeDate 2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "End" changeDate 2019-09-27T13:54:10.758+0300 language "English"
+				},
+				TextToken {
+					text "Ende" changeDate 2019-09-27T13:54:10.758+0300 language "German"
+				},
+				TextToken {
+					text "Fin" changeDate 2019-09-27T13:54:10.758+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLog_Label_Other" textList {
+				TextToken {
+					text "Country/Currency/Type/Number" changeDate
+					2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Country/Currency/Type/Number" changeDate
+					2019-09-27T13:52:21.823+0300 language "English"
+				},
+				TextToken {
+					text "Land/Währung/Typ/Nummer" changeDate 2019-09-27T13:52:21.823+0300
+					language "German"
+				},
+				TextToken {
+					text "País/Moneda/Tipo/Número" changeDate 2019-09-27T13:52:21.823+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLog_Label_Date" textList {
+				TextToken {
+					text "Date" changeDate 2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Date" changeDate 2019-09-27T13:48:17.515+0300 language "English"
+				},
+				TextToken {
+					text "Datum" changeDate 2019-09-27T13:48:17.515+0300 language "German"
+				},
+				TextToken {
+					text "Fecha" changeDate 2019-09-27T13:49:18.958+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Event_10007_EMVCL_SEE_PHONE_Message_ADA" textList {
+				TextToken {
+					text "See Phone for Instructions." changeDate
+					2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "See Phone for Instructions." changeDate
+					2017-07-03T11:32:22.585+0300 language "English"
+				},
+				TextToken {
+					text "Siehe Telefon für weitere Hinweise." changeDate
+					2017-07-03T11:32:22.585+0300 language "German"
+				},
+				TextToken {
+					text "Vea Teléfono para mas instrucciones" changeDate
+					2017-11-20T10:36:10.754+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLogECash_Label_Time" textList {
+				TextToken {
+					text "Time" changeDate 2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Time" changeDate 2019-09-27T13:50:05.260+0300 language "English"
+				},
+				TextToken {
+					text "Zeit" changeDate 2019-09-27T13:50:05.260+0300 language "German"
+				},
+				TextToken {
+					text "Tiempo" changeDate 2019-09-27T13:50:05.260+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLog_Label_RefAmount" textList {
+				TextToken {
+					text "Ref. Amount" changeDate 2022-03-26T14:12:57.166+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Ref. Amount" changeDate 2019-09-27T13:51:11.427+0300 language
+					"English"
+				},
+				TextToken {
+					text "Ref. Betrag" changeDate 2019-09-27T13:51:11.427+0300 language
+					"German"
+				},
+				TextToken {
+					text "Importe de ref." changeDate 2019-09-27T13:51:11.427+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_GeneralErrorInfo_Message_ERR133001_ADA" textList {
+				TextToken {
+					text " .نعتذر. الخدمة المطلوبة غير مقبولة" changeDate
+					2022-03-26T14:24:00.228+0200 language "Arabic"
+				},
+				TextToken {
+					text "We apologize. The requested service is not accepted." changeDate
+					2016-05-09T16:31:52.212+0300 language "English"
+				},
+				TextToken {
+					text "Wir entschuldigen uns. Der gewählte Service wird nicht akzeptiert."
+					changeDate 2016-05-09T16:31:52.212+0300 language "German"
+				},
+				TextToken {
+					text "Lo sentimos. El servicio solicitado no ha sido aceptado."
+					changeDate 2017-11-20T10:30:38.327+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Event_10008_EMVCL_INSERT_CARD_Instruction" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_IdleLoopPresentation_Instruction_IDCU_[&CCTAFW_PROP_IDCU_INSTALLED;;1&]_0];الرجاء إدخال بطاقتك%]"
+					changeDate 2022-04-25T21:24:46.625+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_IdleLoopPresentation_Instruction_IDCU_[&CCTAFW_PROP_IDCU_INSTALLED;;1&]_0];Please insert your card%]"
+					changeDate 2022-04-25T21:24:46.625+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_IdleLoopPresentation_Instruction_IDCU_[&CCTAFW_PROP_IDCU_INSTALLED;;1&]_0];Bitte geben Sie Ihre Karte ein.%]"
+					changeDate 2017-08-02T13:28:12.333+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_IdleLoopPresentation_Instruction_IDCU_[&CCTAFW_PROP_IDCU_INSTALLED;;1&]_0];Por favor, introduzca su tarjeta.%]"
+					changeDate 2017-11-20T10:45:38.328+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Event_10007_EMVCL_PRESENT_CARD_AGAIN_Message_ADA" textList {
+				TextToken {
+					text "الرجاء  إعادَةْ تمرير البِطاقةْ" changeDate
+					2023-03-12T01:32:31.860+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please present your card again." changeDate
+					2017-07-03T11:44:49.039+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte halten Sie ihre Karte erneut vor den kontaktlosen Kartenleser."
+					changeDate 2017-07-03T11:44:49.039+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, presente su tarjeta de nuevo." changeDate
+					2017-11-20T10:45:16.673+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLogECash_Label_Date" textList {
+				TextToken {
+					text "Date" changeDate 2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Date" changeDate 2019-09-27T13:48:17.515+0300 language "English"
+				},
+				TextToken {
+					text "Datum" changeDate 2019-09-27T13:48:17.515+0300 language "German"
+				},
+				TextToken {
+					text "Fecha" changeDate 2019-09-27T13:49:18.958+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Event_10007_EMVCL_ONE_CARD_ONLY_Message_ADA" textList {
+				TextToken {
+					text "الرجاء  إعادَةْ تمرير البِطاقة" changeDate
+					2024-03-21T01:35:14.144-0900 language "Arabic"
+				},
+				TextToken {
+					text "Please present one card only." changeDate
+					2017-07-03T11:39:44.729+0300 language "English"
+				},
+				TextToken {
+					text "Bitte nur eine Karte vor den kontaktlosen Kartenleser halten."
+					changeDate 2017-07-03T11:39:44.729+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, presente solo una tarjeta." changeDate
+					2017-11-20T10:46:03.926+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_GeneralErrorInfo_Message_ERR133000_ADA" textList {
+				TextToken {
+					text ".نعتذر، لقد تّم رفض طلبك" changeDate 2022-03-26T14:24:00.228+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "We apologize. Your request has been declined." changeDate
+					2016-05-09T16:30:37.154+0300 language "English"
+				},
+				TextToken {
+					text "Wir entschuldigen uns. Ihre Anfrage wurde abgelehnt." changeDate
+					2016-05-09T16:30:37.154+0300 language "German"
+				},
+				TextToken {
+					text "Lo sentimos. Su solicitud ha sido rechazada." changeDate
+					2017-11-20T10:29:30.862+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLog_Label_Time" textList {
+				TextToken {
+					text "Time" changeDate 2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Time" changeDate 2019-09-27T13:50:05.260+0300 language "English"
+				},
+				TextToken {
+					text "Zeit" changeDate 2019-09-27T13:50:05.260+0300 language "German"
+				},
+				TextToken {
+					text "Tiempo" changeDate 2019-09-27T13:50:05.260+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLogECash_Label_Number_ADA" textList {
+				TextToken {
+					text "Number" changeDate 2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Number" changeDate 2019-09-27T13:58:55.251+0300 language "English"
+				},
+				TextToken {
+					text "Nummer" changeDate 2019-09-27T13:58:55.251+0300 language "German"
+				},
+				TextToken {
+					text "Number" changeDate 2019-09-27T13:58:55.251+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLog_Label_Date_ADA" textList {
+				TextToken {
+					text "Fecha" changeDate 2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Fecha" changeDate 2019-09-27T13:49:26.407+0300 language "English"
+				},
+				TextToken {
+					text "Datum" changeDate 2019-09-27T13:48:17.515+0300 language "German"
+				},
+				TextToken {
+					text "Date" changeDate 2019-09-27T13:48:17.515+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Event_10007_EMVCL_TRY_ANOTHER_CARD_Message_ADA" textList {
+				TextToken {
+					text "Please insert or swipe your card, or try another card." changeDate
+					2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please insert or swipe your card, or try another card." changeDate
+					2017-07-03T11:29:02.958+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte geben Sie Ihre Karte ein, ziehen Ihre Karte durch oder versuchen Sie es mit einer anderen Karte."
+					changeDate 2017-07-03T11:31:43.385+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, introduzca o deslize su tarjeta, o inténtelo con otra tarjeta."
+					changeDate 2017-11-20T10:48:13.534+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLog_Label_Other_ADA" textList {
+				TextToken {
+					text "Country/Currency/Type/Number" changeDate
+					2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Country/Currency/Type/Number" changeDate
+					2019-09-27T13:52:21.823+0300 language "English"
+				},
+				TextToken {
+					text "Land/Währung/Typ/Nummer" changeDate 2019-09-27T13:52:21.823+0300
+					language "German"
+				},
+				TextToken {
+					text "País/Moneda/Tipo/Número" changeDate 2019-09-27T13:52:21.823+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvApplicationSelection_Instruction" textList {
+				TextToken {
+					text "Please choose a payment system." changeDate
+					2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please choose a payment system." changeDate
+					2013-05-21T12:21:05.806+0300 language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie ein Zahlungssystem." changeDate
+					2013-05-21T12:21:05.806+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, elija un sistema de pago." changeDate
+					2017-11-20T10:48:45.093+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLogECash_Label_Time_ADA" textList {
+				TextToken {
+					text "Time" changeDate 2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Time" changeDate 2019-09-27T13:50:05.260+0300 language "English"
+				},
+				TextToken {
+					text "Zeit" changeDate 2019-09-27T13:50:05.260+0300 language "German"
+				},
+				TextToken {
+					text "Tiempo" changeDate 2019-09-27T13:50:05.260+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Event_10007_EMVCL_TRY_ANOTHER_CARD_Message" textList {
+				TextToken {
+					text "Please insert or swipe your card, or try another card." changeDate
+					2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please insert or swipe your card, or try another card." changeDate
+					2017-07-03T11:28:21.528+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte geben Sie Ihre Karte ein, ziehen Ihre Karte durch oder versuchen Sie es mit einer anderen Karte."
+					changeDate 2017-07-03T11:31:25.846+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, introduzca o deslize su tarjeta, o inténtelo con otra tarjeta."
+					changeDate 2017-11-20T10:48:09.607+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLogECash_Label_Date_ADA" textList {
+				TextToken {
+					text "Date" changeDate 2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Date" changeDate 2019-09-27T13:48:17.515+0300 language "English"
+				},
+				TextToken {
+					text "Datum" changeDate 2019-09-27T13:48:17.515+0300 language "German"
+				},
+				TextToken {
+					text "Fecha" changeDate 2019-09-27T13:49:18.958+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Event_10007_EMVCL_SEE_PHONE_Message" textList {
+				TextToken {
+					text "See Phone for Instructions." changeDate
+					2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "See Phone for Instructions." changeDate
+					2017-07-03T11:32:30.194+0300 language "English"
+				},
+				TextToken {
+					text "Siehe Telefon für weitere Hinweise." changeDate
+					2017-07-03T11:32:30.194+0300 language "German"
+				},
+				TextToken {
+					text "Vea Teléfono para mas instrucciones" changeDate
+					2017-11-20T10:36:02.885+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_GeneralErrorInfo_Message_ERR133001" textList {
+				TextToken {
+					text " .نعتذر. الخدمة المطلوبة غير مقبولة" changeDate
+					2022-03-26T14:24:00.228+0200 language "Arabic"
+				},
+				TextToken {
+					text "We apologize. The requested service is not accepted." changeDate
+					2016-05-09T16:31:20.097+0300 language "English"
+				},
+				TextToken {
+					text "Wir entschuldigen uns. Der gewählte Service wird nicht akzeptiert."
+					changeDate 2016-05-09T16:31:20.097+0300 language "German"
+				},
+				TextToken {
+					text "Lo sentimos. El servicio solicitado no ha sido aceptado."
+					changeDate 2017-11-20T10:30:34.004+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLog_Label_Amount_ADA" textList {
+				TextToken {
+					text "Importe" changeDate 2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Importe" changeDate 2019-09-27T13:49:08.966+0300 language "English"
+				},
+				TextToken {
+					text "Betrag" changeDate 2019-09-27T13:47:06.435+0300 language "German"
+				},
+				TextToken {
+					text "Amount" changeDate 2019-09-27T13:47:06.435+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLog_Label_Time_ADA" textList {
+				TextToken {
+					text "Time" changeDate 2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Time" changeDate 2019-09-27T13:50:05.260+0300 language "English"
+				},
+				TextToken {
+					text "Zeit" changeDate 2019-09-27T13:50:05.260+0300 language "German"
+				},
+				TextToken {
+					text "Tiempo" changeDate 2019-09-27T13:50:05.260+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvTransLog_Label_RefAmount_ADA" textList {
+				TextToken {
+					text "Ref. Amount" changeDate 2022-03-26T14:12:57.166+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Ref. Amount" changeDate 2019-09-27T13:51:11.427+0300 language
+					"English"
+				},
+				TextToken {
+					text "Ref. Betrag" changeDate 2019-09-27T13:51:11.427+0300 language
+					"German"
+				},
+				TextToken {
+					text "Importe de ref." changeDate 2019-09-27T13:51:11.427+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_EmvApplicationReselectionInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"The selected payment system cannot process this transaction. Please choose a different payment system in the next step."
+					changeDate 2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The selected payment system cannot process this transaction. Please choose a different payment system in the next step."
+					changeDate 2013-05-21T12:21:05.806+0300 language "English"
+				},
+				TextToken {
+					text
+					"Das gewählte Zahlungssystem kann diese Transaktion nicht bearbeiten. Bitte wählen Sie im nächsten Schritt ein anderes Zahlungssystem."
+					changeDate 2013-05-21T12:21:05.806+0300 language "German"
+				},
+				TextToken {
+					text
+					"El sistema de pago seleccionado no puede procesar esta transacción. Por favor, elija un sistema de pago diferente en el siguiente paso."
+					changeDate 2017-11-20T10:48:41.134+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Event_10007_EMVCL_INSERT_OR_SWIPE_CARD_Message_ADA" textList
+			{
+				TextToken {
+					text "Please insert or swipe your card." changeDate
+					2022-03-26T14:12:57.166+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please insert or swipe your card." changeDate
+					2017-07-03T11:33:29.893+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie Ihre Karte ein oder ziehen Ihre Karte durch."
+					changeDate 2017-07-03T11:33:29.893+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca o deslize su tarjeta." changeDate
+					2017-11-20T10:45:02.386+0200 language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.6"
+	}

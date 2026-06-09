@@ -1,0 +1,413 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_StatementPresentation_Event_10007_STARTED_Message_ADA" textList
+			{
+				TextToken {
+					text
+					"Please take your statement, otherwise it will be retained. [%WX_TEXT[GUI_ATM_COMPONENTS_DOC];%]"
+					changeDate 2022-03-26T14:12:50.181+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Please take your statement, otherwise it will be retained. [%WX_TEXT[GUI_ATM_COMPONENTS_DOC];%]"
+					changeDate 2013-08-08T11:55:27.905+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte entnehmen Sie Ihren Kontoauszug, da er sonst eingezogen wird. [%WX_TEXT[GUI_ATM_COMPONENTS_DOC];%]"
+					changeDate 2013-08-08T11:55:27.905+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, retire su extracto de cuenta o éste será capturado. [%WX_TEXT[GUI_ATM_COMPONENTS_DOC];%]"
+					changeDate 2017-11-20T14:32:38.956+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_StatementPrintRetainStatementInfo_Message" textList {
+				TextToken {
+					text
+					"You did not take your statement in time.<br><br>For security reasons, it is being retained."
+					changeDate 2022-03-26T14:12:50.181+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You did not take your statement in time.<br><br>For security reasons, it is being retained."
+					changeDate 2013-05-07T14:13:45.213+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben das Dokument nicht rechtzeitig entnommen.<br><br>Aus Sicherheitsgründen wird es eingezogen."
+					changeDate 2013-05-07T14:13:45.213+0300 language "German"
+				},
+				TextToken {
+					text
+					"No se retiró el extracto de cuenta a tiempo.<br><br>El extracto de cuenta se está capturando por razones de seguridad."
+					changeDate 2017-11-20T14:35:42.933+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_StatementPresentation_Event_10007_HALFTIMEOUT_Message" textList
+			{
+				TextToken {
+					text "If you do not take your statement, it will be retained shortly!"
+					changeDate 2022-03-26T14:12:50.181+0200 language "Arabic"
+				},
+				TextToken {
+					text "If you do not take your statement, it will be retained shortly!"
+					changeDate 2014-09-22T16:39:52.248+0300 language "English"
+				},
+				TextToken {
+					text
+					"Wenn Sie Ihren Kontoauszug nicht entnehmen, wird er in Kürze eingezogen!"
+					changeDate 2014-09-22T16:39:52.248+0300 language "German"
+				},
+				TextToken {
+					text "¡Si no retira su extracto de cuenta, éste será capturado en breve!"
+					changeDate 2017-11-20T16:08:47.373+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_StatementPrintRetainStatementInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"You did not take your statement in time. For security reasons, it is being retained."
+					changeDate 2022-03-26T14:12:50.181+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You did not take your statement in time. For security reasons, it is being retained."
+					changeDate 2013-05-07T14:13:45.213+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie haben das Dokument nicht rechtzeitig entnommen. Aus Sicherheitsgründen wird es eingezogen."
+					changeDate 2013-05-07T14:13:45.213+0300 language "German"
+				},
+				TextToken {
+					text
+					"No se retiró el extracto de cuenta a tiempo. El extracto de cuenta se está capturando por razones de seguridad."
+					changeDate 2018-11-26T18:19:21.847+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_StatementPrintPrintingStatementWait_Instruction" textList {
+				TextToken {
+					text "Printing statement." changeDate 2022-03-26T14:12:50.181+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Printing statement." changeDate 2013-05-07T14:13:45.213+0300
+					language "English"
+				},
+				TextToken {
+					text "Kontoauszug im Druck." changeDate 2013-05-07T14:13:45.213+0300
+					language "German"
+				},
+				TextToken {
+					text "Imprimiendo extracto de cuenta." changeDate
+					2017-11-20T14:22:20.870+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_STP_ADA" textList {
+				TextToken {
+					text "You are in statement print." changeDate
+					2022-03-26T14:12:50.181+0200 language "Arabic"
+				},
+				TextToken {
+					text "You are in statement print." changeDate
+					2013-07-29T16:50:37.816+0300 language "English"
+				},
+				TextToken {
+					text "Sie befinden sich im Kontoauszug." changeDate
+					2013-07-29T16:50:37.816+0300 language "German"
+				},
+				TextToken {
+					text "Usted está en extracto de cuenta" changeDate
+					2017-11-20T10:47:24.984+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_StatementPrintPrintingStatementWait_Message_ADA" textList {
+				TextToken {
+					text "Your statement is being printed. Please wait a moment." changeDate
+					2022-03-26T14:12:50.181+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your statement is being printed. Please wait a moment." changeDate
+					2013-05-07T14:13:45.213+0300 language "English"
+				},
+				TextToken {
+					text "Ihr Kontoauszug wird gedruckt. Bitte warten." changeDate
+					2013-05-07T14:13:45.213+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su extracto de cuenta se está imprimiendo. Por favor, espere un momento."
+					changeDate 2017-11-20T16:11:13.990+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_StatementPresentation_Instruction" textList {
+				TextToken {
+					text "Your statement is being printed." changeDate
+					2022-03-26T14:12:50.181+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your statement is being printed." changeDate
+					2014-10-01T11:41:04.518+0300 language "English"
+				},
+				TextToken {
+					text "Ihr Kontoauszug wird gedruckt." changeDate
+					2014-10-01T11:41:04.518+0300 language "German"
+				},
+				TextToken {
+					text "Su extracto de cuenta está siendo impreso." changeDate
+					2017-11-20T14:24:00.929+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_STP_ADA_Clicked" textList {
+				TextToken {
+					text "Statement Print" changeDate 2022-03-26T14:12:50.181+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Statement Print" changeDate 2014-09-22T16:33:11.907+0300 language
+					"English"
+				},
+				TextToken {
+					text "Kontoauszug" changeDate 2014-09-22T16:33:11.907+0300 language
+					"German"
+				},
+				TextToken {
+					text "Extracto de cuenta" changeDate 2017-11-20T10:47:56.215+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_StatementPresentation_Event_10007_HALFTIMEOUT_Message_ADA"
+			textList {
+				TextToken {
+					text
+					"If you do not take your statement, it will be retained shortly! [%WX_TEXT[GUI_ATM_COMPONENTS_DOC];%]"
+					changeDate 2022-03-26T14:12:50.181+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"If you do not take your statement, it will be retained shortly! [%WX_TEXT[GUI_ATM_COMPONENTS_DOC];%]"
+					changeDate 2014-09-22T16:40:01.110+0300 language "English"
+				},
+				TextToken {
+					text
+					"Wenn Sie Ihren Kontoauszug nicht entnehmen, wird er in Kürze eingezogen! [%WX_TEXT[GUI_ATM_COMPONENTS_DOC];%]"
+					changeDate 2014-09-22T16:40:01.110+0300 language "German"
+				},
+				TextToken {
+					text
+					"¡Si no retira su extracto de cuenta, éste será capturado en breve! [%WX_TEXT[GUI_ATM_COMPONENTS_DOC];%]"
+					changeDate 2017-11-20T16:08:55.748+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_StatementPresentation_Message_ADA" textList {
+				TextToken {
+					text "Please take your statement. [%WX_TEXT[GUI_ATM_COMPONENTS_DOC];%]"
+					changeDate 2022-03-26T14:12:50.181+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please take your statement. [%WX_TEXT[GUI_ATM_COMPONENTS_DOC];%]"
+					changeDate 2013-08-08T12:11:07.562+0300 language "English"
+				},
+				TextToken {
+					text "Bitte Kontoauszug entnehmen. [%WX_TEXT[GUI_ATM_COMPONENTS_DOC];%]"
+					changeDate 2013-08-08T12:11:07.562+0300 language "German"
+				},
+				TextToken {
+					text
+					"Por favor, retire su extracto de cuenta. [%WX_TEXT[GUI_ATM_COMPONENTS_DOC];%]"
+					changeDate 2017-11-20T14:31:52.369+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_StatementPresentation_Instruction_ADA" textList {
+				TextToken {
+					text "Your statement is being printed." changeDate
+					2022-03-26T14:12:50.181+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your statement is being printed." changeDate
+					2014-10-01T11:40:52.718+0300 language "English"
+				},
+				TextToken {
+					text "Ihr Kontoauszug wird gedruckt." changeDate
+					2014-10-01T11:40:52.718+0300 language "German"
+				},
+				TextToken {
+					text "Su extracto de cuenta se está imprimiendo." changeDate
+					2017-11-20T14:24:09.740+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_StatementPresentation_Event_10007_STARTED_Message" textList {
+				TextToken {
+					text "Please take your statement, otherwise it will be retained."
+					changeDate 2022-03-26T14:12:50.181+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please take your statement, otherwise it will be retained."
+					changeDate 2013-05-21T12:21:05.915+0300 language "English"
+				},
+				TextToken {
+					text
+					"Bitte entnehmen Sie Ihren Kontoauszug, da er sonst eingezogen wird."
+					changeDate 2013-05-21T12:21:05.915+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, retire su extracto de cuenta o éste será capturado."
+					changeDate 2017-11-20T14:32:29.239+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_StatementPrintPrintingStatementWait_Message" textList {
+				TextToken {
+					text "Your statement is being printed. Please wait a moment." changeDate
+					2022-03-26T14:12:50.181+0200 language "Arabic"
+				},
+				TextToken {
+					text "Your statement is being printed. Please wait a moment." changeDate
+					2013-05-07T14:13:45.213+0300 language "English"
+				},
+				TextToken {
+					text "Ihr Kontoauszug wird gedruckt. Bitte warten." changeDate
+					2013-05-07T14:13:45.213+0300 language "German"
+				},
+				TextToken {
+					text
+					"Su extracto de cuenta se está imprimiendo. Por favor, espere un momento."
+					changeDate 2017-11-20T16:11:03.900+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_StatementPrintRetainStatementInfo_Instruction" textList {
+				TextToken {
+					text "Statement retained." changeDate 2022-03-26T14:12:50.181+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Statement retained." changeDate 2013-05-07T14:13:45.213+0300
+					language "English"
+				},
+				TextToken {
+					text "Kontoauszug eingezogen." changeDate 2013-05-07T14:13:45.213+0300
+					language "German"
+				},
+				TextToken {
+					text "Extracto de cuenta capturado." changeDate
+					2017-11-20T14:34:39.621+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_StatementPresentation_AnimationText_TakeStatement" textList {
+				TextToken {
+					text "Statement" changeDate 2022-03-26T14:12:50.181+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Statement" changeDate 2013-08-01T20:40:03.890+0300 language
+					"English"
+				},
+				TextToken {
+					text "Kontoauszug" changeDate 2013-08-01T20:40:03.890+0300 language
+					"German"
+				},
+				TextToken {
+					text "Extracto de cuenta" changeDate 2017-11-20T14:24:46.669+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_STP_ADA" textList {
+				TextToken {
+					text "Statement Print" changeDate 2022-03-26T14:12:50.181+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Statement Print" changeDate 2014-09-22T16:33:03.483+0300 language
+					"English"
+				},
+				TextToken {
+					text "Kontoauszug" changeDate 2014-09-22T16:33:03.483+0300 language
+					"German"
+				},
+				TextToken {
+					text "Extracto de cuenta" changeDate 2017-11-20T10:47:46.387+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_STP" textList {
+				TextToken {
+					text "Statement Print" changeDate 2022-03-26T14:12:50.181+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Statement Print" changeDate 2013-05-21T12:21:05.915+0300 language
+					"English"
+				},
+				TextToken {
+					text "Kontoauszug" changeDate 2013-05-21T12:21:05.915+0300 language
+					"German"
+				},
+				TextToken {
+					text "Extracto de cuenta" changeDate 2017-11-20T11:00:36.261+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_STP" textList {
+				TextToken {
+					text "Statement Print" changeDate 2022-03-26T14:12:50.181+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Statement Print" changeDate 2014-09-22T16:32:55.043+0300 language
+					"English"
+				},
+				TextToken {
+					text "Kontoauszug" changeDate 2014-09-22T16:32:55.043+0300 language
+					"German"
+				},
+				TextToken {
+					text "Extracto de cuenta" changeDate 2017-11-20T10:47:38.047+0200
+					language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.4"
+	}

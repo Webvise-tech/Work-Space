@@ -1,0 +1,301 @@
+Feature {
+	context "Printer" textDescriptions {
+		LanguageText {
+			textID "PRINT_BAL_DISPLAY_Message_BAL_BODY_ADA" textList {
+				TextToken {
+					text
+					"Balance: [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&]. "
+					changeDate 2022-03-26T14:13:28.505+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Balance: [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&]. "
+					changeDate 2014-10-13T13:02:20.461+0300 language "English"
+				},
+				TextToken {
+					text
+					"Saldo: [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&]. "
+					changeDate 2014-10-13T13:02:20.461+0300 language "German"
+				},
+				TextToken {
+					text
+					"Saldo: [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&]. "
+					changeDate 2017-06-27T10:51:44.157+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_BAL_MULTI_BODY_LBL_AVAIL" textList {
+				TextToken {
+					text "AVAIL:" changeDate 2022-03-26T14:13:28.505+0200 language "Arabic"
+				},
+				TextToken {
+					text "AVAIL:" changeDate 2015-01-30T11:40:32.951+0200 language "English"
+				},
+				TextToken {
+					text "VERF.:" changeDate 2015-01-30T11:40:32.951+0200 language "German"
+				},
+				TextToken {
+					text "DISP:" changeDate 2017-06-27T15:38:08.634+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_BAL_DISPLAY_Message_*" textList {
+				TextToken {
+					text
+					"<HR>[&CCTAFW_PROP_CURRENT_DATE;;&] [&CCTAFW_PROP_CURRENT_TIME;;&]<BR><HR><BR>This is sample data.<BR><BR><HR>Thank you for your custom.<BR>"
+					changeDate 2022-03-26T14:13:28.505+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"<HR>[&CCTAFW_PROP_CURRENT_DATE;;&] [&CCTAFW_PROP_CURRENT_TIME;;&]<BR><HR><BR>This is sample data.<BR><BR><HR>Thank you for your custom.<BR>"
+					changeDate 2013-09-05T12:40:56.234+0300 language "English"
+				},
+				TextToken {
+					text
+					"<HR>[&CCTAFW_PROP_CURRENT_DATE;;&] [&CCTAFW_PROP_CURRENT_TIME;;&]<BR><HR><BR>Dies sind Beispieldaten.<BR><BR><HR>Vielen Dank.<BR>"
+					changeDate 2013-09-05T12:40:56.234+0300 language "German"
+				},
+				TextToken {
+					text
+					"<HR>[&CCTAFW_PROP_CURRENT_DATE;;&] [&CCTAFW_PROP_CURRENT_TIME;;&]<BR><HR><BR>Estos son datos de ejemplo.<BR><BR><HR>Muchas gracias.<BR>"
+					changeDate 2017-06-27T10:44:06.722+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_BAL_DESCRIPTION_DESCRIPTION" textList {
+				TextToken {
+					text "BALANCE RECEIPT" changeDate 2022-03-26T14:13:28.505+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "BALANCE RECEIPT" changeDate 2015-01-29T15:56:38.530+0200 language
+					"English"
+				},
+				TextToken {
+					text "KONTOAUSKUNFT" changeDate 2015-01-29T15:56:38.530+0200 language
+					"German"
+				},
+				TextToken {
+					text "RECIBO DE SALDO" changeDate 2017-06-27T10:52:41.658+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_BAL_MULTI_BODY_LBL_NR" textList {
+				TextToken {
+					text "NO:" changeDate 2022-03-26T14:13:28.505+0200 language "Arabic"
+				},
+				TextToken {
+					text "NO:" changeDate 2018-07-26T11:55:16.158+0300 language "English"
+				},
+				TextToken {
+					text "NR:" changeDate 2018-07-26T11:55:16.158+0300 language "German"
+				},
+				TextToken {
+					text "NÚM.:" changeDate 2018-07-26T11:55:16.158+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_BAL_DISPLAY_Message_BAL_DESCRIPTION" textList {
+				TextToken {
+					text "Balance receipt<BR>" changeDate 2022-03-26T14:13:28.505+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Balance receipt<BR>" changeDate 2013-09-05T12:40:56.234+0300
+					language "English"
+				},
+				TextToken {
+					text "Kontoauskunft<BR>" changeDate 2013-09-05T12:40:56.234+0300 language
+					"German"
+				},
+				TextToken {
+					text "Recibo de saldo<BR>" changeDate 2017-06-27T10:49:38.044+0300
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_BAL_MULTI_BODY_LBL_BALANCE" textList {
+				TextToken {
+					text "AMOUNT:" changeDate 2022-03-26T14:13:28.505+0200 language "Arabic"
+				},
+				TextToken {
+					text "AMOUNT:" changeDate 2015-01-30T11:39:27.257+0200 language "English"
+				},
+				TextToken {
+					text "BETRAG:" changeDate 2015-01-30T11:39:27.257+0200 language "German"
+				},
+				TextToken {
+					text "IMPORTE:" changeDate 2017-06-27T15:36:52.993+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_BAL_DISPLAY_Message_BAL_MULTI_BODY_ADA" textList {
+				TextToken {
+					text
+					"Account type: [&CCTAFW_PROP_MULTI_FORM_CONTENT[0];;&]. Account number: <spell>[&CCTAFW_PROP_MULTI_FORM_CONTENT[1];#Filter;&]</spell>. Balance: [&CCTAFW_PROP_MULTI_FORM_CONTENT[4];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[2];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[3];;&]. Available Amount: [&CCTAFW_PROP_MULTI_FORM_CONTENT[5];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[6];;&]. "
+					changeDate 2022-03-26T14:13:28.505+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Account type: [&CCTAFW_PROP_MULTI_FORM_CONTENT[0];;&]. Account number: <spell>[&CCTAFW_PROP_MULTI_FORM_CONTENT[1];#Filter;&]</spell>. Balance: [&CCTAFW_PROP_MULTI_FORM_CONTENT[4];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[2];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[3];;&]. Available Amount: [&CCTAFW_PROP_MULTI_FORM_CONTENT[5];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[6];;&]. "
+					changeDate 2019-09-27T11:05:20.330+0300 language "English"
+				},
+				TextToken {
+					text
+					"Kontotyp: [&CCTAFW_PROP_MULTI_FORM_CONTENT[0];;&]. Kontonummer: <spell>[&CCTAFW_PROP_MULTI_FORM_CONTENT[1];#Filter;&]</spell>. Kontostand: [&CCTAFW_PROP_MULTI_FORM_CONTENT[4];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[2];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[3];;&]. Verfügbarer Betrag: [&CCTAFW_PROP_MULTI_FORM_CONTENT[5];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[6];;&]. "
+					changeDate 2019-09-27T11:05:20.330+0300 language "German"
+				},
+				TextToken {
+					text
+					"Tipo de cuenta: [&CCTAFW_PROP_MULTI_FORM_CONTENT[0];;&]. Número de cuenta: <spell>[&CCTAFW_PROP_MULTI_FORM_CONTENT[1];#Filter;&]</spell>. Saldo: [&CCTAFW_PROP_MULTI_FORM_CONTENT[4];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[2];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[3];;&]. Importe disponible: [&CCTAFW_PROP_MULTI_FORM_CONTENT[5];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[6];;&]. "
+					changeDate 2019-09-27T11:05:20.330+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_BAL_DISPLAY_Message_BAL_DESCRIPTION_ADA" textList {
+				TextToken {
+					text "Balance receipt." changeDate 2022-03-26T14:13:28.505+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Balance receipt." changeDate 2013-09-05T12:40:56.234+0300 language
+					"English"
+				},
+				TextToken {
+					text "Kontoauskunft." changeDate 2013-09-05T12:40:56.234+0300 language
+					"German"
+				},
+				TextToken {
+					text "Recibo de saldo." changeDate 2017-06-27T10:49:55.867+0300 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_BAL_DISPLAY_Message_BAL_BODY" textList {
+				TextToken {
+					text
+					"Balance: [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]<BR>"
+					changeDate 2022-03-26T14:13:28.505+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Balance: [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]<BR>"
+					changeDate 2014-10-13T13:02:05.452+0300 language "English"
+				},
+				TextToken {
+					text
+					"Saldo: [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]<BR>"
+					changeDate 2014-10-13T13:02:05.452+0300 language "German"
+				},
+				TextToken {
+					text
+					"Saldo: [&CCHPFW_PROP_DISPLAY_VARIABLE[0];#C;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[1];;&]<BR>"
+					changeDate 2017-06-27T10:51:22.206+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_BAL_MULTI_BODY_LBL_TYP" textList {
+				TextToken {
+					text "TYPE:" changeDate 2022-03-26T14:13:28.505+0200 language "Arabic"
+				},
+				TextToken {
+					text "TYPE:" changeDate 2018-07-26T11:53:02.107+0300 language "English"
+				},
+				TextToken {
+					text "TYP:" changeDate 2018-07-26T11:53:02.107+0300 language "German"
+				},
+				TextToken {
+					text "TIPO:" changeDate 2018-07-26T11:53:02.107+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_BAL_DISPLAY_Message_BAL_MULTI_BODY" textList {
+				TextToken {
+					text
+					"Account type: [&CCTAFW_PROP_MULTI_FORM_CONTENT[0];;&].<BR>Account number: [&CCTAFW_PROP_MULTI_FORM_CONTENT[1];#Filter;&].<BR>Balance: [&CCTAFW_PROP_MULTI_FORM_CONTENT[4];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[2];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[3];;&].<BR>Available Amount: [&CCTAFW_PROP_MULTI_FORM_CONTENT[5];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[6];;&].<BR>"
+					changeDate 2022-03-26T14:13:28.505+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Account type: [&CCTAFW_PROP_MULTI_FORM_CONTENT[0];;&].<BR>Account number: [&CCTAFW_PROP_MULTI_FORM_CONTENT[1];#Filter;&].<BR>Balance: [&CCTAFW_PROP_MULTI_FORM_CONTENT[4];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[2];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[3];;&].<BR>Available Amount: [&CCTAFW_PROP_MULTI_FORM_CONTENT[5];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[6];;&].<BR>"
+					changeDate 2019-01-18T18:41:25.322+0200 language "English"
+				},
+				TextToken {
+					text
+					"Kontotyp: [&CCTAFW_PROP_MULTI_FORM_CONTENT[0];;&].<BR>Kontonummer: [&CCTAFW_PROP_MULTI_FORM_CONTENT[1];#Filter;&].<BR>Kontostand: [&CCTAFW_PROP_MULTI_FORM_CONTENT[4];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[2];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[3];;&].<BR>Verfügbarer Betrag: [&CCTAFW_PROP_MULTI_FORM_CONTENT[5];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[6];;&].<BR>"
+					changeDate 2019-01-18T18:41:25.322+0200 language "German"
+				},
+				TextToken {
+					text
+					"Tipo de cuenta: [&CCTAFW_PROP_MULTI_FORM_CONTENT[0];;&].<BR>Número de cuenta: [&CCTAFW_PROP_MULTI_FORM_CONTENT[1];#Filter;&].<BR>Saldo: [&CCTAFW_PROP_MULTI_FORM_CONTENT[4];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[2];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[3];;&].<BR>Importe disponible: [&CCTAFW_PROP_MULTI_FORM_CONTENT[5];;&] [&CCTAFW_PROP_MULTI_FORM_CONTENT[6];;&].<BR>"
+					changeDate 2019-01-18T18:41:25.322+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_BAL_BODY_BALANCE" textList {
+				TextToken {
+					text "BALANCE: " changeDate 2022-03-26T14:13:28.505+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "BALANCE: " changeDate 2015-01-29T14:43:55.617+0200 language
+					"English"
+				},
+				TextToken {
+					text "SALDO:" changeDate 2015-01-29T14:43:55.617+0200 language "German"
+				},
+				TextToken {
+					text "SALDO:" changeDate 2017-06-27T10:52:13.147+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_BAL_DISPLAY_Message_*_ADA" textList {
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENT_DATE;;&] [&CCTAFW_PROP_CURRENT_TIME;;&]. This is sample data. Thank you for your custom. "
+					changeDate 2022-03-26T14:13:28.505+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENT_DATE;;&] [&CCTAFW_PROP_CURRENT_TIME;;&]. This is sample data. Thank you for your custom. "
+					changeDate 2013-09-05T12:40:56.234+0300 language "English"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENT_DATE;;&] [&CCTAFW_PROP_CURRENT_TIME;;&]. Dies sind Beispieldaten. Vielen Dank. "
+					changeDate 2013-09-05T12:40:56.234+0300 language "German"
+				},
+				TextToken {
+					text
+					"[&CCTAFW_PROP_CURRENT_DATE;;&] [&CCTAFW_PROP_CURRENT_TIME;;&]. Estos son datos de ejemplo. Muchas gracias. "
+					changeDate 2017-06-27T10:45:02.325+0300 language "Spanish"
+				}
+			}
+		},
+		GeneralText {
+			textID "PRINT_BAL_EMAIL_Parameters" text
+			"[%WX_TEXT[PRINT_*_EMAIL_Parameters];%]" changeDate
+			2023-09-06T03:21:04.619+0300
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.4"
+	}

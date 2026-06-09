@@ -1,0 +1,90 @@
+Dialog IdleLoopPresentation {
+	Type           : generic
+	FileName       : idlepresentation
+	DefaultDialog  : false
+	Description    : "View showing idleloop information/animation(s)."
+	Parameter {
+		Category "CommandConfig" {
+			ServiceClass   : "commandconfig"
+			Element "CARDLESS" {
+				DefaultKey     : "HIDDEN"
+			}
+			Element "BUTTON_IDLE_LOOP_RIGHT" {
+				DefaultKey     : "HIDDEN"
+			}
+			Element "BUTTON_IDLE_LOOP_LEFT" {
+				DefaultKey     : "HIDDEN"
+			}
+			Element "CARDLESS_MENU" {
+				DefaultKey     : "HIDDEN"
+			}
+			Element "POPMONEY" {
+				Value          : "VAR_POPMONEY_VIEWSTATE_S"
+			}
+			Element "LANGUAGE_POPUP" {
+			}
+		}
+		Category "Timeouts" {
+			ServiceClass   : ""
+			Element "timeout" {
+				DefaultKey     : "EndlessTimeout"
+			}
+		}
+		Category "PopUp" {
+			ServiceClass   : "popup"
+			Element "ontimeout" {
+			}
+			Element "oncancel" {
+			}
+			Element "beepontimeout" {
+			}
+			Element "beepontimeoutperiod" {
+			}
+		}
+		Category "General" {
+			ServiceClass   : ""
+			Element "url" {
+				DefaultKey     : "DEFAULT"
+			}
+			Element "privateInput" {
+			}
+		}
+		Category "InputConfig" {
+			ServiceClass   : "config"
+			Element "autoUpdateOnLanguageChange" {
+			}
+			Element "backToDefaultLanguageTimeout" {
+				DefaultKey     : "2 minutes"
+			}
+			Element "stopDMOnDipEvent" {
+			}
+			Element "eventsToEnableCardEventModalDialog" {
+			}
+			Element "requestSupport" {
+				DefaultKey     : "DEFAULT"
+			}
+			Element "showAllHeaderText" {
+				DefaultKey     : "TRUE"
+			}
+			Element "hideReachAssistButton" {
+				Value          : ""
+			}
+		}
+		Category "ResultMapping" {
+			ServiceClass   : "resultMapping"
+			Element "2" {
+			}
+			Element "3" {
+			}
+		}
+		Category "ReloadTrigger" {
+			ServiceClass   : ""
+			Element "reload" {
+			}
+		}
+	}
+}
+ToolingVersion {
+	modelVersion "1.00"
+	toolVersion "3.2.2.3"
+}

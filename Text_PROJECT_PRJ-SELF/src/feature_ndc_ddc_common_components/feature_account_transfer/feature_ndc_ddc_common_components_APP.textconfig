@@ -1,0 +1,217 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_HostItemQuestion_Message_TFC" textList {
+				TextToken {
+					text
+					"YOU HAVE REQUESTED TO TRANSFER:<br><Table Border=0><TR height=30><TD width=200>AMOUNT</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD></TD></TR><TR height=30><TD width=200>FROM A/C</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&]</TD></TR><TR height=30><TD width=200>TO A/C</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]</TD></TR></Table><br>[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]"
+					changeDate 2022-03-26T14:12:54.450+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"YOU HAVE REQUESTED TO TRANSFER:<br><Table Border=0><TR height=30><TD width=200>AMOUNT</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD></TD></TR><TR height=30><TD width=200>FROM A/C</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&]</TD></TR><TR height=30><TD width=200>TO A/C</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]</TD></TR></Table><br>[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]"
+					changeDate 2016-02-24T10:46:17.073+0200 language "English"
+				},
+				TextToken {
+					text
+					"Sie fragten folgenden Transfer an:<br><Table Border=0><TR height=30><TD width=200>Betrag</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD></TD></TR><TR height=30><TD width=200>Quellkonto:</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&]</TD></TR><TR height=30><TD width=200>Zielkonto</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]</TD></TR></Table><br>[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]"
+					changeDate 2016-02-24T10:46:17.073+0200 language "German"
+				},
+				TextToken {
+					text
+					"Usted ha solicitado transferir:<br><Table Border=0><TR height=30><TD width=200>Importe</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD></TD></TR><TR height=30><TD width=200>Cuenta origen:</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&]</TD></TR><TR height=30><TD width=200>Cuenta destino</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]</TD></TR></Table><br>[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]"
+					changeDate 2017-11-21T08:24:30.917+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_Yes_TFC_ADA_Clicked" textList {
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;Yes&]" changeDate
+					2022-03-26T14:12:54.450+0200 language "Arabic"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;Yes&]" changeDate
+					2016-02-24T10:48:01.519+0200 language "English"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;Ja&]" changeDate
+					2016-02-24T10:48:01.519+0200 language "German"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;Sí&]" changeDate
+					2017-11-21T08:29:49.552+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_No_TFC_ADA" textList {
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;No&]" changeDate
+					2022-03-26T14:12:54.450+0200 language "Arabic"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;No&]" changeDate
+					2016-02-24T10:48:36.789+0200 language "English"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;Nein&]" changeDate
+					2016-02-24T10:48:36.789+0200 language "German"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;No&]" changeDate
+					2017-11-21T08:30:17.351+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_No_TFC_ADA_Clicked" textList {
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;No&]" changeDate
+					2022-03-26T14:12:54.450+0200 language "Arabic"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;No&]" changeDate
+					2016-02-24T10:48:53.969+0200 language "English"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;Nein&]" changeDate
+					2016-02-24T10:48:53.969+0200 language "German"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;No&]" changeDate
+					2017-11-21T08:30:30.140+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_Yes_TFC" textList {
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[2];;Yes&]" changeDate
+					2022-03-26T14:12:54.450+0200 language "Arabic"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[2];;Yes&]" changeDate
+					2016-02-24T10:47:25.692+0200 language "English"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[2];;Ja&]" changeDate
+					2016-02-24T10:47:25.692+0200 language "German"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[2];;Sí&]" changeDate
+					2017-11-21T08:29:31.381+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Instruction_TFC_ADA" textList {
+				TextToken {
+					text "Please select whether you want to confirm the transaction."
+					changeDate 2022-03-26T14:12:54.450+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please select whether you want to confirm the transaction."
+					changeDate 2016-02-24T10:42:56.192+0200 language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie, ob die Transaktion getätigt werden soll."
+					changeDate 2016-02-24T10:43:07.413+0200 language "German"
+				},
+				TextToken {
+					text "Seleccione si desea realizar la transacción." changeDate
+					2017-11-21T10:01:26.378+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Message_TFC_ADA" textList {
+				TextToken {
+					text
+					"YOU HAVE REQUESTED TO TRANSFER:<br><Table Border=0><TR height=30><TD width=200>AMOUNT</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD></TD></TR><TR height=30><TD width=200>FROM A/C</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&]</TD></TR><TR height=30><TD width=200>TO A/C</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]</TD></TR></Table><br>[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]"
+					changeDate 2022-03-26T14:12:54.450+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"YOU HAVE REQUESTED TO TRANSFER:<br><Table Border=0><TR height=30><TD width=200>AMOUNT</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD></TD></TR><TR height=30><TD width=200>FROM A/C</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&]</TD></TR><TR height=30><TD width=200>TO A/C</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]</TD></TR></Table><br>[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]"
+					changeDate 2016-02-24T10:46:37.740+0200 language "English"
+				},
+				TextToken {
+					text
+					"Sie fragten folgenden Transfer an:<br><Table Border=0><TR height=30><TD width=200>Betrag</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD></TD></TR><TR height=30><TD width=200>Quellkonto:</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&]</TD></TR><TR height=30><TD width=200>Zielkonto</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]</TD></TR></Table><br>[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]"
+					changeDate 2016-02-24T10:46:49.448+0200 language "German"
+				},
+				TextToken {
+					text
+					"Usted ha solicitado transferir:<br><Table Border=0><TR height=30><TD width=200>Importe</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD></TD></TR><TR height=30><TD width=200>Cuenta origen:</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&]</TD></TR><TR height=30><TD width=200>Cuenta destino</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]</TD></TR></Table><br>[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]"
+					changeDate 2017-11-21T08:24:53.586+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_No_TFC" textList {
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[5];;No&]" changeDate
+					2022-03-26T14:12:54.450+0200 language "Arabic"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[5];;No&]" changeDate
+					2016-02-24T10:48:20.287+0200 language "English"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[5];;Nein&]" changeDate
+					2016-02-24T10:48:20.287+0200 language "German"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[5];;No&]" changeDate
+					2017-11-21T08:30:05.569+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_Yes_TFC_ADA" textList {
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;Yes&]" changeDate
+					2022-03-26T14:12:54.450+0200 language "Arabic"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;Yes&]" changeDate
+					2016-02-24T10:47:43.790+0200 language "English"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;Ja&]" changeDate
+					2016-02-24T10:47:43.790+0200 language "German"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;Sí&]" changeDate
+					2017-11-21T08:29:11.737+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Instruction_TFC" textList {
+				TextToken {
+					text "Please select whether you want to confirm the transaction."
+					changeDate 2016-02-24T10:42:37.854+0200 language "English"
+				},
+				TextToken {
+					text "Please select whether you want to confirm the transaction."
+					changeDate 2022-06-06T13:37:19.154+0300 language "Arabic"
+				},
+				TextToken {
+					text "Bitte wählen Sie, ob die Transaktion getätigt werden soll."
+					changeDate 2016-02-24T10:42:37.854+0200 language "German"
+				},
+				TextToken {
+					text "Seleccione si desea realizar la transacción." changeDate
+					2017-11-21T10:01:19.908+0200 language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.4"
+	}

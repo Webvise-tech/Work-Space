@@ -1,0 +1,109 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_*_Button_STPM" textList {
+				TextToken {
+					text "Mini Statement" changeDate 2022-03-26T14:12:54.730+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Mini Statement" changeDate 2013-07-09T11:10:52.518+0300 language
+					"English"
+				},
+				TextToken {
+					text "Mini Kontoauszug" changeDate 2013-07-09T11:10:52.518+0300 language
+					"German"
+				},
+				TextToken {
+					text "Extracto reducido" changeDate 2017-11-22T12:14:42.301+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_STPM_ADA_Clicked" textList {
+				TextToken {
+					text "Mini Statement" changeDate 2022-03-26T14:12:54.730+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Mini Statement" changeDate 2014-09-22T16:33:24.559+0300 language
+					"English"
+				},
+				TextToken {
+					text "Mini Kontoauszug" changeDate 2014-09-22T16:33:24.559+0300 language
+					"German"
+				},
+				TextToken {
+					text "Extracto reducido" changeDate 2017-11-22T12:15:01.177+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_STPM_ADA" textList {
+				TextToken {
+					text "Mini Statement" changeDate 2022-03-26T14:12:54.730+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Mini Statement" changeDate 2014-09-22T16:31:52.594+0300 language
+					"English"
+				},
+				TextToken {
+					text "Mini Kontoauszug" changeDate 2014-09-22T16:31:52.594+0300 language
+					"German"
+				},
+				TextToken {
+					text "Extracto reducido" changeDate 2017-11-22T12:14:52.768+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_STPM_ADA" textList {
+				TextToken {
+					text "You are in mini statement." changeDate 2022-03-26T14:12:54.730+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "You are in mini statement." changeDate 2013-07-29T16:49:21.795+0300
+					language "English"
+				},
+				TextToken {
+					text "Sie befinden sich im Mini Kontoauszug." changeDate
+					2013-07-29T16:49:21.795+0300 language "German"
+				},
+				TextToken {
+					text "Está en extracto reducido." changeDate 2017-11-22T12:14:27.621+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Headline_STPM" textList {
+				TextToken {
+					text "Mini Statement" changeDate 2022-03-26T14:12:54.730+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Mini Statement" changeDate 2013-05-21T12:21:05.915+0300 language
+					"English"
+				},
+				TextToken {
+					text "Mini Kontoauszug" changeDate 2013-05-21T12:21:05.915+0300 language
+					"German"
+				},
+				TextToken {
+					text "Extracto reducido" changeDate 2017-11-22T12:14:09.244+0200 language
+					"Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.4"
+	}

@@ -1,0 +1,368 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_VideoConnectionBackground_Button_Volumeminus_ADA" textList {
+				TextToken {
+					text "Volume down" changeDate 2022-03-26T14:12:50.026+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Volume down" changeDate 2017-05-16T11:23:21.379+0300 language
+					"English"
+				},
+				TextToken {
+					text "Leiser" changeDate 2017-05-16T11:23:21.379+0300 language "German"
+				},
+				TextToken {
+					text "Bajar volumen" changeDate 2017-11-17T14:11:17.581+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_VideoConnectionBackground_Button_Volumeplus" textList {
+				TextToken {
+					text "Volume up" changeDate 2022-03-26T14:12:50.026+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Volume up" changeDate 2017-05-16T11:23:58.289+0300 language
+					"English"
+				},
+				TextToken {
+					text "Lauter" changeDate 2017-05-16T11:23:58.289+0300 language "German"
+				},
+				TextToken {
+					text "Subir volumen" changeDate 2017-11-17T14:11:26.979+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_VideoConnectionBackground_Message_ADA" textList {
+				TextToken {
+					text
+					"You are connected to {#flexMain.tellerName;#conditional{\"\":\"your remote teller\", \"null\":\"your remote teller\"};#}. {#flexMain.muteSwitch;#conditional{\"true\":\"The remote teller is muted. Please turn off the Mute checkbox to switch on the sound.\", \"false\":\"\"};#}"
+					changeDate 2022-03-26T14:12:50.026+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You are connected to {#flexMain.tellerName;#conditional{\"\":\"your remote teller\", \"null\":\"your remote teller\"};#}. {#flexMain.muteSwitch;#conditional{\"true\":\"The remote teller is muted. Please turn off the Mute checkbox to switch on the sound.\", \"false\":\"\"};#}"
+					changeDate 2017-06-01T15:12:17.232+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie sind verbunden mit {#flexMain.tellerName;#conditional{\"\":\"Ihrer/Ihrem Bankangestellten\", \"null\":\"Ihrer/Ihrem Bankangestellten\"};#}. {#flexMain.muteSwitch;#conditional{\"true\":\"Der oder die Bankangestellte ist lautlos geschaltet. Bitte deaktivieren Sie den Lautlos Schalter, um den Ton einzuschalten.\", \"false\":\"\"};#}"
+					changeDate 2017-06-01T15:13:12.469+0300 language "German"
+				},
+				TextToken {
+					text
+					"Usted está conectado con {#flexMain.tellerName;#conditional{\"\":\"el empleado del banco\", \"null\":\"el empleado del banco\"};#}. {#flexMain.muteSwitch;#conditional{\"true\":\"El empleado del banco está silenciado. Por favor desactive la casilla Silenciar para activar el sonido.\", \"false\":\"\"};#}"
+					changeDate 2017-11-20T09:18:08.713+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_VideoConnectionBackground_Message" textList {
+				TextToken {
+					text
+					"You are connected to <span class=\'color01\'>{#flexMain.tellerName;#conditional{\"\":\"your remote teller\", \"null\":\"your remote teller\"};#}</span>.\r\n{#flexMain.muteSwitch;#conditional{\"true\":\"<BR>The remote teller is muted. Please turn off the Mute checkbox to switch on the sound.\", \"false\":\"\"};#}"
+					changeDate 2022-03-26T14:12:50.026+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"You are connected to <span class=\'color01\'>{#flexMain.tellerName;#conditional{\"\":\"your remote teller\", \"null\":\"your remote teller\"};#}</span>.\r\n{#flexMain.muteSwitch;#conditional{\"true\":\"<BR>The remote teller is muted. Please turn off the Mute checkbox to switch on the sound.\", \"false\":\"\"};#}"
+					changeDate 2017-06-01T15:11:36.526+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie sind verbunden mit <span class=\'color01\'>{#flexMain.tellerName;#conditional{\"\":\"Ihrer/Ihrem Bankangestellten\", \"null\":\"Ihrer/Ihrem Bankangestellten\"};#}</span>.\r\n{#flexMain.muteSwitch;#conditional{\"true\":\"<BR>Der/Die Bankangestellte ist lautlos geschaltet. Bitte deaktivieren Sie den Lautlos Schalter, um den Ton einzuschalten.\", \"false\":\"\"};#}"
+					changeDate 2017-06-01T15:11:36.526+0300 language "German"
+				},
+				TextToken {
+					text
+					"Usted está conectado con <span class=\'color01\'>{#flexMain.tellerName;#conditional{\"\":\"el empleado del banco\", \"null\":\"el empleado del banco\"};#}</span>.\r\n{#flexMain.muteSwitch;#conditional{\"true\":\"<BR>El empleado del banco está silenciado. Por favor desactive la casilla Silenciar para activar el sonido.\", \"false\":\"\"};#} "
+					changeDate 2017-06-01T15:11:36.526+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_VideoConnectionBackground_Label_Mute_Switch" textList {
+				TextToken {
+					text "Mute" changeDate 2022-03-26T14:12:50.026+0200 language "Arabic"
+				},
+				TextToken {
+					text "Mute" changeDate 2017-05-16T11:17:54.346+0300 language "English"
+				},
+				TextToken {
+					text "Lautlos" changeDate 2017-05-16T11:17:54.346+0300 language "German"
+				},
+				TextToken {
+					text "Silenciar" changeDate 2017-11-17T14:14:55.621+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_VideoConnectionBackground_Button_Volumeplus_ADA" textList {
+				TextToken {
+					text "Volume up" changeDate 2022-03-26T14:12:50.026+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Volume up" changeDate 2017-05-16T11:23:58.289+0300 language
+					"English"
+				},
+				TextToken {
+					text "Lauter" changeDate 2017-05-16T11:23:58.289+0300 language "German"
+				},
+				TextToken {
+					text "Subir volumen" changeDate 2017-11-17T14:11:30.858+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_VideoSessionStartQuestion_Instruction" textList {
+				TextToken {
+					text "Video session confirmation" changeDate 2022-03-26T14:12:50.026+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Video session confirmation" changeDate 2017-04-10T11:53:52.859+0300
+					language "English"
+				},
+				TextToken {
+					text "Bestätigung der Video-Sitzung" changeDate
+					2017-04-10T11:53:52.859+0300 language "German"
+				},
+				TextToken {
+					text "Confirmación de la sesión de video" changeDate
+					2017-11-17T14:06:32.962+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_VideoSessionStartQuestion_Message" textList {
+				TextToken {
+					text
+					"Do you want a video teller to assist you?\r\n<br>\r\nOnce you have confirmed this question, a video call will be established."
+					changeDate 2022-03-26T14:12:50.026+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Do you want a video teller to assist you?\r\n<br>\r\nOnce you have confirmed this question, a video call will be established."
+					changeDate 2017-05-15T16:31:06.145+0300 language "English"
+				},
+				TextToken {
+					text
+					"Möchten Sie Unterstützung per Videotelefonie?\r\n<br>\r\nSobald Sie bestätigen, wird eine Videotelefonie Verbindung aufgebaut."
+					changeDate 2017-05-15T16:31:06.145+0300 language "German"
+				},
+				TextToken {
+					text
+					"¿Quiere asistencia por remoto?\r\n<br>\r\nUna vez que haya confirmado esta pregunta, se establecerá una videollamada."
+					changeDate 2017-05-15T16:31:06.145+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_VideoConnectionBackground_Button_Volumeminus_ADA_Clicked"
+			textList {
+				TextToken {
+					text "WX_ADA_NOREPEATخفض مستوى الصوت" changeDate
+					2022-10-05T14:53:08.892+0300 language "Arabic"
+				},
+				TextToken {
+					text "WX_ADA_NOREPEATsofter" changeDate 2017-05-16T11:26:09.268+0300
+					language "English"
+				},
+				TextToken {
+					text "WX_ADA_NOREPEATleiser" changeDate 2017-05-16T11:26:09.268+0300
+					language "German"
+				},
+				TextToken {
+					text "WX_ADA_NOREPEATmasbajo" changeDate 2017-11-20T09:20:01.645+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_VideoConnectionBackground_Button_Volumeplus_ADA_Clicked"
+			textList {
+				TextToken {
+					text "WX_ADA_NOREPEATرفع مستوى الصوت" changeDate
+					2022-10-05T17:38:53.625+0300 language "Arabic"
+				},
+				TextToken {
+					text "WX_ADA_NOREPEATlouder" changeDate 2017-05-16T11:26:45.865+0300
+					language "English"
+				},
+				TextToken {
+					text "WX_ADA_NOREPEATlauter" changeDate 2017-05-16T11:26:45.865+0300
+					language "German"
+				},
+				TextToken {
+					text "WX_ADA_NOREPEATmasalto" changeDate 2017-11-20T09:20:26.487+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_VideoSessionStartQuestion_Message_ADA" textList {
+				TextToken {
+					text
+					"Do you want a video teller to assist you? Once you have confirmed this question, a video call will be established."
+					changeDate 2022-03-26T14:12:50.026+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Do you want a video teller to assist you? Once you have confirmed this question, a video call will be established."
+					changeDate 2017-05-15T16:31:23.642+0300 language "English"
+				},
+				TextToken {
+					text
+					"Möchten Sie Unterstützung per Videotelefonie? Sobald Sie bestätigen, wird eine Videotelefonie Verbindung aufgebaut."
+					changeDate 2017-05-15T16:31:23.642+0300 language "German"
+				},
+				TextToken {
+					text
+					"¿Quiere asistencia por remoto? Una vez que haya confirmado esta pregunta, se establecerá una videollamada."
+					changeDate 2017-05-15T16:31:23.642+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_VideoSessionCancelledInfo_Message_ADA" textList {
+				TextToken {
+					text
+					"The video support has been cancelled. Please try again. In case of ongoing problems please contact your bank."
+					changeDate 2022-03-26T14:12:50.026+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The video support has been cancelled. Please try again. In case of ongoing problems please contact your bank."
+					changeDate 2017-07-10T15:58:50.103+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die Video-Unterstützung wurde abgebrochen. Bitte versuchen Sie es erneut. Im Falle anhaltender Probleme kontaktieren Sie bitte Ihre Bank."
+					changeDate 2017-07-10T15:58:50.103+0300 language "German"
+				},
+				TextToken {
+					text
+					"El soporte de video ha sido cancelado. Por favor inténtelo de nuevo. En caso de que el problema continúe, por favor póngase en contacto con su banco."
+					changeDate 2017-07-10T15:58:50.103+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_VideoSessionCancelledInfo_Message" textList {
+				TextToken {
+					text
+					"The video support has been cancelled. Please try again. In case of ongoing problems please contact your bank."
+					changeDate 2022-03-26T14:12:50.026+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"The video support has been cancelled. Please try again. In case of ongoing problems please contact your bank."
+					changeDate 2017-07-10T15:58:44.831+0300 language "English"
+				},
+				TextToken {
+					text
+					"Die Video-Unterstützung wurde abgebrochen. Bitte versuchen Sie es erneut. Im Falle anhaltender Probleme kontaktieren Sie bitte Ihre Bank."
+					changeDate 2017-07-10T15:58:44.831+0300 language "German"
+				},
+				TextToken {
+					text
+					"El soporte de video ha sido cancelado. Por favor inténtelo de nuevo. En caso de que el problema continúe, por favor póngase en contacto con su banco."
+					changeDate 2017-07-10T15:58:44.831+0300 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_VideoConnectionBackground_Instruction_ADA" textList {
+				TextToken {
+					text "The video connection is being established ..." changeDate
+					2022-03-26T14:12:50.026+0200 language "Arabic"
+				},
+				TextToken {
+					text "The video connection is being established ..." changeDate
+					2017-04-12T12:31:07.521+0300 language "English"
+				},
+				TextToken {
+					text "Die Verbindung zu der Videokonferenz wird aufgebaut ..." changeDate
+					2017-04-12T12:32:17.249+0300 language "German"
+				},
+				TextToken {
+					text "La conexión de video se está estableciendo ..." changeDate
+					2017-11-17T14:09:39.374+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_VideoConnectionBackground_Button_Volumeminus" textList {
+				TextToken {
+					text "Volume down" changeDate 2022-03-26T14:12:50.026+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Volume down" changeDate 2017-05-16T11:23:21.379+0300 language
+					"English"
+				},
+				TextToken {
+					text "Leiser" changeDate 2017-05-16T11:23:21.379+0300 language "German"
+				},
+				TextToken {
+					text "Bajar volumen" changeDate 2017-11-17T14:11:10.269+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_VideoSessionCancelledInfo_Instruction" textList {
+				TextToken {
+					text "Video support cancelled" changeDate 2022-03-26T14:12:50.026+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Video support cancelled" changeDate 2017-05-26T13:03:50.888+0300
+					language "English"
+				},
+				TextToken {
+					text "Video-Unterstützung abgebrochen" changeDate
+					2017-05-26T13:03:50.888+0300 language "German"
+				},
+				TextToken {
+					text "Soporte de video cancelado" changeDate 2017-11-17T14:15:12.120+0200
+					language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_VideoConnectionBackground_Instruction" textList {
+				TextToken {
+					text "The video connection is being established ..." changeDate
+					2022-03-26T14:12:50.026+0200 language "Arabic"
+				},
+				TextToken {
+					text "The video connection is being established ..." changeDate
+					2017-04-12T12:31:07.521+0300 language "English"
+				},
+				TextToken {
+					text "Die Verbindung zu der Videokonferenz wird aufgebaut ..." changeDate
+					2017-04-12T12:32:17.249+0300 language "German"
+				},
+				TextToken {
+					text "La conexión de video se está estableciendo ..." changeDate
+					2017-11-17T14:09:30.264+0200 language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.23.4"
+	}

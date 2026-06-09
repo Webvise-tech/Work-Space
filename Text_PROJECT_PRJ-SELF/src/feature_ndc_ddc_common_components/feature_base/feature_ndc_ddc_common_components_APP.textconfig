@@ -1,0 +1,860 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_Yes_DEFAULT" textList {
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[2];;Yes&]" changeDate
+					2022-03-26T14:12:54.167+0200 language "Arabic"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[2];;Yes&]" changeDate
+					2013-05-21T12:21:06.492+0300 language "English"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[2];;Ja&]" changeDate
+					2013-05-21T12:21:06.492+0300 language "German"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[2];;Sí&]" changeDate
+					2017-11-21T09:00:58.310+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_Yes_ACCOUNT_ADA_Clicked" textList {
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;Yes&]" changeDate
+					2022-03-26T14:12:54.167+0200 language "Arabic"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;Yes&]" changeDate
+					2013-06-10T17:13:27.962+0300 language "English"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;Ja&]" changeDate
+					2013-06-10T17:13:27.962+0300 language "German"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;Sí&]" changeDate
+					2017-11-21T09:01:28.980+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_No_ACCOUNTC_ADA_Clicked" textList {
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;No&]" changeDate
+					2022-03-26T14:12:54.167+0200 language "Arabic"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;No&]" changeDate
+					2013-06-10T17:08:14.566+0300 language "English"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;Nein&]" changeDate
+					2013-06-10T17:08:14.566+0300 language "German"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;No&]" changeDate
+					2017-11-21T09:02:40.782+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemInput_Instruction_ACCOUNT_ADA" textList {
+				TextToken {
+					text "Please input your account." changeDate 2022-03-26T14:12:54.167+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Please input your account." changeDate 2015-06-29T15:27:22.810+0300
+					language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie Ihren Account ein." changeDate
+					2015-06-29T15:27:22.810+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca su número de cuenta." changeDate
+					2017-11-21T10:40:41.009+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_Yes_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_Yes_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]_ADA];Yes%]"
+					changeDate 2022-03-26T14:12:54.167+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_Yes_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]_ADA];Yes%]"
+					changeDate 2013-05-21T12:21:06.492+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_Yes_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]_ADA];Ja%]"
+					changeDate 2013-05-21T12:21:06.492+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_Yes_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]_ADA];Sí%]"
+					changeDate 2017-11-21T08:49:48.475+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Instruction_ACCOUNT" textList {
+				TextToken {
+					text "Please select an account." changeDate 2022-03-26T14:12:54.167+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Please select an account." changeDate 2013-05-21T12:21:06.492+0300
+					language "English"
+				},
+				TextToken {
+					text "Bitte ein Konto auswählen!" changeDate 2013-05-21T12:21:06.492+0300
+					language "German"
+				},
+				TextToken {
+					text "Por favor, seleccione una cuenta!" changeDate
+					2017-11-21T08:53:03.171+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Instruction_DCC_ADA" textList {
+				TextToken {
+					text "Please select whether you want to accept the currency conversion."
+					changeDate 2022-03-26T14:12:54.167+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please select whether you want to accept the currency conversion."
+					changeDate 2013-05-21T12:21:06.492+0300 language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie, ob Sie die Währungumrechung akzeptieren."
+					changeDate 2017-11-21T10:32:08.064+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, seleccione si desea aceptar la conversión de moneda."
+					changeDate 2017-11-21T11:38:10.241+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemSelection_Instruction_FROMACCOUNT" textList {
+				TextToken {
+					text "الرجاء إختيار الحساب المُراد التّحويل منه" changeDate
+					2022-04-25T22:33:26.266+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please select the account you want to transfer from" changeDate
+					2022-06-11T13:49:13.371+0300 language "English"
+				},
+				TextToken {
+					text
+					"Mehr als ein mögliches Konto, von dem transferiert werden könnte. Bitte wählen Sie."
+					changeDate 2015-06-29T15:29:16.257+0300 language "German"
+				},
+				TextToken {
+					text "Hay varias cuentas origen. Por favor, seleccione una." changeDate
+					2017-11-21T10:43:24.857+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_No_DCC_ADA_Clicked" textList {
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[5];;No&]" changeDate
+					2022-03-26T14:12:54.167+0200 language "Arabic"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[5];;No&]" changeDate
+					2017-12-07T09:56:03.973+0200 language "English"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;Nein&]" changeDate
+					2017-12-07T09:56:03.973+0200 language "German"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;No&]" changeDate
+					2017-12-07T09:56:03.973+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemSelection_Instruction_DEFAULT" textList {
+				TextToken {
+					text "Bitte wählen." changeDate 2015-06-29T15:26:07.020+0300 language
+					"German"
+				},
+				TextToken {
+					text "Por favor seleccione." changeDate 2017-11-21T10:40:25.480+0200
+					language "Spanish"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:29:31.570+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:29:31.570+0300 language "English"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_No_DEFAULT" textList {
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[5];;No&]" changeDate
+					2022-03-26T14:12:54.167+0200 language "Arabic"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[5];;No&]" changeDate
+					2013-05-21T12:21:06.492+0300 language "English"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[5];;Nein&]" changeDate
+					2013-05-21T12:21:06.492+0300 language "German"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[5];;No&]" changeDate
+					2017-11-21T09:02:02.780+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Message_DCC" textList {
+				TextToken {
+					text
+					"<Table class=\"dccTable dccArabicTable\">\r\n\t\t\t\t\t\t<TR>\r\n\t\t\t\t\t\t\t<TD>المبلغ:</TD>\r\n\t\t\t\t\t\t\t<TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[2];;&]</TD>\r\n\t\t\t\t\t\t</TR>\r\n\t\t\t\t\t\t<TR>\r\n\t\t\t\t\t\t\t<TD>عمولة إستخدام الصراف الآلي:</TD>\r\n\t\t\t\t\t\t\t<TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;&]</TD>\r\n\t\t\t\t\t\t</TR>\r\n\t\t\t\t\t\t<TR>\r\n\t\t\t\t\t\t\t<TD>سعر صرف العملة:</TD>\r\n\t\t\t\t\t\t\t<TD>JOD    1 = [&CCHPFW_PROP_DISPLAY_VARIABLE[4];;&]</TD>\r\n\t\t\t\t\t\t</TR>\r\n\t\t\t\t\t\t<TR>\r\n\t\t\t\t\t\t\t<TD>عمولة فرق العملة:</TD>\r\n\t\t\t\t\t\t\t<TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[5];;&]</TD>\r\n\t\t\t\t\t\t</TR>\r\n\t\t\t\t\t\t<TR>\r\n\t\t\t\t\t\t\t<TD>المبلغ الذي تم خصمه:</TD>\r\n\t\t\t\t\t\t\t<TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;&]</TD>\r\n\t\t\t\t\t\t</TR>\r\n\t\t\t\t\t</Table>"
+					changeDate 2024-01-04T16:17:03.634+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"<Table class=\"dccTable\">\r\n\t\t\t\t\t\t<TR>\r\n\t\t\t\t\t\t\t<TD>Withdrawal Amount:</TD>\r\n\t\t\t\t\t\t\t<TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[2];;&]</TD>\r\n\t\t\t\t\t\t</TR>\r\n\t\t\t\t\t\t<TR>\r\n\t\t\t\t\t\t\t<TD>ATM Access Fees:</TD>\r\n\t\t\t\t\t\t\t<TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;&]</TD>\r\n\t\t\t\t\t\t</TR>\r\n\t\t\t\t\t\t<TR>\r\n\t\t\t\t\t\t\t<TD>FX Rate:</TD>\r\n\t\t\t\t\t\t\t<TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[4];;&]</TD>\r\n\t\t\t\t\t\t</TR>\r\n\t\t\t\t\t\t<TR>\r\n\t\t\t\t\t\t\t<TD>Markup Fees:</TD>\r\n\t\t\t\t\t\t\t<TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[5];;&]</TD>\r\n\t\t\t\t\t\t</TR>\r\n\t\t\t\t\t\t<TR>\r\n\t\t\t\t\t\t\t<TD>Charged Amount:</TD>\r\n\t\t\t\t\t\t\t<TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;&]</TD>\r\n\t\t\t\t\t\t</TR>\r\n\t\t\t\t\t</Table>"
+					changeDate 2024-01-04T16:17:03.634+0200 language "English"
+				},
+				TextToken {
+					text
+					"<Table Border=0>\r\n\t\t\t\t\t\t<TR height=100>\r\n\t\t\t\t\t\t\t<TD width=500>\r\n\t\t\t\t\t\t\t\tTransaktionsbetrag:<BR>\r\n\t\t\t\t\t\t\t\t[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]<BR>\r\n\t\t\t\t\t\t\t\t[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]<BR>\r\n\t\t\t\t\t\t\t</TD>\r\n\t\t\t\t\t\t\t<TD>\r\n\t\t\t\t\t\t\t\tFest garantierter Wechselkurs:<BR>\r\n\t\t\t\t\t\t\t\t[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&] = [&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]<BR>\r\n\t\t\t\t\t\t\t</TD>\r\n\t\t\t\t\t\t</TR>\r\n\t\t\t\t\t\t<TR height=100>\r\n\t\t\t\t\t\t\t<TD>\r\n\t\t\t\t\t\t\t\tDiebold Nixdorf Wechselkurs des Geldes:<BR>\r\n\t\t\t\t\t\t\t\t[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]<BR>\r\n\t\t\t\t\t\t\t</TD>\r\n\t\t\t\t\t\t\t<TD>\r\n\t\t\t\t\t\t\t</TD>\r\n\t\t\t\t\t\t</TR>\r\n\t\t\t\t\t\t<TR height=100>\r\n\t\t\t\t\t\t\t<TD>\r\n\t\t\t\t\t\t\t\t<tab indent=20>Eingeschlossener Aufschlag:<BR>\r\n\t\t\t\t\t\t\t\t<tab indent=20>[&CCHPFW_PROP_DISPLAY_VARIABLE[17];;&]\r\n\t\t\t\t\t\t\t</TD>\r\n\t\t\t\t\t\t\t<TD>\r\n\t\t\t\t\t\t\t</TD>\r\n\t\t\t\t\t\t</TR>\r\n\t\t\t\t\t</Table>"
+					changeDate 2013-05-21T12:21:06.492+0300 language "German"
+				},
+				TextToken {
+					text
+					"<Table Border=0>\r\n\t\t\t\t\t\t<TR height=100>\r\n\t\t\t\t\t\t\t<TD width=500>\r\n\t\t\t\t\t\t\t\tImporte de transacción:<BR>\r\n\t\t\t\t\t\t\t\t[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]<BR>\r\n\t\t\t\t\t\t\t\t[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]<BR>\r\n\t\t\t\t\t\t\t</TD>\r\n\t\t\t\t\t\t\t<TD>\r\n\t\t\t\t\t\t\t\tTasa de cambio garantizada:<BR>\r\n\t\t\t\t\t\t\t\t[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&] = [&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]<BR>\r\n\t\t\t\t\t\t\t</TD>\r\n\t\t\t\t\t\t</TR>\r\n\t\t\t\t\t\t<TR height=100>\r\n\t\t\t\t\t\t\t<TD>\r\n\t\t\t\t\t\t\t\tTasa de cambio de Diebold Nixdorf:<BR>\r\n\t\t\t\t\t\t\t\t[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]<BR>\r\n\t\t\t\t\t\t\t</TD>\r\n\t\t\t\t\t\t\t<TD>\r\n\t\t\t\t\t\t\t</TD>\r\n\t\t\t\t\t\t</TR>\r\n\t\t\t\t\t\t<TR height=100>\r\n\t\t\t\t\t\t\t<TD>\r\n\t\t\t\t\t\t\t\t<tab indent=20>Servicio incluido:<BR>\r\n\t\t\t\t\t\t\t\t<tab indent=20>[&CCHPFW_PROP_DISPLAY_VARIABLE[17];;&]\r\n\t\t\t\t\t\t\t</TD>\r\n\t\t\t\t\t\t\t<TD>\r\n\t\t\t\t\t\t\t</TD>\r\n\t\t\t\t\t\t</TR>\r\n\t\t\t\t\t</Table>"
+					changeDate 2017-11-21T08:59:11.390+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Instruction_ACCOUNT_ADA" textList {
+				TextToken {
+					text "Please select an account." changeDate 2022-03-26T14:12:54.167+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Please select an account." changeDate 2013-05-21T12:21:06.492+0300
+					language "English"
+				},
+				TextToken {
+					text "Bitte ein Konto auswählen!" changeDate 2013-05-21T12:21:06.492+0300
+					language "German"
+				},
+				TextToken {
+					text "Por favor, seleccione una cuenta!" changeDate
+					2017-11-21T10:10:49.536+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_No_ADA_Clicked" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_No_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]_ADA_Clicked];No%]"
+					changeDate 2022-03-26T14:12:54.167+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_No_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]_ADA_Clicked];No%]"
+					changeDate 2013-06-10T17:08:14.566+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_No_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]_ADA_Clicked];Nein%]"
+					changeDate 2013-06-10T17:08:14.566+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_No_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]_ADA_Clicked];No%]"
+					changeDate 2017-11-21T08:51:31.344+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemSelection_Instruction_ACCOUNT_ADA" textList {
+				TextToken {
+					text "الرجاء إختيار الحساب" changeDate 2023-08-30T13:45:27.313+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Please select an account" changeDate 2022-06-11T13:29:49.987+0300
+					language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie Ihr Konto aus." changeDate
+					2017-11-21T15:30:25.558+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, seleccione su cuenta." changeDate
+					2017-11-21T10:40:19.268+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemInput_Instruction_ACCOUNT" textList {
+				TextToken {
+					text "Please enter your account." changeDate 2022-03-26T14:12:54.167+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Please enter your account." changeDate 2015-06-29T15:27:02.800+0300
+					language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie Ihren Account ein." changeDate
+					2015-06-29T15:27:02.800+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca su número de cuenta." changeDate
+					2017-11-21T10:40:37.618+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_No_DEFAULT_ADA" textList {
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;No&]" changeDate
+					2022-03-26T14:12:54.167+0200 language "Arabic"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;No&]" changeDate
+					2013-05-21T12:21:06.492+0300 language "English"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;Nein&]" changeDate
+					2013-05-21T12:21:06.492+0300 language "German"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;No&]" changeDate
+					2017-11-21T09:02:22.454+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Instruction_DEFAULT" textList {
+				TextToken {
+					text "Bitte wählen." changeDate 2015-06-29T15:25:14.441+0300 language
+					"German"
+				},
+				TextToken {
+					text "Por favor seleccione." changeDate 2017-11-21T10:41:07.985+0200
+					language "Spanish"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:29:01.008+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:29:01.008+0300 language "English"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_Yes_DCC_ADA" textList {
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[2];;Yes&]" changeDate
+					2022-03-26T14:12:54.167+0200 language "Arabic"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[2];;Yes&]" changeDate
+					2017-12-07T09:52:29.084+0200 language "English"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;Ja&]" changeDate
+					2017-12-07T09:52:29.084+0200 language "German"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;Sí&]" changeDate
+					2017-12-07T09:52:29.084+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemInput_Instruction_DEFAULT_ADA" textList {
+				TextToken {
+					text "Please enter the required data." changeDate
+					2022-03-26T14:12:54.167+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please enter the required data." changeDate
+					2015-06-29T15:28:31.454+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie die benötigten Daten ein." changeDate
+					2015-06-29T15:28:31.454+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca los datos requeridos." changeDate
+					2017-11-21T09:06:09.114+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemSelection_Instruction_TOACCOUNT_ADA" textList {
+				TextToken {
+					text "الرجاء إختيار الحساب المُراد التّحويل إليه" changeDate
+					2022-04-25T22:34:07.563+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please select the account you want to transfer to" changeDate
+					2022-06-11T13:49:36.636+0300 language "English"
+				},
+				TextToken {
+					text "Mehr als ein mögliches Zielkonto. Bitte wählen Sie." changeDate
+					2015-06-29T15:29:51.547+0300 language "German"
+				},
+				TextToken {
+					text "Hay varias cuentas destino. Por favor, seleccione una." changeDate
+					2017-11-21T10:43:37.285+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_No_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_No_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]_ADA];No%]"
+					changeDate 2022-03-26T14:12:54.167+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_No_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]_ADA];No%]"
+					changeDate 2013-05-21T12:21:06.492+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_No_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]_ADA];Nein%]"
+					changeDate 2013-05-21T12:21:06.492+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_No_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]_ADA];No%]"
+					changeDate 2017-11-21T08:51:19.480+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Instruction" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Instruction_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]];%]"
+					changeDate 2022-09-11T11:36:28.660+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Instruction_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]];%]"
+					changeDate 2022-09-11T11:36:28.660+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Instruction_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]];Bitte wählen.%]"
+					changeDate 2015-06-29T15:24:49.313+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Instruction_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]];Por favor seleccione.%]"
+					changeDate 2017-11-21T08:43:36.834+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Instruction_DCC" textList {
+				TextToken {
+					text "تفاصيل العملية" changeDate 2023-12-21T10:15:45.685+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "Transaction Details" changeDate 2023-12-21T10:15:54.285+0200
+					language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie, ob Sie die Währungumrechung akzeptieren."
+					changeDate 2017-11-21T10:31:59.989+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, seleccione si desea aceptar la conversión de moneda."
+					changeDate 2017-11-21T11:38:28.768+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemSelection_Instruction_DEFAULT_ADA" textList {
+				TextToken {
+					text "Bitte wählen." changeDate 2015-06-29T15:26:15.341+0300 language
+					"German"
+				},
+				TextToken {
+					text "Por favor seleccione." changeDate 2017-11-21T10:40:28.886+0200
+					language "Spanish"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:29:38.386+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:29:38.386+0300 language "English"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemSelection_Instruction_TOACCOUNT" textList {
+				TextToken {
+					text "الرجاء إختيار الحساب المُراد التّحويل إليه" changeDate
+					2022-04-25T22:33:59.844+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please select the account you want to transfer to" changeDate
+					2022-06-11T13:49:29.559+0300 language "English"
+				},
+				TextToken {
+					text "Mehr als ein mögliches Zielkonto. Bitte wählen Sie." changeDate
+					2017-11-21T09:10:29.756+0200 language "German"
+				},
+				TextToken {
+					text "Hay varias cuentas destino. Por favor, seleccione una." changeDate
+					2017-11-21T10:43:33.207+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_No_DEFAULT_ADA_Clicked" textList {
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;No&]" changeDate
+					2022-03-26T14:12:54.167+0200 language "Arabic"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;No&]" changeDate
+					2013-06-10T17:08:14.566+0300 language "English"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;Nein&]" changeDate
+					2013-06-10T17:08:14.566+0300 language "German"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;No&]" changeDate
+					2017-11-21T09:02:50.588+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_No" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_No_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]];No%]"
+					changeDate 2022-03-26T14:12:54.167+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_No_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]];No%]"
+					changeDate 2013-05-21T12:21:06.492+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_No_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]];Nein%]"
+					changeDate 2013-05-21T12:21:06.492+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_No_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]];No%]"
+					changeDate 2017-11-21T08:51:08.477+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_Yes" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_Yes_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]];Yes%]"
+					changeDate 2022-03-26T14:12:54.167+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_Yes_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]];Yes%]"
+					changeDate 2013-05-21T12:21:06.492+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_Yes_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]];Ja%]"
+					changeDate 2013-05-21T12:21:06.492+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_Yes_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]];Sí%]"
+					changeDate 2017-11-21T08:49:37.704+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_No_DCC" textList {
+				TextToken {
+					text "موافق دون تحويل العملات" changeDate 2023-12-19T12:02:01.274+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Accept without currency conversion" changeDate
+					2023-12-19T12:02:01.274+0200 language "English"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;Nein&]" changeDate
+					2017-12-07T09:53:07.609+0200 language "German"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[5];;No&]" changeDate
+					2017-11-21T09:01:50.475+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Instruction_ADA" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Instruction_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]];Please select.%]"
+					changeDate 2023-03-12T00:55:29.294+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Instruction_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]_ADA];Please select.%]"
+					changeDate 2015-06-29T15:25:14.441+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Instruction_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]_ADA];Bitte wählen.%]"
+					changeDate 2015-06-29T15:25:14.441+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Instruction_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]];Por favor seleccione.%]"
+					changeDate 2017-11-21T08:44:29.547+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_No_DCC_ADA" textList {
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[5];;No&]" changeDate
+					2022-03-26T14:12:54.167+0200 language "Arabic"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[5];;No&]" changeDate
+					2017-12-07T09:55:41.802+0200 language "English"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;Nein&]" changeDate
+					2017-12-07T09:55:41.802+0200 language "German"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[6];;No&]" changeDate
+					2017-12-07T09:55:41.802+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemInput_Instruction_DEFAULT" textList {
+				TextToken {
+					text "Please enter the required data." changeDate
+					2022-03-26T14:12:54.167+0200 language "Arabic"
+				},
+				TextToken {
+					text "Please enter the required data." changeDate
+					2015-06-29T15:27:59.620+0300 language "English"
+				},
+				TextToken {
+					text "Bitte geben Sie die benötigten Daten ein." changeDate
+					2015-06-29T15:27:59.620+0300 language "German"
+				},
+				TextToken {
+					text "Por favor, introduzca los datos requeridos." changeDate
+					2017-11-21T09:06:04.472+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_Yes_DEFAULT_ADA_Clicked" textList {
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;Yes&]" changeDate
+					2022-03-26T14:12:54.167+0200 language "Arabic"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;Yes&]" changeDate
+					2013-06-10T17:13:27.962+0300 language "English"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;Ja&]" changeDate
+					2013-06-10T17:13:27.962+0300 language "German"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;Sí&]" changeDate
+					2017-11-21T09:01:38.568+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemSelection_Instruction_FROMACCOUNT_ADA" textList {
+				TextToken {
+					text "الرجاء إختيار الحساب المُراد التّحويل منه" changeDate
+					2022-04-25T22:33:32.609+0300 language "Arabic"
+				},
+				TextToken {
+					text "Please select the account you want to transfer from" changeDate
+					2022-06-11T13:49:21.918+0300 language "English"
+				},
+				TextToken {
+					text
+					"Mehr als ein mögliches Konto, von dem transferiert werden könnte. Bitte wählen Sie."
+					changeDate 2015-06-29T15:29:26.569+0300 language "German"
+				},
+				TextToken {
+					text "Hay varias cuentas origen. Por favor, seleccione una." changeDate
+					2017-11-21T10:43:29.048+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_Yes_ADA_Clicked" textList {
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_Yes_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]_ADA_Clicked];Yes%]"
+					changeDate 2022-03-26T14:12:54.167+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_Yes_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]_ADA_Clicked];Yes%]"
+					changeDate 2013-06-10T17:13:27.962+0300 language "English"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_Yes_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]_ADA_Clicked];Ja%]"
+					changeDate 2013-06-10T17:13:27.962+0300 language "German"
+				},
+				TextToken {
+					text
+					"[%WX_TEXT[GUI_HostItemQuestion_Button_Yes_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]_ADA_Clicked];Sí%]"
+					changeDate 2017-11-21T08:50:36.714+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Message_DCC_ADA" textList {
+				TextToken {
+					text
+					"Transaction amount: [&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&], [&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]. Fixed exchange rate guaranteed: [&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&] = [&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&]. Diebold Nixdorf Exchange Rate of Money: [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[17];;&]. Includes Mark-Up: [&CCHPFW_PROP_DISPLAY_VARIABLE[18];;&]"
+					changeDate 2022-03-26T14:12:54.167+0200 language "Arabic"
+				},
+				TextToken {
+					text
+					"Transaction amount: [&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&], [&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]. Fixed exchange rate guaranteed: [&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&] = [&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&]. Diebold Nixdorf Exchange Rate of Money: [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[17];;&]. Includes Mark-Up: [&CCHPFW_PROP_DISPLAY_VARIABLE[18];;&]"
+					changeDate 2013-05-21T12:21:06.492+0300 language "English"
+				},
+				TextToken {
+					text
+					"Importe de transacción: [&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&], [&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]. Tasa de cambio garantizada: [&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&] = [&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&]. Tasa de cambio de Diebold Nixdorf: [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[17];;&]. Servicio incluido: [&CCHPFW_PROP_DISPLAY_VARIABLE[18];;&]"
+					changeDate 2017-11-21T09:00:36.364+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemSelection_Instruction_ACCOUNT" textList {
+				TextToken {
+					text "الرجاء إختيار الحساب" changeDate 2023-08-30T13:45:31.679+0300
+					language "Arabic"
+				},
+				TextToken {
+					text "Please select an account" changeDate 2022-06-11T13:29:39.988+0300
+					language "English"
+				},
+				TextToken {
+					text "Bitte wählen Sie Ihr Konto aus." changeDate
+					2017-11-21T15:30:20.728+0200 language "German"
+				},
+				TextToken {
+					text "Por favor, seleccione su cuenta." changeDate
+					2017-11-21T10:40:16.106+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_Yes_DCC" textList {
+				TextToken {
+					text "موافق مع تحويل عملات" changeDate 2023-12-19T12:00:52.438+0200
+					language "Arabic"
+				},
+				TextToken {
+					text "Accept with currency conversion" changeDate
+					2023-12-19T12:00:52.438+0200 language "English"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;Ja&]" changeDate
+					2017-12-07T09:51:59.986+0200 language "German"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[2];;Sí&]" changeDate
+					2017-11-21T09:00:46.370+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_Yes_DCC_ADA_Clicked" textList {
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[2];;Yes&]" changeDate
+					2022-03-26T14:12:54.167+0200 language "Arabic"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[2];;Yes&]" changeDate
+					2017-12-07T09:52:51.521+0200 language "English"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;Ja&]" changeDate
+					2017-12-07T09:52:51.521+0200 language "German"
+				},
+				TextToken {
+					text "[&CCHPFW_PROP_DISPLAY_VARIABLE[3];;Sí&]" changeDate
+					2017-12-07T09:52:51.521+0200 language "Spanish"
+				}
+			}
+		},
+		GeneralText {
+			textID "GUI_HostIAccounttemSelection_Instruction" text
+			"[%IF_TEXT[P,QT_HOST_TRANSACTION_PHASE,OAR_FROM];[%WX_TEXT[GUI_HostItemSelection_Instruction_FROMACCOUNT];%]%]\r\n[%IF_TEXT[P,QT_HOST_TRANSACTION_PHASE,OAR_TO];[%WX_TEXT[GUI_HostItemSelection_Instruction_TOACCOUNT];%]%]\r\n[%IF_TEXT[P,QT_HOST_TRANSACTION_PHASE,OAR];[%WX_TEXT[GUI_HostItemSelection_Instruction_ACCOUNT];%]%]\r\n"
+			changeDate 2022-06-01T22:35:06.030+0300
+		},
+		GeneralText {
+			textID "GUI_HostItemSelection_Instruction_TRA" text
+			"[%IF_TEXT[P,QT_HOST_TRANSACTION_PHASE,OAR_FROM]; [%WX_TEXT[GUI_HostItemSelection_Instruction_FROMACCOUNT];%]%]\r\n[%IF_TEXT[P,QT_HOST_TRANSACTION_PHASE,OAR_TO]; [%WX_TEXT[GUI_HostItemSelection_Instruction_TOACCOUNT];%]%]"
+			changeDate 2022-06-11T13:40:02.540+0300
+		},
+		GeneralText {
+			textID "GUI_HostItemSelection_Instruction_TRA_ADA" text
+			"[%IF_TEXT[P,QT_HOST_TRANSACTION_PHASE,OAR_FROM]; [%WX_TEXT[GUI_HostItemSelection_Instruction_FROMACCOUNT];%]%]\r\n[%IF_TEXT[P,QT_HOST_TRANSACTION_PHASE,OAR_TO]; [%WX_TEXT[GUI_HostItemSelection_Instruction_TOACCOUNT];%]%]"
+			changeDate 2022-06-11T13:40:02.540+0300
+		},
+		GeneralText {
+			textID "GUI_HostItemSelection_Instruction" text
+			"[%IF_TEXT[P,CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE,TRA]; [%WX_TEXT[GUI_HostItemSelection_Instruction_TRA];%]%]\r\n[%IF_TEXT[P,CCTAFW_PROP_INTERNAL_FUNCTION_SELECTION_CODE,EX:!TRA]; [%WX_TEXT[GUI_HostItemSelection_Instruction_[&CCHPFW_PROP_DISPLAY_VARIABLE[0];;DEFAULT&]];%]%]\r\n"
+			changeDate 2022-06-11T13:44:53.103+0300
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.24.0"
+	}

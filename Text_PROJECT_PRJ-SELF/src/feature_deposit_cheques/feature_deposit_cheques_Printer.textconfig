@@ -1,0 +1,105 @@
+Feature {
+	context "Printer" textDescriptions {
+		LanguageText {
+			textID "PRINT_CHCCDM_CHEQUE_HEADER_TXT_PAID" textList {
+				TextToken {
+					text ":تاكيشلا" changeDate 2024-04-28T03:39:50.163+0300 language "Arabic"
+				},
+				TextToken {
+					text "CHEQUE(S):" changeDate 2015-01-29T18:43:12.647+0200 language
+					"English"
+				},
+				TextToken {
+					text "SCHECK(S):" changeDate 2015-01-29T18:43:12.647+0200 language
+					"German"
+				},
+				TextToken {
+					text "CHEQUE(S):" changeDate 2017-11-16T16:19:30.478+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CHCCDM_DESCRIPTION_DESCRIPTION1" textList {
+				TextToken {
+					text "تاكيش إيداع" changeDate 2024-04-28T03:39:28.979+0300 language
+					"Arabic"
+				},
+				TextToken {
+					text "CHEQUE DEPOSIT" changeDate 2024-04-28T03:39:28.979+0300 language
+					"English"
+				},
+				TextToken {
+					text "SCHECKEINZAHLUNG" changeDate 2015-01-29T18:46:07.841+0200 language
+					"German"
+				},
+				TextToken {
+					text "TRANSACCION DE INGRESO CHEQUE" changeDate
+					2017-11-16T16:19:58.838+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CHCCDM_BODY_AMOUNT" textList {
+				TextToken {
+					text "AMOUNT: [&CCCHCCDMTAFW_SUM;;&]" changeDate
+					2024-04-28T03:33:14.341+0300 language "Arabic"
+				},
+				TextToken {
+					text "AMOUNT: " changeDate 2018-06-28T11:10:02.781+0300 language
+					"English"
+				},
+				TextToken {
+					text "BETRAG: " changeDate 2018-06-28T11:10:02.781+0300 language "German"
+				},
+				TextToken {
+					text "IMPORTE:" changeDate 2018-11-27T11:35:54.845+0200 language
+					"Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CHCCDM_BODY_TXT_ACCOUNT" textList {
+				TextToken {
+					text "ACCOUNT: " changeDate 2022-03-26T14:13:08.401+0200 language
+					"Arabic"
+				},
+				TextToken {
+					text "ACCOUNT: " changeDate 2015-11-04T15:03:06.425+0200 language
+					"English"
+				},
+				TextToken {
+					text "KONTO: " changeDate 2015-11-04T15:03:06.425+0200 language "German"
+				},
+				TextToken {
+					text "CUENTA:" changeDate 2017-11-16T16:19:22.655+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "PRINT_CHCCDM_BODY_NUMBER" textList {
+				TextToken {
+					text "NUMBER OF CHEQUES: [&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&]"
+					changeDate 2024-04-28T03:36:17.863+0300 language "Arabic"
+				},
+				TextToken {
+					text "[&CCCHCCDMTAFW_MEDIAONSTACKER_ACCEPTED;;&] :تاكيشلا ددع" changeDate
+					2024-04-28T03:36:17.863+0300 language "English"
+				},
+				TextToken {
+					text "ANZAHL SCHECKS: " changeDate 2015-01-29T18:39:48.281+0200 language
+					"German"
+				},
+				TextToken {
+					text "NÚMERO DE CHEQUES:" changeDate 2017-11-16T16:19:19.441+0200
+					language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.24.0"
+	}

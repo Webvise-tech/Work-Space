@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="ASCII"?>
+<parameter:Definition xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:parameter="http://www.wincornixdorf.com/parameter" feature="feature_qt_base_dispense_notes">
+  <uiareas name="Amounts (Cash)" alias="Amounts (Cash)">
+    <parameters xsi:type="parameter:NumericalParameterArray" name="Dispense_Amount_{0}" section="TRANSACTION\COUT\IQD" group="amounts_COUT" maxIndex="50">
+      <numericalbaseparameter href="feature_qt_base_dispense_notes.metadata#QT_AMOUNT_MAX"/>
+      <values>25000</values>
+      <values>50000</values>
+      <values>100000</values>
+      <values>250000</values>
+      <values>500000</values>
+      <values>750000</values>
+    </parameters>
+  </uiareas>
+  <uiareas name="Limits (Fast Cash)" alias="Limits (Fast Cash)">
+    <parameters xsi:type="parameter:ParameterOverride" group="limits_COUTFAST" value="IQD">
+      <realparameter xsi:type="parameter:StringParameter" href="feature_dispense_notes.parameter#TRANSACTION\COUTFAST\LIMITS.MIN_MAX_CURRENCIES_DEFAULT"/>
+    </parameters>
+    <parameters xsi:type="parameter:ParameterOverride" group="limits_COUTFAST" value="000000000010000">
+      <realparameter xsi:type="parameter:StringParameter" href="feature_dispense_notes.parameter#TRANSACTION\COUTFAST\LIMITS.MIN_AMOUNT_DEFAULT"/>
+    </parameters>
+    <parameters xsi:type="parameter:ParameterOverride" group="limits_COUTFAST" value="001000000000000">
+      <realparameter xsi:type="parameter:StringParameter" href="feature_dispense_notes.parameter#TRANSACTION\COUTFAST\LIMITS.MAX_AMOUNT_DEFAULT"/>
+    </parameters>
+  </uiareas>
+  <uiareas name="Amounts (Fast Cash)" alias="Amounts (Fast Cash)">
+    <parameters xsi:type="parameter:ParameterOverride" group="amounts_COUTFAST" value="IQD">
+      <realparameter xsi:type="parameter:StringParameter" href="feature_dispense_notes.parameter#TRANSACTION\COUTFAST.FASTCASH_DEFAULT_CURRENCY"/>
+    </parameters>
+    <parameters xsi:type="parameter:NumericalParameter" name="FASTCASH_DEFAULT_AMOUNT" alias="FASTCASH_DEFAULT_AMOUNT" section="TRANSACTION\COUTFAST" group="amounts_COUT" value="2500000">
+      <numericalbaseparameter href="feature_qt_base.metadata#FASTCASH_DEFAULT_AMOUNT"/>
+    </parameters>
+  </uiareas>
+  <uiareas name="Mixture Selection (Cash)" alias="Mixture Selection (Cash)">
+    <parameters xsi:type="parameter:ParameterOverride" group="function_COUT" value="1">
+      <realparameter xsi:type="parameter:MapParameter" href="feature_dispense_notes.parameter#TRANSACTION\COUT.MixtureSelection"/>
+    </parameters>
+  </uiareas>
+  <uiareas name="Dispense (Cash)" alias="Dispense (Cash)">
+    <parameters xsi:type="parameter:ParameterOverride" group="function_COUT" value="0">
+      <realparameter xsi:type="parameter:MapParameter" href="feature_dispense_notes.parameter#TRANSACTION\COUT.HOST_DENOMINATION_HANDLING"/>
+    </parameters>
+  </uiareas>
+  <uiareas name="Limits (Cash)" alias="Limits (Cash)">
+    <parameters xsi:type="parameter:ParameterOverride" group="limits_COUT" value="IQD">
+      <realparameter xsi:type="parameter:StringParameter" href="feature_dispense_notes.parameter#TRANSACTION\COUT\LIMITS.MIN_MAX_CURRENCIES_DEFAULT"/>
+    </parameters>
+    <parameters xsi:type="parameter:ParameterOverride" group="limits_COUT" value="0000000000100000000">
+      <realparameter xsi:type="parameter:StringParameter" href="feature_dispense_notes.parameter#TRANSACTION\COUT\LIMITS.MIN_AMOUNT_DEFAULT"/>
+    </parameters>
+    <parameters xsi:type="parameter:ParameterOverride" group="limits_COUT" value="0001000000000000000">
+      <realparameter xsi:type="parameter:StringParameter" href="feature_dispense_notes.parameter#TRANSACTION\COUT\LIMITS.MAX_AMOUNT_DEFAULT"/>
+    </parameters>
+  </uiareas>
+  <uiareas name="Errormanagement (Fast Cash)" alias="Errormanagement (Fast Cash)">
+    <parameters xsi:type="parameter:ParameterOverride" group="errormanager_COUTFAST" value="0">
+      <realparameter xsi:type="parameter:MapParameter" href="feature_dispense_notes.parameter#TRANSACTION\COUTFAST\DEVICES.CASHOUT_CURRENCY_EUR"/>
+    </parameters>
+  </uiareas>
+  <uiareas name="Errormanagement (Cash)" alias="Errormanagement (Cash)">
+    <parameters xsi:type="parameter:MapParameter" name="CASHOUT_CURRENCY_EUR" section="TRANSACTION\COUT\DEVICES" group="errormanager_COUT" value="0">
+      <mapbaseparameter href="Errormanager.metadata#CASHOUT_CURRENCY_"/>
+    </parameters>
+  </uiareas>
+  <uiareas name="General" alias="General">
+    <parameters xsi:type="parameter:ParameterOverride" group="function" value="false">
+      <realparameter xsi:type="parameter:BooleanParameter" href="feature_dispense_notes.parameter#TRANSACTION\GENERAL.AUTO_CONFIRM_ALTERNATIVE_AMOUNT"/>
+    </parameters>
+  </uiareas>
+  <groups>
+    <group name="amounts_COUT" file="amounts_COUT.rc"/>
+    <group name="limits_COUTFAST" file="limits_COUTFAST.rc"/>
+    <group name="amounts_COUTFAST" file="amounts_COUTFAST.rc"/>
+    <group name="function_COUT" file="function_COUT.rc"/>
+    <group name="limits_COUT" file="limits_COUT.rc"/>
+    <group name="errormanager_COUTFAST" file="errormanager_COUTFAST.rc"/>
+    <group name="errormanager_COUT" file="errormanager_COUT.rc"/>
+    <group name="function" file="function.rc"/>
+  </groups>
+  <toolingVersion modelVersion="1.0" toolVersion="3.2.2.3"/>
+</parameter:Definition>

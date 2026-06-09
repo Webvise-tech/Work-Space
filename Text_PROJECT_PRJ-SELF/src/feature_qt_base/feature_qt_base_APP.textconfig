@@ -1,0 +1,1170 @@
+Feature {
+	context "APP" textDescriptions {
+		LanguageText {
+			textID "GUI_PinEntry_Message_0" textList {
+				TextToken {
+					text "Please enter your PIN code" changeDate 2022-05-17T18:42:58.875+0300
+					language "English"
+				},
+				TextToken {
+					text "الرجاء إدخال الرقم السّري" changeDate 2022-05-17T18:42:58.875+0300
+					language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinEntry_Message_1" textList {
+				TextToken {
+					text "Wrong PIN\r\n<br>\r\nPlease re-enter your PIN code" changeDate
+					2023-09-06T16:30:39.517+0300 language "English"
+				},
+				TextToken {
+					text
+					"الرقم السّري غير صحيح\r\n<br>\r\nالرجاء إعادة إدخال الرقم السّري\r\n"
+					changeDate 2023-09-06T16:32:17.077+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinEntry_Message_0_ada" textList {
+				TextToken {
+					text "Please enter your PIN code" changeDate 2022-05-17T18:43:13.247+0300
+					language "English"
+				},
+				TextToken {
+					text "الرجاء إدخال الرقم السّري" changeDate 2022-05-17T18:46:55.557+0300
+					language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinEntry_Message_1_ADA" textList {
+				TextToken {
+					text "Wrong PIN\r\n<br>\r\nPlease re-enter your PIN code" changeDate
+					2023-09-06T16:30:34.562+0300 language "English"
+				},
+				TextToken {
+					text
+					"الرَّقمْ السّريْ غيرُ صَحيحْ\r\n<br>\r\nالرجاء إعادة إدخالْ الرَّقمْ السّريْ\r\n"
+					changeDate 2023-03-14T15:46:29.477+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinEntry_Message_2_ADA" textList {
+				TextToken {
+					text "Wrong PIN\r\n<br>\r\nPlease re-enter your PIN code" changeDate
+					2023-09-06T16:30:45.736+0300 language "English"
+				},
+				TextToken {
+					text
+					"الرَّقمْ السّريْ غيرُ صَحيحْ\r\n<br>\r\nالرجاء إعادة إدخالْ الرَّقمْ السّريْ\r\n"
+					changeDate 2023-09-06T16:31:40.477+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_PinEntry_Message_2" textList {
+				TextToken {
+					text "Wrong PIN\r\n<br>\r\nPlease re-enter your PIN code" changeDate
+					2023-09-06T16:30:42.631+0300 language "English"
+				},
+				TextToken {
+					text
+					"الرقم السّري غير صحيح\r\n<br>\r\nالرجاء إعادة إدخال الرقم السّري\r\n"
+					changeDate 2023-09-06T16:32:21.472+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Message_FEE" textList {
+				TextToken {
+					text
+					".سيتم اضافة عمولة استخدام صراف آلي بمبلغ [&CCHPFW_PROP_HOSTACTIVATED_DATA[5];;&] على هذه الحركة"
+					changeDate 2025-08-27T09:12:23.732+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"An amount of [&CCHPFW_PROP_HOSTACTIVATED_DATA[5];;&] will be added to the amount of this transaction as ATM access fees."
+					changeDate 2025-08-27T09:11:32.291+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie fragten folgenden Transfer an:<br><Table Border=0><TR height=30><TD width=200>Betrag</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD></TD></TR><TR height=30><TD width=200>Quellkonto:</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&]</TD></TR><TR height=30><TD width=200>Zielkonto</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]</TD></TR></Table><br>[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]"
+					changeDate 2016-02-24T10:46:17.073+0200 language "German"
+				},
+				TextToken {
+					text
+					"Usted ha solicitado transferir:<br><Table Border=0><TR height=30><TD width=200>Importe</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD></TD></TR><TR height=30><TD width=200>Cuenta origen:</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&]</TD></TR><TR height=30><TD width=200>Cuenta destino</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]</TD></TR></Table><br>[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]"
+					changeDate 2017-11-21T08:24:30.917+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Message_FEE_ADA" textList {
+				TextToken {
+					text
+					"سيتم اضافة عمولة استخدام صراف آلي بمبلغ [&CCHPFW_PROP_HOSTACTIVATED_DATA[5];;&] على هذه الحركة"
+					changeDate 2025-08-27T09:12:43.380+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"An amount of [&CCHPFW_PROP_HOSTACTIVATED_DATA[5];;&] will be added to the amount of this transaction as ATM access fees"
+					changeDate 2025-08-27T09:11:59.659+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie fragten folgenden Transfer an:<br><Table Border=0><TR height=30><TD width=200>Betrag</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD></TD></TR><TR height=30><TD width=200>Quellkonto:</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&]</TD></TR><TR height=30><TD width=200>Zielkonto</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]</TD></TR></Table><br>[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]"
+					changeDate 2016-02-24T10:46:17.073+0200 language "German"
+				},
+				TextToken {
+					text
+					"Usted ha solicitado transferir:<br><Table Border=0><TR height=30><TD width=200>Importe</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD></TD></TR><TR height=30><TD width=200>Cuenta origen:</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&]</TD></TR><TR height=30><TD width=200>Cuenta destino</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]</TD></TR></Table><br>[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]"
+					changeDate 2017-11-21T08:24:30.917+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Instruction_FEE" textList {
+				TextToken {
+					text "Bitte wählen Sie, ob die Transaktion getätigt werden soll."
+					changeDate 2016-02-24T10:42:37.854+0200 language "German"
+				},
+				TextToken {
+					text "Seleccione si desea realizar la transacción." changeDate
+					2017-11-21T10:01:19.908+0200 language "Spanish"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:29:11.988+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:29:11.988+0300 language "English"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Instruction_FEE_ADA" textList {
+				TextToken {
+					text "Bitte wählen Sie, ob die Transaktion getätigt werden soll."
+					changeDate 2016-02-24T10:42:37.854+0200 language "German"
+				},
+				TextToken {
+					text "Seleccione si desea realizar la transacción." changeDate
+					2017-11-21T10:01:19.908+0200 language "Spanish"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:29:19.120+0300 language "Arabic"
+				},
+				TextToken {
+					text "" changeDate 2022-09-11T14:29:19.120+0300 language "English"
+				}
+			}
+		},
+		GeneralText {
+			textID "GUI_*_Button_ARABIC" text "العربية" changeDate
+			2025-08-11T11:01:03.314+0300
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_YES_FEE" textList {
+				TextToken {
+					text "تأكيد" changeDate 2022-06-11T13:23:55.284+0300 language "Arabic"
+				},
+				TextToken {
+					text "Confirm" changeDate 2022-06-11T13:23:55.284+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie fragten folgenden Transfer an:<br><Table Border=0><TR height=30><TD width=200>Betrag</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD></TD></TR><TR height=30><TD width=200>Quellkonto:</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&]</TD></TR><TR height=30><TD width=200>Zielkonto</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]</TD></TR></Table><br>[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]"
+					changeDate 2016-02-24T10:46:17.073+0200 language "German"
+				},
+				TextToken {
+					text
+					"Usted ha solicitado transferir:<br><Table Border=0><TR height=30><TD width=200>Importe</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD></TD></TR><TR height=30><TD width=200>Cuenta origen:</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&]</TD></TR><TR height=30><TD width=200>Cuenta destino</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]</TD></TR></Table><br>[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]"
+					changeDate 2017-11-21T08:24:30.917+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostItemQuestion_Button_NO_FEE" textList {
+				TextToken {
+					text "إلغاء" changeDate 2023-01-30T13:39:53.999+0200 language "Arabic"
+				},
+				TextToken {
+					text "Cancel" changeDate 2022-06-11T13:24:22.721+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie fragten folgenden Transfer an:<br><Table Border=0><TR height=30><TD width=200>Betrag</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD></TD></TR><TR height=30><TD width=200>Quellkonto:</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&]</TD></TR><TR height=30><TD width=200>Zielkonto</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]</TD></TR></Table><br>[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]"
+					changeDate 2016-02-24T10:46:17.073+0200 language "German"
+				},
+				TextToken {
+					text
+					"Usted ha solicitado transferir:<br><Table Border=0><TR height=30><TD width=200>Importe</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD></TD></TR><TR height=30><TD width=200>Cuenta origen:</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&]</TD></TR><TR height=30><TD width=200>Cuenta destino</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]</TD></TR></Table><br>[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]"
+					changeDate 2017-11-21T08:24:30.917+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_*_Button_ARABIC_ADA" textList {
+				TextToken {
+					text "Arabic" changeDate 2022-06-07T11:30:41.292+0300 language "English"
+				},
+				TextToken {
+					text "العربية" changeDate 2022-06-07T11:30:41.292+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseQuestion_Message_157" textList {
+				TextToken {
+					text
+					"Sorry the entered value is incorrect.\r\n<br>\r\nWould you like to use another service?"
+					changeDate 2022-06-30T10:38:32.531+0300 language "English"
+				},
+				TextToken {
+					text
+					".نأسف, القيمة المدخلة غير صحيحة\r\n<br>\r\nهل ترغب بخدمات أخرى؟\r\n"
+					changeDate 2022-06-30T10:38:32.531+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseQuestion_Message_262" textList {
+				TextToken {
+					text
+					"Your account balance is insufficient.\r\n<br>\r\nWould you like to use another service?"
+					changeDate 2022-06-30T10:42:44.265+0300 language "English"
+				},
+				TextToken {
+					text
+					".رصيد حسابك لا يغطي العملية المطلوبة\r\n<br>\r\nهل ترغب بخدمات أخرى؟"
+					changeDate 2022-06-30T10:42:44.265+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseQuestion_Message_246" textList {
+				TextToken {
+					text
+					"You have reached the card limit.\r\n<br>\r\nWould you like another transaction?"
+					changeDate 2022-06-30T10:56:07.396+0300 language "English"
+				},
+				TextToken {
+					text ".لقد استنفذت السقف المحدد \r\n<br>\r\nهل ترغب بخدمات اخرى؟"
+					changeDate 2022-06-30T10:56:07.396+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_343" textList {
+				TextToken {
+					text
+					"Your card has been stopped due to invalid PIN entry.\r\n<br>\r\nPlease contact your bank."
+					changeDate 2022-06-30T10:47:30.687+0300 language "English"
+				},
+				TextToken {
+					text
+					".لحمايتك، تم إيقاف بطاقتك بسبب الإدخال الخاطئ للرقم السري\r\n<br>\r\n.يرجى مراجعة فرعك\r\n"
+					changeDate 2022-06-30T10:47:30.687+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseQuestion_Message_272" textList {
+				TextToken {
+					text
+					"Invalid entry!\r\n<br>\r\nThe entered account (from/to) are the same.\r\n<br>\r\nWould you like to use another service?"
+					changeDate 2022-06-30T10:58:09.705+0300 language "English"
+				},
+				TextToken {
+					text
+					"!إدخال خاطئ\r\n<br>\r\n.أرقام الحسابات المدخلة (من/الى) متشابهة\r\n<br>\r\nهل ترغب بخدمات اخرى؟"
+					changeDate 2022-06-30T10:58:09.705+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseQuestion_Message_268" textList {
+				TextToken {
+					text
+					"The selected account can not be used.\r\n<br>\r\nWould you like to use another service?"
+					changeDate 2022-06-30T11:16:54.135+0300 language "English"
+				},
+				TextToken {
+					text
+					".الحساب الذي تم إختياره لا يمكن إستخدامه \r\n<br>\r\nهل ترغب بخدمات أخرى؟"
+					changeDate 2023-08-30T13:45:07.406+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_350" textList {
+				TextToken {
+					text
+					"We cannot currently process your request.\r\n<br>\r\nPlease try again later."
+					changeDate 2023-02-14T14:27:29.858+0300 language "English"
+				},
+				TextToken {
+					text ".نعتذر، تمّ إلغاء العملية. \r\n<br>\r\nيرجى التواصل مع فرعك"
+					changeDate 2023-04-10T13:25:07.232+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseQuestion_Message_157_ADA" textList {
+				TextToken {
+					text
+					"Sorry the entered value is incorrect.\r\n<br>\r\nWould you like to use another service?"
+					changeDate 2022-06-30T10:38:32.531+0300 language "English"
+				},
+				TextToken {
+					text
+					".نأسف, القيمة المدخلة غير صحيحة\r\n<br>\r\nهل ترغب بخدمات أخرى؟\r\n"
+					changeDate 2022-06-30T10:38:32.531+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseQuestion_Message_272_ADA" textList {
+				TextToken {
+					text
+					"Invalid entry!\r\n<br>\r\nThe entered account (from/to) are the same.\r\n<br>\r\nWould you like to use another service?"
+					changeDate 2022-06-30T10:58:09.705+0300 language "English"
+				},
+				TextToken {
+					text
+					"!إدخال خاطئ\r\n<br>\r\n.أرقام الحسابات المدخلة (من/الى) متشابهة\r\n<br>\r\nهل ترغب بخدمات اخرى؟"
+					changeDate 2022-06-30T10:58:09.705+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseQuestion_Message_246_ADA" textList {
+				TextToken {
+					text
+					"You have reached the card limit.\r\n<br>\r\nWould you like another transaction?"
+					changeDate 2022-06-30T10:56:07.396+0300 language "English"
+				},
+				TextToken {
+					text ".لقد استنفذت السقف المحدد \r\n<br>\r\nهل ترغب بخدمات اخرى؟"
+					changeDate 2022-06-30T10:56:07.396+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseQuestion_Message_262_ADA" textList {
+				TextToken {
+					text
+					"Your account balance is insufficient.\r\n<br>\r\nWould you like to use another service?"
+					changeDate 2022-06-30T10:42:44.265+0300 language "English"
+				},
+				TextToken {
+					text
+					".رصيد حسابك لا يغطي العملية المطلوبة\r\n<br>\r\nهل ترغب بخدمات أخرى؟"
+					changeDate 2022-06-30T10:42:44.265+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseQuestion_Message_268_ADA" textList {
+				TextToken {
+					text
+					"The selected account can not be used.\r\n<br>\r\nWould you like to use another service?"
+					changeDate 2022-06-30T11:16:54.135+0300 language "English"
+				},
+				TextToken {
+					text
+					".الحساب الذي تم إختياره لا يمكن إستخدامه \r\n<br>\r\nهل ترغب بخدمات أخرى؟"
+					changeDate 2023-08-30T13:44:57.062+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_343_ADA" textList {
+				TextToken {
+					text
+					"Your card has been stopped due to invalid PIN entry.\r\n<br>\r\nPlease contact your bank."
+					changeDate 2022-06-30T10:47:30.687+0300 language "English"
+				},
+				TextToken {
+					text
+					".لحمايتك، تم إيقاف بطاقتك بسبب الإدخال الخاطئ للرقم السري\r\n<br>\r\n.يرجى مراجعة فرعك\r\n"
+					changeDate 2022-06-30T10:47:30.687+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_350_ADA" textList {
+				TextToken {
+					text "We cannot currently process your request. Please try again later."
+					changeDate 2023-03-12T01:52:32.886+0300 language "English"
+				},
+				TextToken {
+					text
+					".لا نَستَطِيعْ تَلبِيَةْ طَلَبِكُمْ حَاليّاً\r\n<br>\r\n.ًالرّجاءْ المُحاوَلة لاحقا"
+					changeDate 2023-03-13T18:11:30.384+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_395" textList {
+				TextToken {
+					text "Invalid mobile phone number." changeDate
+					2022-07-03T10:01:02.927+0300 language "English"
+				},
+				TextToken {
+					text ".رقم الهاتف المحمول غير صحيح" changeDate
+					2022-07-03T10:01:02.927+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_395_ADA" textList {
+				TextToken {
+					text "Invalid mobile phone number." changeDate
+					2022-07-03T10:01:02.927+0300 language "English"
+				},
+				TextToken {
+					text ".رقم الهاتف المحمول غير صحيح" changeDate
+					2022-07-03T10:01:02.927+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_398" textList {
+				TextToken {
+					text "Wrong or Expired OTP." changeDate 2022-07-03T10:07:17.392+0300
+					language "English"
+				},
+				TextToken {
+					text ".رمز التحقق خاطىء أو غير صالح" changeDate
+					2022-07-03T10:07:51.165+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_398_ADA" textList {
+				TextToken {
+					text "Wrong or Expired OTP." changeDate 2022-07-03T10:07:17.392+0300
+					language "English"
+				},
+				TextToken {
+					text ".رمز التحقق خاطىء أو غير صالح" changeDate
+					2022-07-03T10:07:51.165+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseQuestion_Message_552" textList {
+				TextToken {
+					text
+					"Your account balance is insufficient.\r\n<br>\r\nWould you like to use another service?"
+					changeDate 2022-06-30T10:42:44.265+0300 language "English"
+				},
+				TextToken {
+					text
+					".رصيد حسابك لا يغطي العملية المطلوبة\r\n<br>\r\nهل ترغب بخدمات أخرى؟"
+					changeDate 2022-06-30T10:42:44.265+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseQuestion_Message_552_ADA" textList {
+				TextToken {
+					text
+					"Your account balance is insufficient.\r\n<br>\r\nWould you like to use another service?"
+					changeDate 2022-06-30T10:42:44.265+0300 language "English"
+				},
+				TextToken {
+					text
+					".رصيد حسابك لا يغطي العملية المطلوبة\r\n<br>\r\nهل ترغب بخدمات أخرى؟"
+					changeDate 2022-06-30T10:42:44.265+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_268" textList {
+				TextToken {
+					text "The selected account can not be used." changeDate
+					2022-07-24T11:08:28.595+0300 language "English"
+				},
+				TextToken {
+					text ".الحساب الذي تم إختياره لا يمكن استخدامه " changeDate
+					2023-08-30T13:45:21.458+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_262" textList {
+				TextToken {
+					text "Your account balance is insufficient." changeDate
+					2022-07-24T11:10:11.114+0300 language "English"
+				},
+				TextToken {
+					text ".رصيد حسابك لا يغطي العملية المطلوبة" changeDate
+					2022-07-24T11:10:11.114+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_246" textList {
+				TextToken {
+					text "You have reached the card limit." changeDate
+					2022-07-24T11:10:39.353+0300 language "English"
+				},
+				TextToken {
+					text ".لقد استنفذت السقف المحدد" changeDate 2022-07-24T11:10:39.353+0300
+					language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_272" textList {
+				TextToken {
+					text
+					"Invalid entry!\r\n<br>\r\nThe entered account (from/to) are the same."
+					changeDate 2022-07-24T11:11:14.649+0300 language "English"
+				},
+				TextToken {
+					text "!إدخال خاطئ\r\n<br>\r\n.أرقام الحسابات المدخلة (من/الى) متشابهة"
+					changeDate 2022-07-24T11:11:14.649+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_552" textList {
+				TextToken {
+					text "Your account balance is insufficient." changeDate
+					2022-07-24T11:11:37.763+0300 language "English"
+				},
+				TextToken {
+					text ".رصيد حسابك لا يغطي العملية المطلوبة" changeDate
+					2022-07-24T11:11:37.763+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_272_ADA" textList {
+				TextToken {
+					text
+					"Invalid entry!\r\n<br>\r\nThe entered account (from/to) are the same."
+					changeDate 2022-07-24T11:11:14.649+0300 language "English"
+				},
+				TextToken {
+					text "!إدخال خاطئ\r\n<br>\r\n.أرقام الحسابات المدخلة (من/الى) متشابهة"
+					changeDate 2022-07-24T11:11:14.649+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_246_ADA" textList {
+				TextToken {
+					text "You have reached the card limit." changeDate
+					2022-07-24T11:10:39.353+0300 language "English"
+				},
+				TextToken {
+					text ".لقد استنفذت السقف المحدد" changeDate 2022-07-24T11:10:39.353+0300
+					language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_262_ADA" textList {
+				TextToken {
+					text "Your account balance is insufficient." changeDate
+					2022-07-24T11:10:11.114+0300 language "English"
+				},
+				TextToken {
+					text ".رصيد حسابك لا يغطي العملية المطلوبة" changeDate
+					2022-07-24T11:10:11.114+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_268_ADA" textList {
+				TextToken {
+					text "The selected account can not be used." changeDate
+					2022-07-24T11:08:28.595+0300 language "English"
+				},
+				TextToken {
+					text ".الحساب الذي تم إختياره لا يمكن إستخدامه " changeDate
+					2023-08-30T13:45:14.617+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_552_ADA" textList {
+				TextToken {
+					text "Your account balance is insufficient." changeDate
+					2022-07-24T11:11:37.763+0300 language "English"
+				},
+				TextToken {
+					text ".رصيد حسابك لا يغطي العملية المطلوبة" changeDate
+					2022-07-24T11:11:37.763+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_241" textList {
+				TextToken {
+					text "We are unable to complete this transaction." changeDate
+					2022-11-15T13:39:03.500+0200 language "English"
+				},
+				TextToken {
+					text ".لا نستطيع إكمال الحركة" changeDate 2022-11-15T13:39:03.500+0200
+					language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_052" textList {
+				TextToken {
+					text "We are unable to complete this transaction." changeDate
+					2022-11-15T13:39:03.500+0200 language "English"
+				},
+				TextToken {
+					text ".لا نستطيع إكمال الحركة" changeDate 2022-11-15T13:39:03.500+0200
+					language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_052_ADA" textList {
+				TextToken {
+					text "We are unable to complete this transaction." changeDate
+					2022-11-15T13:39:03.500+0200 language "English"
+				},
+				TextToken {
+					text ".لا نَستَطِيعْ إكمَالْ الحَرَكةْ" changeDate
+					2023-03-13T18:12:09.561+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_241_ADA" textList {
+				TextToken {
+					text "We are unable to complete this transaction." changeDate
+					2022-11-15T13:39:03.500+0200 language "English"
+				},
+				TextToken {
+					text ".لا نَستَطِيعْ إكمَالْ الحَرَكةْ" changeDate
+					2023-03-13T18:11:57.910+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_345" textList {
+				TextToken {
+					text "We are unable to complete this transaction." changeDate
+					2022-11-15T13:39:03.500+0200 language "English"
+				},
+				TextToken {
+					text ".لا نستطيع إكمال الحركة" changeDate 2022-11-15T13:39:03.500+0200
+					language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_345_ADA" textList {
+				TextToken {
+					text "We are unable to complete this transaction." changeDate
+					2022-11-15T13:39:03.500+0200 language "English"
+				},
+				TextToken {
+					text ".لا نَستَطِيعْ إكمَالْ الحَرَكةْ" changeDate
+					2023-03-13T18:11:52.030+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_052_ADA" textList {
+				TextToken {
+					text "We are unable to complete this transaction." changeDate
+					2022-11-15T13:39:03.500+0200 language "English"
+				},
+				TextToken {
+					text ".لا نَستَطِيعْ إكمَالْ الحَرَكةْ" changeDate
+					2023-03-13T18:12:23.562+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_241_ADA" textList {
+				TextToken {
+					text "We are unable to complete this transaction." changeDate
+					2022-11-15T13:39:03.500+0200 language "English"
+				},
+				TextToken {
+					text ".لا نَستَطِيعْ إكمَالْ الحَرَكةْ" changeDate
+					2023-03-13T18:12:19.242+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_246_ADA" textList {
+				TextToken {
+					text "You have reached the card limit." changeDate
+					2022-07-24T11:10:39.353+0300 language "English"
+				},
+				TextToken {
+					text ".لقد استنفذت السقف المحدد" changeDate 2022-07-24T11:10:39.353+0300
+					language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_262_ADA" textList {
+				TextToken {
+					text "Your account balance is insufficient." changeDate
+					2022-07-24T11:10:11.114+0300 language "English"
+				},
+				TextToken {
+					text ".رصيد حسابك لا يغطي العملية المطلوبة" changeDate
+					2022-07-24T11:10:11.114+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_268_ADA" textList {
+				TextToken {
+					text "The selected account can not be used." changeDate
+					2022-07-24T11:08:28.595+0300 language "English"
+				},
+				TextToken {
+					text ".الحساب الذي تم إختياره لا يمكن استخدامه " changeDate
+					2023-08-30T13:45:36.902+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_272_ADA" textList {
+				TextToken {
+					text
+					"Invalid entry!\r\n<br>\r\nThe entered account (from/to) are the same."
+					changeDate 2022-07-24T11:11:14.649+0300 language "English"
+				},
+				TextToken {
+					text "!إدخال خاطئ\r\n<br>\r\n.أرقام الحسابات المدخلة (من/الى) متشابهة"
+					changeDate 2022-07-24T11:11:14.649+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_343_ADA" textList {
+				TextToken {
+					text
+					"Your card has been stopped due to invalid PIN entry.\r\n<br>\r\nPlease contact your bank."
+					changeDate 2022-06-30T10:47:30.687+0300 language "English"
+				},
+				TextToken {
+					text
+					".لحمايتك، تم إيقاف بطاقتك بسبب الإدخال الخاطئ للرقم السري\r\n<br>\r\n.يرجى مراجعة فرعك\r\n"
+					changeDate 2022-06-30T10:47:30.687+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_345_ADA" textList {
+				TextToken {
+					text "We are unable to complete this transaction." changeDate
+					2022-11-15T13:39:03.500+0200 language "English"
+				},
+				TextToken {
+					text ".لا نَستَطِيعْ إكمَالْ الحَرَكةْ" changeDate
+					2023-03-13T18:12:14.217+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_350_ADA" textList {
+				TextToken {
+					text
+					"We cannot currently process your request.\r\n<br>\r\nPlease try again later."
+					changeDate 2023-02-14T14:27:25.151+0300 language "English"
+				},
+				TextToken {
+					text
+					".لا نَستَطِيعْ تَلبِيَةْ طَلَبِكُمْ حَاليّاً\r\n<br>\r\n.ًالرّجاءْ المُحاوَلة لاحقا"
+					changeDate 2023-03-13T18:11:23.673+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_395_ADA" textList {
+				TextToken {
+					text "Invalid mobile phone number." changeDate
+					2022-07-03T10:01:02.927+0300 language "English"
+				},
+				TextToken {
+					text ".رقم الهاتف المحمول غير صحيح" changeDate
+					2022-07-03T10:01:02.927+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_398_ADA" textList {
+				TextToken {
+					text "Wrong or Expired OTP." changeDate 2022-07-03T10:07:17.392+0300
+					language "English"
+				},
+				TextToken {
+					text ".رمز التحقق خاطىء أو غير صالح" changeDate
+					2022-07-03T10:07:51.165+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_552_ADA" textList {
+				TextToken {
+					text "Your account balance is insufficient." changeDate
+					2022-07-24T11:11:37.763+0300 language "English"
+				},
+				TextToken {
+					text ".رصيد حسابك لا يغطي العملية المطلوبة" changeDate
+					2022-07-24T11:11:37.763+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_052" textList {
+				TextToken {
+					text "We are unable to complete this transaction." changeDate
+					2022-11-15T13:39:03.500+0200 language "English"
+				},
+				TextToken {
+					text ".لا نستطيع إكمال الحركة" changeDate 2022-11-15T13:39:03.500+0200
+					language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_241" textList {
+				TextToken {
+					text "We are unable to complete this transaction." changeDate
+					2022-11-15T13:39:03.500+0200 language "English"
+				},
+				TextToken {
+					text ".لا نستطيع إكمال الحركة" changeDate 2022-11-15T13:39:03.500+0200
+					language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_246" textList {
+				TextToken {
+					text "You have reached the card limit." changeDate
+					2022-07-24T11:10:39.353+0300 language "English"
+				},
+				TextToken {
+					text ".لقد استنفذت السقف المحدد" changeDate 2022-07-24T11:10:39.353+0300
+					language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_262" textList {
+				TextToken {
+					text "Your account balance is insufficient." changeDate
+					2022-07-24T11:10:11.114+0300 language "English"
+				},
+				TextToken {
+					text ".رصيد حسابك لا يغطي العملية المطلوبة" changeDate
+					2022-07-24T11:10:11.114+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_268" textList {
+				TextToken {
+					text "The selected account can not be used." changeDate
+					2022-07-24T11:08:28.595+0300 language "English"
+				},
+				TextToken {
+					text ".الحساب الذي تم إختياره لا يمكن استخدامه " changeDate
+					2023-08-30T13:45:42.019+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_272" textList {
+				TextToken {
+					text
+					"Invalid entry!\r\n<br>\r\nThe entered account (from/to) are the same."
+					changeDate 2022-07-24T11:11:14.649+0300 language "English"
+				},
+				TextToken {
+					text "!إدخال خاطئ\r\n<br>\r\n.أرقام الحسابات المدخلة (من/الى) متشابهة"
+					changeDate 2022-07-24T11:11:14.649+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_343" textList {
+				TextToken {
+					text
+					"Your card has been stopped due to invalid PIN entry.\r\n<br>\r\nPlease contact your bank."
+					changeDate 2022-06-30T10:47:30.687+0300 language "English"
+				},
+				TextToken {
+					text
+					".لحمايتك، تم إيقاف بطاقتك بسبب الإدخال الخاطئ للرقم السري\r\n<br>\r\n.يرجى مراجعة فرعك\r\n"
+					changeDate 2022-06-30T10:47:30.687+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_345" textList {
+				TextToken {
+					text "We are unable to complete this transaction." changeDate
+					2022-11-15T13:39:03.500+0200 language "English"
+				},
+				TextToken {
+					text ".لا نستطيع إكمال الحركة" changeDate 2022-11-15T13:39:03.500+0200
+					language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_350" textList {
+				TextToken {
+					text
+					"We cannot currently process your request.\r\n<br>\r\nPlease try again later."
+					changeDate 2023-02-14T14:26:47.264+0300 language "English"
+				},
+				TextToken {
+					text ".نعتذر، تمّ إلغاء العملية. \r\n<br>\r\nيرجى التواصل مع فرعك"
+					changeDate 2023-04-10T13:24:51.343+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_395" textList {
+				TextToken {
+					text "Invalid mobile phone number." changeDate
+					2022-07-03T10:01:02.927+0300 language "English"
+				},
+				TextToken {
+					text ".رقم الهاتف المحمول غير صحيح" changeDate
+					2022-07-03T10:01:02.927+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_398" textList {
+				TextToken {
+					text "Wrong or Expired OTP." changeDate 2022-07-03T10:07:17.392+0300
+					language "English"
+				},
+				TextToken {
+					text ".رمز التحقق خاطىء أو غير صالح" changeDate
+					2022-07-03T10:07:51.165+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_552" textList {
+				TextToken {
+					text "Your account balance is insufficient." changeDate
+					2022-07-24T11:11:37.763+0300 language "English"
+				},
+				TextToken {
+					text ".رصيد حسابك لا يغطي العملية المطلوبة" changeDate
+					2022-07-24T11:11:37.763+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseQuestion_Message_267" textList {
+				TextToken {
+					text
+					"Transfer can\'t be proceeded, only one account is related to this card.\r\n<br>\r\nWould you like to use another service?"
+					changeDate 2023-06-26T14:47:18.519+0300 language "English"
+				},
+				TextToken {
+					text
+					".لا يمكن تنفيذ التحويل لوجود حساب واحد مربوط على هذه البطاقة\r\n<br>\r\nهل ترغب بخدمات أخرى؟"
+					changeDate 2023-06-26T14:47:18.519+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseQuestion_Message_267_ADA" textList {
+				TextToken {
+					text
+					"Transfer can\'t be proceeded, only one account is related to this card.\r\n<br>\r\nWould you like to use another service?"
+					changeDate 2023-06-26T14:47:18.519+0300 language "English"
+				},
+				TextToken {
+					text
+					".لا يمكن تنفيذ التحويل لوجود حساب واحد مربوط على هذه البطاقة\r\n<br>\r\nهل ترغب بخدمات أخرى؟"
+					changeDate 2023-06-26T14:47:18.519+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_267" textList {
+				TextToken {
+					text
+					"Transfer can\'t be proceeded, only one account is related to this card."
+					changeDate 2023-06-26T14:48:33.527+0300 language "English"
+				},
+				TextToken {
+					text ".لا يمكن تنفيذ التحويل لوجود حساب واحد مربوط على هذه البطاقة"
+					changeDate 2023-06-26T14:48:33.527+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_267_ADA" textList {
+				TextToken {
+					text
+					"Transfer can\'t be proceeded, only one account is related to this card."
+					changeDate 2023-06-26T14:48:42.821+0300 language "English"
+				},
+				TextToken {
+					text ".لا يمكن تنفيذ التحويل لوجود حساب واحد مربوط على هذه البطاقة"
+					changeDate 2023-06-26T14:48:42.821+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_267" textList {
+				TextToken {
+					text
+					"Transfer can\'t be proceeded, only one account is related to this card."
+					changeDate 2023-06-26T14:48:11.865+0300 language "English"
+				},
+				TextToken {
+					text ".لا يمكن تنفيذ التحويل لوجود حساب واحد مربوط على هذه البطاقة"
+					changeDate 2023-06-26T14:48:11.865+0300 language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_267_ADA" textList {
+				TextToken {
+					text
+					"Transfer can\'t be proceeded, only one account is related to this card."
+					changeDate 2023-06-26T14:48:11.865+0300 language "English"
+				},
+				TextToken {
+					text ".لا يمكن تنفيذ التحويل لوجود حساب واحد مربوط على هذه البطاقة"
+					changeDate 2023-06-26T14:48:11.865+0300 language "Arabic"
+				}
+			}
+		},
+		GeneralText {
+			textID "GUI_*_Button_TDR_C1_Currency_001" text
+			"[%WX_TEXT[GUI_*_Label_Currency_JOD];%]" changeDate
+			2023-12-10T19:37:27.625+0200
+		},
+		GeneralText {
+			textID "GUI_*_Button_TDR_C1_Currency_002" text
+			"[%WX_TEXT[GUI_*_Label_Currency_USD];%]" changeDate
+			2023-12-10T19:38:37.106+0200
+		},
+		GeneralText {
+			textID "GUI_*_Button_TDR_C1_Currency_003" text
+			"[%WX_TEXT[GUI_*_Label_Currency_GBP];%]" changeDate
+			2023-12-10T19:40:22.405+0200
+		},
+		GeneralText {
+			textID "GUI_*_Button_TDR_C1_Currency_015" text
+			"[%WX_TEXT[GUI_*_Label_Currency_EUR];%]" changeDate
+			2023-12-10T19:40:40.874+0200
+		},
+		LanguageText {
+			textID "GUI_HostCancelInfo_Message_094" textList {
+				TextToken {
+					text "[&QT_NEXT_STATE_REASON;;&]" changeDate 2025-08-28T16:26:15.057+0300
+					language "English"
+				},
+				TextToken {
+					text "[&QT_NEXT_STATE_REASON;;&]" changeDate 2025-08-28T16:26:15.057+0300
+					language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_HostResponseInfo_Message_094" textList {
+				TextToken {
+					text "[&QT_NEXT_STATE_REASON;;&]" changeDate 2025-08-28T16:26:15.057+0300
+					language "English"
+				},
+				TextToken {
+					text "[&QT_NEXT_STATE_REASON;;&]" changeDate 2025-08-28T16:26:15.057+0300
+					language "Arabic"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_QTHostItemQuestion_Message" textList {
+				TextToken {
+					text
+					".سيتم اضافة عمولة استخدام صراف آلي بمبلغ [&CCHPFW_PROP_HOSTACTIVATED_DATA[5];;&] على هذه الحركة"
+					changeDate 2025-08-27T09:12:23.732+0300 language "Arabic"
+				},
+				TextToken {
+					text
+					"An amount of [&CCHPFW_PROP_HOSTACTIVATED_DATA[5];;&] will be added to the amount of this transaction as ATM access fees."
+					changeDate 2025-08-27T09:11:32.291+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie fragten folgenden Transfer an:<br><Table Border=0><TR height=30><TD width=200>Betrag</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD></TD></TR><TR height=30><TD width=200>Quellkonto:</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&]</TD></TR><TR height=30><TD width=200>Zielkonto</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]</TD></TR></Table><br>[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]"
+					changeDate 2016-02-24T10:46:17.073+0200 language "German"
+				},
+				TextToken {
+					text
+					"Usted ha solicitado transferir:<br><Table Border=0><TR height=30><TD width=200>Importe</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD></TD></TR><TR height=30><TD width=200>Cuenta origen:</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&]</TD></TR><TR height=30><TD width=200>Cuenta destino</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]</TD></TR></Table><br>[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]"
+					changeDate 2017-11-21T08:24:30.917+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_QTHostItemQuestion_Button_YES" textList {
+				TextToken {
+					text "تأكيد" changeDate 2022-06-11T13:23:55.284+0300 language "Arabic"
+				},
+				TextToken {
+					text "Confirm" changeDate 2022-06-11T13:23:55.284+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie fragten folgenden Transfer an:<br><Table Border=0><TR height=30><TD width=200>Betrag</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD></TD></TR><TR height=30><TD width=200>Quellkonto:</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&]</TD></TR><TR height=30><TD width=200>Zielkonto</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]</TD></TR></Table><br>[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]"
+					changeDate 2016-02-24T10:46:17.073+0200 language "German"
+				},
+				TextToken {
+					text
+					"Usted ha solicitado transferir:<br><Table Border=0><TR height=30><TD width=200>Importe</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD></TD></TR><TR height=30><TD width=200>Cuenta origen:</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&]</TD></TR><TR height=30><TD width=200>Cuenta destino</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]</TD></TR></Table><br>[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]"
+					changeDate 2017-11-21T08:24:30.917+0200 language "Spanish"
+				}
+			}
+		},
+		LanguageText {
+			textID "GUI_QTHostItemQuestion_Button_NO" textList {
+				TextToken {
+					text "إلغاء" changeDate 2023-01-30T13:39:53.999+0200 language "Arabic"
+				},
+				TextToken {
+					text "Cancel" changeDate 2022-06-11T13:24:22.721+0300 language "English"
+				},
+				TextToken {
+					text
+					"Sie fragten folgenden Transfer an:<br><Table Border=0><TR height=30><TD width=200>Betrag</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD></TD></TR><TR height=30><TD width=200>Quellkonto:</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&]</TD></TR><TR height=30><TD width=200>Zielkonto</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]</TD></TR></Table><br>[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]"
+					changeDate 2016-02-24T10:46:17.073+0200 language "German"
+				},
+				TextToken {
+					text
+					"Usted ha solicitado transferir:<br><Table Border=0><TR height=30><TD width=200>Importe</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[10];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD></TD></TR><TR height=30><TD width=200>Cuenta origen:</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[11];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[12];;&]</TD></TR><TR height=30><TD width=200>Cuenta destino</TD><TD>:</TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[13];;&]</TD></TR><TR height=30><TD width=200></TD><TD></TD><TD>[&CCHPFW_PROP_DISPLAY_VARIABLE[14];;&]</TD></TR></Table><br>[&CCHPFW_PROP_DISPLAY_VARIABLE[15];;&] [&CCHPFW_PROP_DISPLAY_VARIABLE[16];;&]"
+					changeDate 2017-11-21T08:24:30.917+0200 language "Spanish"
+				}
+			}
+		}
+	}
+}
+
+ToolingVersion {
+		modelVersion "1.00"
+		toolVersion "2.0.24.0"
+	}

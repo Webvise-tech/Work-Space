@@ -1,0 +1,7 @@
+component feature_qt_base {
+
+	functions [ ]
+}
+ToolingVersion {
+	modelVersion "1.00"
+	toolVersion "3.2.2.3" }

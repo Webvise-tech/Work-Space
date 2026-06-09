@@ -1,0 +1,103 @@
+Dialog WithdrawalAlternativeAmountInput {
+	Type           : generic
+	FileName       : amountentry
+	DefaultDialog  : false
+	Description    : "View to enter an amount via input field."
+	Parameter {
+		Category "CommandConfig" {
+			ServiceClass   : "commandconfig"
+			Element "CONFIRM" {
+			}
+			Element "CANCEL" {
+			}
+			Element "CORRECT" {
+			}
+			Element "MIXTURE" {
+				Value          : "[&VAR_MIXTURE_SELECTION_VIEWSTATE_S;;3&]"
+			}
+			Element "BACK" {
+			}
+		}
+		Category "InputConfig" {
+			ServiceClass   : "config"
+			Element "placeholder" {
+			}
+			Element "decimal" {
+				DefaultKey     : "Property CCTAFW_PROP_WITHDRAWAL_AMOUNT_INPUT_DECIMALS"
+			}
+			Element "allowLeadingZero" {
+			}
+			Element "preValue" {
+			}
+			Element "minAmount" {
+				DefaultKey     : "Property CCTAFW_PROP_MIN_AMOUNT_ACT"
+			}
+			Element "maxAmount" {
+				DefaultKey     : "Property CCTAFW_PROP_MAX_AMOUNT_ACT"
+			}
+			Element "minLen" {
+			}
+			Element "maxLen" {
+			}
+			Element "multiplier" {
+				Value          : "[&CCTAFW_PROP_WITHDRAWAL_DENOM_MULTIPLES[1];;1&]"
+			}
+			Element "clearByCorrect" {
+			}
+			Element "formatOption" {
+				Value          : "#M"
+			}
+			Element "autoUpdateOnLanguageChange" {
+			}
+			Element "validateOnConfirm" {
+			}
+			Element "requestSupport" {
+			}
+			Element "hidePinPad" {
+			}
+			Element "showAllHeaderText" {
+			}
+		}
+		Category "Timeouts" {
+			ServiceClass   : ""
+			Element "timeout" {
+				DefaultKey     : "InputTimeout"
+			}
+		}
+		Category "PopUp" {
+			ServiceClass   : "popup"
+			Element "ontimeout" {
+			}
+			Element "oncancel" {
+			}
+			Element "beepontimeout" {
+			}
+			Element "beepontimeoutperiod" {
+			}
+		}
+		Category "General" {
+			ServiceClass   : ""
+			Element "url" {
+				DefaultKey     : "DEFAULT"
+			}
+			Element "privateInput" {
+			}
+		}
+		Category "ResultMapping" {
+			ServiceClass   : "resultMapping"
+			Element "2" {
+			}
+			Element "3" {
+			}
+		}
+		Category "ReloadTrigger" {
+			ServiceClass   : ""
+			Element "reload" {
+			}
+		}
+	}
+}
+ToolingVersion {
+	modelVersion "1.00"
+	toolVersion "3.2.2.3"
+}
